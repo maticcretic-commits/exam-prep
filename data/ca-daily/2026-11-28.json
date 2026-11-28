@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 176,
+   "video_hi": "6gLV1U80yko",
+   "video_hinglish": "6gLV1U80yko",
+   "capsules": [
+    {
+     "id": "ca-ep176-s1",
+     "headline_hi": "Modi ka Canada daura, nuclear aur suraksha samjhote",
+     "headline_hinglish": "Modi ka Canada daura, nuclear aur suraksha samjhote",
+     "detail_hi": "Gyaarah aur baarah December ko PM Modi Canada jayenge, aatankwad aur parmanu sahyog par samjhote honge.",
+     "detail_hinglish": "Gyaarah aur baarah December ko PM Modi Canada jayenge, aatankwad aur parmanu sahyog par samjhote honge.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep176-s2",
+     "headline_hi": "Sena ke viman highway par utre, Patan",
+     "headline_hinglish": "Sena ke viman highway par utre, Patan",
+     "detail_hi": "Team Mountain Eagles ke chaar halke viman ne Amritsar-Jamnagar Corridor ke NH-754A par landing ki.",
+     "detail_hinglish": "Team Mountain Eagles ke chaar halke viman ne Amritsar-Jamnagar Corridor ke NH-754A par landing ki.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep176-s3",
+     "headline_hi": "Bisleri ka doosra sample bhi unsafe, FSSAI sakht",
+     "headline_hinglish": "Bisleri ka doosra sample bhi unsafe, FSSAI sakht",
+     "detail_hi": "FSSAI ne Bisleri ke West Bengal batch mein coliform bacteria paya, bikri par rok aur mukadma.",
+     "detail_hinglish": "FSSAI ne Bisleri ke West Bengal batch mein coliform bacteria paya, bikri par rok aur mukadma.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep176-s4",
+     "headline_hi": "Hockey India chunav, paanch December ko hoga",
+     "headline_hinglish": "Hockey India chunav, paanch December ko hoga",
+     "detail_hi": "Supreme Court ne Hockey India ke chunav ka rasta saaf kiya, Odisha ki sadasyata barkarar rahegi.",
+     "detail_hinglish": "Supreme Court ne Hockey India ke chunav ka rasta saaf kiya, Odisha ki sadasyata barkarar rahegi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep176-s5",
+     "headline_hi": "Zara-H&M ke order Bangladesh se Bharat aaye",
+     "headline_hinglish": "Zara-H&M ke order Bangladesh se Bharat aaye",
+     "detail_hi": "November mein Zara aur H&M ne lagbhag do sau chauvan million dollar ke order Bharat ki ore mod diye.",
+     "detail_hinglish": "November mein Zara aur H&M ne lagbhag do sau chauvan million dollar ke order Bharat ki ore mod diye.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep176-mcq",
+    "q_hi": "Sena ke microlight viman kis highway par utre?",
+    "q_hinglish": "Sena ke microlight viman kis highway par utre?",
+    "options_hi": [
+     "NH-44",
+     "NH-754A",
+     "NH-48",
+     "NH-27"
+    ],
+    "options_hinglish": [
+     "NH-44",
+     "NH-754A",
+     "NH-48",
+     "NH-27"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
