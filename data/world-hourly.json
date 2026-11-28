@@ -1,6 +1,43 @@
 {
- "updated_ist": "2026-11-28T21:25:07+05:30",
+ "updated_ist": "2026-11-28T22:27:56+05:30",
  "items": [
+  {
+   "id": "world-20261128-2222-01",
+   "published_ist": "2026-11-27T12:00:00+05:30",
+   "headline": "America me United Fidelity Bank band",
+   "detail": "America ke niyamakon ne Indiana ke United Fidelity Bank ko band kar diya, April 2024 ke baad sabse bada bank fail; FDIC ko $1.83 arab ka nuksan hoga, First Citizens ne $4.5 arab ki jama li.",
+   "category": "World",
+   "exam_angle": "America ka sabse bada bank fail April 2024 ke baad; FDIC aur bank resolution — UPSC Economy",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "Business Today",
+    "TradingView",
+    "TFTC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261128-2222-02",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Zelensky: Libya operation bina bataye kiya",
+   "detail": "Zelensky ne mana ki Libya me Russian yuddh-pot dubane ka operation Europe ke sahyogiyon ko bina bataye kiya gaya; Italy naraz hai, France ne operation ka samarthan kiya.",
+   "category": "World",
+   "exam_angle": "Ukraine-Russia yuddh, Libya, NATO sahyogi — UPSC IR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/ukraines-attack-russian-ship-libya-was-not-coordinated-with-partners-zelenskiy-2026-11-28/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Kyiv Post",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261128-2122-01",
    "published_ist": "2026-11-28T18:45:09+05:30",
@@ -404,45 +441,6 @@
     "Associated Press",
     "Breitbart",
     "MK"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1524-03",
-   "published_ist": "2026-11-28T12:00:00+05:30",
-   "headline": "Saudi ne Riyadh ki taraf aati missile girayi",
-   "detail": "Saudi hawai raksha ne Houthi ki cruise missile ko Riyadh ke paas giraya; Houthi media ne Sanaa par Saudi hamle ki khabar di.",
-   "category": "World",
-   "exam_angle": "Yemen yuddh, Saudi-Houthi tanaav, West Asia — UPSC IR",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "Khaleej Times",
-    "Malay Mail",
-    "Gulf News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1425-01",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "America ne Iran ja raha jahaz roka",
-   "detail": "America ne Gulf of Oman me Palau-flagged M/V Pacific Archer ke pichle hisse par hamla kar uska propulsion band kar diya; jahaz Iran ke Bandar Abbas se chala tha, crew ko koi nuksan nahi.",
-   "category": "World",
-   "exam_angle": "America-Iran tanaav, Strait of Hormuz, naval blockade — UPSC IR",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade-2026-11-27/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "NDTV",
-    "Economic Times",
-    "Aaj TV",
-    "Times Now"
    ],
    "image": null,
    "image_credit": null
