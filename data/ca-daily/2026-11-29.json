@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-29",
+ "date_hi": "29 November 2026",
+ "date_en": "29 November 2026",
+ "episodes": [
+  {
+   "episode": 177,
+   "video_hi": "LGfG7xDga6A",
+   "video_hinglish": "LGfG7xDga6A",
+   "capsules": [
+    {
+     "id": "ca-ep177-s1",
+     "headline_hi": "Lok Sabha 850 seats, freeze 2051 tak",
+     "headline_hinglish": "Lok Sabha 850 seats, freeze 2051 tak",
+     "detail_hi": "Cabinet ne 132nd Amendment Bill manzoor kiya, DMK ke samarthan se sabhi rajyon ki seatein pachas pratishat badhengi.",
+     "detail_hinglish": "Cabinet ne 132nd Amendment Bill manzoor kiya, DMK ke samarthan se sabhi rajyon ki seatein pachas pratishat badhengi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep177-s2",
+     "headline_hi": "NAVYA 2.0: ladkiyon ko skill training, 100 jile",
+     "headline_hinglish": "NAVYA 2.0: ladkiyon ko skill training, 100 jile",
+     "detail_hi": "Haridwar se launch, solah se pachchis saal ki ladkiyon ko naukri aur apprenticeship ka rasta milega.",
+     "detail_hinglish": "Haridwar se launch, solah se pachchis saal ki ladkiyon ko naukri aur apprenticeship ka rasta milega.",
+     "category_hi": "Schemes",
+     "category_en": "Schemes"
+    },
+    {
+     "id": "ca-ep177-s3",
+     "headline_hi": "Bharat-Denmark green saajhedari, paanch saal ka plan",
+     "headline_hinglish": "Bharat-Denmark green saajhedari, paanch saal ka plan",
+     "detail_hi": "Dono deshon ne paanch saal ka Joint Action Plan apnaya, renewable energy aur maritime security par sahyog badhega.",
+     "detail_hinglish": "Dono deshon ne paanch saal ka Joint Action Plan apnaya, renewable energy aur maritime security par sahyog badhega.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep177-s4",
+     "headline_hi": "Gyaarah hazaar crore se banega construction equipment",
+     "headline_hinglish": "Gyaarah hazaar crore se banega construction equipment",
+     "detail_hi": "Cabinet ne aath saal ki scheme manzoor ki, crane aur tunnel boring machine jaise upkaran desh mein banenge.",
+     "detail_hinglish": "Cabinet ne aath saal ki scheme manzoor ki, crane aur tunnel boring machine jaise upkaran desh mein banenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep177-s5",
+     "headline_hi": "BIMSTEC athletics: Bharat champion, 47 padak",
+     "headline_hinglish": "BIMSTEC athletics: Bharat champion, 47 padak",
+     "detail_hi": "Bhubaneswar mein pehli BIMSTEC Under-23 meet mein Bharat ne baais gold samet kul sattaalis padak jeete.",
+     "detail_hinglish": "Bhubaneswar mein pehli BIMSTEC Under-23 meet mein Bharat ne baais gold samet kul sattaalis padak jeete.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep177-mcq",
+    "q_hi": "NAVYA 2.0 ke tahat kaun si umr ki ladkiyaan training le sakti hain?",
+    "q_hinglish": "NAVYA 2.0 ke tahat kaun si umr ki ladkiyaan training le sakti hain?",
+    "options_hi": [
+     "14–18 saal",
+     "18–30 saal",
+     "16–25 saal",
+     "21–35 saal"
+    ],
+    "options_hinglish": [
+     "14–18 saal",
+     "18–30 saal",
+     "16–25 saal",
+     "21–35 saal"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
