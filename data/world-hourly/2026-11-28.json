@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-11-28T21:25:07+05:30",
+ "updated_ist": "2026-11-28T22:27:56+05:30",
  "items": [
   {
    "id": "world-20261128-0822-01",
@@ -1093,6 +1093,43 @@
     "Reuters",
     "dpa",
     "Der Spiegel"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261128-2222-01",
+   "published_ist": "2026-11-27T12:00:00+05:30",
+   "headline": "America me United Fidelity Bank band",
+   "detail": "America ke niyamakon ne Indiana ke United Fidelity Bank ko band kar diya, April 2024 ke baad sabse bada bank fail; FDIC ko $1.83 arab ka nuksan hoga, First Citizens ne $4.5 arab ki jama li.",
+   "category": "World",
+   "exam_angle": "America ka sabse bada bank fail April 2024 ke baad; FDIC aur bank resolution — UPSC Economy",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "Business Today",
+    "TradingView",
+    "TFTC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261128-2222-02",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Zelensky: Libya operation bina bataye kiya",
+   "detail": "Zelensky ne mana ki Libya me Russian yuddh-pot dubane ka operation Europe ke sahyogiyon ko bina bataye kiya gaya; Italy naraz hai, France ne operation ka samarthan kiya.",
+   "category": "World",
+   "exam_angle": "Ukraine-Russia yuddh, Libya, NATO sahyogi — UPSC IR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/ukraines-attack-russian-ship-libya-was-not-coordinated-with-partners-zelenskiy-2026-11-28/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Kyiv Post",
+    "Arab News"
    ],
    "image": null,
    "image_credit": null
