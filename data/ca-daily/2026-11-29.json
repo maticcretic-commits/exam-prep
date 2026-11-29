@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 178,
+   "video_hi": "CDeMeIGhFb4",
+   "video_hinglish": "CDeMeIGhFb4",
+   "capsules": [
+    {
+     "id": "ca-ep178-s1",
+     "headline_hi": "OBC sangathanon ka Census 2027 bahishkar",
+     "headline_hinglish": "OBC sangathanon ka Census 2027 bahishkar",
+     "detail_hi": "Ramlila Maidan rally ke baad sangathanon ne alag OBC column aur drop-down list ki maang ki.",
+     "detail_hinglish": "Ramlila Maidan rally ke baad sangathanon ne alag OBC column aur drop-down list ki maang ki.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep178-s2",
+     "headline_hi": "Budgam mein J&K ki pehli Law University",
+     "headline_hinglish": "Budgam mein J&K ki pehli Law University",
+     "detail_hi": "Sarkar ne National Law University notify ki, satellite campus Jammu mein banega.",
+     "detail_hinglish": "Sarkar ne National Law University notify ki, satellite campus Jammu mein banega.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep178-s3",
+     "headline_hi": "NDA 151st course ki Passing Out Parade",
+     "headline_hinglish": "NDA 151st course ki Passing Out Parade",
+     "detail_hi": "Raksha Mantri Rajnath Singh Khadakwasla mein parade ke Reviewing Officer honge.",
+     "detail_hinglish": "Raksha Mantri Rajnath Singh Khadakwasla mein parade ke Reviewing Officer honge.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep178-s4",
+     "headline_hi": "Tata Sons listing par board meeting, 30 November",
+     "headline_hinglish": "Tata Sons listing par board meeting, 30 November",
+     "detail_hi": "Bombay High Court se relief na milne par Trusts ke virodh ke beech prastav par faisla hoga.",
+     "detail_hinglish": "Bombay High Court se relief na milne par Trusts ke virodh ke beech prastav par faisla hoga.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep178-s5",
+     "headline_hi": "Bhupen Hazarika shatabdi samaroh ka samapan",
+     "headline_hinglish": "Bhupen Hazarika shatabdi samaroh ka samapan",
+     "detail_hi": "Pradhan Mantri Modi Bharat Mandapam mein saal bhar chale samaroh ke samapan mein shaamil honge.",
+     "detail_hinglish": "Pradhan Mantri Modi Bharat Mandapam mein saal bhar chale samaroh ke samapan mein shaamil honge.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep178-mcq",
+    "q_hi": "Janaganana 2027 ki jansankhya ganana kab se shuru hogi?",
+    "q_hinglish": "Janaganana 2027 ki jansankhya ganana kab se shuru hogi?",
+    "options_hi": [
+     "1 January 2027",
+     "1 March 2027",
+     "1 April 2027",
+     "1 October 2027"
+    ],
+    "options_hinglish": [
+     "1 January 2027",
+     "1 March 2027",
+     "1 April 2027",
+     "1 October 2027"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
