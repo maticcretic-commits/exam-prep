@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-30",
+ "date_hi": "30 November 2026",
+ "date_en": "30 November 2026",
+ "episodes": [
+  {
+   "episode": 181,
+   "video_hi": "5UohM8I1uQc",
+   "video_hinglish": "5UohM8I1uQc",
+   "capsules": [
+    {
+     "id": "ca-ep181-s1",
+     "headline_hi": "Mahila aarakshan Bill, sansad mein pesh",
+     "headline_hinglish": "Mahila aarakshan Bill, sansad mein pesh",
+     "detail_hi": "Cabinet ne mahila aarakshan aur Seema Nirdharan par sanshodhan ko manzoori di; ek-tihai seat aarakshit hongi.",
+     "detail_hinglish": "Cabinet ne mahila aarakshan aur Seema Nirdharan par sanshodhan ko manzoori di; ek-tihai seat aarakshit hongi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep181-s2",
+     "headline_hi": "Jammu-Kashmir ki pehli National Law University",
+     "headline_hinglish": "Jammu-Kashmir ki pehli National Law University",
+     "detail_hi": "Mukhyalaya Budgam mein hoga, Jammu mein satellite campus; kanoon tees November se lagu.",
+     "detail_hinglish": "Mukhyalaya Budgam mein hoga, Jammu mein satellite campus; kanoon tees November se lagu.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep181-s3",
+     "headline_hi": "11,000 crore ki nirmaan upkaran yojana",
+     "headline_hinglish": "11,000 crore ki nirmaan upkaran yojana",
+     "detail_hi": "Sarkar ne desi nirmaan aur infrastructure upkaran ke utpadan ke liye gyaarah hazaar crore ki yojana ko manzoori di.",
+     "detail_hinglish": "Sarkar ne desi nirmaan aur infrastructure upkaran ke utpadan ke liye gyaarah hazaar crore ki yojana ko manzoori di.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep181-s4",
+     "headline_hi": "Hockey mein Bharat ka chaautha Asian title",
+     "headline_hinglish": "Hockey mein Bharat ka chaautha Asian title",
+     "detail_hi": "Bhopal mein China ko teen-ek se haraya; Deepika ne do goal kiye, Player of the Tournament bani.",
+     "detail_hinglish": "Bhopal mein China ko teen-ek se haraya; Deepika ne do goal kiye, Player of the Tournament bani.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep181-s5",
+     "headline_hi": "NAVYA 2.0: 100 jilon mein skill training",
+     "headline_hinglish": "NAVYA 2.0: 100 jilon mein skill training",
+     "detail_hi": "Solah se pachees saal ki ladkiyon ko vyavsayik prashikshan milega; Haridwar se shuruaat hui.",
+     "detail_hinglish": "Solah se pachees saal ki ladkiyon ko vyavsayik prashikshan milega; Haridwar se shuruaat hui.",
+     "category_hi": "Women",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep181-mcq",
+    "q_hi": "Mahila aarakshan ke tahat Lok Sabha aur Vidhan Sabhao mein kitne pratishat seat aarakshit hongi?",
+    "q_hinglish": "Mahila aarakshan ke tahat Lok Sabha aur Vidhan Sabhao mein kitne pratishat seat aarakshit hongi?",
+    "options_hi": [
+     "25%",
+     "50%",
+     "33%",
+     "10%"
+    ],
+    "options_hinglish": [
+     "25%",
+     "50%",
+     "33%",
+     "10%"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
