@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 180,
+   "video_hi": "ZgyAtUWbVQg",
+   "video_hinglish": "ZgyAtUWbVQg",
+   "capsules": [
+    {
+     "id": "ca-ep180-s1",
+     "headline_hi": "DMK ke samarthan se Bill ko 371 vote",
+     "headline_hinglish": "DMK ke samarthan se Bill ko 371 vote",
+     "detail_hi": "DMK aur NCP ke samarthan se sarkar ke paas 371 vote ka anumaan; vishesh bahumat ke liye 360 chahiye.",
+     "detail_hinglish": "DMK aur NCP ke samarthan se sarkar ke paas 371 vote ka anumaan; vishesh bahumat ke liye 360 chahiye.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep180-s2",
+     "headline_hi": "CAG ki 249 report, 4,251 crore ki vasuli",
+     "headline_hinglish": "CAG ki 249 report, 4,251 crore ki vasuli",
+     "detail_hi": "CAG ne 2025-26 mein 249 audit report par hastakshar kiye; vasuli chaar hazaar do sau ikyavan crore rupaye rahi.",
+     "detail_hinglish": "CAG ne 2025-26 mein 249 audit report par hastakshar kiye; vasuli chaar hazaar do sau ikyavan crore rupaye rahi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep180-s3",
+     "headline_hi": "U20 chess mein Bharat ka double gold",
+     "headline_hinglish": "U20 chess mein Bharat ka double gold",
+     "detail_hi": "Ethan Vaz sabse kam umar ke Open champion bane; Savitha Shri ne bina haare 9.5 ank banaye.",
+     "detail_hinglish": "Ethan Vaz sabse kam umar ke Open champion bane; Savitha Shri ne bina haare 9.5 ank banaye.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep180-s4",
+     "headline_hi": "Meghalaya mein 10 bagless din, saat ghante school",
+     "headline_hinglish": "Meghalaya mein 10 bagless din, saat ghante school",
+     "detail_hi": "Meghalaya sarkar ne 2027-28 se 10 bagless din aur 200 working days ka aadesh diya.",
+     "detail_hinglish": "Meghalaya sarkar ne 2027-28 se 10 bagless din aur 200 working days ka aadesh diya.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep180-s5",
+     "headline_hi": "Census 2027 par OBC sangathanon ka bahishkar",
+     "headline_hinglish": "Census 2027 par OBC sangathanon ka bahishkar",
+     "detail_hi": "Jati ganana ki khuli-column vidhi ke virodh mein OBC sangathanon ne Census 2027 ke bahishkar ka faisla kiya.",
+     "detail_hinglish": "Jati ganana ki khuli-column vidhi ke virodh mein OBC sangathanon ne Census 2027 ke bahishkar ka faisla kiya.",
+     "category_hi": "Society",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep180-mcq",
+    "q_hi": "CAG ne 2025-26 mein kitne audit reports par hastakshar kiye?",
+    "q_hinglish": "CAG ne 2025-26 mein kitne audit reports par hastakshar kiye?",
+    "options_hi": [
+     "156",
+     "249",
+     "200",
+     "300"
+    ],
+    "options_hinglish": [
+     "156",
+     "249",
+     "200",
+     "300"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
