@@ -1,20 +1,91 @@
 {
- "updated_ist": "2026-11-29T07:25:59+05:30",
+ "updated_ist": "2026-11-29T08:25:00+05:30",
  "items": [
   {
-   "id": "world-20261129-0722-01",
-   "published_ist": "2026-11-28T03:40:00+05:30",
-   "headline": "Reagan airport par do American jet takraye",
-   "detail": "Washington ke Reagan airport par taxi karte hue American Airlines ki do Boeing 737 ke pankh takraye, koi ghayal nahi; FAA janch kar raha hai.",
+   "id": "world-20261129-0825-01",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Iran ne Starlink se America par hamla kiya",
+   "detail": "Washington Post ki report ke mutabik Iran ne America-Israel ke hamlo ke baad Starlink se drone hamle chalaye; Pentagon ne report se inkar kiya hai.",
    "category": "World",
-   "exam_angle": "America me aviation safety, FAA ki bhumika — UPSC",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/11/27/us/american-airlines-jet-clips-wing-reagan-national?cid=external-feeds_iluminar_meta",
+   "exam_angle": "Satellite internet ka sainya istemal — UPSC IR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
    "genuineness": "verified",
    "outlets": [
-    "CNN",
-    "USA Today",
-    "New York Post"
+    "The Washington Post",
+    "TechCrunch",
+    "News18"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-02",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Yemen ke paas jahaz hijack, crew surakshit",
+   "detail": "Somali samudri dakaiton ne Gulf of Aden me UAE ke jahaz MV Marsa Virgo par kabza kiya; 19 crew safe room me chhupe, baad me hamlaavar chale gaye aur sab surakshit hain.",
+   "category": "World",
+   "exam_angle": "Gulf of Aden me samudri suraksha, piracy — UPSC IR",
+   "source": "WION",
+   "source_url": "https://www.wionews.com/world/armed-men-abandon-hijacked-cargo-ship-off-yemen-coast-all-crew-safe-ukmto-1795894191074/amp",
+   "genuineness": "verified",
+   "outlets": [
+    "UKMTO",
+    "Arab News",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-03",
+   "published_ist": "2026-11-27T12:00:00+05:30",
+   "headline": "Putin ne nayi nuclear submarine Perm shuru ki",
+   "detail": "Russia ne Zircon hypersonic missile se les pehli submarine Perm ko nausena me shamil kiya; ye Pacific Fleet me jayegi, 2030 tak paanch aur submarine aayengi.",
+   "category": "World",
+   "exam_angle": "Russia ki nausena, hypersonic hathiyar — UPSC IR",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Times of India",
+    "Interesting Engineering"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-04",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Karachi imarat haadsa: 11 ki maut, 516 sealed",
+   "detail": "Karachi me nirmanadheen chhah-manzila imarat girne se 11 log mare, kai abhi laapata; prashasan ne 36 ghante me 516 gair-kanuni imaratein seal ki.",
+   "category": "World",
+   "exam_angle": "Pakistan me shahari suraksha, building niyam — UPSC",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.pk/pakistan/karachi-seals-516-unauthorized-buildings-as-death-toll-from-six-story-collapse-reaches-11-3008328",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "ARY News",
+    "Daily Sabah"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-05",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Tigray me ladai tez, Eritrea seema par jhadap",
+   "detail": "Ethiopia ki sanghiya sena aur Tigray ke sainikon ke beech Eritrea seema ke paas ladai tez hui; 2022 ke Pretoria shanti samjhote par khatra badha.",
+   "category": "World",
+   "exam_angle": "Horn of Africa sangharsh, Pretoria samjhota — UPSC IR",
+   "source": "Bernama",
+   "source_url": "https://www.bernama.com/tv/news.php?id=2640976",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Anadolu Agency",
+    "ACLED"
    ],
    "image": null,
    "image_credit": null
@@ -50,24 +121,6 @@
     "Focus Taiwan",
     "Channel News Asia",
     "TaiwanPlus"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261129-0722-04",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Canada court ne Quebec hijab ban barkarar rakha",
-   "detail": "Canada ki Supreme Court ne Quebec ke Bill 21 ko bade paimane par sahi mana; sarkari karmchari kaam par dharmik chinh nahi pehen sakte, vidhayakon ko chhoot mili.",
-   "category": "World",
-   "exam_angle": "Canada me dharmik swatantrata, notwithstanding clause — UPSC Polity/IR",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "The Wall Street Journal",
-    "National Magazine"
    ],
    "image": null,
    "image_credit": null
@@ -143,42 +196,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261129-0622-05",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "US Air Force ka Cloud One hack",
-   "detail": "America ki Air Force ke flagship cloud platform Cloud One me hackers ne sendh lagayi; Cyber Command jaanch kar raha hai, hamlaavaron aur data chori ka pata nahi chala hai.",
-   "category": "World",
-   "exam_angle": "Sainya cyber suraksha — Science & Tech ke liye mahatvapurna",
-   "source": "Military Times",
-   "source_url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "CGTN"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-2222-01",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "America me United Fidelity Bank band",
-   "detail": "America ke niyamakon ne Indiana ke United Fidelity Bank ko band kar diya, April 2024 ke baad sabse bada bank fail; FDIC ko $1.83 arab ka nuksan hoga, First Citizens ne $4.5 arab ki jama li.",
-   "category": "World",
-   "exam_angle": "America ka sabse bada bank fail April 2024 ke baad; FDIC aur bank resolution — UPSC Economy",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic?cid=external-feeds_iluminar_meta",
-   "genuineness": "verified",
-   "outlets": [
-    "CNN",
-    "Business Today",
-    "TradingView",
-    "TFTC"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261128-2222-02",
    "published_ist": "2026-11-28T12:00:00+05:30",
    "headline": "Zelensky: Libya operation bina bataye kiya",
@@ -234,41 +251,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261128-2122-03",
-   "published_ist": "2026-11-27T23:09:00+05:30",
-   "headline": "Puerto Rico me bijli bill par pradarshan",
-   "detail": "Puerto Rico ki rajdhani San Juan me hazaaron logon ne record bijli daron aur badhti jeevan-yapan lagat ke khilaf pradarshan kiya; kuch gharelu bill 18% badh kar $271 ho gaye.",
-   "category": "World",
-   "exam_angle": "Puerto Rico America ka kshetra hai; Luma Energy aur bijli sankat pradarshan ki jad hai.",
-   "source": "Moneycontrol",
-   "source_url": "https://www.moneycontrol.com/world/puerto-rico-protests-thousands-rally-against-soaring-power-bills-rising-living-costs-article-14090560.html",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Associated Press",
-    "Moneycontrol"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-2122-04",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Germany: record 556 arab euro budget pass",
-   "detail": "Germany ki sansad Bundestag ne 2027 ke liye record 556 arab euro ka budget 317-260 maton se pass kiya; raksha kharch Cold War ke baad sabse zyada hai aur Ukraine ko 12 arab euro ki madad milegi.",
-   "category": "World",
-   "exam_angle": "Germany ka record budget; raksha kharch aur Ukraine sahayata exam ke liye mahatvapurna hai.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/german-lower-house-parliament-passes-2027-budget-2026-11-27/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "dpa",
-    "Der Spiegel"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261128-2026-01",
    "published_ist": "2026-11-28T12:00:00+05:30",
    "headline": "Tirana me hazaaron ka pradarshan, police se jhadap",
@@ -300,24 +282,6 @@
     "AP",
     "Channel NewsAsia",
     "Daily Sabah"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-2026-03",
-   "published_ist": "2026-11-26T12:00:00+05:30",
-   "headline": "Trump: GDP aankde 'fake', janch ho",
-   "detail": "America ke Rashtrapati Trump ne Commerce vibhag par aarop lagaya ki usne madhyaavadhi chunav se pehle jaanboojh kar galat GDP aankde jaari kiye; vibhag ne teesri timahi ki vriddhi 3.4% se badha kar 4.3% ki thi, Trump ne turant janch ki mang ki.",
-   "category": "World",
-   "exam_angle": "America ki arthvyavastha; GDP sanshodhan aur Bureau of Economic Analysis ki bhoomika.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/economy/2026/11/26/trump-calls-gdp-data-released-before-midterms-fake-demands-investigation",
-   "genuineness": "verified",
-   "outlets": [
-    "AP",
-    "Al Jazeera",
-    "Firstpost"
    ],
    "image": null,
    "image_credit": null
@@ -373,61 +337,6 @@
     "The Straits Times",
     "The Times",
     "Times of Israel"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1924-03",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Uganda me Ebola mRNA vaccine ka pehla trial",
-   "detail": "Uganda ne Africa ka pehla mRNA Ebola vaccine trial shuru kiya; Moderna ke saath 224 logon par Bundibugyo strain ke khilaf parikshan hoga.",
-   "category": "World",
-   "exam_angle": "mRNA vaccine takneek; Ebola ka Bundibugyo strain; DRC me prakop aur Bharat ka Serum Institute bhi vaccine par kaam kar raha hai.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/uganda-launches-africas-first-trial-an-mrna-bundibugyo-ebola-vaccine-2026-11-27/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "TRT World",
-    "Xinhua"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1924-04",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Trump ne Putin se Europe me hamle rokne ko kaha",
-   "detail": "Trump ne kaha unhone China me Putin se Europe bhar me sainya aakramakta wapas lene ko kaha, taaki Ukraine par samjhauta jaldi ho sake.",
-   "category": "World",
-   "exam_angle": "America-Russia sambandh; Ukraine yuddh par samjhaute ki koshish; G20 shikhar sammelan se pehle ka sandesh.",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2047621",
-   "genuineness": "verified",
-   "outlets": [
-    "Dawn",
-    "The Daily Star",
-    "The Manila Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1924-05",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Ukraine ne Black Sea me yuddh-viram ka prastav diya",
-   "detail": "Ukraine ne khadya niryaat ke liye Black Sea me yuddh-viram ka prastav diya; Bharat, Turkiye aur Misr madhyasthata me madad kar rahe hain.",
-   "category": "World",
-   "exam_angle": "Black Sea anaaj niryaat; Bharat madhyasth ki bhoomika me; Russia ke jawab ka intezar.",
-   "source": "The Geneva Times",
-   "source_url": "https://thegenevatimes.ch/ukraine-offers-black-sea-cease-fire-awaits-kremlin-response/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "The Geneva Times",
-    "Bytes Europe",
-    "Suspilne"
    ],
    "image": null,
    "image_credit": null
