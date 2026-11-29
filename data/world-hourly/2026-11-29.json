@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-11-29T15:25:05+05:30",
+  "updated_ist": "2026-11-29T16:23:58+05:30",
   "items": [
     {
       "id": "world-20261129-1122-01",
@@ -575,6 +575,25 @@
         "AFP",
         "Xinhua",
         "BBC"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261129-1622-01",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Pakistan ne Saudi ko sainik bheje",
+      "detail": "Houthi hamlo ke beech Pakistan ne Saudi Arab ki raksha ke liye sainik bheje; Makkah raksha samjhaute ke tahat ek par hamla sab par hamla mana jayega.",
+      "category": "World",
+      "exam_angle": "Makkah Joint Defence Agreement — UPSC IR",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks?ref=latest",
+      "genuineness": "verified",
+      "outlets": [
+        "The Straits Times",
+        "The Times of India",
+        "Moneycontrol",
+        "Times Now"
       ],
       "image": null,
       "image_credit": null
