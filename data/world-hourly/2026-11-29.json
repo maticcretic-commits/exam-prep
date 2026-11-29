@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-11-29T07:25:59+05:30",
+ "updated_ist": "2026-11-29T08:25:00+05:30",
  "items": [
   {
    "id": "world-20261129-0622-01",
@@ -193,6 +193,95 @@
     "Pajhwok",
     "Xinhua",
     "Khaleej Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-01",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Iran ne Starlink se America par hamla kiya",
+   "detail": "Washington Post ki report ke mutabik Iran ne America-Israel ke hamlo ke baad Starlink se drone hamle chalaye; Pentagon ne report se inkar kiya hai.",
+   "category": "World",
+   "exam_angle": "Satellite internet ka sainya istemal — UPSC IR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
+   "genuineness": "verified",
+   "outlets": [
+    "The Washington Post",
+    "TechCrunch",
+    "News18"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-02",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Yemen ke paas jahaz hijack, crew surakshit",
+   "detail": "Somali samudri dakaiton ne Gulf of Aden me UAE ke jahaz MV Marsa Virgo par kabza kiya; 19 crew safe room me chhupe, baad me hamlaavar chale gaye aur sab surakshit hain.",
+   "category": "World",
+   "exam_angle": "Gulf of Aden me samudri suraksha, piracy — UPSC IR",
+   "source": "WION",
+   "source_url": "https://www.wionews.com/world/armed-men-abandon-hijacked-cargo-ship-off-yemen-coast-all-crew-safe-ukmto-1795894191074/amp",
+   "genuineness": "verified",
+   "outlets": [
+    "UKMTO",
+    "Arab News",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-03",
+   "published_ist": "2026-11-27T12:00:00+05:30",
+   "headline": "Putin ne nayi nuclear submarine Perm shuru ki",
+   "detail": "Russia ne Zircon hypersonic missile se les pehli submarine Perm ko nausena me shamil kiya; ye Pacific Fleet me jayegi, 2030 tak paanch aur submarine aayengi.",
+   "category": "World",
+   "exam_angle": "Russia ki nausena, hypersonic hathiyar — UPSC IR",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Times of India",
+    "Interesting Engineering"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-04",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Karachi imarat haadsa: 11 ki maut, 516 sealed",
+   "detail": "Karachi me nirmanadheen chhah-manzila imarat girne se 11 log mare, kai abhi laapata; prashasan ne 36 ghante me 516 gair-kanuni imaratein seal ki.",
+   "category": "World",
+   "exam_angle": "Pakistan me shahari suraksha, building niyam — UPSC",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.pk/pakistan/karachi-seals-516-unauthorized-buildings-as-death-toll-from-six-story-collapse-reaches-11-3008328",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "ARY News",
+    "Daily Sabah"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0825-05",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Tigray me ladai tez, Eritrea seema par jhadap",
+   "detail": "Ethiopia ki sanghiya sena aur Tigray ke sainikon ke beech Eritrea seema ke paas ladai tez hui; 2022 ke Pretoria shanti samjhote par khatra badha.",
+   "category": "World",
+   "exam_angle": "Horn of Africa sangharsh, Pretoria samjhota — UPSC IR",
+   "source": "Bernama",
+   "source_url": "https://www.bernama.com/tv/news.php?id=2640976",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Anadolu Agency",
+    "ACLED"
    ],
    "image": null,
    "image_credit": null
