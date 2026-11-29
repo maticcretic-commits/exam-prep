@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 179,
+   "video_hi": "eo9ydsQUhrc",
+   "video_hinglish": "eo9ydsQUhrc",
+   "capsules": [
+    {
+     "id": "ca-ep179-s1",
+     "headline_hi": "Lok Sabha ki seatein 543 se 850 hongi",
+     "headline_hinglish": "Lok Sabha ki seatein 543 se 850 hongi",
+     "detail_hi": "Sarkar 30 November se vishesh satra mein Constitution (132nd Amendment) Bill 2026 layegi.",
+     "detail_hinglish": "Sarkar 30 November se vishesh satra mein Constitution (132nd Amendment) Bill 2026 layegi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep179-s2",
+     "headline_hi": "Fit India Sundays on Cycle se 37 lakh jude",
+     "headline_hinglish": "Fit India Sundays on Cycle se 37 lakh jude",
+     "detail_hi": "Pradhan Mantri Modi ne Mann Ki Baat ke 140th episode mein nasha-mukti aur Made in India brand ki baat ki.",
+     "detail_hinglish": "Pradhan Mantri Modi ne Mann Ki Baat ke 140th episode mein nasha-mukti aur Made in India brand ki baat ki.",
+     "category_hi": "Society",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep179-s3",
+     "headline_hi": "Bangladesh cadet INA mein best foreign trainee",
+     "headline_hinglish": "Bangladesh cadet INA mein best foreign trainee",
+     "detail_hi": "Rashtrapati Droupadi Murmu ne Indian Naval Academy ki parade ki salami li.",
+     "detail_hinglish": "Rashtrapati Droupadi Murmu ne Indian Naval Academy ki parade ki salami li.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep179-s4",
+     "headline_hi": "Tiruparankundram mein Karthigai Deepam jala",
+     "headline_hinglish": "Tiruparankundram mein Karthigai Deepam jala",
+     "detail_hi": "Supreme Court ke aadesh ke baad CRPF ki suraksha mein pahadi par deep jalaya gaya.",
+     "detail_hinglish": "Supreme Court ke aadesh ke baad CRPF ki suraksha mein pahadi par deep jalaya gaya.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep179-s5",
+     "headline_hi": "ED ki jaanch mein Nepal handler PRIST",
+     "headline_hinglish": "ED ki jaanch mein Nepal handler PRIST",
+     "detail_hi": "Saat crore ke digital arrest scam mein mule account se paisa bheja gaya.",
+     "detail_hinglish": "Saat crore ke digital arrest scam mein mule account se paisa bheja gaya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep179-mcq",
+    "q_hi": "Constitution (132nd Amendment) Bill 2026 ke tahat Lok Sabha ki adhiktam seatein kitni hongi?",
+    "q_hinglish": "Constitution (132nd Amendment) Bill 2026 ke tahat Lok Sabha ki adhiktam seatein kitni hongi?",
+    "options_hi": [
+     "543",
+     "750",
+     "850",
+     "900"
+    ],
+    "options_hinglish": [
+     "543",
+     "750",
+     "850",
+     "900"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
