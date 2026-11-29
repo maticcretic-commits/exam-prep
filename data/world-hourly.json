@@ -1,6 +1,42 @@
 {
- "updated_ist": "2026-11-29T20:28:40+05:30",
+ "updated_ist": "2026-11-29T21:25:42+05:30",
  "items": [
+  {
+   "id": "world-20261129-2125-01",
+   "published_ist": "2026-11-29T16:20:00+05:30",
+   "headline": "Russia-Ukraine me raat bhar hamle, 4 mare",
+   "detail": "Dono taraf ke hamlo me kul chaar mare, 20 se zyada ghayal; Odesa aur Zaporizhzhia me gharon par hamle hue, Russia ka daava — ek raat me 1,017 Ukrainian drone giraye.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh, drone yuddh — UPSC IR",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-2125-02",
+   "published_ist": "2026-11-29T21:05:00+05:30",
+   "headline": "El Nino baadh: Peru-Ecuador me 34 mare",
+   "detail": "Ecuador me El Nino se judi baadh se 34 mare, 47,000 prabhavit; Peru ke Piura me 24 ghante me 143 mm barish, sadkein kamar tak doob gayi.",
+   "category": "World",
+   "exam_angle": "El Nino, jalvayu — UPSC Geography",
+   "source": "Associated Press",
+   "source_url": "https://beta.manilatimes.net/2026/11/29/world/americas-emea/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nio-drenches-the-region/2479534",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Al Jazeera",
+    "AFP"
+   ],
+   "image": "../images/world/world-20261129-2125-02.jpg",
+   "image_credit": "AFP"
+  },
   {
    "id": "world-20261129-2028-01",
    "published_ist": "2026-11-29T12:00:00+05:30",
@@ -218,25 +254,6 @@
     "Qatar Tribune",
     "UA.NEWS",
     "AP"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261129-1422-01",
-   "published_ist": "2026-11-28T19:30:00+05:30",
-   "headline": "Tirana me hinsak virodh, 30 ghayal",
-   "detail": "Chhatron ke netritva wale sarkar-virodhi virodh me pradarshankariyon ne pathar aur petrol bomb fenke, police ne aansu gas aur water cannon chalayi; swasthya mantralaya ke anusar 30 log ghayal hue.",
-   "category": "World",
-   "exam_angle": "Albania rajneeti, Balkan virodh — UPSC IR",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "AFP",
-    "Associated Press"
    ],
    "image": null,
    "image_credit": null
