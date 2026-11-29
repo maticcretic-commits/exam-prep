@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-11-29T18:27:13+05:30",
+ "updated_ist": "2026-11-29T19:26:27+05:30",
  "items": [
   {
    "id": "world-20261129-1122-01",
@@ -724,6 +724,95 @@
     "Deccan Herald",
     "Al Jazeera",
     "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-1922-01",
+   "published_ist": "2026-11-29T18:46:00+05:30",
+   "headline": "Spain chunav: Vox sarkar me aa sakta hai",
+   "detail": "Spain me aaj aam chunav ke liye matdan hua; sarvekshan me PP aage hai aur Vox ke saath sarkar ki sambhavna hai, Sanchez ke aath saal ke shasan par faisla hoga.",
+   "category": "World",
+   "exam_angle": "Europe me far-right dalon ka ubhar, Spain ki rajneeti — UPSC IR",
+   "source": "Republic World",
+   "source_url": "https://www.republicworld.com/world-news/spain-votes-in-election-that-could-bring-far-right-vox-into-national-government-for-first-time-since-democracy-2026-11-29-142147",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "Republic World"
+   ],
+   "image": "../images/world/world-20261129-1922-01.jpg",
+   "image_credit": "Reuters"
+  },
+  {
+   "id": "world-20261129-1922-02",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Houthi ki Saudi bandargahon ko dhamki",
+   "detail": "Houthi ne Jeddah aur Lal Sagar ke sabhi Saudi bandargahon ko nishana banane ki dhamki di, Ras Isa bandargah par hamle ke jawab me; gathbandhan ne pehle wahan se khali karne ko kaha tha.",
+   "category": "World",
+   "exam_angle": "Lal Sagar aur Bab al-Mandab me nauvahan suraksha — UPSC IR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Gulf News",
+    "Mid-Day"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-1922-03",
+   "published_ist": "2026-11-28T18:45:00+05:30",
+   "headline": "Kamchatka me 6.7 ka bhukamp, nuksan nahi",
+   "detail": "Russia ke Kamchatka me 6.7 teevrata ka bhukamp aaya, kendra lagbhag 190 km gehra tha; turant koi nuksan ya hatahat ki khabar nahi mili.",
+   "category": "World",
+   "exam_angle": "Pacific Ring of Fire me bhukampiya sakriyata — UPSC Geography",
+   "source": "Xinhua",
+   "source_url": "https://english.news.cn/20261128/3e4468280c3e44f48675475a2dfcc763/c.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Xinhua",
+    "Al Etihad",
+    "WebIndia123"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-1922-04",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Myanmar: school par hamle me 30 mare",
+   "detail": "Magway me school aur math parisar par hawai hamle me ek shishu aur kai bachchon sahit kam se kam 30 log mare, vipaksh ne kaha; Reuters ne aankde ki swatantra pushti nahi ki hai.",
+   "category": "World",
+   "exam_angle": "Myanmar ka griha-yuddh aur ASEAN ki bhoomika — UPSC IR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/myanmar-military-airstrike-village-school-kills-least-30-people-opposition-says-2026-11-28/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "WION",
+    "Free Press Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-1922-05",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Taipei me Chiang Wan-an dobara mayor bane",
+   "detail": "Taiwan ke sthaniya chunav me Taipei ke mayor Chiang Wan-an ne Puma Shen ko harakar dobara jeet darj ki; satta-dhari party ko bhi badhat mili.",
+   "category": "World",
+   "exam_angle": "Taiwan-China tanaav aur sthaniya chunav ka mahatva — UPSC IR",
+   "source": "Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4013454-ruling-party-makes-gains-in-taiwan-local-elections-watched-by-china?amp",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Moneycontrol"
    ],
    "image": null,
    "image_credit": null
