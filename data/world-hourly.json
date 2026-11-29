@@ -1,6 +1,42 @@
 {
-  "updated_ist": "2026-11-29T11:26:38+05:30",
+  "updated_ist": "2026-11-29T12:25:49+05:30",
   "items": [
+    {
+      "id": "world-20261129-1222-01",
+      "published_ist": "2026-11-28T12:00:00+05:30",
+      "headline": "Falklands tel par Argentina ki haar",
+      "detail": "Samudri adalat ITLOS ne 18-3 se Argentina ki arzi kharij kar di, Sea Lion tel pariyojana par rok nahi lagegi.",
+      "category": "World",
+      "exam_angle": "ITLOS, UNCLOS, Falklands vivad — UPSC IR",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/11/1168895",
+      "genuineness": "verified",
+      "outlets": [
+        "UN News",
+        "CNN",
+        "The Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261129-1222-02",
+      "published_ist": "2026-11-29T05:00:00+05:30",
+      "headline": "Houthi missile Riyadh ki taraf, Saudi ne giraya",
+      "detail": "Saudi hava raksha ne Riyadh ki taraf aati Houthi ballistic missile ko rok kar gira diya; Al-Ahsa aur Abqaiq ki taraf aati missile bhi roki gayi, koi nagrik ghayal nahi hua.",
+      "category": "World",
+      "exam_angle": "Houthi-Saudi sangharsh, West Asia — UPSC IR",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Gulf News",
+        "The Times of Israel"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261129-1122-01",
       "published_ist": "2026-11-29T12:00:00+05:30",
@@ -393,41 +429,6 @@
         "Reuters",
         "WION",
         "NewsBytes"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261128-2026-02",
-      "published_ist": "2026-11-28T12:00:00+05:30",
-      "headline": "Sanaa me hamla, 15 ghayal",
-      "detail": "Yemen ki rajdhani Sanaa me subah hue hawai hamle me Houthi swasthya mantralaya ke mutabik 15 log ghayal hue, jinme 2 mahilayen hain; Houthi ne Saudi Arab par aarop lagaya, jabki Mokha bandargah ke power plant me bhi aag lagi.",
-      "category": "World",
-      "exam_angle": "Yemen sangharsh; Saudi-Houthi tanav aur Red Sea kshetra ki suraksha.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "Channel NewsAsia",
-        "Daily Sabah"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261128-2026-04",
-      "published_ist": "2026-11-28T12:00:00+05:30",
-      "headline": "Black Friday: America me online kharch $13.1 arab",
-      "detail": "Adobe Analytics ke mutabik America me Black Friday par online kharch $13.1 arab raha, pichhle saal se 11.1% zyada; electronics aur khilono par sabse zyada kharch hua.",
-      "category": "World",
-      "exam_angle": "America ki upbhokta arthvyavastha; e-commerce aur Adobe Analytics data.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "TradingView"
       ],
       "image": null,
       "image_credit": null
