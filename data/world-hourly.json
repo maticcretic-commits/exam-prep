@@ -1,6 +1,93 @@
 {
- "updated_ist": "2026-11-28T22:27:56+05:30",
+ "updated_ist": "2026-11-29T06:28:36+05:30",
  "items": [
+  {
+   "id": "world-20261129-0622-01",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Spain me aaj snap chunav, 3.87 crore voter",
+   "detail": "Spain me aaj snap aam chunav ho raha hai, 350 seaton wali Congress ke liye 3.87 crore voter matdaan karenge; PM Sanchez ko PP-Vox gathbandhan se kadi takkar hai.",
+   "category": "World",
+   "exam_angle": "Europe me far-right ke uday aur snap election ka karan — IR ke liye mahatvapurna",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0622-02",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Netanyahu: Eisenkot pehle PM bane, main baad me",
+   "detail": "Israel ke caretaker PM Netanyahu ne rival Gadi Eisenkot ko unity sarkar me pehle PM banne ka prastav diya; dono neta ravivaar subah baatchit karenge.",
+   "category": "World",
+   "exam_angle": "Israel ki gathbandhan rajneeti — IR ke liye mahatvapurna",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0622-03",
+   "published_ist": "2026-11-28T12:00:00+05:30",
+   "headline": "Myanmar me hawai hamle, shadi me 30 mare",
+   "detail": "Myanmar sena ke hawai hamlo me shanivaar ko kam se kam 30 log mare, jinme Moe Bye me shadi ki taiyari kar rahe 21 log shamil hain; teen din me kul 60 se zyada mautein hui hain.",
+   "category": "World",
+   "exam_angle": "Myanmar grih yuddh aur ICJ ka narsanhar faisla — IR ke liye mahatvapurna",
+   "source": "NDTV",
+   "source_url": "https://www.ndtv.com/world-news/many-killed-after-airstrike-hits-myanmar-wedding-venue-news-agency-afp-12389021",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AFP",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0622-04",
+   "published_ist": "2026-11-28T16:56:00+05:30",
+   "headline": "Canary naav haadsa: 14 pravasi mare",
+   "detail": "Spain ke Canary Islands ke paas ek pravasi naav se 14 shav mile; naav me 100 se zyada log the, 84 ko bachaya gaya.",
+   "category": "World",
+   "exam_angle": "Europe me pravasi sankat — IR ke liye mahatvapurna",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands",
+   "genuineness": "corroborated",
+   "outlets": [
+    "EFE",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261129-0622-05",
+   "published_ist": "2026-11-27T12:00:00+05:30",
+   "headline": "US Air Force ka Cloud One hack",
+   "detail": "America ki Air Force ke flagship cloud platform Cloud One me hackers ne sendh lagayi; Cyber Command jaanch kar raha hai, hamlaavaron aur data chori ka pata nahi chala hai.",
+   "category": "World",
+   "exam_angle": "Sainya cyber suraksha — Science & Tech ke liye mahatvapurna",
+   "source": "Military Times",
+   "source_url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "CGTN"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261128-2222-01",
    "published_ist": "2026-11-27T12:00:00+05:30",
@@ -332,87 +419,10 @@
    "image_credit": null
   },
   {
-   "id": "world-20261128-1824-04",
-   "published_ist": "2026-11-28T12:00:00+05:30",
-   "headline": "Thanksgiving toofan: America me 9 lakh bina bijli",
-   "detail": "Thanksgiving par America ke purvi tat par toofan se lagbhag 9 lakh gharon ki bijli gayi; Macy's parade pehli baar tal gayi aur Florida ke liye $100 million sahayata manzoor hui.",
-   "category": "World",
-   "exam_angle": "America, nor'easter, aapda prabandhan — UPSC Geography",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2047614/storm-disrupts-thanksgiving-holiday-along-us-east-coast",
-   "genuineness": "verified",
-   "outlets": [
-    "Dawn",
-    "People",
-    "WION",
-    "Tezzbuzz"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1722-01",
-   "published_ist": "2026-11-26T12:00:00+05:30",
-   "headline": "Jazan refinery par hamla, Nepali mazdoor mara",
-   "detail": "Saudi ke Jazan refinery par Houthi hamle me ek Nepali mazdoor mara aur kai ghayal hue; aag lagi aur kuch operations asthayi roop se roke gaye.",
-   "category": "World",
-   "exam_angle": "Yemen sangharsh, Houthi hamle, tel suraksha — UPSC IR",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Arab News",
-    "CNN",
-    "Dawn",
-    "Straits Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1722-02",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Gaza me manav dhaal, WSJ ki report",
-   "detail": "WSJ ki report ke mutabik Israeli sainikon ne Gaza me Palestinian nagrikon ko manav dhaal ke roop me istemal kiya; Israeli sena 16 mamalon ki jaanch kar rahi hai aur kehti hai ye gair-kanuni hai.",
-   "category": "World",
-   "exam_angle": "Manav dhaal par antarrashtriya kanoon, Gaza yuddh — UPSC IR",
-   "source": "Wall Street Journal",
-   "source_url": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca",
-   "genuineness": "verified",
-   "outlets": [
-    "Wall Street Journal",
-    "Kan 11",
-    "Yonhap",
-    "Yeni Safak"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1628-01",
-   "published_ist": "2026-11-28T12:00:00+05:30",
-   "headline": "Yemen ke paas cargo jahaz par kabza",
-   "detail": "Balhaf se 120 km door samundar me hathiyarbadd log cargo jahaz par chadh gaye aur jahaz par kabza kar liya; UKMTO ne aas-paas ke jahazon ko savdhani bartne ko kaha.",
-   "category": "World",
-   "exam_angle": "Yemen, Gulf of Aden, samudri suraksha — UPSC IR",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/armed-group-boards-cargo-ship-off-yemen-takes-control-ukmto-says-2026-11-28/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Yeni Safak",
-    "Kuwait Times",
-    "Dawn"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261128-1524-01",
    "published_ist": "2026-11-28T11:00:00+05:30",
    "headline": "Kunar school ke paas dhamaka, 7 chhatra mare",
-   "detail": "Kunar me school ke bagal khanan company ke visfotak bhandar me dhamaka; 7 chhatra mare, 97-99 ghayal. Corrected: pehle 6 maut batayi gayi thi, ab 7 ki pushti hui hai.",
+   "detail": "Kunar me school ke bagal khanan company ke visfotak bhandar me dhamaka; 10 mare, lagbhag 110 ghayal, zyadatar bachche. Corrected: pehle 7 maut batayi gayi thi, ab Interior Ministry ne 10 ki pushti ki hai.",
    "category": "World",
    "exam_angle": "Afghanistan me suraksha, khanan visfotak — UPSC IR",
    "source": "CNN",
@@ -423,24 +433,6 @@
     "Pajhwok",
     "Xinhua",
     "Khaleej Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261128-1524-02",
-   "published_ist": "2026-11-27T12:00:00+05:30",
-   "headline": "Kim ne parmanu hathiyar badhane ka elan kiya",
-   "detail": "Kim Jong Un ne parmanu samagri wali factory ka daura kar aur hathiyar banane ka elan kiya; America-Dakshin Korea ko khatra bataya.",
-   "category": "World",
-   "exam_angle": "North Korea parmanu karyakram, NPT, Korea Peninsula — UPSC IR",
-   "source": "Military.com",
-   "source_url": "https://www.military.com/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-   "genuineness": "verified",
-   "outlets": [
-    "Associated Press",
-    "Breitbart",
-    "MK"
    ],
    "image": null,
    "image_credit": null
