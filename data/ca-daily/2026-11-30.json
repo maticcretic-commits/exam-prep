@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 182,
+   "video_hi": "oRZId_mHPc4",
+   "video_hinglish": "oRZId_mHPc4",
+   "capsules": [
+    {
+     "id": "ca-ep182-s1",
+     "headline_hi": "Sansad satra: Lok Sabha 850 seat tak?",
+     "headline_hinglish": "Sansad satra: Lok Sabha 850 seat tak?",
+     "detail_hi": "Aaj se do din ka vishesh satra shuru; Seema Nirdharan aur mahila aarakshan par bahas hogi.",
+     "detail_hinglish": "Aaj se do din ka vishesh satra shuru; Seema Nirdharan aur mahila aarakshan par bahas hogi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep182-s2",
+     "headline_hi": "Tata Sons: 25,000 crore buyback ki maang",
+     "headline_hinglish": "Tata Sons: 25,000 crore buyback ki maang",
+     "detail_hi": "SP Group ne apni 18 pratishat hissedari ka hissa bechkar karz chukane ke liye buyback manga.",
+     "detail_hinglish": "SP Group ne apni 18 pratishat hissedari ka hissa bechkar karz chukane ke liye buyback manga.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep182-s3",
+     "headline_hi": "CAT 2026: IIM Indore ne pariksha li",
+     "headline_hinglish": "CAT 2026: IIM Indore ne pariksha li",
+     "detail_hi": "Untees November ko teen shift mein ek sau sattar shaharon mein pariksha hui; result January mein.",
+     "detail_hinglish": "Untees November ko teen shift mein ek sau sattar shaharon mein pariksha hui; result January mein.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep182-s4",
+     "headline_hi": "World Junior Chess: Bharat ka double gold",
+     "headline_hinglish": "World Junior Chess: Bharat ka double gold",
+     "detail_hi": "Ethan Vaz aur Savitha Shri ne Under-20 khitaab jeete; Caracas mein dono varg mein Bharat avval raha.",
+     "detail_hinglish": "Ethan Vaz aur Savitha Shri ne Under-20 khitaab jeete; Caracas mein dono varg mein Bharat avval raha.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep182-s5",
+     "headline_hi": "IFFI 2026: Goa mein film utsav samapt",
+     "headline_hinglish": "IFFI 2026: Goa mein film utsav samapt",
+     "detail_hi": "Sattaavanva International Film Festival of India Goa mein samapt hua; cinema aur sanskriti ka jashn mana.",
+     "detail_hinglish": "Sattaavanva International Film Festival of India Goa mein samapt hua; cinema aur sanskriti ka jashn mana.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep182-mcq",
+    "q_hi": "CAT 2026 pariksha ka aayojan kis sansthan ne kiya?",
+    "q_hinglish": "CAT 2026 pariksha ka aayojan kis sansthan ne kiya?",
+    "options_hi": [
+     "IIM Ahmedabad",
+     "IIM Indore",
+     "IIM Bangalore",
+     "IIM Calcutta"
+    ],
+    "options_hinglish": [
+     "IIM Ahmedabad",
+     "IIM Indore",
+     "IIM Bangalore",
+     "IIM Calcutta"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
