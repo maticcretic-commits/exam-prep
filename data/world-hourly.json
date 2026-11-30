@@ -1,6 +1,77 @@
 {
-  "updated_ist": "2026-11-30T09:27:08+05:30",
+  "updated_ist": "2026-11-30T10:26:10+05:30",
   "items": [
+    {
+      "id": "world-20261130-1026-01",
+      "published_ist": "2026-11-30T07:58:00+05:30",
+      "headline": "Kim Jong Un jald China jayenge",
+      "detail": "Xi Jinping ke nimantran par Kim Jong Un jald China ki rajkiya yatra par jayenge; dono deshon ne aaj ghoshna ki, tarikh abhi tay nahi hui — ek mahine me unki doosri China yatra hogi.",
+      "category": "World",
+      "exam_angle": "G20 se pehle China–Uttar Korea sampark — UPSC IR",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
+      "genuineness": "verified",
+      "outlets": [
+        "Xinhua",
+        "Yonhap",
+        "Nikkei Asia",
+        "The Hindu",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-02",
+      "published_ist": "2026-11-30T09:00:00+05:30",
+      "headline": "Trump: Zelenskyy ka yuddhviram prastav 'pragati'",
+      "detail": "Trump ne kaha Zelenskyy ki vartaman front line par ladai rokne ki taiyari pragati hai; G20 me Zelenskyy ko bulane par 'dekhte hain' kaha.",
+      "category": "World",
+      "exam_angle": "Russia–Ukraine yuddhviram vaarta — UPSC IR",
+      "source": "Republic World",
+      "source_url": "https://www.republicworld.com/world-news/trump-considers-zelenskyy-s-agreement-for-ceasefire-on-current-line-of-contact-as-progress-2026-11-30-142181",
+      "genuineness": "corroborated",
+      "outlets": [
+        "RFE/RL",
+        "ANI"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-03",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Russia ne Kharkiv factory par hamla kiya",
+      "detail": "Russia ne kaha usne Kharkiv ki Philip Morris factory par hamla kiya, jahan uske mutabik Ukraine ke liye gola-barood banta tha; hamle me 11 log ghayal hue, jinme do bacche hain.",
+      "category": "World",
+      "exam_angle": "Russia–Ukraine yuddh, nagrik lakshya — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-04",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Georgia me EU ke liye badi rally",
+      "detail": "Tbilisi me hazaaron log EU sadasyata vaarta phir shuru karne ki maang ko lekar sadkon par utre; do saal se chal rahe virodh ke beech aaj adalat vipakshi dalon par pratibandh ki sunwai phir shuru karegi.",
+      "category": "World",
+      "exam_angle": "Georgia–EU sambandh, loktantra andolan — UPSC IR",
+      "source": "RFE/RL",
+      "source_url": "https://config-exception.rferl.mobi/a/georgia-tbilisi-pro-eu-rally-opposition-ban/33907919.html",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "RFE/RL",
+        "Kyiv Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-0922-01",
       "published_ist": "2026-11-29T12:00:00+05:30",
@@ -367,82 +438,6 @@
         "Deccan Herald",
         "Al Jazeera",
         "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1722-01",
-      "published_ist": "2026-11-29T13:30:00+05:30",
-      "headline": "Netanyahu-Eisenkot mile, do ghante baatchit",
-      "detail": "Israel me ekta sarkar par Netanyahu aur Eisenkot ravivaar ko Tel Aviv ke IDF mukhyalaya me lagbhag do ghante mile; rotation par matbhed bane hue hain, Eisenkot ne Likud ko 24 ghante diye.",
-      "category": "World",
-      "exam_angle": "Israel ki gathbandhan rajneeti — UPSC IR",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916431",
-      "genuineness": "verified",
-      "outlets": [
-        "The Jerusalem Post",
-        "Al Jazeera",
-        "Haaretz",
-        "Ynet"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1722-02",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Honduras me bus khaai me giri, 9 mare",
-      "detail": "Tegucigalpa se La Esperanza ja rahi bus pickup se takrakar khaai me gir gayi; 9 log mare aur 28 ghayal hue.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "QNA",
-        "Roya News",
-        "Kathmandu Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1722-03",
-      "published_ist": "2026-11-29T09:18:00+05:30",
-      "headline": "China: Taiwan chunav ke baad ekikaran rokega nahi",
-      "detail": "Taiwan ke sthaniya chunav me DPP ki jeet ke baad China ne kaha 'punah ekikaran' roka nahi ja sakta; Taiwan ne Beijing se loktantra ka samman karne ko kaha.",
-      "category": "World",
-      "exam_angle": "China-Taiwan, ekikaran mudda — UPSC IR",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Nikkei Asia",
-        "Al Jazeera",
-        "The Hindu"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1622-01",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Pakistan ne Saudi ko sainik bheje",
-      "detail": "Houthi hamlo ke beech Pakistan ne Saudi Arab ki raksha ke liye sainik bheje; Makkah raksha samjhaute ke tahat ek par hamla sab par hamla mana jayega.",
-      "category": "World",
-      "exam_angle": "Makkah Joint Defence Agreement — UPSC IR",
-      "source": "The Straits Times",
-      "source_url": "https://www.straitstimes.com/world/middle-east/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defences-following-houthi-attacks?ref=latest",
-      "genuineness": "verified",
-      "outlets": [
-        "The Straits Times",
-        "The Times of India",
-        "Moneycontrol",
-        "Times Now"
       ],
       "image": null,
       "image_credit": null
