@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-11-30T07:25:51+05:30",
+  "updated_ist": "2026-11-30T08:24:38+05:30",
   "items": [
     {
       "id": "world-20261130-0626-01",
@@ -147,6 +147,61 @@
         "Deccan Herald",
         "Al Jazeera",
         "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-0824-01",
+      "published_ist": "2026-11-30T06:44:00+05:30",
+      "headline": "Albania: dusre din bhi hinsa, MP ghayal",
+      "detail": "Tirana me dusre din bhi pradarshan hinsak raha; pathar aur patakhe phenke gaye, police ne aansu gas aur rubber bullet chalayi, 12 aur ghayal, ek vipakshi MP ghayal, 20 giraftar.",
+      "category": "World",
+      "exam_angle": "Albania me chhatra andolan, Balkan rajneeti — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/violence-erupts-albania-second-day-anti-government-protests-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Times Now",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-0824-02",
+      "published_ist": "2026-11-29T18:45:00+05:30",
+      "headline": "Switzerland: hathiyar niryat niyam dheele",
+      "detail": "Janmat sangrah me 54.3% matdataon ne hathiyar niryat niyam dheele karne ko manzoori di; 36 sahyogi deshon ko niryat ki raah khuli, tatasthata par bahas jaari.",
+      "category": "World",
+      "exam_angle": "Switzerland ki tatasthata, hathiyar niryat — UPSC IR",
+      "source": "SWI swissinfo.ch",
+      "source_url": "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92455270",
+      "genuineness": "verified",
+      "outlets": [
+        "SWI swissinfo.ch",
+        "Al Jazeera",
+        "Reuters",
+        "Le Temps"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-0824-03",
+      "published_ist": "2026-11-29T16:22:00+05:30",
+      "headline": "Yemen yuddh 'kal' khatm ho sakta hai",
+      "detail": "Saudi netritva wale gathbandhan ke pravakta ne kaha — Houthi UN shanti yojana mane to yuddh kal khatm ho sakta hai; tab tak sainya dabav jaari, Aden ke aas-paas 'red line'.",
+      "category": "World",
+      "exam_angle": "Yemen yuddh, UN shanti yojana, West Asia — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Arab News"
       ],
       "image": null,
       "image_credit": null
