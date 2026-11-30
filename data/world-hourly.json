@@ -1,11 +1,68 @@
 {
-  "updated_ist": "2026-11-30T11:25:00+05:30",
+  "updated_ist": "2026-11-30T12:27:14+05:30",
   "items": [
+    {
+      "id": "world-20261130-1222-01",
+      "published_ist": "2026-11-30T09:13:00+05:30",
+      "headline": "SpaceX ne Iran-Starlink report kharij ki",
+      "detail": "Washington Post ne kaha Iran ne US sainikon par hamlo me Starlink istemal kiya; SpaceX ne report ko 'patently false' kaha, Pentagon ne kaha aisi koi CENTCOM report ka record nahi, WaPo apni reporting par kayam hai.",
+      "category": "World",
+      "exam_angle": "Starlink aur yuddh me upgrah sanchar — UPSC Science & Tech",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/united-states/musk-calls-wapos-iran-starlink-report-fiction-newspaper-refuses-to-back-down-14063481.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Firstpost",
+        "South China Morning Post",
+        "Reuters",
+        "Moneycontrol"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1222-02",
+      "published_ist": "2026-11-30T05:25:00+05:30",
+      "headline": "Houthi ne Jeddah bandargah par hamla kiya",
+      "detail": "Houthi ne kaha unhone Jeddah bandargah aur Saudi ke gas aur sainya thikanon par paanch hamle kiye; Saudi gathbandhan ne Ras Isa bandargah par 24 thikane tabah kiye aur teen cruise missile roke.",
+      "category": "World",
+      "exam_angle": "Red Sea suraksha, Bab al-Mandab, Mecca raksha samjhauta — UPSC IR",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/saudi-coalition-houthis-trade-strikes-as-tensions-rise-escalate-in-west-asia-14063452.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Firstpost",
+        "Al Jazeera",
+        "Business Recorder",
+        "Kuwait Times",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1222-03",
+      "published_ist": "2026-11-30T04:29:00+05:30",
+      "headline": "Nvidia ke Huang Congress ke saamne pesh honge",
+      "detail": "Bahaal CEO Jensen Huang 1 December ko teen House committees ke saamne band kamre me pesh honge, 3 December ko Senate Banking Committee me sarvajanik sunvai hogi; China ko chip taskari aur niryat niyam todne par sawaal uthenge.",
+      "category": "World",
+      "exam_angle": "US chip niryat niyantran, semiconductor bhu-rajneeti — UPSC IR/Economy",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/united-states/jensen-huangs-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+      "genuineness": "verified",
+      "outlets": [
+        "The Straits Times",
+        "New York Post",
+        "The Herald Business"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-1122-01",
       "published_ist": "2026-11-30T08:37:00+05:30",
-      "headline": "Alaska ke paas 7.5 ka bhukamp, tsunami chetavni",
-      "detail": "Aleutian Islands ke paas Kiska Island ke paschim me samundar me 7.5 teevrata ka bhukamp aaya; US Tsunami Warning System ne Samalga Pass se Attu tak tsunami chetavni jaari ki, baaki Pacific taton ke liye koi khatra nahi.",
+      "headline": "Alaska ke paas 7.4 bhukamp, tsunami advisory hata",
+      "detail": "Aleutian Islands ke paas Kiska Island ke paschim me samundar me 7.4 teevrata ka bhukamp aaya (USGS ne pehle 7.5 bataya tha); tsunami chetavni jaari hui, baad me advisory me badli aur phir hata li gayi, baaki Pacific taton ke liye koi khatra nahi. (Corrected: teevrata 7.4; chetavni hata li gayi.)",
       "category": "World",
       "exam_angle": "Pacific Ring of Fire, tsunami chetavni vyavastha — UPSC Geography",
       "source": "The Straits Times",
@@ -14,7 +71,8 @@
       "outlets": [
         "Reuters",
         "The Straits Times",
-        "Times of India"
+        "Times of India",
+        "USA Today"
       ],
       "image": null,
       "image_credit": null
@@ -388,61 +446,6 @@
       ],
       "image": "../images/world/world-20261129-2125-02.jpg",
       "image_credit": "AFP"
-    },
-    {
-      "id": "world-20261129-2028-01",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Zelenskyy: front line par yuddhviram ko taiyar",
-      "detail": "Al Jazeera ko interview me Zelenskyy ne kaha, Ukraine maujooda front line par yuddhviram ke liye taiyar hai, ise 'bahut bada samjhauta' bataya; kabze wali zameen ko manyata nahi denge.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddhviram prastav, samjhauta kootneeti — UPSC IR",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Kyiv Independent",
-        "Kyiv Post",
-        "TRT World"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1922-01",
-      "published_ist": "2026-11-29T18:46:00+05:30",
-      "headline": "Spain chunav: Vox sarkar me aa sakta hai",
-      "detail": "Spain me aaj aam chunav ke liye matdan hua; sarvekshan me PP aage hai aur Vox ke saath sarkar ki sambhavna hai, Sanchez ke aath saal ke shasan par faisla hoga.",
-      "category": "World",
-      "exam_angle": "Europe me far-right dalon ka ubhar, Spain ki rajneeti — UPSC IR",
-      "source": "Republic World",
-      "source_url": "https://www.republicworld.com/world-news/spain-votes-in-election-that-could-bring-far-right-vox-into-national-government-for-first-time-since-democracy-2026-11-29-142147",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Republic World"
-      ],
-      "image": "../images/world/world-20261129-1922-01.jpg",
-      "image_credit": "Reuters"
-    },
-    {
-      "id": "world-20261129-1922-02",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Houthi ki Saudi bandargahon ko dhamki",
-      "detail": "Houthi ne Jeddah aur Lal Sagar ke sabhi Saudi bandargahon ko nishana banane ki dhamki di, Ras Isa bandargah par hamle ke jawab me; gathbandhan ne pehle wahan se khali karne ko kaha tha.",
-      "category": "World",
-      "exam_angle": "Lal Sagar aur Bab al-Mandab me nauvahan suraksha — UPSC IR",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Gulf News",
-        "Mid-Day"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ]
 }
