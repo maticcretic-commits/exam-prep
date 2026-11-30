@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-01",
+ "date_hi": "1 December 2026",
+ "date_en": "1 December 2026",
+ "episodes": [
+  {
+   "episode": 185,
+   "video_hi": "_if6nMZiHtw",
+   "video_hinglish": "_if6nMZiHtw",
+   "capsules": [
+    {
+     "id": "ca-ep185-s1",
+     "headline_hi": "Seema Nirdharan Bill par aaj vote",
+     "headline_hinglish": "Seema Nirdharan Bill par aaj vote",
+     "detail_hi": "132nd Amendment se Lok Sabha seats 550 se 850 hongi; 16 ghante bahas ke baad vote.",
+     "detail_hinglish": "132nd Amendment se Lok Sabha seats 550 se 850 hongi; 16 ghante bahas ke baad vote.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep185-s2",
+     "headline_hi": "Mahila Aarakshan: Modi ne manga samarthan",
+     "headline_hinglish": "Mahila Aarakshan: Modi ne manga samarthan",
+     "detail_hi": "Pradhan Mantri ne sabhi dalon se Mahila Aarakshan Bill ko samarthan dene ki appeal ki.",
+     "detail_hinglish": "Pradhan Mantri ne sabhi dalon se Mahila Aarakshan Bill ko samarthan dene ki appeal ki.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep185-s3",
+     "headline_hi": "Sensex 85,021: Record band, Nifty upar",
+     "headline_hinglish": "Sensex 85,021: Record band, Nifty upar",
+     "detail_hi": "Sensex 1,682 ank chadhkar 85,021 par band; Nifty 26,151 par pahuncha.",
+     "detail_hinglish": "Sensex 1,682 ank chadhkar 85,021 par band; Nifty 26,151 par pahuncha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep185-s4",
+     "headline_hi": "Hockey: Bharat ne China ko 3-1 haraya",
+     "headline_hinglish": "Hockey: Bharat ne China ko 3-1 haraya",
+     "detail_hi": "Bharat ne Mahila Asia Champions Trophy ka khitaab chauthi baar jeeta.",
+     "detail_hinglish": "Bharat ne Mahila Asia Champions Trophy ka khitaab chauthi baar jeeta.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep185-s5",
+     "headline_hi": "Patent filings 30% badhe, record 1.43 lakh",
+     "headline_hinglish": "Patent filings 30% badhe, record 1.43 lakh",
+     "detail_hi": "FY26 mein 1,43,729 patent applications; pichhle saal se 30.2% zyada.",
+     "detail_hinglish": "FY26 mein 1,43,729 patent applications; pichhle saal se 30.2% zyada.",
+     "category_hi": "Science",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep185-mcq",
+    "q_hi": "Nari Shakti Vandan Adhiniyam mein mahilaon ke liye kitni seats aarakshit hain?",
+    "q_hinglish": "Nari Shakti Vandan Adhiniyam mein mahilaon ke liye kitni seats aarakshit hain?",
+    "options_hi": [
+     "Ek-chauthai",
+     "Aadhi",
+     "Ek-tihai",
+     "Do-tihai"
+    ],
+    "options_hinglish": [
+     "Ek-chauthai",
+     "Aadhi",
+     "Ek-tihai",
+     "Do-tihai"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
