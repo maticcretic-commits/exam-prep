@@ -1,6 +1,79 @@
 {
-  "updated_ist": "2026-11-30T21:36:21+05:30",
+  "updated_ist": "2026-11-30T22:31:51+05:30",
   "items": [
+    {
+      "id": "world-20261130-2231-01",
+      "published_ist": "2026-11-30T19:06:00+05:30",
+      "headline": "Mexico: 6.8 ka bhukamp, refinery band",
+      "detail": "Chiapas me 6.8 teevrata ka bhukamp aaya; Mexico City me alarm baje aur Salina Cruz refinery ki kuchh unit savdhani se band ki gayin, abhi tak koi nuksan ki khabar nahi.",
+      "category": "World",
+      "exam_angle": "Mexico: Chiapas; USGS; Pacific Ring of Fire; Pemex",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/news/world/2026/11/30/earthquake-hits-mexico-at-magnitude-6-8/93015896007/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "USA Today",
+        "Fox Weather"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-2231-02",
+      "published_ist": "2026-11-30T12:33:00+05:30",
+      "headline": "Iraq: 7 French nagrikon ko umar qaid",
+      "detail": "Baghdad court ne Daesh se judne par saat aur French nagrikon ko umar qaid sunayi; inme 2016 Nice hamle ki zimmedari lene wala Adrien Guihal bhi hai.",
+      "category": "World",
+      "exam_angle": "Iraq: Daesh; Karkh Criminal Court; Nice hamla 2016",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/iraq-hands-life-terms-to-seven-more-french-nationals-over-daesh-membership-3014559",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Arab News",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-2231-03",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Iran: Khamenei ne khufia tantra badla",
+      "detail": "Iran ki sansad ne Intelligence Ministry ke punargathan vidheyak ki rooprekha manzoor ki; ab gair-dharmik vyakti bhi mantri ban sakega, Guardian Council ki manzoori baaki hai.",
+      "category": "World",
+      "exam_angle": "Iran: MOIS; Guardian Council; Majlis; Mojtaba Khamenei",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Dawn",
+        "The Times of India",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-2231-04",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Balochistan: 11 koyla mazdoor mare gaye",
+      "detail": "Kohlu me hathiyarbaddh hamlaavaron ne 11 koyla mazdooron ko agwa karke maar dala; kisi sangathan ne zimmedari nahi li, sarkar ne karwai ka vada kiya.",
+      "category": "World",
+      "exam_angle": "Pakistan: Balochistan; Kohlu; BLA; Chamalang koyla khadan",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Dawn",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-2038-01",
       "published_ist": "2026-11-30T19:54:00+05:30",
@@ -362,80 +435,6 @@
         "South China Morning Post",
         "Reuters",
         "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1026-02",
-      "published_ist": "2026-11-30T09:00:00+05:30",
-      "headline": "Trump: Zelenskyy ka yuddhviram prastav 'pragati'",
-      "detail": "Trump ne kaha Zelenskyy ki vartaman front line par ladai rokne ki taiyari pragati hai; G20 me Zelenskyy ko bulane par 'dekhte hain' kaha.",
-      "category": "World",
-      "exam_angle": "Russia–Ukraine yuddhviram vaarta — UPSC IR",
-      "source": "Republic World",
-      "source_url": "https://www.republicworld.com/world-news/trump-considers-zelenskyy-s-agreement-for-ceasefire-on-current-line-of-contact-as-progress-2026-11-30-142181",
-      "genuineness": "corroborated",
-      "outlets": [
-        "RFE/RL",
-        "ANI"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1122-01",
-      "published_ist": "2026-11-30T08:37:00+05:30",
-      "headline": "Alaska ke paas 7.4 bhukamp, tsunami advisory hata",
-      "detail": "Aleutian Islands ke paas Kiska Island ke paschim me samundar me 7.4 teevrata ka bhukamp aaya (USGS ne pehle 7.5 bataya tha); tsunami chetavni jaari hui, baad me advisory me badli aur phir hata li gayi, baaki Pacific taton ke liye koi khatra nahi. (Corrected: teevrata 7.4; chetavni hata li gayi.)",
-      "category": "World",
-      "exam_angle": "Pacific Ring of Fire, tsunami chetavni vyavastha — UPSC Geography",
-      "source": "The Straits Times",
-      "source_url": "https://www.straitstimes.com/world/united-states/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued?ref=latest",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "Times of India",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1026-01",
-      "published_ist": "2026-11-30T07:58:00+05:30",
-      "headline": "Kim Jong Un jald China jayenge",
-      "detail": "Xi Jinping ke nimantran par Kim Jong Un jald China ki rajkiya yatra par jayenge; dono deshon ne aaj ghoshna ki, tarikh abhi tay nahi hui — ek mahine me unki doosri China yatra hogi.",
-      "category": "World",
-      "exam_angle": "G20 se pehle China–Uttar Korea sampark — UPSC IR",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
-      "genuineness": "verified",
-      "outlets": [
-        "Xinhua",
-        "Yonhap",
-        "Nikkei Asia",
-        "The Hindu",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-0824-01",
-      "published_ist": "2026-11-30T06:44:00+05:30",
-      "headline": "Albania: dusre din bhi hinsa, MP ghayal",
-      "detail": "Tirana me dusre din bhi pradarshan hinsak raha; pathar aur patakhe phenke gaye, police ne aansu gas aur rubber bullet chalayi, 12 aur ghayal, ek vipakshi MP ghayal, 20 giraftar.",
-      "category": "World",
-      "exam_angle": "Albania me chhatra andolan, Balkan rajneeti — UPSC IR",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/violence-erupts-albania-second-day-anti-government-protests-2026-11-29/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Times Now",
-        "AFP"
       ],
       "image": null,
       "image_credit": null
