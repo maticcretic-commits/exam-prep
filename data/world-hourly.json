@@ -1,6 +1,41 @@
 {
-  "updated_ist": "2026-11-30T18:25:18+05:30",
+  "updated_ist": "2026-11-30T19:28:00+05:30",
   "items": [
+    {
+      "id": "world-20261130-1922-01",
+      "published_ist": "2026-11-30T19:05:00+05:30",
+      "headline": "Sweden: Kristersson dobara PM bane",
+      "detail": "Riksdag ne 158 'no' vote ke baad Ulf Kristersson ko dusri baar PM chuna; chaar-party minority sarkar banegi.",
+      "category": "World",
+      "exam_angle": "Riksdag - Sweden ki sansad; PM chunaav prakriya",
+      "source": "CGTN",
+      "source_url": "https://news.cgtn.com/news/2026-11-30/news-1SuZFoWJjJm/p.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "CGTN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1922-02",
+      "published_ist": "2026-11-30T17:15:00+05:30",
+      "headline": "Switzerland: IS-Al Qaeda jaanch me 6 giraftar",
+      "detail": "Swiss police ne 19 jagah chhaape maar kar 6 logo ko giraftar kiya; Neuhausen masjid se jude prachar ka aarop hai.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/swiss-arrest-six-probe-into-suspected-is-al-qaeda-activity-2026-11-30/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Le Temps"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-1825-01",
       "published_ist": "2026-11-30T16:04:00+05:30",
@@ -162,6 +197,23 @@
         "Associated Press",
         "Agence France-Presse",
         "CNBC-TV18"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1922-03",
+      "published_ist": "2026-11-30T10:42:00+05:30",
+      "headline": "Sudan Blue Nile: 2.57 lakh visthapit, IOM",
+      "detail": "IOM ke mutabik Blue Nile me ladai se 2,57,020 log beghar hue; chhah hafte me sankhya dugni ho gayi.",
+      "category": "World",
+      "exam_angle": "IOM ka Displacement Tracking Matrix; Sudan sangharsh",
+      "source": "Yeni Safak",
+      "source_url": "https://en.yenisafak.com/world/more-than-257000-displaced-in-sudans-blue-nile-iom-says-3726152",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Anadolu Agency",
+        "Darfur24"
       ],
       "image": null,
       "image_credit": null
@@ -371,42 +423,6 @@
         "The Jerusalem Post",
         "Haaretz",
         "The Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1825-03",
-      "published_ist": "2026-11-29T18:58:00+05:30",
-      "headline": "Myanmar hawai hamlo me 70 se zyada mare",
-      "detail": "Myanmar sena ke 26 aur 28 November ke hawai hamlo me shaadi samaroh, school aur gharon ko nishana banaya gaya; 70 se zyada log mare gaye, jinme bachche bhi shamil hain, aur 70 se zyada ghayal hue.",
-      "category": "World",
-      "exam_angle": "Myanmar sena, Rohingya, ICJ — UPSC IR",
-      "source": "Associated Press",
-      "source_url": "https://www.etvbharat.com/en/international/myanmar-opposition-groups-report-many-killed-in-military-airstrikes-enn26112904389",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-0824-02",
-      "published_ist": "2026-11-29T18:45:00+05:30",
-      "headline": "Switzerland: hathiyar niryat niyam dheele",
-      "detail": "Janmat sangrah me 54.3% matdataon ne hathiyar niryat niyam dheele karne ko manzoori di; 36 sahyogi deshon ko niryat ki raah khuli, tatasthata par bahas jaari.",
-      "category": "World",
-      "exam_angle": "Switzerland ki tatasthata, hathiyar niryat — UPSC IR",
-      "source": "SWI swissinfo.ch",
-      "source_url": "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92455270",
-      "genuineness": "verified",
-      "outlets": [
-        "SWI swissinfo.ch",
-        "Al Jazeera",
-        "Reuters",
-        "Le Temps"
       ],
       "image": null,
       "image_credit": null
