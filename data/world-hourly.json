@@ -1,6 +1,27 @@
 {
-  "updated_ist": "2026-11-30T08:24:38+05:30",
+  "updated_ist": "2026-11-30T09:27:08+05:30",
   "items": [
+    {
+      "id": "world-20261130-0922-01",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Duterte 4 December ko gawahi dengi",
+      "detail": "Philippines ki up-rashtrapati Sara Duterte 4 December ko Senate mahaabhiyog mukadme me khud gawahi dengi; ekmatra aarop aspaṣṭ sampatti ka hai, doshi hone par 2028 ki rashtrapati ummeed khatm ho jayegi.",
+      "category": "World",
+      "exam_angle": "Philippines me mahaabhiyog, dakshin-poorv Asia ki rajneeti — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-testify-her-impeachment-trial-lawyer-says-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Manila Times",
+        "GMA News",
+        "Inquirer",
+        "Philstar",
+        "Rappler"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-0824-01",
       "published_ist": "2026-11-30T06:44:00+05:30",
@@ -422,24 +443,6 @@
         "The Times of India",
         "Moneycontrol",
         "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1522-01",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Trump parivar ka crypto token 60% gira",
-      "detail": "World Liberty Financial ka WLFI token ek hafte me 60% se zyada gira; September 2025 me trading shuru hone ke baad se 90% se zyada neeche hai.",
-      "category": "World",
-      "exam_angle": "Cryptocurrency aur stablecoin — UPSC economy",
-      "source": "WION",
-      "source_url": "https://www.wionews.com/world/trump-family-linked-crypto-token-crashes-over-60-in-a-week-loses-90-since-launch-1795933256283",
-      "genuineness": "verified",
-      "outlets": [
-        "WION",
-        "Korea Herald",
-        "Finbold"
       ],
       "image": null,
       "image_credit": null
