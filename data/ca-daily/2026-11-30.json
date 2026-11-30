@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 184,
+   "video_hi": "-QlQysv_vJk",
+   "video_hinglish": "-QlQysv_vJk",
+   "capsules": [
+    {
+     "id": "ca-ep184-s1",
+     "headline_hi": "GDP 7.9% badhi, anuman se behtar",
+     "headline_hinglish": "GDP 7.9% badhi, anuman se behtar",
+     "detail_hi": "July-September mein GDP saat dashamlav nau pratishat badhi; audyogik utpadan bhi 13.2% upar.",
+     "detail_hinglish": "July-September mein GDP saat dashamlav nau pratishat badhi; audyogik utpadan bhi 13.2% upar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep184-s2",
+     "headline_hi": "Bharat-America: Nayi vyapar vaarta shuru",
+     "headline_hinglish": "Bharat-America: Nayi vyapar vaarta shuru",
+     "detail_hi": "Pachchis pratishat tariff ke khatre ke beech Bharat aur America ne nayi vyapar vaarta shuru ki.",
+     "detail_hinglish": "Pachchis pratishat tariff ke khatre ke beech Bharat aur America ne nayi vyapar vaarta shuru ki.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep184-s3",
+     "headline_hi": "Tata Sons: RBI listing plan manzoor",
+     "headline_hinglish": "Tata Sons: RBI listing plan manzoor",
+     "detail_hi": "Tata Sons board ne RBI listing plan ko manzoori di; Noel Tata ne asahmati jatai.",
+     "detail_hinglish": "Tata Sons board ne RBI listing plan ko manzoori di; Noel Tata ne asahmati jatai.",
+     "category_hi": "Business",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep184-s4",
+     "headline_hi": "Mann Ki Baat: 140th episode khaas",
+     "headline_hinglish": "Mann Ki Baat: 140th episode khaas",
+     "detail_hi": "Pradhan Mantri ne 140th episode mein nasha-mukti, Sanchar Saathi aur Fit India par baat ki.",
+     "detail_hinglish": "Pradhan Mantri ne 140th episode mein nasha-mukti, Sanchar Saathi aur Fit India par baat ki.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep184-s5",
+     "headline_hi": "NDA: 151st Passing Out Parade",
+     "headline_hinglish": "NDA: 151st Passing Out Parade",
+     "detail_hi": "Rajnath Singh ne Pune mein NDA ki 151st Passing Out Parade ki sameeksha ki.",
+     "detail_hinglish": "Rajnath Singh ne Pune mein NDA ki 151st Passing Out Parade ki sameeksha ki.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep184-mcq",
+    "q_hi": "NDA ki 151st Passing Out Parade kahan hui?",
+    "q_hinglish": "NDA ki 151st Passing Out Parade kahan hui?",
+    "options_hi": [
+     "Delhi",
+     "Pune",
+     "Mumbai",
+     "Chennai"
+    ],
+    "options_hinglish": [
+     "Delhi",
+     "Pune",
+     "Mumbai",
+     "Chennai"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
