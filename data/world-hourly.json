@@ -1,6 +1,62 @@
 {
-  "updated_ist": "2026-11-30T10:26:10+05:30",
+  "updated_ist": "2026-11-30T11:25:00+05:30",
   "items": [
+    {
+      "id": "world-20261130-1122-01",
+      "published_ist": "2026-11-30T08:37:00+05:30",
+      "headline": "Alaska ke paas 7.5 ka bhukamp, tsunami chetavni",
+      "detail": "Aleutian Islands ke paas Kiska Island ke paschim me samundar me 7.5 teevrata ka bhukamp aaya; US Tsunami Warning System ne Samalga Pass se Attu tak tsunami chetavni jaari ki, baaki Pacific taton ke liye koi khatra nahi.",
+      "category": "World",
+      "exam_angle": "Pacific Ring of Fire, tsunami chetavni vyavastha — UPSC Geography",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/united-states/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued?ref=latest",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Straits Times",
+        "Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1122-02",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Pakistan ke sainik Saudi Arabia jayenge",
+      "detail": "Pakistan sena ne kaha uske sainik Houthi hamlo ke beech Saudi Arabia ki raksha mazboot karenge; shanivaar ko sainikon ke liye vidaai samaroh hua, ye Mecca raksha samjhaute ke tahat pehli tainati hai.",
+      "category": "World",
+      "exam_angle": "Mecca Joint Defence Agreement, Houthi–Saudi sangharsh — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Dawn",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1122-03",
+      "published_ist": "2026-11-30T02:51:00+05:30",
+      "headline": "Pakistan ke pehle antriksh-yatri wapas laute",
+      "detail": "Muhammad Zeeshan Ali paanch din Tiangong station par bitaakar Shenzhou-23 se Dharti par laute; ve China ke antriksh station par jaane wale pehle videshi aur kaksha me jaane wale pehle Pakistani bane.",
+      "category": "World",
+      "exam_angle": "China–Pakistan antriksh sahyog, Tiangong station — UPSC Science & Tech",
+      "source": "Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-first-astronaut-on-china-space-station-returns-to-earth-after-5-days/articleshow/136278540.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Times of India",
+        "Dawn",
+        "Space.com"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-1026-01",
       "published_ist": "2026-11-30T07:58:00+05:30",
@@ -384,60 +440,6 @@
         "Reuters",
         "Gulf News",
         "Mid-Day"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1822-01",
-      "published_ist": "2026-11-29T14:56:00+05:30",
-      "headline": "Iraq: saat French IS ladakon ko umar qaid",
-      "detail": "Baghdad ki Karkh court ne IS se judne par saat French nagrikon ko umar qaid aur do ko 15 saal ki saza di; is mamle me kul 35 doshi ho chuke hain.",
-      "category": "World",
-      "exam_angle": "Videshi IS ladakon par Iraq me mukadma — UPSC IR",
-      "source": "The National",
-      "source_url": "https://www.thenationalnews.com/news/gulf/2026/11/29/iraqi-court-sentences-seven-french-isis-members-to-life-in-prison/",
-      "genuineness": "verified",
-      "outlets": [
-        "The National",
-        "AFP",
-        "Rudaw"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1822-02",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Hormuz me do tanker mine se takraye",
-      "detail": "IRGC ne kaha, Hormuz jaladmarumadhya me ek supertanker samet do tanker samudri mine se takraye aur aag lag gayi; tankeron ki pehchan aur hatahat ki khabar nahi hai.",
-      "category": "World",
-      "exam_angle": "Hormuz: duniya ke tel marg par suraksha sankat — UPSC IR",
-      "source": "Korea Herald",
-      "source_url": "https://www.koreaherald.com/article/10953046",
-      "genuineness": "corroborated",
-      "outlets": [
-        "dpa",
-        "Xinhua",
-        "Shafaq News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1822-03",
-      "published_ist": "2026-11-29T18:01:00+05:30",
-      "headline": "Bangladesh: lockdown pehle din hinsa, do mare",
-      "detail": "Padma Bridge ke paas Awami League-BNP jhadap me do karyakarta mare — Shariatpur me Ibrahim Sepahi aur Madaripur me Nizamuddin Mridha; Gopalganj me bhi hinsa aur aagjani hui. (Corrected: pehle ek maut ki khabar thi; ab do ki pushti hui.)",
-      "category": "World",
-      "exam_angle": "Bangladesh rajneeti, Bharat-Bangladesh sambandh — UPSC IR",
-      "source": "Deccan Herald",
-      "source_url": "https://www.deccanherald.com/world/asia/one-killed-as-fresh-violence-erupts-between-awami-league-and-bnp-in-bangladesh-4235491",
-      "genuineness": "verified",
-      "outlets": [
-        "Deccan Herald",
-        "Al Jazeera",
-        "AFP"
       ],
       "image": null,
       "image_credit": null
