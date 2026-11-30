@@ -1,6 +1,60 @@
 {
-  "updated_ist": "2026-11-30T11:25:00+05:30",
+  "updated_ist": "2026-11-30T13:25:13+05:30",
   "items": [
+    {
+      "id": "world-20261130-1322-01",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Hormuz me teen tanker par mine hamla",
+      "detail": "IRGC ne daava kiya ki Ravivar ko Hormuz jal-sandhi me teen tel tanker mine se takrakar aag me ghire; America ne kaha usne mine bichhane ja raha IRGC samudri drone nasht kar diya aur mukhya marg saaf hain; swatantra pushti abhi nahi mili.",
+      "category": "World",
+      "exam_angle": "Hormuz jal-sandhi — duniya ke tel vyapar ka sabse bada choke point; UPSC IR/Geography",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "The Express Tribune",
+        "Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1322-02",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Congo me Ebola se 6,000 se zyada maut",
+      "detail": "DR Congo me Ebola se marne walon ki sankhya 6,025 ho gayi aur 12,254 case darj hue; sarkari aankdon ke mutabik ye desh ke itihaas ka sabse ghaatak prakop hai.",
+      "category": "World",
+      "exam_angle": "Ebola — Bundibugyo prajati, abhi tak koi manjur vaccine nahi; UPSC Health",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ebola-deaths-congo-exceed-6000-government-data-shows-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1322-03",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Crete ke paas 48 ghante me 1,700 pravasi",
+      "detail": "Greece ne kaha pichhle 48 ghanton me Crete ke paas 1,700 se zyada pravasi bachaye gaye ya kinare pahunche; mantri ne ise saal ki sabse mushkil aamad bataya.",
+      "category": "World",
+      "exam_angle": "Bhumi-madhya sagar pravasan marg aur Frontex; UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/greece-faces-most-difficult-migrant-influx-1700-rescued-or-arrive-near-crete-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "South China Morning Post",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-0626-01",
       "published_ist": "2026-11-28T12:00:00+05:30",
