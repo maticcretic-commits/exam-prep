@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-11-30T09:27:08+05:30",
+  "updated_ist": "2026-11-30T10:26:10+05:30",
   "items": [
     {
       "id": "world-20261130-0626-01",
@@ -223,6 +223,77 @@
         "Inquirer",
         "Philstar",
         "Rappler"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-01",
+      "published_ist": "2026-11-30T07:58:00+05:30",
+      "headline": "Kim Jong Un jald China jayenge",
+      "detail": "Xi Jinping ke nimantran par Kim Jong Un jald China ki rajkiya yatra par jayenge; dono deshon ne aaj ghoshna ki, tarikh abhi tay nahi hui — ek mahine me unki doosri China yatra hogi.",
+      "category": "World",
+      "exam_angle": "G20 se pehle China–Uttar Korea sampark — UPSC IR",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
+      "genuineness": "verified",
+      "outlets": [
+        "Xinhua",
+        "Yonhap",
+        "Nikkei Asia",
+        "The Hindu",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-02",
+      "published_ist": "2026-11-30T09:00:00+05:30",
+      "headline": "Trump: Zelenskyy ka yuddhviram prastav 'pragati'",
+      "detail": "Trump ne kaha Zelenskyy ki vartaman front line par ladai rokne ki taiyari pragati hai; G20 me Zelenskyy ko bulane par 'dekhte hain' kaha.",
+      "category": "World",
+      "exam_angle": "Russia–Ukraine yuddhviram vaarta — UPSC IR",
+      "source": "Republic World",
+      "source_url": "https://www.republicworld.com/world-news/trump-considers-zelenskyy-s-agreement-for-ceasefire-on-current-line-of-contact-as-progress-2026-11-30-142181",
+      "genuineness": "corroborated",
+      "outlets": [
+        "RFE/RL",
+        "ANI"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-03",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Russia ne Kharkiv factory par hamla kiya",
+      "detail": "Russia ne kaha usne Kharkiv ki Philip Morris factory par hamla kiya, jahan uske mutabik Ukraine ke liye gola-barood banta tha; hamle me 11 log ghayal hue, jinme do bacche hain.",
+      "category": "World",
+      "exam_angle": "Russia–Ukraine yuddh, nagrik lakshya — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-1026-04",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Georgia me EU ke liye badi rally",
+      "detail": "Tbilisi me hazaaron log EU sadasyata vaarta phir shuru karne ki maang ko lekar sadkon par utre; do saal se chal rahe virodh ke beech aaj adalat vipakshi dalon par pratibandh ki sunwai phir shuru karegi.",
+      "category": "World",
+      "exam_angle": "Georgia–EU sambandh, loktantra andolan — UPSC IR",
+      "source": "RFE/RL",
+      "source_url": "https://config-exception.rferl.mobi/a/georgia-tbilisi-pro-eu-rally-opposition-ban/33907919.html",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "RFE/RL",
+        "Kyiv Post"
       ],
       "image": null,
       "image_credit": null
