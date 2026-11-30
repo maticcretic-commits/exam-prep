@@ -1,6 +1,61 @@
 {
-  "updated_ist": "2026-11-30T07:25:51+05:30",
+  "updated_ist": "2026-11-30T08:24:38+05:30",
   "items": [
+    {
+      "id": "world-20261130-0824-01",
+      "published_ist": "2026-11-30T06:44:00+05:30",
+      "headline": "Albania: dusre din bhi hinsa, MP ghayal",
+      "detail": "Tirana me dusre din bhi pradarshan hinsak raha; pathar aur patakhe phenke gaye, police ne aansu gas aur rubber bullet chalayi, 12 aur ghayal, ek vipakshi MP ghayal, 20 giraftar.",
+      "category": "World",
+      "exam_angle": "Albania me chhatra andolan, Balkan rajneeti — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/violence-erupts-albania-second-day-anti-government-protests-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Times Now",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-0824-02",
+      "published_ist": "2026-11-29T18:45:00+05:30",
+      "headline": "Switzerland: hathiyar niryat niyam dheele",
+      "detail": "Janmat sangrah me 54.3% matdataon ne hathiyar niryat niyam dheele karne ko manzoori di; 36 sahyogi deshon ko niryat ki raah khuli, tatasthata par bahas jaari.",
+      "category": "World",
+      "exam_angle": "Switzerland ki tatasthata, hathiyar niryat — UPSC IR",
+      "source": "SWI swissinfo.ch",
+      "source_url": "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92455270",
+      "genuineness": "verified",
+      "outlets": [
+        "SWI swissinfo.ch",
+        "Al Jazeera",
+        "Reuters",
+        "Le Temps"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-0824-03",
+      "published_ist": "2026-11-29T16:22:00+05:30",
+      "headline": "Yemen yuddh 'kal' khatm ho sakta hai",
+      "detail": "Saudi netritva wale gathbandhan ke pravakta ne kaha — Houthi UN shanti yojana mane to yuddh kal khatm ho sakta hai; tab tak sainya dabav jaari, Aden ke aas-paas 'red line'.",
+      "category": "World",
+      "exam_angle": "Yemen yuddh, UN shanti yojana, West Asia — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-0725-01",
       "published_ist": "2026-11-30T06:00:00+05:30",
@@ -385,61 +440,6 @@
         "WION",
         "Korea Herald",
         "Finbold"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1422-03",
-      "published_ist": "2026-11-30T14:30:00+05:30",
-      "headline": "Duterte ka ICC trial kal se",
-      "detail": "Philippines ke poorv rashtrapati Rodrigo Duterte par ICC me manavta ke khilaf apradhon ka trial 30 November se shuru hoga; woh trial ka samna karne wale pehle poorv Asian neta hain.",
-      "category": "World",
-      "exam_angle": "ICC, manavta ke khilaf apradh — UPSC IR",
-      "source": "Rappler",
-      "source_url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
-      "genuineness": "verified",
-      "outlets": [
-        "Rappler",
-        "ABS-CBN",
-        "Channel News Asia",
-        "GMA News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1322-01",
-      "published_ist": "2026-11-29T12:37:00+05:30",
-      "headline": "Bangladesh me Awami League ka lockdown shuru",
-      "detail": "Hasina ki party ne do din ka deshvyapi lockdown shuru kiya; Gopalganj aur Faridpur me sadkein band aur aagjani hui, BGB ki 120 platoon tainat hain.",
-      "category": "World",
-      "exam_angle": "Bangladesh rajneeti, Bharat-Bangladesh sambandh — UPSC IR",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/south-asia/bangladeshs-awami-league-calls-two-day-lockdown-amid-tensions-over-sheikh-hasinas-return/articleshow/136261283.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "The Times of India",
-        "Outlook India",
-        "ANI"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261129-1122-01",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Hasina wapsi se pehle Bangladesh me sakht suraksha",
-      "detail": "Hasina ki 16 December ko wapsi ki ghoshna ke baad Bangladesh ne saat jilon me BGB ki 108 platoon tainat ki, Gopalganj me 56; aagjani aur bumm hamlo ki khabrein hain.",
-      "category": "World",
-      "exam_angle": "Bangladesh rajneeti, Bharat-Bangladesh sambandh — UPSC IR",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-ahead-of-hasinas-planned-return-deploys-108-bgb-platoons/article71742554.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "The Hindu",
-        "The Times of India",
-        "The Indian Express"
       ],
       "image": null,
       "image_credit": null
