@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 183,
+   "video_hi": "D04-EfS74Es",
+   "video_hinglish": "D04-EfS74Es",
+   "capsules": [
+    {
+     "id": "ca-ep183-s1",
+     "headline_hi": "Delimitation Bill Lok Sabha mein pesh",
+     "headline_hinglish": "Delimitation Bill Lok Sabha mein pesh",
+     "detail_hi": "Samvidhan Sanshodhan Bill aur Seema Nirdharan Bill pesh hue; mahila aarakshan par bhi bahas.",
+     "detail_hinglish": "Samvidhan Sanshodhan Bill aur Seema Nirdharan Bill pesh hue; mahila aarakshan par bhi bahas.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep183-s2",
+     "headline_hi": "Hockey: Mahila team ka chauntha khitaab",
+     "headline_hinglish": "Hockey: Mahila team ka chauntha khitaab",
+     "detail_hi": "Bharat ne China ko teen-ek se harakar Asian Champions Trophy record chaunthi baar jeeti.",
+     "detail_hinglish": "Bharat ne China ko teen-ek se harakar Asian Champions Trophy record chaunthi baar jeeti.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep183-s3",
+     "headline_hi": "NLU: Budgam mein naya campus",
+     "headline_hinglish": "NLU: Budgam mein naya campus",
+     "detail_hi": "Jammu-Kashmir mein nayi National Law University ki adhisuchna jaari; mukhya campus Budgam mein banega.",
+     "detail_hinglish": "Jammu-Kashmir mein nayi National Law University ki adhisuchna jaari; mukhya campus Budgam mein banega.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep183-s4",
+     "headline_hi": "Sensex 757 ank chadha, 84,096 par",
+     "headline_hinglish": "Sensex 757 ank chadha, 84,096 par",
+     "detail_hi": "Sensex saat sau sattaavan ank chadhkar chaurasi hazaar chhiyaanve par band; Nifty bhi upar.",
+     "detail_hinglish": "Sensex saat sau sattaavan ank chadhkar chaurasi hazaar chhiyaanve par band; Nifty bhi upar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep183-s5",
+     "headline_hi": "Bharat-Denmark: Paanch saal ka action plan",
+     "headline_hinglish": "Bharat-Denmark: Paanch saal ka action plan",
+     "detail_hi": "Dono deshon ne paanch saal ke action plan ko apnaya; sambandh aur mazboot honge.",
+     "detail_hinglish": "Dono deshon ne paanch saal ke action plan ko apnaya; sambandh aur mazboot honge.",
+     "category_hi": "International",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep183-mcq",
+    "q_hi": "Asian Champions Trophy final mein Bharat ne kis team ko harakar khitaab jeeta?",
+    "q_hinglish": "Asian Champions Trophy final mein Bharat ne kis team ko harakar khitaab jeeta?",
+    "options_hi": [
+     "Japan",
+     "South Korea",
+     "China",
+     "Malaysia"
+    ],
+    "options_hinglish": [
+     "Japan",
+     "South Korea",
+     "China",
+     "Malaysia"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
