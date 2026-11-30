@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-11-30T08:24:38+05:30",
+  "updated_ist": "2026-11-30T09:27:08+05:30",
   "items": [
     {
       "id": "world-20261130-0626-01",
@@ -202,6 +202,27 @@
         "Reuters",
         "Al Jazeera",
         "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261130-0922-01",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Duterte 4 December ko gawahi dengi",
+      "detail": "Philippines ki up-rashtrapati Sara Duterte 4 December ko Senate mahaabhiyog mukadme me khud gawahi dengi; ekmatra aarop aspaṣṭ sampatti ka hai, doshi hone par 2028 ki rashtrapati ummeed khatm ho jayegi.",
+      "category": "World",
+      "exam_angle": "Philippines me mahaabhiyog, dakshin-poorv Asia ki rajneeti — UPSC IR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/philippines-vp-duterte-testify-her-impeachment-trial-lawyer-says-2026-11-29/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Manila Times",
+        "GMA News",
+        "Inquirer",
+        "Philstar",
+        "Rappler"
       ],
       "image": null,
       "image_credit": null
