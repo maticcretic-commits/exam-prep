@@ -1,1030 +1,1121 @@
 {
-  "date": "2026-12-01",
-  "items": [
-    {
-      "id": "world-20261201-0622-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Kim Jong Un pehli state visit par China",
-      "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se China ke liye nikle; Xi Jinping ke nimantran par pehli state visit, 3 December ko wapsi ki ummeed.",
-      "category": "World",
-      "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "Channel News Asia",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0622-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Spain: Sanchez ne party neta pad chhoda",
-      "detail": "Chunav haar ke baad Pedro Sanchez ne Socialist Party ke neta pad aur sansad ki seat se istifa diya; PP ko 132 aur Vox ko 52 seatein mili.",
-      "category": "World",
-      "exam_angle": "Spain; Pedro Sanchez; PSOE; People's Party; Vox; European politics",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Le Monde",
-        "Dawn"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0622-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Gaza: January se videshi shanti sainik",
-      "detail": "Israel ne Gaza me International Stabilization Force ki pehli tainati ko manzoori di; January se videshi shanti sainik aane ki ummeed, pehla kaam Hamas se hathiyar lena.",
-      "category": "World",
-      "exam_angle": "Gaza; International Stabilization Force; Board of Peace; Israel; Hamas",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Jerusalem Post",
-        "The Times of Israel",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0622-04",
-      "published_ist": "2026-11-30T08:37:00+05:30",
-      "headline": "Alaska: 7.5 ka bhukamp, tsunami chetavni",
-      "detail": "Rat Islands ke paas samundar me 7.5 teevrata ka bhukamp aaya; Aleutian Islands ke liye tsunami chetavni jaari hui, baad me hata li gayi, koi nuksan ki khabar nahi.",
-      "category": "World",
-      "exam_angle": "Alaska: Aleutian Islands; USGS; tsunami warning system; Pacific Ring of Fire",
-      "source": "NDTV",
-      "source_url": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661",
-      "genuineness": "verified",
-      "outlets": [
-        "NDTV",
-        "Moneycontrol",
-        "The Times of India",
-        "Republic World"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0725-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Trump se mile Board of Peace neta",
-      "detail": "Board of Peace ke adhikariyon — Kushner, Witkoff, Blair aur Mladenov — ne Trump ko Gaza yojana par briefing di; Hamas ke hathiyar dalne aur videshi shanti sainik bhejne par sahmati bani rahi.",
-      "category": "World",
-      "exam_angle": "Gaza; Board of Peace; Trump; Israel; International Stabilization Force",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0725-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Lebanon ne Assad ke sahayak ko pakda",
-      "detail": "Beirut me purv Syrian general Bassam al-Hassan giraftar; France ke warrant par 2013 Ghouta chemical hamle me bhumika ka aarop, France ko pratyarpan ki taiyari me.",
-      "category": "World",
-      "exam_angle": "Syria; Lebanon; Bashar al-Assad; Ghouta chemical attack; Interpol; France",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "Agence France-Presse"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0725-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Pakistan ke pehle astronaut wapas laute",
-      "detail": "Muhammad Zeeshan Ali 5 din Tiangong space station par bita kar Shenzhou-23 se Inner Mongolia me laute; China ke station par jaane wale pehle videshi bane.",
-      "category": "World",
-      "exam_angle": "Pakistan; China; Tiangong; Shenzhou-23; space",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Al Jazeera",
-        "Dawn"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0725-04",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Myanmar hawai hamle me 70 se zyada mare",
-      "detail": "26 aur 28 November ko sena ke hawai hamlo me shaadi sthal, school aur gharon par hamla; virodhi sangathanon aur bachav dalon ke mutabik 70 se zyada log mare gaye, bachche bhi shamil.",
-      "category": "World",
-      "exam_angle": "Myanmar; airstrikes; Rohingya; ICJ; human rights",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Fort Hood hamlaawar ki phaansi ruki",
-      "detail": "Judge ne 3 December ko firing squad se hone wali Nidal Hasan ki phaansi par rok lagayi; 2009 Fort Hood hamle me 13 log mare gaye the, habeas petition ke liye 1 June 2027 tak ka samay mila.",
-      "category": "World",
-      "exam_angle": "USA: habeas corpus; military court; death penalty; Fort Hood 2009",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "The Wall Street Journal",
-        "Al Jazeera",
-        "Associated Press",
-        "The Hindu",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "EU: ASML par US kanoon nahi chalega",
-      "detail": "Brussels me EU mantriyon ne America ke MATCH Act par chinta jatayi; Sefcovic ne kaha sahyogiyon par niyantran thopa nahi, sahmati se lagaya jana chahiye.",
-      "category": "World",
-      "exam_angle": "EU-US-China; ASML; MATCH Act; semiconductor export controls; Netherlands",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "South China Morning Post",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Caribbean me US hamle me 6 mare",
-      "detail": "US Southern Command ne Caribbean me kathit drug-naav par hamla karke 6 logon ko maar dala; naav par drugs hone ka saboot abhi tak nahi diya gaya.",
-      "category": "World",
-      "exam_angle": "USA: Caribbean; drug trafficking; SOUTHCOM; narco-terrorism",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us-strikes-vessel-caribbean-killing-six-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "NDTV",
-        "The Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-04",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Bangladesh-Pakistan: 5 saal ka vyapar samjhauta",
-      "detail": "Dono deshon ne chawal, gehun, cheeni aur khadya tel samet zaroori vastuon ke sarkari vyapar ke liye 5 saal ka MoU sign kiya; har sauda alag se tay hoga.",
-      "category": "World",
-      "exam_angle": "Bangladesh-Pakistan; G2G trade; TCB; TCP; food security",
-      "source": "The Daily Star",
-      "source_url": "https://www.thedailystar.net/business/global-economy/news/bangladesh-pakistan-sign-five-year-pact-essential-goods-trade-4336086",
-      "genuineness": "verified",
-      "outlets": [
-        "The Daily Star",
-        "UNB",
-        "Prothom Alo",
-        "The Times of India",
-        "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0922-01",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "France mandi me: GDP lagatar ghata",
-      "detail": "INSEE ke sanshodhit aankdon ke mutabik France ki arthvyavastha July-September timahi me 0.2% ghata, aur dusri timahi bhi halki girawat me rahi — takneeki mandi; niryat 1.6% gira, nivesh 0.9% kam hua.",
-      "category": "World",
-      "exam_angle": "France; INSEE; technical recession; GDP; Eurozone",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "WION",
-        "Business Standard"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0922-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Zaporizhzhia: 5 Dec se ceasefire prastav",
-      "detail": "Rosatom pramukh ne 5 December se sthaniya yuddh-viram ka prastav diya taaki Ferrosplavna power line ki marammat ho sake; plant 25 November se diesel generator par chal raha hai, Ukraine ne abhi jawab nahi diya, IAEA dono pakshon se baatchit kar raha hai.",
-      "category": "World",
-      "exam_angle": "Zaporizhzhia; IAEA; Rosatom; nuclear safety; Ukraine",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/markets/commodities/russia-proposes-local-ceasefire-december-5-repair-power-line-zaporizhzhia-2026-11-30/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "International Atomic Energy Agency",
-        "Vozia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0622-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Kim Jong Un pehli state visit par China",
-      "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se nikle; train aadhi raat ke aas-paas China me dakhil hui aur aaj Beijing pahunchne ki ummeed hai, jahan Xi Jinping se mangalvar shaam shikhar baatchit hogi; pehli state visit, 3 December ko wapsi ki ummeed.",
-      "category": "World",
-      "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "Channel News Asia",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Estonia ne Russia se seema band ki",
-      "detail": "1 December se Estonia ne Russia ke saath apni saari sthal seema kam se kam 6 mahine ke liye band kar di; Tallinn ka aarop hai ki Russian agencies ne ek raksha company par hamla karwaya tha, Moscow ne inkar kiya.",
-      "category": "World",
-      "exam_angle": "Estonia; Russia border; NATO; EU; sabotage",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "South China Morning Post",
-        "Devdiscourse"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Duterte ne ICC me aarop se inkar kiya",
-      "detail": "Philippines ke poorv rashtrapati Rodrigo Duterte ne The Hague me ICC mukadme ke pehle din manavta ke khilaf apraadh ke teeno aaropon par 'not guilty' kaha; unke drug-war me hazaron hatyaon ka aarop hai, mukadma saalon chal sakta hai.",
-      "category": "World",
-      "exam_angle": "ICC; Philippines; Duterte; crimes against humanity; The Hague",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/asia/rodrigo-duterte-pleads-not-guilty-icc-trial-6592476",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "CNN",
-        "Reuters",
-        "The Manila Times",
-        "Dawn",
-        "The Wall Street Journal"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Canada par AI se cyber hamla",
-      "detail": "Canada sarkar ne kaha pichle kuch hafton me uske network me AI-enabled tools se ghuspaith hui; kuch sarkari website asthayi roop se band ho sakti hain, hamlaawar ki pehchan abhi nahi hui.",
-      "category": "World",
-      "exam_angle": "Canada; AI; cyber security; cyberattack",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Channel News Asia",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-04",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Myanmar bus haadse me 24 mare",
-      "detail": "Mandalay ke paas pahadi sadak par school bus khaai me gir gayi; 24 log mare gaye jinme 10 chhatra aur 3 shikshak shamil hain, 14 ghayal hue.",
-      "category": "World",
-      "exam_angle": "Myanmar; Mandalay; road accident",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "Associated Press",
-        "The Hindu"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1124-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Sarkozy ki 5 saal ki saza barkarar",
-      "detail": "Paris ki appeal court ne poorv French rashtrapati Nicolas Sarkozy ki 5 saal ki jail aur Libya se 2007 chunav ke liye illegal funding lene ki sajish ke aarop par doshsiddhi barkarar rakhi; woh turant jail nahi jayenge, unke vakil ne sarvochch adalat me appeal ki hai.",
-      "category": "World",
-      "exam_angle": "France; Sarkozy; Libya; corruption; appeal court",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "CNN",
-        "Le Monde",
-        "Dawn",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1124-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "UN mahasachiv ki daud me deadlock",
-      "detail": "Suraksha Parishad ke 10th round me bhi agle UN mahasachiv par sahmati nahi bani; frontrunner Rebeca Grynspan ko do sthayi sadasyon ka virodh hai, jabki UAE ki Lana Nusseibeh ke khilaf virodh 3 se ghata kar 1 reh gaya; Guterres ka karyakal ek mahine me khatm ho raha hai.",
-      "category": "World",
-      "exam_angle": "UN; Secretary-General; Security Council; Grynspan; Nusseibeh",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/nusseibeh-gains-ground-un-chief-race-remains-deadlocked-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Khaleej Times",
-        "Ynet",
-        "The Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1124-03",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Dangote refinery ka Africa ka sabse bada IPO",
-      "detail": "Nigeria ki Dangote oil refinery ne Africa ke sabse bade IPO me $2.05 billion jutaye; 1 December se uske share Nigerian Exchange par trade karenge, refinery ki keemat lagbhag $48 billion aanki gayi hai.",
-      "category": "World",
-      "exam_angle": "Nigeria; Dangote; IPO; Africa; oil refinery",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-list-shares-after-africas-largest-ever-ipo-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNBC Africa",
-        "ThisDay",
-        "OilPrice"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1124-04",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Russia ne Myanmar ko T-90 tank diye",
-      "detail": "Russia ne Myanmar ko T-90S battle tank ki pehli khap di hai; raksha mantralaya ke TV channel Zvezda ki report ke mutabik tank ke saath support gaadiyan aur prashikshan bhi diya ja raha hai.",
-      "category": "World",
-      "exam_angle": "Russia; Myanmar; T-90S; defence; arms export",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/aerospace-defense/russia-delivers-t-90-battle-tanks-myanmar-defence-ministry-tv-reports-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Army Recognition",
-        "Defense Mirror",
-        "United24"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1222-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Hasina: zameen se Bangladesh wapas aaungi",
-      "detail": "Poorv PM Sheikh Hasina ne Reuters ko kaha woh 16 December ko ghar lautne ke liye zaroorat padi to Bharat se zameen ke raste Bangladesh me dakhil hongi; Dhaka ne naya passport aur flight se intezam se inkar kiya hai.",
-      "category": "World",
-      "exam_angle": "Bangladesh; Sheikh Hasina; India-Bangladesh; extradition; Victory Day",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-says-ready-risk-death-cross-into-bangladesh-by-land-if-needed-2026-12-01/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "NDTV"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1222-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Sweden: Kristersson ko dusra karyakal mila",
-      "detail": "Sweden ki sansad ne 78 din ke gatirodh ke baad Ulf Kristersson ko dusri baar PM chuna; Centre Party ke palatne se chaar-daliya alpamat sarkar bani, 127 ke paksh me aur 158 ke khilaf vote pade.",
-      "category": "World",
-      "exam_angle": "Sweden; Ulf Kristersson; Centre Party; Riksdag; minority government",
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Le Monde",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1222-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Congo: vidrohi ne Luvungi kasba kabza kiya",
-      "detail": "FRN vidrohiyon ne Uvira se 65 km uttar me Luvungi par kabza kar liya; hazaron nagrik bhaag kar Burundi ki taraf gaye, sarkar ne abhi tippani nahi ki.",
-      "category": "World",
-      "exam_angle": "DR Congo; M23; FRN; Uvira; South Kivu; Rwanda",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/rebels-take-key-town-eastern-congo-renewed-push-against-army-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1222-04",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "China: robot niryat par sakht niyantran",
-      "detail": "China ne 29 December se kuchh taang wale robot, joint aur software par niryat niyantran lagaya; sainya upyog wale dual-use saaman ke liye ab licence zaroori hoga.",
-      "category": "World",
-      "exam_angle": "China; export controls; dual-use; robotics; US-China tech rivalry",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "South China Morning Post",
-        "China Ministry of Commerce"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1222-05",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Vietnam: hazaron ko maut se umar qaid",
-      "detail": "Vietnam ki Supreme Court ne hazaron logon ki maut ki saza ko umar qaid me badal diya; is mahine sansad ne nasha taskari samet kai apradhon par maut ki saza khatm kar di thi.",
-      "category": "World",
-      "exam_angle": "Vietnam; death penalty; Supreme People's Court; penal code",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Agence France-Presse",
-        "WION",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1322-01",
-      "published_ist": "2026-12-01T03:56:00+05:30",
-      "headline": "Zelensky: NATO se suraksha guarantee par baat",
-      "detail": "Zelensky ne Kyiv me NATO ke top commander Gen. Alexus Grynkewich se suraksha guarantee ke thos prastav par baat ki; EU ke pratinidhi bhi maujood the, aur guarantee shanti samjhote ka aham hissa hogi.",
-      "category": "World",
-      "exam_angle": "Ukraine war; NATO; security guarantees; Article 5",
-      "source": "Reuters",
-      "source_url": "https://www.devdiscourse.com/article/international/4014270-ukraines-zelenskiy-discusses-security-guarantees-with-top-nato-commander?amp",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "The Korea Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1322-02",
-      "published_ist": "2026-12-01T13:22:00+05:30",
-      "headline": "Schumer ke khilaf 30 saal baad neta chunav",
-      "detail": "US Senate Democrats aaj gupt matdan se apna neta chunenge; 2017 se neta Chuck Schumer ke khilaf Chris Van Hollen chunauti de rahe hain — 30 saal me pehli baar mukabla; jeetne wale ko 29 vote chahiye.",
-      "category": "World",
-      "exam_angle": "USA; US Senate; Chuck Schumer; Democrats; midterm elections",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/schumer-faces-rare-leadership-challenge-as-us-democrats-weigh-future-3014685",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Associated Press",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1322-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "US: China me business ab zyada jokhim bhara",
-      "detail": "Trump prashasan ne US companies ko chetavni di ki China ke chhah naye farman se wahan business karna jokhim bhara ho gaya hai — sampatti jabti, yatra pratibandh aur US kanoon manne par saja ka khatra.",
-      "category": "World",
-      "exam_angle": "USA-China; trade; business advisory; rare earths",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Business Standard",
-        "The Asahi Shimbun"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1322-04",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Houthi hamle: Saudi gas plant me aag lagi",
-      "detail": "Houthi drone hamle se Saudi ke Khamis Mushait gas plant me seemit aag lagi, koi hatahat nahi; Saudi ne Riyadh ki taraf 2 cruise missile aur Eastern Province me 6 drone maar giraye.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Yemen; Houthi; Red Sea; oil",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
-      "genuineness": "verified",
-      "outlets": [
-        "Gulf News",
-        "Kuwait Times",
-        "An Nahar",
-        "Jordan News",
-        "CGTN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0622-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Kim Jong Un pehli state visit par China",
-      "detail": "Kim Jong Un aaj Beijing pahunche; unki private train 30 November ki shaam Pyongyang se nikli thi aur aadhi raat ke aas-paas China me dakhil hui; Xi Jinping se aaj shaam shikhar baatchit hogi — pehli state visit, 3 December ko wapsi ki ummeed.",
-      "category": "World",
-      "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "Channel News Asia",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1422-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Spain chunav: Sanchez haare, PP jeeta",
-      "detail": "Spain ke chunav me People's Party ko 132 seatein mili, Vox ko 52; 8 saal baad PM Pedro Sanchez ne Socialist Party ke neta aur sansad pad se istifa diya.",
-      "category": "World",
-      "exam_angle": "Spain; Pedro Sanchez; People's Party; Vox; European politics",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Reuters",
-        "Dawn"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1422-02",
-      "published_ist": "2026-12-01T08:30:00+05:30",
-      "headline": "Alaska me 7.4 ka bhukamp, tsunami chetavni",
-      "detail": "Alaska ke Rat Islands ke paas 7.4 magnitude ka bhukamp aaya; Aleutian aur Pribilof Islands ke liye tsunami chetavni jaari hui, baad me hatayi gayi, koi tsunami ya nuksan nahi.",
-      "category": "World",
-      "exam_angle": "USA; Alaska; earthquake; tsunami warning; USGS",
-      "source": "Al Arabiya",
-      "source_url": "https://english.alarabiya.net/News/united-states/2026/11/30/tsunami-warning-lifted-after-74magnitude-quake-off-alaska",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Arabiya",
-        "Gulf News",
-        "Firstpost"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1422-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Gaza me January se videshi shanti sena",
-      "detail": "Israel ne Gaza me antarrashtriya shanti sena ki seemit tainati ko manzoori di; pehli tukdi January se aa sakti hai, jiska kaam Hamas ko hathiyar chhodne par majboor karna hoga.",
-      "category": "World",
-      "exam_angle": "Gaza; Israel; Board of Peace; International Stabilization Force; UN",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Dawn"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1422-04",
-      "published_ist": "2026-11-29T18:50:00+05:30",
-      "headline": "Myanmar: school bus khaai me giri, 24 mare",
-      "detail": "Myanmar ke Mandalay ke paas school bus pahadi sadak se khaai me gir gayi; 24 log mare, 14 ghayal — marne walon me 10 chhatra aur 3 shikshak bhi.",
-      "category": "World",
-      "exam_angle": "Myanmar; Mandalay; road accident",
-      "source": "Khaosod English",
-      "source_url": "https://www.khaosodenglish.com/news/international/2026/12/01/bus-on-a-school-trip-crashes-in-myanmar-ravine-killing-24-students-and-staff/",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "CGTN",
-        "Global New Light of Myanmar"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1523-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Pakistan ne Saudi Arab sainik bheje",
-      "detail": "Pakistan ki sena ne Houthi hamlo ke beech Saudi Arab ki raksha ke liye sainikon ka pehla jatha bheja; yeh Mecca raksha samjhaute ke tahat pehli tainati hai.",
-      "category": "World",
-      "exam_angle": "Pakistan; Saudi Arabia; Mecca defence pact; Houthi",
-      "source": "Breitbart",
-      "source_url": "https://www.breitbart.com/middle-east/2026/11/30/pakistan-honors-defense-pact-with-saudi-arabia-deploying-troops-amid-houthi-attacks/",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "Breitbart",
-        "The National"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1523-02",
-      "published_ist": "2026-11-30T19:06:00+05:30",
-      "headline": "Mexico me 6.8 ka bhukamp, koi maut nahi",
-      "detail": "Mexico ke Chiapas rajya me 6.8 teevrata ka bhukamp aaya, Mexico City tak jhatke mehsoos hue; ab tak koi maut ya badi tabahi ki khabar nahi hai.",
-      "category": "World",
-      "exam_angle": "Mexico; earthquake; Chiapas; USGS",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1523-03",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Congo Ebola: 6,000 mautein, vaccine trial shuru",
-      "detail": "Congo me Ebola se marne walon ki sankhya 6,025 paar kar gayi, aur Bunia me Bundibugyo strain ke khilaf vaccine ka pehla trial shuru hua.",
-      "category": "World",
-      "exam_angle": "DR Congo; Ebola; Bundibugyo virus; WHO",
-      "source": "Kuwait Times",
-      "source_url": "https://kuwaittimes.com/article/54716/world/dr-congo-begins-ebola-vaccine-trial-as-death-toll-passes-6000/amp/",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Associated Press",
-        "WHO"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1523-04",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "US ne Hormuz me Iran ki drone maar girayi",
-      "detail": "America ki sena ne Hormuz Strait me Iran ki ek bina-chalak wali samudri naav ko nasht kar diya; CENTCOM ke anusaar woh samudri surangein bichhane ki koshish kar rahi thi.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; Iran; US; CENTCOM",
-      "source": "New York Post",
-      "source_url": "https://nypost.com/2026/11/30/us-news/us-forces-destroy-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-military-says/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "New York Post",
-        "Gulf News",
-        "NDTV"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1622-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "UN: Lebanon me Israel ne war crime kiye",
-      "detail": "UN Human Rights ki report me kaha gaya hai ki Lebanon me Israel ke hamlo me war crime hue aur lakhon nagrikon ka zabardasti visthapan manavta ke khilaf apradh ho sakta hai; Hezbollah ke hamle bhi war crime mane gaye.",
-      "category": "World",
-      "exam_angle": "UN; Lebanon; Israel; Hezbollah; war crimes; OHCHR",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "OHCHR",
-        "Reuters",
-        "CNN",
-        "Arab News",
-        "Haaretz"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1622-02",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Russia ke drone hamle se Kyiv me dhamake",
-      "detail": "Zelensky ki missile hamle ki chetavni ke kuchh der baad Russia ne Kyiv aur dusre shehron par drone hamle kiye; Dnipro nadi ke pul band hue aur nau kshetron me bijli gayi, Zaporizhzhia me ek vyakti mara.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine war; Kyiv; drone strikes; Dnipro; energy infrastructure",
-      "source": "Associated Press",
-      "source_url": "https://www.glasgowtimes.co.uk/news/national/26776929.ukraine-hit-drones-zelensky-warns-possible-ballistic-missile-attack/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1622-03",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Beijing me Xi se mile Kim Jong Un",
-      "detail": "Kim Jong Un apni pehli state visit par Beijing pahunche aur swagat samaroh ke baad Xi Jinping se baatchit ki; yeh unki satta sambhalne ke baad China ki saatvin yatra hai.",
-      "category": "World",
-      "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit",
-      "source": "Yonhap News Agency",
-      "source_url": "https://en.yna.co.kr/view/AEN20261201000357315",
-      "genuineness": "verified",
-      "outlets": [
-        "Yonhap News Agency",
-        "Kyodo News",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Estonia ne Russia se seema band ki",
-      "detail": "Todhphodh ki koshish ke baad Estonia ne Russia se apni saari seema chaukiyan kam se kam chhah mahine ke liye band kar di; Narva me concrete block aur kanteeli taar lagayi gayi.",
-      "category": "World",
-      "exam_angle": "Estonia; Russia; NATO; EU; sabotage; hybrid warfare",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Associated Press",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-02",
-      "published_ist": "2026-12-01T05:30:00+05:30",
-      "headline": "West Bank me do church par hamla",
-      "detail": "Taybeh aur Aboud me Israeli basahgaron ne do church par hamla kiya, ek me aag lagayi aur diwaron par 'religious war' likha; America ke rajdoot ne giraftari ki mang ki.",
-      "category": "World",
-      "exam_angle": "West Bank; Israel; Palestine; Latin Patriarchate; settler violence",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Haaretz",
-        "Al Jazeera",
-        "Times of Israel",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-03",
-      "published_ist": "2026-12-01T11:51:00+05:30",
-      "headline": "Canada sarkar par AI cyber hamla",
-      "detail": "Canada sarkar ne kaha uske network me AI tools se hua ghuspaith pakda gaya; videsh mantralaya ki export permit wali system 25 November ko breach hui aur kuchh sarkari website band ho sakti hain.",
-      "category": "World",
-      "exam_angle": "Canada; cybersecurity; AI-enabled cyberattack; export permits",
-      "source": "Associated Press",
-      "source_url": "https://www.krvs.org/npr-news/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Government of Canada"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-04",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Trump ne Eisenkot se pehli baat ki",
-      "detail": "Trump ne Israel ke agle PM banne ki koshish kar rahe Gadi Eisenkot se pehli baar phone par baat ki; Iran, Hamas ko hathiyar-mukt karne aur Abraham Accords par charcha hui.",
-      "category": "World",
-      "exam_angle": "Israel; US; Trump; Eisenkot; Netanyahu; Abraham Accords",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Jerusalem Post",
-        "CNN",
-        "Al Jazeera",
-        "Ynet"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-05",
-      "published_ist": "2026-11-30T14:30:00+05:30",
-      "headline": "Duterte ne ICC me dosh se inkar kiya",
-      "detail": "Philippines ke poorv rashtrapati Duterte ne ICC me drugs war se jude manavta ke khilaf apradh ke teeno aaropon par 'not guilty' kaha; mukadma saalon chal sakta hai.",
-      "category": "World",
-      "exam_angle": "ICC; Philippines; Duterte; crimes against humanity; war on drugs",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/politics/rodrigo-duterte-pleads-not-guilty-at-icc-as-trial-begins",
-      "genuineness": "verified",
-      "outlets": [
-        "Nikkei Asia",
-        "CNN",
-        "Wall Street Journal",
-        "Al Jazeera",
-        "Manila Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1822-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Myanmar: ICJ faisle ke baad bhi hamle",
-      "detail": "UN manvadhikar pramukh Volker Turk ne kaha ICJ ke narsanhar wale faisle ke baad bhi Myanmar sena ke hawai hamle jaari hain; pichhle guruvar se lagbhag 80 nagrik mare, jinme school, shaadi sthal aur aawasiya ilake par hamle bhi hue.",
-      "category": "World",
-      "exam_angle": "Myanmar; ICJ; Rohingya; genocide; UN human rights",
-      "source": "OHCHR",
-      "source_url": "https://www.ohchr.org/en/press-releases/2026/11/myanmar-turk-says-appalled-unabated-military-violence-post-icj-ruling",
-      "genuineness": "verified",
-      "outlets": [
-        "OHCHR",
-        "Reuters",
-        "Agence France-Presse",
-        "Yeni Safak"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1822-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Sarkozy ki 5 saal ki saza barkarar",
-      "detail": "Paris appeal court ne poorv rashtrapati Nicolas Sarkozy ki 5 saal ki jail saza barkarar rakhi — 2007 chunav ke liye Libya se paise lene ki sajish me doshi; turant jail nahi hogi, woh France ki sabse badi court me appeal karenge.",
-      "category": "World",
-      "exam_angle": "France; Sarkozy; Libya; Gaddafi; Court of Cassation",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "CNN",
-        "Dawn",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1822-03",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Australia me visa fee me $1,000 badhotri",
-      "detail": "Australia ne desh ke andar se visa badalne par A$1,500 (lagbhag $1,000) extra fee lagayi; student visa ki kul fee A$4,000 hui — Bharatiya chhatron par bhi lagu, 9 visa shreniyon par asar.",
-      "category": "World",
-      "exam_angle": "Australia; visa; migration; Indian students",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/australia-imposes-1000-onshore-visa-fee-curb-migration-visa-overstays-2026-12-01/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1622-02",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Kyiv par din me missile-drone hamla, 4 mare",
-      "detail": "Zelensky ki missile hamle ki chetavni ke kuchh der baad Russia ne Kyiv aur dusre shehron par din me missile-drone hamle kiye; Kyiv me 4 mare, 20 ghayal, Dnipro nadi ke pul band hue aur nau kshetron me bijli gayi, Zaporizhzhia me ek vyakti mara.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine war; Kyiv; drone strikes; Dnipro; energy infrastructure",
-      "source": "Associated Press",
-      "source_url": "https://www.glasgowtimes.co.uk/news/national/26776929.ukraine-hit-drones-zelensky-warns-possible-ballistic-missile-attack/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1922-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "China ne robot export par rok lagayi",
-      "detail": "China ne 29 December se kuchh advanced legged robot, unke parts aur software ke export par licence zaroori kar di; rashtriya suraksha ka hawala, humanoid robot aam taur par chhoot me.",
-      "category": "World",
-      "exam_angle": "China; export controls; robotics; dual-use technology; US-China tech rivalry",
-      "source": "Kyodo News",
-      "source_url": "https://english.kyodonews.net/articles/-/93131",
-      "genuineness": "verified",
-      "outlets": [
-        "Kyodo News",
-        "South China Morning Post",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1922-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "LA me toofan: emergency, 215 ghar khali",
-      "detail": "Los Angeles ki mayor Karen Bass ne bhari toofan se pehle local emergency ghoshit ki; aag se jale ilakon me lagbhag 215 sampattiyon ko khali karne ka order, NWS ne 4 me se 4 star ki flash flood chetavni di.",
-      "category": "World",
-      "exam_angle": "USA; Los Angeles; flash floods; National Weather Service; wildfire burn scars",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com/story/news/weather/2026/11/30/la-storms-work-from-home-order/93017817007/",
-      "genuineness": "verified",
-      "outlets": [
-        "USA Today",
-        "Moneycontrol",
-        "MyNewsLA"
-      ],
-      "image": null,
-      "image_credit": null
-    }
-  ]
+ "date": "2026-12-01",
+ "items": [
+  {
+   "id": "world-20261201-0622-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Kim Jong Un pehli state visit par China",
+   "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se China ke liye nikle; Xi Jinping ke nimantran par pehli state visit, 3 December ko wapsi ki ummeed.",
+   "category": "World",
+   "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "Channel News Asia",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0622-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Spain: Sanchez ne party neta pad chhoda",
+   "detail": "Chunav haar ke baad Pedro Sanchez ne Socialist Party ke neta pad aur sansad ki seat se istifa diya; PP ko 132 aur Vox ko 52 seatein mili.",
+   "category": "World",
+   "exam_angle": "Spain; Pedro Sanchez; PSOE; People's Party; Vox; European politics",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "CNN",
+    "Le Monde",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0622-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Gaza: January se videshi shanti sainik",
+   "detail": "Israel ne Gaza me International Stabilization Force ki pehli tainati ko manzoori di; January se videshi shanti sainik aane ki ummeed, pehla kaam Hamas se hathiyar lena.",
+   "category": "World",
+   "exam_angle": "Gaza; International Stabilization Force; Board of Peace; Israel; Hamas",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Jerusalem Post",
+    "The Times of Israel",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0622-04",
+   "published_ist": "2026-11-30T08:37:00+05:30",
+   "headline": "Alaska: 7.5 ka bhukamp, tsunami chetavni",
+   "detail": "Rat Islands ke paas samundar me 7.5 teevrata ka bhukamp aaya; Aleutian Islands ke liye tsunami chetavni jaari hui, baad me hata li gayi, koi nuksan ki khabar nahi.",
+   "category": "World",
+   "exam_angle": "Alaska: Aleutian Islands; USGS; tsunami warning system; Pacific Ring of Fire",
+   "source": "NDTV",
+   "source_url": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661",
+   "genuineness": "verified",
+   "outlets": [
+    "NDTV",
+    "Moneycontrol",
+    "The Times of India",
+    "Republic World"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0725-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Trump se mile Board of Peace neta",
+   "detail": "Board of Peace ke adhikariyon — Kushner, Witkoff, Blair aur Mladenov — ne Trump ko Gaza yojana par briefing di; Hamas ke hathiyar dalne aur videshi shanti sainik bhejne par sahmati bani rahi.",
+   "category": "World",
+   "exam_angle": "Gaza; Board of Peace; Trump; Israel; International Stabilization Force",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0725-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Lebanon ne Assad ke sahayak ko pakda",
+   "detail": "Beirut me purv Syrian general Bassam al-Hassan giraftar; France ke warrant par 2013 Ghouta chemical hamle me bhumika ka aarop, France ko pratyarpan ki taiyari me.",
+   "category": "World",
+   "exam_angle": "Syria; Lebanon; Bashar al-Assad; Ghouta chemical attack; Interpol; France",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "Agence France-Presse"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0725-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Pakistan ke pehle astronaut wapas laute",
+   "detail": "Muhammad Zeeshan Ali 5 din Tiangong space station par bita kar Shenzhou-23 se Inner Mongolia me laute; China ke station par jaane wale pehle videshi bane.",
+   "category": "World",
+   "exam_angle": "Pakistan; China; Tiangong; Shenzhou-23; space",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "Al Jazeera",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0725-04",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Myanmar hawai hamle me 70 se zyada mare",
+   "detail": "26 aur 28 November ko sena ke hawai hamlo me shaadi sthal, school aur gharon par hamla; virodhi sangathanon aur bachav dalon ke mutabik 70 se zyada log mare gaye, bachche bhi shamil.",
+   "category": "World",
+   "exam_angle": "Myanmar; airstrikes; Rohingya; ICJ; human rights",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0826-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Fort Hood hamlaawar ki phaansi ruki",
+   "detail": "Judge ne 3 December ko firing squad se hone wali Nidal Hasan ki phaansi par rok lagayi; 2009 Fort Hood hamle me 13 log mare gaye the, habeas petition ke liye 1 June 2027 tak ka samay mila.",
+   "category": "World",
+   "exam_angle": "USA: habeas corpus; military court; death penalty; Fort Hood 2009",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "The Wall Street Journal",
+    "Al Jazeera",
+    "Associated Press",
+    "The Hindu",
+    "USA Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0826-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "EU: ASML par US kanoon nahi chalega",
+   "detail": "Brussels me EU mantriyon ne America ke MATCH Act par chinta jatayi; Sefcovic ne kaha sahyogiyon par niyantran thopa nahi, sahmati se lagaya jana chahiye.",
+   "category": "World",
+   "exam_angle": "EU-US-China; ASML; MATCH Act; semiconductor export controls; Netherlands",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "South China Morning Post",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0826-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Caribbean me US hamle me 6 mare",
+   "detail": "US Southern Command ne Caribbean me kathit drug-naav par hamla karke 6 logon ko maar dala; naav par drugs hone ka saboot abhi tak nahi diya gaya.",
+   "category": "World",
+   "exam_angle": "USA: Caribbean; drug trafficking; SOUTHCOM; narco-terrorism",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us-strikes-vessel-caribbean-killing-six-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "NDTV",
+    "The Times of India"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0826-04",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Bangladesh-Pakistan: 5 saal ka vyapar samjhauta",
+   "detail": "Dono deshon ne chawal, gehun, cheeni aur khadya tel samet zaroori vastuon ke sarkari vyapar ke liye 5 saal ka MoU sign kiya; har sauda alag se tay hoga.",
+   "category": "World",
+   "exam_angle": "Bangladesh-Pakistan; G2G trade; TCB; TCP; food security",
+   "source": "The Daily Star",
+   "source_url": "https://www.thedailystar.net/business/global-economy/news/bangladesh-pakistan-sign-five-year-pact-essential-goods-trade-4336086",
+   "genuineness": "verified",
+   "outlets": [
+    "The Daily Star",
+    "UNB",
+    "Prothom Alo",
+    "The Times of India",
+    "Moneycontrol"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0922-01",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "France mandi me: GDP lagatar ghata",
+   "detail": "INSEE ke sanshodhit aankdon ke mutabik France ki arthvyavastha July-September timahi me 0.2% ghata, aur dusri timahi bhi halki girawat me rahi — takneeki mandi; niryat 1.6% gira, nivesh 0.9% kam hua.",
+   "category": "World",
+   "exam_angle": "France; INSEE; technical recession; GDP; Eurozone",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "WION",
+    "Business Standard"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0922-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Zaporizhzhia: 5 Dec se ceasefire prastav",
+   "detail": "Rosatom pramukh ne 5 December se sthaniya yuddh-viram ka prastav diya taaki Ferrosplavna power line ki marammat ho sake; plant 25 November se diesel generator par chal raha hai, Ukraine ne abhi jawab nahi diya, IAEA dono pakshon se baatchit kar raha hai.",
+   "category": "World",
+   "exam_angle": "Zaporizhzhia; IAEA; Rosatom; nuclear safety; Ukraine",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/markets/commodities/russia-proposes-local-ceasefire-december-5-repair-power-line-zaporizhzhia-2026-11-30/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "International Atomic Energy Agency",
+    "Vozia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0622-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Kim Jong Un pehli state visit par China",
+   "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se nikle; train aadhi raat ke aas-paas China me dakhil hui aur aaj Beijing pahunchne ki ummeed hai, jahan Xi Jinping se mangalvar shaam shikhar baatchit hogi; pehli state visit, 3 December ko wapsi ki ummeed.",
+   "category": "World",
+   "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "Channel News Asia",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1024-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Estonia ne Russia se seema band ki",
+   "detail": "1 December se Estonia ne Russia ke saath apni saari sthal seema kam se kam 6 mahine ke liye band kar di; Tallinn ka aarop hai ki Russian agencies ne ek raksha company par hamla karwaya tha, Moscow ne inkar kiya.",
+   "category": "World",
+   "exam_angle": "Estonia; Russia border; NATO; EU; sabotage",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "South China Morning Post",
+    "Devdiscourse"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1024-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Duterte ne ICC me aarop se inkar kiya",
+   "detail": "Philippines ke poorv rashtrapati Rodrigo Duterte ne The Hague me ICC mukadme ke pehle din manavta ke khilaf apraadh ke teeno aaropon par 'not guilty' kaha; unke drug-war me hazaron hatyaon ka aarop hai, mukadma saalon chal sakta hai.",
+   "category": "World",
+   "exam_angle": "ICC; Philippines; Duterte; crimes against humanity; The Hague",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/asia/rodrigo-duterte-pleads-not-guilty-icc-trial-6592476",
+   "genuineness": "verified",
+   "outlets": [
+    "Channel News Asia",
+    "CNN",
+    "Reuters",
+    "The Manila Times",
+    "Dawn",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1024-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Canada par AI se cyber hamla",
+   "detail": "Canada sarkar ne kaha pichle kuch hafton me uske network me AI-enabled tools se ghuspaith hui; kuch sarkari website asthayi roop se band ho sakti hain, hamlaawar ki pehchan abhi nahi hui.",
+   "category": "World",
+   "exam_angle": "Canada; AI; cyber security; cyberattack",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Channel News Asia",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1024-04",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Myanmar bus haadse me 24 mare",
+   "detail": "Mandalay ke paas pahadi sadak par school bus khaai me gir gayi; 24 log mare gaye jinme 10 chhatra aur 3 shikshak shamil hain, 14 ghayal hue.",
+   "category": "World",
+   "exam_angle": "Myanmar; Mandalay; road accident",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Channel News Asia",
+    "Associated Press",
+    "The Hindu"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1124-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Sarkozy ki 5 saal ki saza barkarar",
+   "detail": "Paris ki appeal court ne poorv French rashtrapati Nicolas Sarkozy ki 5 saal ki jail aur Libya se 2007 chunav ke liye illegal funding lene ki sajish ke aarop par doshsiddhi barkarar rakhi; woh turant jail nahi jayenge, unke vakil ne sarvochch adalat me appeal ki hai.",
+   "category": "World",
+   "exam_angle": "France; Sarkozy; Libya; corruption; appeal court",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "CNN",
+    "Le Monde",
+    "Dawn",
+    "The Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1124-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "UN mahasachiv ki daud me deadlock",
+   "detail": "Suraksha Parishad ke 10th round me bhi agle UN mahasachiv par sahmati nahi bani; frontrunner Rebeca Grynspan ko do sthayi sadasyon ka virodh hai, jabki UAE ki Lana Nusseibeh ke khilaf virodh 3 se ghata kar 1 reh gaya; Guterres ka karyakal ek mahine me khatm ho raha hai.",
+   "category": "World",
+   "exam_angle": "UN; Secretary-General; Security Council; Grynspan; Nusseibeh",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/nusseibeh-gains-ground-un-chief-race-remains-deadlocked-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Khaleej Times",
+    "Ynet",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1124-03",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Dangote refinery ka Africa ka sabse bada IPO",
+   "detail": "Nigeria ki Dangote oil refinery ne Africa ke sabse bade IPO me $2.05 billion jutaye; 1 December se uske share Nigerian Exchange par trade karenge, refinery ki keemat lagbhag $48 billion aanki gayi hai.",
+   "category": "World",
+   "exam_angle": "Nigeria; Dangote; IPO; Africa; oil refinery",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-list-shares-after-africas-largest-ever-ipo-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNBC Africa",
+    "ThisDay",
+    "OilPrice"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1124-04",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Russia ne Myanmar ko T-90 tank diye",
+   "detail": "Russia ne Myanmar ko T-90S battle tank ki pehli khap di hai; raksha mantralaya ke TV channel Zvezda ki report ke mutabik tank ke saath support gaadiyan aur prashikshan bhi diya ja raha hai.",
+   "category": "World",
+   "exam_angle": "Russia; Myanmar; T-90S; defence; arms export",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/aerospace-defense/russia-delivers-t-90-battle-tanks-myanmar-defence-ministry-tv-reports-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Army Recognition",
+    "Defense Mirror",
+    "United24"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1222-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Hasina: zameen se Bangladesh wapas aaungi",
+   "detail": "Poorv PM Sheikh Hasina ne Reuters ko kaha woh 16 December ko ghar lautne ke liye zaroorat padi to Bharat se zameen ke raste Bangladesh me dakhil hongi; Dhaka ne naya passport aur flight se intezam se inkar kiya hai.",
+   "category": "World",
+   "exam_angle": "Bangladesh; Sheikh Hasina; India-Bangladesh; extradition; Victory Day",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-says-ready-risk-death-cross-into-bangladesh-by-land-if-needed-2026-12-01/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "NDTV"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1222-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Sweden: Kristersson ko dusra karyakal mila",
+   "detail": "Sweden ki sansad ne 78 din ke gatirodh ke baad Ulf Kristersson ko dusri baar PM chuna; Centre Party ke palatne se chaar-daliya alpamat sarkar bani, 127 ke paksh me aur 158 ke khilaf vote pade.",
+   "category": "World",
+   "exam_angle": "Sweden; Ulf Kristersson; Centre Party; Riksdag; minority government",
+   "source": "Le Monde",
+   "source_url": "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "Le Monde",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1222-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Congo: vidrohi ne Luvungi kasba kabza kiya",
+   "detail": "FRN vidrohiyon ne Uvira se 65 km uttar me Luvungi par kabza kar liya; hazaron nagrik bhaag kar Burundi ki taraf gaye, sarkar ne abhi tippani nahi ki.",
+   "category": "World",
+   "exam_angle": "DR Congo; M23; FRN; Uvira; South Kivu; Rwanda",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/rebels-take-key-town-eastern-congo-renewed-push-against-army-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1222-04",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "China: robot niryat par sakht niyantran",
+   "detail": "China ne 29 December se kuchh taang wale robot, joint aur software par niryat niyantran lagaya; sainya upyog wale dual-use saaman ke liye ab licence zaroori hoga.",
+   "category": "World",
+   "exam_angle": "China; export controls; dual-use; robotics; US-China tech rivalry",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "South China Morning Post",
+    "China Ministry of Commerce"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1222-05",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Vietnam: hazaron ko maut se umar qaid",
+   "detail": "Vietnam ki Supreme Court ne hazaron logon ki maut ki saza ko umar qaid me badal diya; is mahine sansad ne nasha taskari samet kai apradhon par maut ki saza khatm kar di thi.",
+   "category": "World",
+   "exam_angle": "Vietnam; death penalty; Supreme People's Court; penal code",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Agence France-Presse",
+    "WION",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1322-01",
+   "published_ist": "2026-12-01T03:56:00+05:30",
+   "headline": "Zelensky: NATO se suraksha guarantee par baat",
+   "detail": "Zelensky ne Kyiv me NATO ke top commander Gen. Alexus Grynkewich se suraksha guarantee ke thos prastav par baat ki; EU ke pratinidhi bhi maujood the, aur guarantee shanti samjhote ka aham hissa hogi.",
+   "category": "World",
+   "exam_angle": "Ukraine war; NATO; security guarantees; Article 5",
+   "source": "Reuters",
+   "source_url": "https://www.devdiscourse.com/article/international/4014270-ukraines-zelenskiy-discusses-security-guarantees-with-top-nato-commander?amp",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "The Korea Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1322-02",
+   "published_ist": "2026-12-01T13:22:00+05:30",
+   "headline": "Schumer ke khilaf 30 saal baad neta chunav",
+   "detail": "US Senate Democrats aaj gupt matdan se apna neta chunenge; 2017 se neta Chuck Schumer ke khilaf Chris Van Hollen chunauti de rahe hain — 30 saal me pehli baar mukabla; jeetne wale ko 29 vote chahiye.",
+   "category": "World",
+   "exam_angle": "USA; US Senate; Chuck Schumer; Democrats; midterm elections",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/world/schumer-faces-rare-leadership-challenge-as-us-democrats-weigh-future-3014685",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Associated Press",
+    "USA Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1322-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "US: China me business ab zyada jokhim bhara",
+   "detail": "Trump prashasan ne US companies ko chetavni di ki China ke chhah naye farman se wahan business karna jokhim bhara ho gaya hai — sampatti jabti, yatra pratibandh aur US kanoon manne par saja ka khatra.",
+   "category": "World",
+   "exam_angle": "USA-China; trade; business advisory; rare earths",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Business Standard",
+    "The Asahi Shimbun"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1322-04",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Houthi hamle: Saudi gas plant me aag lagi",
+   "detail": "Houthi drone hamle se Saudi ke Khamis Mushait gas plant me seemit aag lagi, koi hatahat nahi; Saudi ne Riyadh ki taraf 2 cruise missile aur Eastern Province me 6 drone maar giraye.",
+   "category": "World",
+   "exam_angle": "Saudi Arabia; Yemen; Houthi; Red Sea; oil",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
+   "genuineness": "verified",
+   "outlets": [
+    "Gulf News",
+    "Kuwait Times",
+    "An Nahar",
+    "Jordan News",
+    "CGTN"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-0622-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Kim Jong Un pehli state visit par China",
+   "detail": "Kim Jong Un aaj Beijing pahunche; unki private train 30 November ki shaam Pyongyang se nikli thi aur aadhi raat ke aas-paas China me dakhil hui; Xi Jinping se aaj shaam shikhar baatchit hogi — pehli state visit, 3 December ko wapsi ki ummeed.",
+   "category": "World",
+   "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "Channel News Asia",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1422-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Spain chunav: Sanchez haare, PP jeeta",
+   "detail": "Spain ke chunav me People's Party ko 132 seatein mili, Vox ko 52; 8 saal baad PM Pedro Sanchez ne Socialist Party ke neta aur sansad pad se istifa diya.",
+   "category": "World",
+   "exam_angle": "Spain; Pedro Sanchez; People's Party; Vox; European politics",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "Reuters",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1422-02",
+   "published_ist": "2026-12-01T08:30:00+05:30",
+   "headline": "Alaska me 7.4 ka bhukamp, tsunami chetavni",
+   "detail": "Alaska ke Rat Islands ke paas 7.4 magnitude ka bhukamp aaya; Aleutian aur Pribilof Islands ke liye tsunami chetavni jaari hui, baad me hatayi gayi, koi tsunami ya nuksan nahi.",
+   "category": "World",
+   "exam_angle": "USA; Alaska; earthquake; tsunami warning; USGS",
+   "source": "Al Arabiya",
+   "source_url": "https://english.alarabiya.net/News/united-states/2026/11/30/tsunami-warning-lifted-after-74magnitude-quake-off-alaska",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Arabiya",
+    "Gulf News",
+    "Firstpost"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1422-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Gaza me January se videshi shanti sena",
+   "detail": "Israel ne Gaza me antarrashtriya shanti sena ki seemit tainati ko manzoori di; pehli tukdi January se aa sakti hai, jiska kaam Hamas ko hathiyar chhodne par majboor karna hoga.",
+   "category": "World",
+   "exam_angle": "Gaza; Israel; Board of Peace; International Stabilization Force; UN",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1422-04",
+   "published_ist": "2026-11-29T18:50:00+05:30",
+   "headline": "Myanmar: school bus khaai me giri, 24 mare",
+   "detail": "Myanmar ke Mandalay ke paas school bus pahadi sadak se khaai me gir gayi; 24 log mare, 14 ghayal — marne walon me 10 chhatra aur 3 shikshak bhi.",
+   "category": "World",
+   "exam_angle": "Myanmar; Mandalay; road accident",
+   "source": "Khaosod English",
+   "source_url": "https://www.khaosodenglish.com/news/international/2026/12/01/bus-on-a-school-trip-crashes-in-myanmar-ravine-killing-24-students-and-staff/",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "CGTN",
+    "Global New Light of Myanmar"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1523-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Pakistan ne Saudi Arab sainik bheje",
+   "detail": "Pakistan ki sena ne Houthi hamlo ke beech Saudi Arab ki raksha ke liye sainikon ka pehla jatha bheja; yeh Mecca raksha samjhaute ke tahat pehli tainati hai.",
+   "category": "World",
+   "exam_angle": "Pakistan; Saudi Arabia; Mecca defence pact; Houthi",
+   "source": "Breitbart",
+   "source_url": "https://www.breitbart.com/middle-east/2026/11/30/pakistan-honors-defense-pact-with-saudi-arabia-deploying-troops-amid-houthi-attacks/",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "Breitbart",
+    "The National"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1523-02",
+   "published_ist": "2026-11-30T19:06:00+05:30",
+   "headline": "Mexico me 6.8 ka bhukamp, koi maut nahi",
+   "detail": "Mexico ke Chiapas rajya me 6.8 teevrata ka bhukamp aaya, Mexico City tak jhatke mehsoos hue; ab tak koi maut ya badi tabahi ki khabar nahi hai.",
+   "category": "World",
+   "exam_angle": "Mexico; earthquake; Chiapas; USGS",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1523-03",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Congo Ebola: 6,000 mautein, vaccine trial shuru",
+   "detail": "Congo me Ebola se marne walon ki sankhya 6,025 paar kar gayi, aur Bunia me Bundibugyo strain ke khilaf vaccine ka pehla trial shuru hua.",
+   "category": "World",
+   "exam_angle": "DR Congo; Ebola; Bundibugyo virus; WHO",
+   "source": "Kuwait Times",
+   "source_url": "https://kuwaittimes.com/article/54716/world/dr-congo-begins-ebola-vaccine-trial-as-death-toll-passes-6000/amp/",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
+    "Associated Press",
+    "WHO"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1523-04",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "US ne Hormuz me Iran ki drone maar girayi",
+   "detail": "America ki sena ne Hormuz Strait me Iran ki ek bina-chalak wali samudri naav ko nasht kar diya; CENTCOM ke anusaar woh samudri surangein bichhane ki koshish kar rahi thi.",
+   "category": "World",
+   "exam_angle": "Strait of Hormuz; Iran; US; CENTCOM",
+   "source": "New York Post",
+   "source_url": "https://nypost.com/2026/11/30/us-news/us-forces-destroy-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-military-says/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "New York Post",
+    "Gulf News",
+    "NDTV"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1622-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "UN: Lebanon me Israel ne war crime kiye",
+   "detail": "UN Human Rights ki report me kaha gaya hai ki Lebanon me Israel ke hamlo me war crime hue aur lakhon nagrikon ka zabardasti visthapan manavta ke khilaf apradh ho sakta hai; Hezbollah ke hamle bhi war crime mane gaye.",
+   "category": "World",
+   "exam_angle": "UN; Lebanon; Israel; Hezbollah; war crimes; OHCHR",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "OHCHR",
+    "Reuters",
+    "CNN",
+    "Arab News",
+    "Haaretz"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1622-02",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Russia ke drone hamle se Kyiv me dhamake",
+   "detail": "Zelensky ki missile hamle ki chetavni ke kuchh der baad Russia ne Kyiv aur dusre shehron par drone hamle kiye; Dnipro nadi ke pul band hue aur nau kshetron me bijli gayi, Zaporizhzhia me ek vyakti mara.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine war; Kyiv; drone strikes; Dnipro; energy infrastructure",
+   "source": "Associated Press",
+   "source_url": "https://www.glasgowtimes.co.uk/news/national/26776929.ukraine-hit-drones-zelensky-warns-possible-ballistic-missile-attack/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1622-03",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Beijing me Xi se mile Kim Jong Un",
+   "detail": "Kim Jong Un apni pehli state visit par Beijing pahunche aur swagat samaroh ke baad Xi Jinping se baatchit ki; yeh unki satta sambhalne ke baad China ki saatvin yatra hai.",
+   "category": "World",
+   "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit",
+   "source": "Yonhap News Agency",
+   "source_url": "https://en.yna.co.kr/view/AEN20261201000357315",
+   "genuineness": "verified",
+   "outlets": [
+    "Yonhap News Agency",
+    "Kyodo News",
+    "CNN"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1722-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Estonia ne Russia se seema band ki",
+   "detail": "Todhphodh ki koshish ke baad Estonia ne Russia se apni saari seema chaukiyan kam se kam chhah mahine ke liye band kar di; Narva me concrete block aur kanteeli taar lagayi gayi.",
+   "category": "World",
+   "exam_angle": "Estonia; Russia; NATO; EU; sabotage; hybrid warfare",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Associated Press",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1722-02",
+   "published_ist": "2026-12-01T05:30:00+05:30",
+   "headline": "West Bank me do church par hamla",
+   "detail": "Taybeh aur Aboud me Israeli basahgaron ne do church par hamla kiya, ek me aag lagayi aur diwaron par 'religious war' likha; America ke rajdoot ne giraftari ki mang ki.",
+   "category": "World",
+   "exam_angle": "West Bank; Israel; Palestine; Latin Patriarchate; settler violence",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Haaretz",
+    "Al Jazeera",
+    "Times of Israel",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1722-03",
+   "published_ist": "2026-12-01T11:51:00+05:30",
+   "headline": "Canada sarkar par AI cyber hamla",
+   "detail": "Canada sarkar ne kaha uske network me AI tools se hua ghuspaith pakda gaya; videsh mantralaya ki export permit wali system 25 November ko breach hui aur kuchh sarkari website band ho sakti hain.",
+   "category": "World",
+   "exam_angle": "Canada; cybersecurity; AI-enabled cyberattack; export permits",
+   "source": "Associated Press",
+   "source_url": "https://www.krvs.org/npr-news/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "Government of Canada"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1722-04",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Trump ne Eisenkot se pehli baat ki",
+   "detail": "Trump ne Israel ke agle PM banne ki koshish kar rahe Gadi Eisenkot se pehli baar phone par baat ki; Iran, Hamas ko hathiyar-mukt karne aur Abraham Accords par charcha hui.",
+   "category": "World",
+   "exam_angle": "Israel; US; Trump; Eisenkot; Netanyahu; Abraham Accords",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Jerusalem Post",
+    "CNN",
+    "Al Jazeera",
+    "Ynet"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1722-05",
+   "published_ist": "2026-11-30T14:30:00+05:30",
+   "headline": "Duterte ne ICC me dosh se inkar kiya",
+   "detail": "Philippines ke poorv rashtrapati Duterte ne ICC me drugs war se jude manavta ke khilaf apradh ke teeno aaropon par 'not guilty' kaha; mukadma saalon chal sakta hai.",
+   "category": "World",
+   "exam_angle": "ICC; Philippines; Duterte; crimes against humanity; war on drugs",
+   "source": "Nikkei Asia",
+   "source_url": "https://asia.nikkei.com/politics/rodrigo-duterte-pleads-not-guilty-at-icc-as-trial-begins",
+   "genuineness": "verified",
+   "outlets": [
+    "Nikkei Asia",
+    "CNN",
+    "Wall Street Journal",
+    "Al Jazeera",
+    "Manila Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1822-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Myanmar: ICJ faisle ke baad bhi hamle",
+   "detail": "UN manvadhikar pramukh Volker Turk ne kaha ICJ ke narsanhar wale faisle ke baad bhi Myanmar sena ke hawai hamle jaari hain; pichhle guruvar se lagbhag 80 nagrik mare, jinme school, shaadi sthal aur aawasiya ilake par hamle bhi hue.",
+   "category": "World",
+   "exam_angle": "Myanmar; ICJ; Rohingya; genocide; UN human rights",
+   "source": "OHCHR",
+   "source_url": "https://www.ohchr.org/en/press-releases/2026/11/myanmar-turk-says-appalled-unabated-military-violence-post-icj-ruling",
+   "genuineness": "verified",
+   "outlets": [
+    "OHCHR",
+    "Reuters",
+    "Agence France-Presse",
+    "Yeni Safak"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1822-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Sarkozy ki 5 saal ki saza barkarar",
+   "detail": "Paris appeal court ne poorv rashtrapati Nicolas Sarkozy ki 5 saal ki jail saza barkarar rakhi — 2007 chunav ke liye Libya se paise lene ki sajish me doshi; turant jail nahi hogi, woh France ki sabse badi court me appeal karenge.",
+   "category": "World",
+   "exam_angle": "France; Sarkozy; Libya; Gaddafi; Court of Cassation",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "CNN",
+    "Dawn",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1822-03",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Australia me visa fee me $1,000 badhotri",
+   "detail": "Australia ne desh ke andar se visa badalne par A$1,500 (lagbhag $1,000) extra fee lagayi; student visa ki kul fee A$4,000 hui — Bharatiya chhatron par bhi lagu, 9 visa shreniyon par asar.",
+   "category": "World",
+   "exam_angle": "Australia; visa; migration; Indian students",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/australia-imposes-1000-onshore-visa-fee-curb-migration-visa-overstays-2026-12-01/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Times of India"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1622-02",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "Kyiv par din me missile-drone hamla, 4 mare",
+   "detail": "Zelensky ki missile hamle ki chetavni ke kuchh der baad Russia ne Kyiv aur dusre shehron par din me missile-drone hamle kiye; Kyiv me 4 mare, 20 ghayal, Dnipro nadi ke pul band hue aur nau kshetron me bijli gayi, Zaporizhzhia me ek vyakti mara.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine war; Kyiv; drone strikes; Dnipro; energy infrastructure",
+   "source": "Associated Press",
+   "source_url": "https://www.glasgowtimes.co.uk/news/national/26776929.ukraine-hit-drones-zelensky-warns-possible-ballistic-missile-attack/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1922-01",
+   "published_ist": "2026-12-01T12:00:00+05:30",
+   "headline": "China ne robot export par rok lagayi",
+   "detail": "China ne 29 December se kuchh advanced legged robot, unke parts aur software ke export par licence zaroori kar di; rashtriya suraksha ka hawala, humanoid robot aam taur par chhoot me.",
+   "category": "World",
+   "exam_angle": "China; export controls; robotics; dual-use technology; US-China tech rivalry",
+   "source": "Kyodo News",
+   "source_url": "https://english.kyodonews.net/articles/-/93131",
+   "genuineness": "verified",
+   "outlets": [
+    "Kyodo News",
+    "South China Morning Post",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-1922-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "LA me toofan: emergency, 215 ghar khali",
+   "detail": "Los Angeles ki mayor Karen Bass ne bhari toofan se pehle local emergency ghoshit ki; aag se jale ilakon me lagbhag 215 sampattiyon ko khali karne ka order, NWS ne 4 me se 4 star ki flash flood chetavni di.",
+   "category": "World",
+   "exam_angle": "USA; Los Angeles; flash floods; National Weather Service; wildfire burn scars",
+   "source": "USA Today",
+   "source_url": "https://www.usatoday.com/story/news/weather/2026/11/30/la-storms-work-from-home-order/93017817007/",
+   "genuineness": "verified",
+   "outlets": [
+    "USA Today",
+    "Moneycontrol",
+    "MyNewsLA"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2022-01",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Iraq: 7 French nagrikon ko umr kaid",
+   "detail": "Iraq ki adalat ne IS me shamil hone par 7 French nagrikon ko umr kaid aur 3 ko 15 saal ki saza di; inme 2016 Nice hamle ki zimmedari lene wali awaaz wala Adrien Guihal bhi hai, September se ab tak 45 French nagrikon ko saza mil chuki hai.",
+   "category": "World",
+   "exam_angle": "Iraq; Islamic State; France; counter-terrorism trials; Nice attack 2016",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/iraq-hands-life-terms-to-seven-more-french-nationals-over-daesh-membership-3014559",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
+    "Xinhua",
+    "Al Arabiya"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2022-02",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Israel: pehli baar maut ki saza ki maang",
+   "detail": "Israel ki sainya abhiyojan ne West Bank me Israeli ki hatya ke aaropi Qadri Samara ke liye maut ki saza maangi; May 2026 se lagu naye kanoon ke tahat ye pehla mamla hai, saza 90 din me amal me aani hai.",
+   "category": "World",
+   "exam_angle": "Israel; West Bank; death penalty law; military courts",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/israeli-prosecutor-formally-seeks-first-death-penalty-against-palestinian-3014655",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Al Jazeera",
+    "Times of Israel",
+    "Haaretz"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2022-03",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Yemen jang: 'kal khatm ho sakti hai'",
+   "detail": "Saudi netritva wale gathbandhan ne kaha Houthi UN samarthit shanti yojana maan lein to Yemen ki jang kal khatm ho sakti hai; Houthi ne yuddh-viram ka prastav diya hai, ladai abhi jaari hai.",
+   "category": "World",
+   "exam_angle": "Yemen; Houthis; Saudi Arabia; UN peace roadmap; West Asia",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2022-04",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Swiss ne hathiyar niryat niyam dheele kiye",
+   "detail": "Switzerland ke matdaataon ne 54.3% se hathiyar niryat par rok dheeli karne ko manzoori di; ab 36 saathi deshon ko hathiyar beche ja sakenge, Ukraine ko seedha ya paroksh roop se nahi.",
+   "category": "World",
+   "exam_angle": "Switzerland; referendum; arms exports; neutrality; War Materiel Act",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Swissinfo",
+    "Reuters"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2022-05",
+   "published_ist": "2026-11-29T12:00:00+05:30",
+   "headline": "Balochistan: 11 koyla mazdooron ki hatya",
+   "detail": "Balochistan ke Kohlu jile me bandukdhariyon ne 11 koyla mazdooron ka apharan kar hatya kar di; marne walon me 7 Afghan nagrik the, kisi sangathan ne zimmedari nahi li.",
+   "category": "World",
+   "exam_angle": "Pakistan; Balochistan; militancy; Chamalang coal mines",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Dawn",
+    "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  }
+ ]
 }
