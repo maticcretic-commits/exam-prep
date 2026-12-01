@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-01T09:26:06+05:30",
+  "date": "2026-12-01",
   "items": [
     {
       "id": "world-20261201-0622-01",
@@ -279,6 +279,83 @@
         "The Straits Times",
         "Channel News Asia",
         "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1024-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Estonia ne Russia se seema band ki",
+      "detail": "1 December se Estonia ne Russia ke saath apni saari sthal seema kam se kam 6 mahine ke liye band kar di; Tallinn ka aarop hai ki Russian agencies ne ek raksha company par hamla karwaya tha, Moscow ne inkar kiya.",
+      "category": "World",
+      "exam_angle": "Estonia; Russia border; NATO; EU; sabotage",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "South China Morning Post",
+        "Devdiscourse"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1024-02",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Duterte ne ICC me aarop se inkar kiya",
+      "detail": "Philippines ke poorv rashtrapati Rodrigo Duterte ne The Hague me ICC mukadme ke pehle din manavta ke khilaf apraadh ke teeno aaropon par 'not guilty' kaha; unke drug-war me hazaron hatyaon ka aarop hai, mukadma saalon chal sakta hai.",
+      "category": "World",
+      "exam_angle": "ICC; Philippines; Duterte; crimes against humanity; The Hague",
+      "source": "Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/asia/rodrigo-duterte-pleads-not-guilty-icc-trial-6592476",
+      "genuineness": "verified",
+      "outlets": [
+        "Channel News Asia",
+        "CNN",
+        "Reuters",
+        "The Manila Times",
+        "Dawn",
+        "The Wall Street Journal"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1024-03",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Canada par AI se cyber hamla",
+      "detail": "Canada sarkar ne kaha pichle kuch hafton me uske network me AI-enabled tools se ghuspaith hui; kuch sarkari website asthayi roop se band ho sakti hain, hamlaawar ki pehchan abhi nahi hui.",
+      "category": "World",
+      "exam_angle": "Canada; AI; cyber security; cyberattack",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Channel News Asia",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1024-04",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Myanmar bus haadse me 24 mare",
+      "detail": "Mandalay ke paas pahadi sadak par school bus khaai me gir gayi; 24 log mare gaye jinme 10 chhatra aur 3 shikshak shamil hain, 14 ghayal hue.",
+      "category": "World",
+      "exam_angle": "Myanmar; Mandalay; road accident",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Channel News Asia",
+        "Associated Press",
+        "The Hindu"
       ],
       "image": null,
       "image_credit": null
