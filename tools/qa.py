@@ -22,133 +22,133 @@ ROOT = Path(__file__).resolve().parent.parent
 # legacy counts established via the page's real parse path (node eval)
 EXPECTED = {
     "ssc": {
-        "questions": 1273,
-        "oneliners": 700,
-        "capsules": 618,
+        "questions": 1278,
+        "oneliners": 704,
+        "capsules": 619,
         "listings": 0
     },
     "pte": {
-        "questions": 940,
-        "oneliners": 172,
-        "capsules": 139,
+        "questions": 945,
+        "oneliners": 175,
+        "capsules": 140,
         "listings": 0
     },
     "toefl": {
-        "questions": 1035,
-        "oneliners": 183,
-        "capsules": 155,
+        "questions": 1040,
+        "oneliners": 186,
+        "capsules": 156,
         "listings": 0
     },
     "gre": {
-        "questions": 937,
-        "oneliners": 170,
-        "capsules": 144,
+        "questions": 942,
+        "oneliners": 173,
+        "capsules": 145,
         "listings": 0
     },
     "gmat": {
-        "questions": 945,
-        "oneliners": 165,
-        "capsules": 140,
+        "questions": 950,
+        "oneliners": 167,
+        "capsules": 141,
         "listings": 0
     },
     "sat": {
-        "questions": 910,
-        "oneliners": 166,
-        "capsules": 140,
+        "questions": 915,
+        "oneliners": 169,
+        "capsules": 141,
         "listings": 0
     },
     "ielts": {
-        "questions": 985,
-        "oneliners": 190,
-        "capsules": 157,
+        "questions": 990,
+        "oneliners": 193,
+        "capsules": 158,
         "resources": 100,
         "listings": 0
     },
     "railways": {
-        "questions": 1332,
-        "capsules": 211,
-        "oneliners": 245,
+        "questions": 1337,
+        "capsules": 212,
+        "oneliners": 250,
         "listings": 0
     },
     "law": {
-        "questions": 1171,
-        "capsules": 404,
-        "oneliners": 534,
+        "questions": 1176,
+        "capsules": 405,
+        "oneliners": 538,
         "listings": 0
     },
     "neet": {
-        "questions": 1453,
-        "oneliners": 635,
-        "capsules": 207,
+        "questions": 1458,
+        "oneliners": 639,
+        "capsules": 208,
         "listings": 0
     },
     "bpsc": {
-        "questions": 2401,
-        "capsules": 1221,
-        "oneliners": 1173,
+        "questions": 2406,
+        "capsules": 1222,
+        "oneliners": 1177,
         "listings": 0
     },
     "banking-certs": {
-        "questions": 2522,
-        "oneliners": 1320,
-        "capsules": 493,
+        "questions": 2527,
+        "oneliners": 1324,
+        "capsules": 494,
         "videos": 48,
         "listings": 0
     },
     "upsc": {
-        "questions": 1446,
-        "oneliners": 292,
-        "capsules": 288,
+        "questions": 1451,
+        "oneliners": 297,
+        "capsules": 289,
         "listings": 0
     },
     "jee": {
-        "questions": 1531,
-        "oneliners": 566,
-        "capsules": 197,
+        "questions": 1537,
+        "oneliners": 570,
+        "capsules": 198,
         "listings": 0
     },
     "banking": {
-        "questions": 1306,
-        "capsules": 290,
-        "oneliners": 288,
+        "questions": 1311,
+        "capsules": 291,
+        "oneliners": 292,
         "listings": 0
     },
     "defence": {
-        "questions": 1419,
-        "capsules": 244,
-        "oneliners": 260,
+        "questions": 1424,
+        "capsules": 245,
+        "oneliners": 264,
         "listings": 0
     },
     "current-affairs": {
-        "questions": 1252,
-        "oneliners": 431,
-        "capsules": 379,
+        "questions": 1258,
+        "oneliners": 441,
+        "capsules": 382,
         "listings": 0
     },
     "software-ai-tech": {
-        "questions": 1230,
-        "oneliners": 660,
-        "capsules": 260,
+        "questions": 1236,
+        "oneliners": 665,
+        "capsules": 261,
         "listings": 0
     },
     "teaching": {
-        "questions": 1152,
-        "capsules": 210,
-        "oneliners": 231,
+        "questions": 1157,
+        "capsules": 211,
+        "oneliners": 235,
         "listings": 0
     },
     "ca": {
-        "questions": 1297,
-        "oneliners": 239,
-        "capsules": 217,
+        "questions": 1303,
+        "oneliners": 243,
+        "capsules": 218,
         "listings": 0
     },
     "sarkari-vacancies": {
-        "questions": 224,
-        "oneliners": 180,
+        "questions": 228,
+        "oneliners": 185,
         "capsules": 131,
         "videos": 0,
-        "listings": 425
+        "listings": 428
     }
 }
 
