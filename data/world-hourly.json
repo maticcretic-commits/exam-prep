@@ -1,6 +1,79 @@
 {
-  "updated_ist": "2026-12-01T14:23:04+05:30",
+  "updated_ist": "2026-12-01T15:23:58+05:30",
   "items": [
+    {
+      "id": "world-20261201-1523-01",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Pakistan ne Saudi Arab sainik bheje",
+      "detail": "Pakistan ki sena ne Houthi hamlo ke beech Saudi Arab ki raksha ke liye sainikon ka pehla jatha bheja; yeh Mecca raksha samjhaute ke tahat pehli tainati hai.",
+      "category": "World",
+      "exam_angle": "Pakistan; Saudi Arabia; Mecca defence pact; Houthi",
+      "source": "Breitbart",
+      "source_url": "https://www.breitbart.com/middle-east/2026/11/30/pakistan-honors-defense-pact-with-saudi-arabia-deploying-troops-amid-houthi-attacks/",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "Breitbart",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1523-02",
+      "published_ist": "2026-11-30T19:06:00+05:30",
+      "headline": "Mexico me 6.8 ka bhukamp, koi maut nahi",
+      "detail": "Mexico ke Chiapas rajya me 6.8 teevrata ka bhukamp aaya, Mexico City tak jhatke mehsoos hue; ab tak koi maut ya badi tabahi ki khabar nahi hai.",
+      "category": "World",
+      "exam_angle": "Mexico; earthquake; Chiapas; USGS",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1523-03",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Congo Ebola: 6,000 mautein, vaccine trial shuru",
+      "detail": "Congo me Ebola se marne walon ki sankhya 6,025 paar kar gayi, aur Bunia me Bundibugyo strain ke khilaf vaccine ka pehla trial shuru hua.",
+      "category": "World",
+      "exam_angle": "DR Congo; Ebola; Bundibugyo virus; WHO",
+      "source": "Kuwait Times",
+      "source_url": "https://kuwaittimes.com/article/54716/world/dr-congo-begins-ebola-vaccine-trial-as-death-toll-passes-6000/amp/",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Associated Press",
+        "WHO"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1523-04",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "US ne Hormuz me Iran ki drone maar girayi",
+      "detail": "America ki sena ne Hormuz Strait me Iran ki ek bina-chalak wali samudri naav ko nasht kar diya; CENTCOM ke anusaar woh samudri surangein bichhane ki koshish kar rahi thi.",
+      "category": "World",
+      "exam_angle": "Strait of Hormuz; Iran; US; CENTCOM",
+      "source": "New York Post",
+      "source_url": "https://nypost.com/2026/11/30/us-news/us-forces-destroy-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-military-says/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "New York Post",
+        "Gulf News",
+        "NDTV"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261201-1422-01",
       "published_ist": "2026-11-30T12:00:00+05:30",
@@ -369,82 +442,6 @@
         "Al Jazeera",
         "Channel News Asia",
         "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0922-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Zaporizhzhia: 5 Dec se ceasefire prastav",
-      "detail": "Rosatom pramukh ne 5 December se sthaniya yuddh-viram ka prastav diya taaki Ferrosplavna power line ki marammat ho sake; plant 25 November se diesel generator par chal raha hai, Ukraine ne abhi jawab nahi diya, IAEA dono pakshon se baatchit kar raha hai.",
-      "category": "World",
-      "exam_angle": "Zaporizhzhia; IAEA; Rosatom; nuclear safety; Ukraine",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/markets/commodities/russia-proposes-local-ceasefire-december-5-repair-power-line-zaporizhzhia-2026-11-30/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "International Atomic Energy Agency",
-        "Vozia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Fort Hood hamlaawar ki phaansi ruki",
-      "detail": "Judge ne 3 December ko firing squad se hone wali Nidal Hasan ki phaansi par rok lagayi; 2009 Fort Hood hamle me 13 log mare gaye the, habeas petition ke liye 1 June 2027 tak ka samay mila.",
-      "category": "World",
-      "exam_angle": "USA: habeas corpus; military court; death penalty; Fort Hood 2009",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "The Wall Street Journal",
-        "Al Jazeera",
-        "Associated Press",
-        "The Hindu",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "EU: ASML par US kanoon nahi chalega",
-      "detail": "Brussels me EU mantriyon ne America ke MATCH Act par chinta jatayi; Sefcovic ne kaha sahyogiyon par niyantran thopa nahi, sahmati se lagaya jana chahiye.",
-      "category": "World",
-      "exam_angle": "EU-US-China; ASML; MATCH Act; semiconductor export controls; Netherlands",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "South China Morning Post",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-0826-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Caribbean me US hamle me 6 mare",
-      "detail": "US Southern Command ne Caribbean me kathit drug-naav par hamla karke 6 logon ko maar dala; naav par drugs hone ka saboot abhi tak nahi diya gaya.",
-      "category": "World",
-      "exam_angle": "USA: Caribbean; drug trafficking; SOUTHCOM; narco-terrorism",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us-strikes-vessel-caribbean-killing-six-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "NDTV",
-        "The Times of India"
       ],
       "image": null,
       "image_credit": null
