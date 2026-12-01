@@ -1,6 +1,79 @@
 {
- "updated_ist": "2026-12-01T20:22:00+05:30",
+ "updated_ist": "2026-12-01T21:23:58+05:30",
  "items": [
+  {
+   "id": "world-20261201-2122-01",
+   "published_ist": "2026-12-01T17:58:00+05:30",
+   "headline": "Mauritania ke paas naav doobi, 50 mare",
+   "detail": "Bargny se Spain ja rahi naav me lagbhag 300 log the; kam se kam 50 mare, Reuters ke sutron ke mutabik 100 se zyada mautein.",
+   "category": "World",
+   "exam_angle": "Senegal; Mauritania; Atlantic migration route; Spain",
+   "source": "Deccan Chronicle",
+   "source_url": "https://www.deccanchronicle.com/amp/world/at-least-50-senegalese-migrants-die-after-boat-capsizes-off-mauritania-2009763",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "Reuters"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2122-02",
+   "published_ist": "2026-12-01T13:08:00+05:30",
+   "headline": "UN: HDI pragati 35 saal me sabse dhimi",
+   "detail": "2025 me HDI sirf 0.001 badha; 'very high' star 2030 se khisak kar 2060 ho gaya, UNDP ki 2026 report me kaha gaya.",
+   "category": "World",
+   "exam_angle": "UNDP Human Development Report 2026; HDI — health, education, income; Planetary Hazards Index",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/un-report-shows-historic-low-progress-human-development-2026-12-01/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "UNDP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2122-03",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Board of Peace ne Trump ko brief kiya",
+   "detail": "Israel ne Gaza me International Stabilization Force ki pilot tainati ko manzoori di; Morocco, Kosovo, Albania shamil, tainati January se sambhav.",
+   "category": "World",
+   "exam_angle": "Board of Peace; Gaza; International Stabilization Force; Israel; 20-point peace plan",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "AFP",
+    "The Week",
+    "The Times of Israel"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261201-2122-04",
+   "published_ist": "2026-11-30T12:00:00+05:30",
+   "headline": "Fort Hood hamlaawar ki phaansi tal gayi",
+   "detail": "Judge ne 3 Dec ki firing squad phaansi roki; Hasan ko 1 June 2027 tak habeas yachika daakhil karne ka samay mila.",
+   "category": "World",
+   "exam_angle": "USA; Fort Hood 2009; military death sentence; habeas corpus; firing squad",
+   "source": "USA Today",
+   "source_url": "https://www.usatoday.com/story/news/state/texas/2026/12/01/nidal-hasan-execution-delay-fort-hood-shooting-texas/93030863007/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "USA Today",
+    "Wall Street Journal",
+    "Military.com"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261201-2022-01",
    "published_ist": "2026-11-30T12:00:00+05:30",
@@ -368,78 +441,6 @@
     "Reuters",
     "CNN",
     "Associated Press"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261201-1523-03",
-   "published_ist": "2026-12-01T12:00:00+05:30",
-   "headline": "Congo Ebola: 6,000 mautein, vaccine trial shuru",
-   "detail": "Congo me Ebola se marne walon ki sankhya 6,025 paar kar gayi, aur Bunia me Bundibugyo strain ke khilaf vaccine ka pehla trial shuru hua.",
-   "category": "World",
-   "exam_angle": "DR Congo; Ebola; Bundibugyo virus; WHO",
-   "source": "Kuwait Times",
-   "source_url": "https://kuwaittimes.com/article/54716/world/dr-congo-begins-ebola-vaccine-trial-as-death-toll-passes-6000/amp/",
-   "genuineness": "verified",
-   "outlets": [
-    "AFP",
-    "Associated Press",
-    "WHO"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261201-1523-04",
-   "published_ist": "2026-11-29T12:00:00+05:30",
-   "headline": "US ne Hormuz me Iran ki drone maar girayi",
-   "detail": "America ki sena ne Hormuz Strait me Iran ki ek bina-chalak wali samudri naav ko nasht kar diya; CENTCOM ke anusaar woh samudri surangein bichhane ki koshish kar rahi thi.",
-   "category": "World",
-   "exam_angle": "Strait of Hormuz; Iran; US; CENTCOM",
-   "source": "New York Post",
-   "source_url": "https://nypost.com/2026/11/30/us-news/us-forces-destroy-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-military-says/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "New York Post",
-    "Gulf News",
-    "NDTV"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261201-1422-01",
-   "published_ist": "2026-11-30T12:00:00+05:30",
-   "headline": "Spain chunav: Sanchez haare, PP jeeta",
-   "detail": "Spain ke chunav me People's Party ko 132 seatein mili, Vox ko 52; 8 saal baad PM Pedro Sanchez ne Socialist Party ke neta aur sansad pad se istifa diya.",
-   "category": "World",
-   "exam_angle": "Spain; Pedro Sanchez; People's Party; Vox; European politics",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl?cid=external-feeds_iluminar_meta",
-   "genuineness": "verified",
-   "outlets": [
-    "CNN",
-    "Reuters",
-    "Dawn"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261201-1422-02",
-   "published_ist": "2026-12-01T08:30:00+05:30",
-   "headline": "Alaska me 7.4 ka bhukamp, tsunami chetavni",
-   "detail": "Alaska ke Rat Islands ke paas 7.4 magnitude ka bhukamp aaya; Aleutian aur Pribilof Islands ke liye tsunami chetavni jaari hui, baad me hatayi gayi, koi tsunami ya nuksan nahi.",
-   "category": "World",
-   "exam_angle": "USA; Alaska; earthquake; tsunami warning; USGS",
-   "source": "Al Arabiya",
-   "source_url": "https://english.alarabiya.net/News/united-states/2026/11/30/tsunami-warning-lifted-after-74magnitude-quake-off-alaska",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Arabiya",
-    "Gulf News",
-    "Firstpost"
    ],
    "image": null,
    "image_credit": null
