@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 187,
+   "video_hi": "uYqC8L4-Axk",
+   "video_hinglish": "uYqC8L4-Axk",
+   "capsules": [
+    {
+     "id": "ca-ep187-s1",
+     "headline_hi": "Delimitation Bill pass: 363 vote se manzoori",
+     "headline_hinglish": "Delimitation Bill pass: 363 vote se manzoori",
+     "detail_hi": "Lok Sabha ne Delimitation aur Mahila Arakshan Bill 363 vote se pass kiye; 166 vote virodh mein pade.",
+     "detail_hinglish": "Lok Sabha ne Delimitation aur Mahila Arakshan Bill 363 vote se pass kiye; 166 vote virodh mein pade.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep187-s2",
+     "headline_hi": "Rupaya 70 paise mazboot: Dollar 91.70 par",
+     "headline_hinglish": "Rupaya 70 paise mazboot: Dollar 91.70 par",
+     "detail_hi": "Mazboot GDP data aur trade deal ki ummeed se rupaya dollar ke muqable 91.70 par pahuncha.",
+     "detail_hinglish": "Mazboot GDP data aur trade deal ki ummeed se rupaya dollar ke muqable 91.70 par pahuncha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep187-s3",
+     "headline_hi": "Supreme Court: Packaged khane par warning zaroori",
+     "headline_hinglish": "Supreme Court: Packaged khane par warning zaroori",
+     "detail_hi": "Supreme Court ne packaged foods par High Sugar, High Fat, High Salt warning lagana anivarya kiya.",
+     "detail_hinglish": "Supreme Court ne packaged foods par High Sugar, High Fat, High Salt warning lagana anivarya kiya.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep187-s4",
+     "headline_hi": "World AIDS Day: Bharat 95-95-95 ke kareeb",
+     "headline_hinglish": "World AIDS Day: Bharat 95-95-95 ke kareeb",
+     "detail_hi": "Bharat ke AIDS lakshya 94.3, 92.2 aur 96.8 par pahunche; World AIDS Day aaj manaya ja raha hai.",
+     "detail_hinglish": "Bharat ke AIDS lakshya 94.3, 92.2 aur 96.8 par pahunche; World AIDS Day aaj manaya ja raha hai.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep187-s5",
+     "headline_hi": "KL Rahul fifty, Ravindra century: Test draw",
+     "headline_hinglish": "KL Rahul fifty, Ravindra century: Test draw",
+     "detail_hi": "Baarish se doosra Test draw hua; KL Rahul unbeaten fifty, Ravindra ne century jadkar Player of the Match bane.",
+     "detail_hinglish": "Baarish se doosra Test draw hua; KL Rahul unbeaten fifty, Ravindra ne century jadkar Player of the Match bane.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep187-mcq",
+    "q_hi": "World AIDS Day har saal kis date ko manaya jata hai?",
+    "q_hinglish": "World AIDS Day har saal kis date ko manaya jata hai?",
+    "options_hi": [
+     "1 November",
+     "1 December",
+     "1 January",
+     "1 October"
+    ],
+    "options_hinglish": [
+     "1 November",
+     "1 December",
+     "1 January",
+     "1 October"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
