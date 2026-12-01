@@ -1,6 +1,43 @@
 {
-  "updated_ist": "2026-12-01T08:26:31+05:30",
+  "updated_ist": "2026-12-01T09:26:06+05:30",
   "items": [
+    {
+      "id": "world-20261201-0922-01",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "France mandi me: GDP lagatar ghata",
+      "detail": "INSEE ke sanshodhit aankdon ke mutabik France ki arthvyavastha July-September timahi me 0.2% ghata, aur dusri timahi bhi halki girawat me rahi — takneeki mandi; niryat 1.6% gira, nivesh 0.9% kam hua.",
+      "category": "World",
+      "exam_angle": "France; INSEE; technical recession; GDP; Eurozone",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "WION",
+        "Business Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0922-02",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Zaporizhzhia: 5 Dec se ceasefire prastav",
+      "detail": "Rosatom pramukh ne 5 December se sthaniya yuddh-viram ka prastav diya taaki Ferrosplavna power line ki marammat ho sake; plant 25 November se diesel generator par chal raha hai, Ukraine ne abhi jawab nahi diya, IAEA dono pakshon se baatchit kar raha hai.",
+      "category": "World",
+      "exam_angle": "Zaporizhzhia; IAEA; Rosatom; nuclear safety; Ukraine",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/markets/commodities/russia-proposes-local-ceasefire-december-5-repair-power-line-zaporizhzhia-2026-11-30/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "International Atomic Energy Agency",
+        "Vozia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261201-0826-01",
       "published_ist": "2026-11-30T12:00:00+05:30",
@@ -155,7 +192,7 @@
       "id": "world-20261201-0622-01",
       "published_ist": "2026-12-01T12:00:00+05:30",
       "headline": "Kim Jong Un pehli state visit par China",
-      "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se China ke liye nikle; Xi Jinping ke nimantran par pehli state visit, 3 December ko wapsi ki ummeed.",
+      "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se nikle; train aadhi raat ke aas-paas China me dakhil hui aur aaj Beijing pahunchne ki ummeed hai, jahan Xi Jinping se mangalvar shaam shikhar baatchit hogi; pehli state visit, 3 December ko wapsi ki ummeed.",
       "category": "World",
       "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
       "source": "Reuters",
@@ -407,43 +444,6 @@
         "Agence France-Presse",
         "South China Morning Post",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1625-01",
-      "published_ist": "2026-11-30T15:25:00+05:30",
-      "headline": "Estonia ne Russia se seema band ki",
-      "detail": "Kathanit tod-phod ki koshish ke baad Estonia ne aaj shaam se Russia se apni sadak aur paidal seema kam se kam chhah mahine ke liye band kar di; Narva samet sabhi chaukiyan band hongi, sirf maal rail khuli rahegi.",
-      "category": "World",
-      "exam_angle": "Estonia–Russia seema, NATO, hybrid warfare — UPSC IR",
-      "source": "Agence France-Presse",
-      "source_url": "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/",
-      "genuineness": "verified",
-      "outlets": [
-        "Agence France-Presse",
-        "Le Temps",
-        "Bytes Europe"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1525-01",
-      "published_ist": "2026-11-30T14:30:00+05:30",
-      "headline": "Duterte ICC trial shuru, not guilty plea",
-      "detail": "Philippines ke poorv rashtrapati Rodrigo Duterte ne The Hague me ICC ke saamne manavta ke khilaf apradh ke teenon aaropon par 'not guilty' kaha; drug-war hatyaon par mukadma shuru hua, ve ICC ke saamne mukadma jhelne wale pehle Asian neta bane.",
-      "category": "World",
-      "exam_angle": "ICC, Rome Statute, crimes against humanity — UPSC IR/International institutions",
-      "source": "Human Rights Watch",
-      "source_url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens",
-      "genuineness": "verified",
-      "outlets": [
-        "ICC",
-        "Human Rights Watch",
-        "Philstar",
-        "ABS-CBN"
       ],
       "image": null,
       "image_credit": null
