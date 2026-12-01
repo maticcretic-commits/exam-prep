@@ -437,6 +437,96 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261201-1222-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Hasina: zameen se Bangladesh wapas aaungi",
+      "detail": "Poorv PM Sheikh Hasina ne Reuters ko kaha woh 16 December ko ghar lautne ke liye zaroorat padi to Bharat se zameen ke raste Bangladesh me dakhil hongi; Dhaka ne naya passport aur flight se intezam se inkar kiya hai.",
+      "category": "World",
+      "exam_angle": "Bangladesh; Sheikh Hasina; India-Bangladesh; extradition; Victory Day",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-says-ready-risk-death-cross-into-bangladesh-by-land-if-needed-2026-12-01/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "NDTV"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1222-02",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Sweden: Kristersson ko dusra karyakal mila",
+      "detail": "Sweden ki sansad ne 78 din ke gatirodh ke baad Ulf Kristersson ko dusri baar PM chuna; Centre Party ke palatne se chaar-daliya alpamat sarkar bani, 127 ke paksh me aur 158 ke khilaf vote pade.",
+      "category": "World",
+      "exam_angle": "Sweden; Ulf Kristersson; Centre Party; Riksdag; minority government",
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Le Monde",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1222-03",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Congo: vidrohi ne Luvungi kasba kabza kiya",
+      "detail": "FRN vidrohiyon ne Uvira se 65 km uttar me Luvungi par kabza kar liya; hazaron nagrik bhaag kar Burundi ki taraf gaye, sarkar ne abhi tippani nahi ki.",
+      "category": "World",
+      "exam_angle": "DR Congo; M23; FRN; Uvira; South Kivu; Rwanda",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/rebels-take-key-town-eastern-congo-renewed-push-against-army-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1222-04",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "China: robot niryat par sakht niyantran",
+      "detail": "China ne 29 December se kuchh taang wale robot, joint aur software par niryat niyantran lagaya; sainya upyog wale dual-use saaman ke liye ab licence zaroori hoga.",
+      "category": "World",
+      "exam_angle": "China; export controls; dual-use; robotics; US-China tech rivalry",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "South China Morning Post",
+        "China Ministry of Commerce"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1222-05",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Vietnam: hazaron ko maut se umar qaid",
+      "detail": "Vietnam ki Supreme Court ne hazaron logon ki maut ki saza ko umar qaid me badal diya; is mahine sansad ne nasha taskari samet kai apradhon par maut ki saza khatm kar di thi.",
+      "category": "World",
+      "exam_angle": "Vietnam; death penalty; Supreme People's Court; penal code",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Agence France-Presse",
+        "WION",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
