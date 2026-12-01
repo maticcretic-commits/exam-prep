@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-02",
+ "date_hi": "2 December 2026",
+ "date_en": "2 December 2026",
+ "episodes": [
+  {
+   "episode": 188,
+   "video_hi": "ZwK0D079iOQ",
+   "video_hinglish": "ZwK0D079iOQ",
+   "capsules": [
+    {
+     "id": "ca-ep188-s1",
+     "headline_hi": "GST collection 27% badha: 2.16 lakh crore",
+     "headline_hinglish": "GST collection 27% badha: 2.16 lakh crore",
+     "detail_hi": "November mein GST collection 27.2 pratishat badhkar 2.16 lakh crore rupaye par pahuncha.",
+     "detail_hinglish": "November mein GST collection 27.2 pratishat badhkar 2.16 lakh crore rupaye par pahuncha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep188-s2",
+     "headline_hi": "Rawatbhata reactor critical: 700 MW milestone",
+     "headline_hinglish": "Rawatbhata reactor critical: 700 MW milestone",
+     "detail_hi": "Rawatbhata mein Bharat ke chaunthe swadeshi 700 MW reactor RAPP-8 ne first criticality haasil ki.",
+     "detail_hinglish": "Rawatbhata mein Bharat ke chaunthe swadeshi 700 MW reactor RAPP-8 ne first criticality haasil ki.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep188-s3",
+     "headline_hi": "Supreme Court: DGP chayan ke sakht niyam",
+     "headline_hinglish": "Supreme Court: DGP chayan ke sakht niyam",
+     "detail_hi": "Supreme Court ne kaha: DGP ke liye pehle sirf Level-16 IPS adhikari; UPSC prastav badal nahi sakte.",
+     "detail_hinglish": "Supreme Court ne kaha: DGP ke liye pehle sirf Level-16 IPS adhikari; UPSC prastav badal nahi sakte.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep188-s4",
+     "headline_hi": "Hornbill Festival: Nagaland mein sanskriti ka jashn",
+     "headline_hinglish": "Hornbill Festival: Nagaland mein sanskriti ka jashn",
+     "detail_hi": "Rashtrapati Murmu ne Nagaland mein sattaisve Hornbill Festival ka udghatan kiya.",
+     "detail_hinglish": "Rashtrapati Murmu ne Nagaland mein sattaisve Hornbill Festival ka udghatan kiya.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep188-s5",
+     "headline_hi": "NZ ne 7 wicket se T20I jeeta",
+     "headline_hinglish": "NZ ne 7 wicket se T20I jeeta",
+     "detail_hi": "Paanchve T20I mein New Zealand ne 192 run ka lakshya saat wicket se paar kar Bharat ko haraya.",
+     "detail_hinglish": "Paanchve T20I mein New Zealand ne 192 run ka lakshya saat wicket se paar kar Bharat ko haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep188-mcq",
+    "q_hi": "November 2026 mein Bharat ka gross GST collection kitna raha?",
+    "q_hinglish": "November 2026 mein Bharat ka gross GST collection kitna raha?",
+    "options_hi": [
+     "1.70 lakh crore",
+     "2.31 lakh crore",
+     "2.16 lakh crore",
+     "1.78 lakh crore"
+    ],
+    "options_hinglish": [
+     "1.70 lakh crore",
+     "2.31 lakh crore",
+     "2.16 lakh crore",
+     "1.78 lakh crore"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
