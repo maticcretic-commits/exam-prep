@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-01T06:27:18+05:30",
+  "updated_ist": "2026-12-01T07:25:54+05:30",
   "items": [
     {
       "id": "world-20261201-0622-01",
@@ -73,6 +73,78 @@
         "Moneycontrol",
         "The Times of India",
         "Republic World"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0725-01",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Trump se mile Board of Peace neta",
+      "detail": "Board of Peace ke adhikariyon — Kushner, Witkoff, Blair aur Mladenov — ne Trump ko Gaza yojana par briefing di; Hamas ke hathiyar dalne aur videshi shanti sainik bhejne par sahmati bani rahi.",
+      "category": "World",
+      "exam_angle": "Gaza; Board of Peace; Trump; Israel; International Stabilization Force",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/trump-meet-board-peace-officials-gaza-plan-says-source-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0725-02",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Lebanon ne Assad ke sahayak ko pakda",
+      "detail": "Beirut me purv Syrian general Bassam al-Hassan giraftar; France ke warrant par 2013 Ghouta chemical hamle me bhumika ka aarop, France ko pratyarpan ki taiyari me.",
+      "category": "World",
+      "exam_angle": "Syria; Lebanon; Bashar al-Assad; Ghouta chemical attack; Interpol; France",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "Agence France-Presse"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0725-03",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Pakistan ke pehle astronaut wapas laute",
+      "detail": "Muhammad Zeeshan Ali 5 din Tiangong space station par bita kar Shenzhou-23 se Inner Mongolia me laute; China ke station par jaane wale pehle videshi bane.",
+      "category": "World",
+      "exam_angle": "Pakistan; China; Tiangong; Shenzhou-23; space",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Al Jazeera",
+        "Dawn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0725-04",
+      "published_ist": "2026-11-29T12:00:00+05:30",
+      "headline": "Myanmar hawai hamle me 70 se zyada mare",
+      "detail": "26 aur 28 November ko sena ke hawai hamlo me shaadi sthal, school aur gharon par hamla; virodhi sangathanon aur bachav dalon ke mutabik 70 se zyada log mare gaye, bachche bhi shamil.",
+      "category": "World",
+      "exam_angle": "Myanmar; airstrikes; Rohingya; ICJ; human rights",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "South China Morning Post"
       ],
       "image": null,
       "image_credit": null
