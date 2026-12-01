@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 186,
+   "video_hi": "nihvFlIOYg8",
+   "video_hinglish": "nihvFlIOYg8",
+   "capsules": [
+    {
+     "id": "ca-ep186-s1",
+     "headline_hi": "GDP 7.9%: Bharat duniya ki fastest economy",
+     "headline_hinglish": "GDP 7.9%: Bharat duniya ki fastest economy",
+     "detail_hi": "July-September timahi mein GDP growth 7.9% rahi; pichhli timahi se zyada.",
+     "detail_hinglish": "July-September timahi mein GDP growth 7.9% rahi; pichhli timahi se zyada.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep186-s2",
+     "headline_hi": "Tata Sons listing: Board ne di manzoori",
+     "headline_hinglish": "Tata Sons listing: Board ne di manzoori",
+     "detail_hi": "Tata Sons board ne RBI ko listing plan bhejne ki manzoori di; 11 December deadline hai.",
+     "detail_hinglish": "Tata Sons board ne RBI ko listing plan bhejne ki manzoori di; 11 December deadline hai.",
+     "category_hi": "Business",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep186-s3",
+     "headline_hi": "Adani ka nuclear plan: Dhai lakh crore",
+     "headline_hinglish": "Adani ka nuclear plan: Dhai lakh crore",
+     "detail_hi": "Adani Group nuclear energy mein dhai lakh crore se zyada nivesh karega.",
+     "detail_hinglish": "Adani Group nuclear energy mein dhai lakh crore se zyada nivesh karega.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep186-s4",
+     "headline_hi": "Gukesh ko World Chess mein doosri haar",
+     "headline_hinglish": "Gukesh ko World Chess mein doosri haar",
+     "detail_hi": "Sindarov ne Gukesh ko chhathe game mein haraya; lagatar doosri haar.",
+     "detail_hinglish": "Sindarov ne Gukesh ko chhathe game mein haraya; lagatar doosri haar.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep186-s5",
+     "headline_hi": "Is sardi mein garmi: El Nino ka asar",
+     "headline_hinglish": "Is sardi mein garmi: El Nino ka asar",
+     "detail_hi": "IMD ke anusar is saal raatein aam se zyada garam rahengi; sheet leharen kam.",
+     "detail_hinglish": "IMD ke anusar is saal raatein aam se zyada garam rahengi; sheet leharen kam.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep186-mcq",
+    "q_hi": "Tata Sons ki listing ka plan kis sanstha ko bheja jayega?",
+    "q_hinglish": "Tata Sons ki listing ka plan kis sanstha ko bheja jayega?",
+    "options_hi": [
+     "SEBI",
+     "RBI",
+     "IRDAI",
+     "NITI Aayog"
+    ],
+    "options_hinglish": [
+     "SEBI",
+     "RBI",
+     "IRDAI",
+     "NITI Aayog"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
