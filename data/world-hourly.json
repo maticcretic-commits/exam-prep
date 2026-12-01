@@ -1,6 +1,82 @@
 {
-  "updated_ist": "2026-11-30T22:31:51+05:30",
+  "updated_ist": "2026-12-01T06:27:18+05:30",
   "items": [
+    {
+      "id": "world-20261201-0622-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Kim Jong Un pehli state visit par China",
+      "detail": "Kim Jong Un 30 November ki shaam private train se Pyongyang se China ke liye nikle; Xi Jinping ke nimantran par pehli state visit, 3 December ko wapsi ki ummeed.",
+      "category": "World",
+      "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit; G20 Miami",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Straits Times",
+        "Channel News Asia",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0622-02",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Spain: Sanchez ne party neta pad chhoda",
+      "detail": "Chunav haar ke baad Pedro Sanchez ne Socialist Party ke neta pad aur sansad ki seat se istifa diya; PP ko 132 aur Vox ko 52 seatein mili.",
+      "category": "World",
+      "exam_angle": "Spain; Pedro Sanchez; PSOE; People's Party; Vox; European politics",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "CNN",
+        "Le Monde",
+        "Dawn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0622-03",
+      "published_ist": "2026-11-30T12:00:00+05:30",
+      "headline": "Gaza: January se videshi shanti sainik",
+      "detail": "Israel ne Gaza me International Stabilization Force ki pehli tainati ko manzoori di; January se videshi shanti sainik aane ki ummeed, pehla kaam Hamas se hathiyar lena.",
+      "category": "World",
+      "exam_angle": "Gaza; International Stabilization Force; Board of Peace; Israel; Hamas",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-0622-04",
+      "published_ist": "2026-11-30T08:37:00+05:30",
+      "headline": "Alaska: 7.5 ka bhukamp, tsunami chetavni",
+      "detail": "Rat Islands ke paas samundar me 7.5 teevrata ka bhukamp aaya; Aleutian Islands ke liye tsunami chetavni jaari hui, baad me hata li gayi, koi nuksan ki khabar nahi.",
+      "category": "World",
+      "exam_angle": "Alaska: Aleutian Islands; USGS; tsunami warning system; Pacific Ring of Fire",
+      "source": "NDTV",
+      "source_url": "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661",
+      "genuineness": "verified",
+      "outlets": [
+        "NDTV",
+        "Moneycontrol",
+        "The Times of India",
+        "Republic World"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261130-2231-01",
       "published_ist": "2026-11-30T19:06:00+05:30",
@@ -363,78 +439,6 @@
         "Associated Press",
         "Agence France-Presse",
         "CNBC-TV18"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1922-03",
-      "published_ist": "2026-11-30T10:42:00+05:30",
-      "headline": "Sudan Blue Nile: 2.57 lakh visthapit, IOM",
-      "detail": "IOM ke mutabik Blue Nile me ladai se 2,57,020 log beghar hue; chhah hafte me sankhya dugni ho gayi.",
-      "category": "World",
-      "exam_angle": "IOM ka Displacement Tracking Matrix; Sudan sangharsh",
-      "source": "Yeni Safak",
-      "source_url": "https://en.yenisafak.com/world/more-than-257000-displaced-in-sudans-blue-nile-iom-says-3726152",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Anadolu Agency",
-        "Darfur24"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1722-02",
-      "published_ist": "2026-11-30T10:00:00+05:30",
-      "headline": "US ne Iran ki samudri drone nasht ki",
-      "detail": "CENTCOM ne kaha US sena ne Hormuz jaladmarumadhya me Iran ke IRGC ki bina-chaalak naav ko mine bichhane se pehle hi nasht kar diya; naav 29 November ko dekhi gayi thi, koi mine nahi bichhi aur samudri marg saaf hain.",
-      "category": "World",
-      "exam_angle": "Hormuz jaladmarumadhya, CENTCOM, samudri suraksha — UPSC IR",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
-      "genuineness": "verified",
-      "outlets": [
-        "US Central Command",
-        "Arab News",
-        "The Jerusalem Post",
-        "Korea Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-2136-02",
-      "published_ist": "2026-11-30T09:57:00+05:30",
-      "headline": "Trump: Modi mahaan neta, G20 me mulakat",
-      "detail": "Trump ne Modi ki tareef ki aur 14-15 December ko Miami G20 me dwipakshiya baatchit ki sambhavna jataai; vyapar samjhote par bhi charcha hogi.",
-      "category": "World",
-      "exam_angle": "G20 shikhar sammelan, Miami, 14-15 December 2026; Bharat-America vyapar samjhota",
-      "source": "Business Standard",
-      "source_url": "https://www.business-standard.com/amp/india-news/modi-a-great-leader-has-done-fantastic-job-trump-says-he-is-a-big-fan-126113000043_1.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Press Trust of India",
-        "WION"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261130-1222-01",
-      "published_ist": "2026-11-30T09:13:00+05:30",
-      "headline": "SpaceX ne Iran-Starlink report kharij ki",
-      "detail": "Washington Post ne kaha Iran ne US sainikon par hamlo me Starlink istemal kiya; SpaceX ne report ko 'patently false' kaha, Pentagon ne kaha aisi koi CENTCOM report ka record nahi, WaPo apni reporting par kayam hai.",
-      "category": "World",
-      "exam_angle": "Starlink aur yuddh me upgrah sanchar — UPSC Science & Tech",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/united-states/musk-calls-wapos-iran-starlink-report-fiction-newspaper-refuses-to-back-down-14063481.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Firstpost",
-        "South China Morning Post",
-        "Reuters",
-        "Moneycontrol"
       ],
       "image": null,
       "image_credit": null
