@@ -1,6 +1,61 @@
 {
-  "updated_ist": "2026-12-01T15:23:58+05:30",
+  "updated_ist": "2026-12-01T16:23:33+05:30",
   "items": [
+    {
+      "id": "world-20261201-1622-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "UN: Lebanon me Israel ne war crime kiye",
+      "detail": "UN Human Rights ki report me kaha gaya hai ki Lebanon me Israel ke hamlo me war crime hue aur lakhon nagrikon ka zabardasti visthapan manavta ke khilaf apradh ho sakta hai; Hezbollah ke hamle bhi war crime mane gaye.",
+      "category": "World",
+      "exam_angle": "UN; Lebanon; Israel; Hezbollah; war crimes; OHCHR",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "OHCHR",
+        "Reuters",
+        "CNN",
+        "Arab News",
+        "Haaretz"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1622-02",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Russia ke drone hamle se Kyiv me dhamake",
+      "detail": "Zelensky ki missile hamle ki chetavni ke kuchh der baad Russia ne Kyiv aur dusre shehron par drone hamle kiye; Dnipro nadi ke pul band hue aur nau kshetron me bijli gayi, Zaporizhzhia me ek vyakti mara.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine war; Kyiv; drone strikes; Dnipro; energy infrastructure",
+      "source": "Associated Press",
+      "source_url": "https://www.glasgowtimes.co.uk/news/national/26776929.ukraine-hit-drones-zelensky-warns-possible-ballistic-missile-attack/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Associated Press",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1622-03",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Beijing me Xi se mile Kim Jong Un",
+      "detail": "Kim Jong Un apni pehli state visit par Beijing pahunche aur swagat samaroh ke baad Xi Jinping se baatchit ki; yeh unki satta sambhalne ke baad China ki saatvin yatra hai.",
+      "category": "World",
+      "exam_angle": "North Korea-China; Kim Jong Un; Xi Jinping; state visit",
+      "source": "Yonhap News Agency",
+      "source_url": "https://en.yna.co.kr/view/AEN20261201000357315",
+      "genuineness": "verified",
+      "outlets": [
+        "Yonhap News Agency",
+        "Kyodo News",
+        "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261201-1523-01",
       "published_ist": "2026-11-30T12:00:00+05:30",
@@ -384,64 +439,6 @@
         "Army Recognition",
         "Defense Mirror",
         "United24"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Estonia ne Russia se seema band ki",
-      "detail": "1 December se Estonia ne Russia ke saath apni saari sthal seema kam se kam 6 mahine ke liye band kar di; Tallinn ka aarop hai ki Russian agencies ne ek raksha company par hamla karwaya tha, Moscow ne inkar kiya.",
-      "category": "World",
-      "exam_angle": "Estonia; Russia border; NATO; EU; sabotage",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "South China Morning Post",
-        "Devdiscourse"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Duterte ne ICC me aarop se inkar kiya",
-      "detail": "Philippines ke poorv rashtrapati Rodrigo Duterte ne The Hague me ICC mukadme ke pehle din manavta ke khilaf apraadh ke teeno aaropon par 'not guilty' kaha; unke drug-war me hazaron hatyaon ka aarop hai, mukadma saalon chal sakta hai.",
-      "category": "World",
-      "exam_angle": "ICC; Philippines; Duterte; crimes against humanity; The Hague",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/asia/rodrigo-duterte-pleads-not-guilty-icc-trial-6592476",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "CNN",
-        "Reuters",
-        "The Manila Times",
-        "Dawn",
-        "The Wall Street Journal"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1024-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Canada par AI se cyber hamla",
-      "detail": "Canada sarkar ne kaha pichle kuch hafton me uske network me AI-enabled tools se ghuspaith hui; kuch sarkari website asthayi roop se band ho sakti hain, hamlaawar ki pehchan abhi nahi hui.",
-      "category": "World",
-      "exam_angle": "Canada; AI; cyber security; cyberattack",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Channel News Asia",
-        "South China Morning Post"
       ],
       "image": null,
       "image_credit": null
