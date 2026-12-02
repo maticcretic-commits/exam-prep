@@ -1,6 +1,25 @@
 {
-  "updated_ist": "2026-12-02T15:24:07+05:30",
+  "updated_ist": "2026-12-02T16:24:52+05:30",
   "items": [
+    {
+      "id": "world-20261202-1622-01",
+      "published_ist": "2026-12-02T15:50:00+05:30",
+      "headline": "US House ne energy bill pass kiya",
+      "detail": "US House ne 249-176 se Bipartisan American Affordability and Jobs Act pass kiya; urja aur buniyadi dhancha projects ki manjuri tez hogi, bill ab Trump ke hastakshar ke liye gaya.",
+      "category": "World",
+      "exam_angle": "US Congress; BAAJA; permitting reform; energy infrastructure; NEPA",
+      "source": "Oil Price",
+      "source_url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Oil Price",
+        "USA Today",
+        "Sullivan & Cromwell",
+        "The White House"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-1322-01",
       "published_ist": "2026-12-02T08:30:00+05:30",
@@ -418,24 +437,6 @@
         "Channel News Asia",
         "AFP",
         "Axios"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1122-03",
-      "published_ist": "2026-12-01T22:00:00+05:30",
-      "headline": "UN: Lebanon me Israel ne yuddh-apradh kiye",
-      "detail": "UN Human Rights report ne kaha Israel ne Lebanon me yuddh-apradh aur manavta-virodhi apraadh ke 'reasonable grounds' paye; Hezbollah ke nagrikon par hamle bhi yuddh-apradh ho sakte hain.",
-      "category": "World",
-      "exam_angle": "UN Human Rights; OHCHR; Lebanon; war crimes; Volker Türk",
-      "source": "OHCHR",
-      "source_url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
-      "genuineness": "verified",
-      "outlets": [
-        "OHCHR",
-        "Reuters",
-        "CNN"
       ],
       "image": null,
       "image_credit": null
