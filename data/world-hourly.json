@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-02T09:25:50+05:30",
+  "updated_ist": "2026-12-02T10:25:15+05:30",
   "items": [
     {
       "id": "world-20261202-0922-01",
@@ -13,41 +13,6 @@
       "genuineness": "corroborated",
       "outlets": [
         "Indonesia Business Post",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0922-02",
-      "published_ist": "2026-12-02T02:40:00+05:30",
-      "headline": "Nigeria me hamlo me 50 se zyada mare",
-      "detail": "Nigeria ke Niger State ke Borgu jile me do din ke samanvit hamlo me 50 se zyada log mare; AFP ko mili khufiya report me 52 mauton ka zikr hai.",
-      "category": "World",
-      "exam_angle": "Nigeria; Niger State; banditry; Borgu; Kambari-Fulani",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/gangs-kill-over-50-in-coordinated-attacks-in-central-nigeria-intel-report-resident-3014828",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Sahara Reporters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0922-03",
-      "published_ist": "2026-12-02T06:14:00+05:30",
-      "headline": "Ukraine shanti vaarta me 'badi pragati'",
-      "detail": "Trump ke doot Jared Kushner ne Senate briefing ke baad kaha Ukraine shanti vaarta me 'badi pragati' hui; Zelensky ne Trump se mulakat ki taiyari ki baat kahi.",
-      "category": "World",
-      "exam_angle": "Ukraine; Russia; Geneva peace plan; Kushner; Witkoff; security guarantees",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/trump-envoy-says-progress-made-in-ukraine-talks-democrats-skeptical-3014840",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "Reuters",
         "Xinhua"
       ],
       "image": null,
@@ -108,6 +73,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261202-0922-03",
+      "published_ist": "2026-12-02T06:14:00+05:30",
+      "headline": "Ukraine shanti vaarta me 'badi pragati'",
+      "detail": "Trump ke doot Jared Kushner ne Senate briefing ke baad kaha Ukraine shanti vaarta me 'badi pragati' hui; Zelensky ne Trump se mulakat ki taiyari ki baat kahi.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; Geneva peace plan; Kushner; Witkoff; security guarantees",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/trump-envoy-says-progress-made-in-ukraine-talks-democrats-skeptical-3014840",
+      "genuineness": "verified",
+      "outlets": [
+        "AP",
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-0622-01",
       "published_ist": "2026-12-02T05:33:00+05:30",
       "headline": "Warren Buffett ka 96 saal me nidhan",
@@ -162,6 +145,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261202-0922-02",
+      "published_ist": "2026-12-02T02:40:00+05:30",
+      "headline": "Nigeria me hamlo me 50 se zyada mare",
+      "detail": "Nigeria ke Niger State ke Borgu jile me do din ke samanvit hamlo me 50 se zyada log mare; AFP ko mili khufiya report me 52 mauton ka zikr hai.",
+      "category": "World",
+      "exam_angle": "Nigeria; Niger State; banditry; Borgu; Kambari-Fulani",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/gangs-kill-over-50-in-coordinated-attacks-in-central-nigeria-intel-report-resident-3014828",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Sahara Reporters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-0722-02",
       "published_ist": "2026-12-02T02:06:00+05:30",
       "headline": "Saudi-Qatar ne raksha samjhauta sign kiya",
@@ -196,6 +196,46 @@
         "CNN",
         "The Wall Street Journal",
         "Le Monde"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1022-01",
+      "published_ist": "2026-12-01T23:57:00+05:30",
+      "headline": "Kyiv par din me hamla, 5 mare",
+      "detail": "Russia ne din ke ujaale me Kyiv par 40 missile aur lagbhag 100 drone daage; 5 log mare, 58 ghayal hue aur bijli dhacha bhi nuksan me aaya.",
+      "category": "World",
+      "exam_angle": "Ukraine war; Kyiv; Russia",
+      "source": "Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-strikes-kill-five-zelenskyy-kyiv-6597116",
+      "genuineness": "verified",
+      "outlets": [
+        "Channel News Asia",
+        "Reuters",
+        "Kyiv Post",
+        "Radio Free Europe/Radio Liberty",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1022-02",
+      "published_ist": "2026-12-01T23:11:00+05:30",
+      "headline": "Turkey S-400 chhodega, F-35 milega",
+      "detail": "Trump ne kaha Turkey apna Russian S-400 system hatayega, tab America use F-35 fighter jet bechega; sauda tabhi pakka hoga jab transfer verify ho aur Congress roke na.",
+      "category": "World",
+      "exam_angle": "Turkey; NATO; F-35; S-400; US-Turkey relations",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "The Wall Street Journal",
+        "Air & Space Forces Magazine",
+        "The Jerusalem Post",
+        "Arab News"
       ],
       "image": null,
       "image_credit": null
@@ -268,6 +308,42 @@
         "Reuters",
         "Al Jazeera",
         "UNDP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1022-03",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Paraguay ki ex-first lady giraftar",
+      "detail": "Ueno Bank ghotala jaanch me Paraguay ki poorv first lady Leticia Ocampos giraftar hui; aarop hai avaidh sampatti aur money laundering ka.",
+      "category": "World",
+      "exam_angle": "Paraguay; Ueno Bank; money laundering",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/paraguay-orders-arrest-former-first-lady-leticia-ocampos-money-laundering-probe-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1022-04",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "West Bank me girjagharon par aag",
+      "detail": "West Bank me basne walon ne Taybeh aur Aboud ke girjagharon par aag lagayi aur ek prachin math par hamla kiya; Vatican ne hamlo ki ninda ki, koi ghayal nahi hua.",
+      "category": "World",
+      "exam_angle": "West Bank; Israel-Palestine; Vatican",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/vatican-condemns-israeli-settler-attacks-west-bank-churches-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Vatican News",
+        "The Straits Times"
       ],
       "image": null,
       "image_credit": null
@@ -359,81 +435,6 @@
         "Al Jazeera",
         "Associated Press",
         "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-04",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Trump ne Eisenkot se pehli baat ki",
-      "detail": "Trump ne Israel ke agle PM banne ki koshish kar rahe Gadi Eisenkot se pehli baar phone par baat ki; Iran, Hamas ko hathiyar-mukt karne aur Abraham Accords par charcha hui.",
-      "category": "World",
-      "exam_angle": "Israel; US; Trump; Eisenkot; Netanyahu; Abraham Accords",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Jerusalem Post",
-        "CNN",
-        "Al Jazeera",
-        "Ynet"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-03",
-      "published_ist": "2026-12-01T11:51:00+05:30",
-      "headline": "Canada sarkar par AI cyber hamla",
-      "detail": "Canada sarkar ne kaha uske network me AI tools se hua ghuspaith pakda gaya; videsh mantralaya ki export permit wali system 25 November ko breach hui aur kuchh sarkari website band ho sakti hain.",
-      "category": "World",
-      "exam_angle": "Canada; cybersecurity; AI-enabled cyberattack; export permits",
-      "source": "Associated Press",
-      "source_url": "https://www.krvs.org/npr-news/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Government of Canada"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0722-04",
-      "published_ist": "2026-12-01T11:30:00+05:30",
-      "headline": "Kim Jong Un ki pehli China state visit",
-      "detail": "Uttar Korea ke neta Kim Jong Un pehli baar state visit par Beijing pahunche; Xi Jinping se mulaqat me dono ne aarthik aur rannitik sambandh majboot karne par baat ki.",
-      "category": "World",
-      "exam_angle": "North Korea; China; Kim Jong Un; Xi Jinping; state visit; Korean Peninsula",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Yonhap",
-        "Channel News Asia",
-        "The Hindu"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2222-02",
-      "published_ist": "2026-12-01T09:30:00+05:30",
-      "headline": "Kyiv me UK rajdoot ke ghar par hamla",
-      "detail": "Russia ke hamle me Kyiv me Britain ke rajdoot ke niwas par shrapnel gira, halka nuksan, koi ghayal nahi; PM ne 'reckless' hamla kaha aur UK ne Russia ke doot ko bulaya.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine war; UK; Kyiv; diplomacy; ambassador",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/russian-attack-damages-uk-ambassadors-residence-kyiv-no-injuries-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "UK Government",
-        "Kyiv Independent"
       ],
       "image": null,
       "image_credit": null
