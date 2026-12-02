@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 190,
+   "video_hi": "r-sMDE1J91I",
+   "video_hinglish": "r-sMDE1J91I",
+   "capsules": [
+    {
+     "id": "ca-ep190-s1",
+     "headline_hi": "Census 2027: ghar-ghar ganana shuru hui",
+     "headline_hinglish": "Census 2027: ghar-ghar ganana shuru hui",
+     "detail_hi": "Goa, Punjab, Uttar Pradesh aur Uttarakhand mein 1 December se ghar-ghar ganana shuru; 4 January 2027 tak chalegi.",
+     "detail_hinglish": "Goa, Punjab, Uttar Pradesh aur Uttarakhand mein 1 December se ghar-ghar ganana shuru; 4 January 2027 tak chalegi.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep190-s2",
+     "headline_hi": "Bharat ka HDI 0.700, rank 127",
+     "headline_hinglish": "Bharat ka HDI 0.700, rank 127",
+     "detail_hi": "UNDP Human Development Report 2026 mein Bharat pehli baar high human development shreni mein aaya; rank 127.",
+     "detail_hinglish": "UNDP Human Development Report 2026 mein Bharat pehli baar high human development shreni mein aaya; rank 127.",
+     "category_hi": "Reports",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep190-s3",
+     "headline_hi": "Parali jalana 90 pratishat se zyada kam hua",
+     "headline_hinglish": "Parali jalana 90 pratishat se zyada kam hua",
+     "detail_hi": "2026 dhaan season mein farm fires 7,682 rahe, 2021 ke 78,549 se 90.2 pratishat kam.",
+     "detail_hinglish": "2026 dhaan season mein farm fires 7,682 rahe, 2021 ke 78,549 se 90.2 pratishat kam.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep190-s4",
+     "headline_hi": "Michael Caine nahi rahe: 93 saal ke the",
+     "headline_hinglish": "Michael Caine nahi rahe: 93 saal ke the",
+     "detail_hi": "Do baar Oscar jeetne wale British abhineta ka 1 December ko London mein nidhan hua.",
+     "detail_hinglish": "Do baar Oscar jeetne wale British abhineta ka 1 December ko London mein nidhan hua.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep190-s5",
+     "headline_hi": "CyberEx-2026: sanyukt cyber abhyas shuru",
+     "headline_hinglish": "CyberEx-2026: sanyukt cyber abhyas shuru",
+     "detail_hi": "HQ IDS ka sanyukt cyber drill 30 November se 11 December tak chalega; 120 se zyada pratibhagi.",
+     "detail_hinglish": "HQ IDS ka sanyukt cyber drill 30 November se 11 December tak chalega; 120 se zyada pratibhagi.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep190-mcq",
+    "q_hi": "UNDP Human Development Report 2026 mein Bharat pehli baar kis shreni mein aaya?",
+    "q_hinglish": "UNDP Human Development Report 2026 mein Bharat pehli baar kis shreni mein aaya?",
+    "options_hi": [
+     "Low human development",
+     "Medium human development",
+     "High human development",
+     "Very high human development"
+    ],
+    "options_hinglish": [
+     "Low human development",
+     "Medium human development",
+     "High human development",
+     "Very high human development"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
