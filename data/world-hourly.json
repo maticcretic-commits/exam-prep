@@ -1,20 +1,39 @@
 {
-  "updated_ist": "2026-12-02T19:24:18+05:30",
+  "updated_ist": "2026-12-02T20:30:23+05:30",
   "items": [
     {
-      "id": "world-20261202-1922-01",
-      "published_ist": "2026-12-02T14:00:00+05:30",
-      "headline": "UAE Sudan Quad se bahar",
-      "detail": "UAE ne Sudan yuddh khatm karne wale chaar-deshi Quad se turant bahar nikalne ka elan kiya; uski shartein — bina shart yuddh-viram aur nagrik sarkar — par sahmati nahi bani.",
+      "id": "world-20261202-1622-01",
+      "published_ist": "2026-12-02T15:50:00+05:30",
+      "headline": "US House ne energy bill pass kiya",
+      "detail": "US House ne 249-176 se Bipartisan American Affordability and Jobs Act pass kiya; urja aur buniyadi dhancha projects ki manjuri tez hogi, bill ab Trump ke hastakshar ke liye gaya.",
       "category": "World",
-      "exam_angle": "Sudan; Quad; UAE; RSF",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+      "exam_angle": "US Congress; BAAJA; permitting reform; energy infrastructure; NEPA",
+      "source": "Oil Price",
+      "source_url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
       "genuineness": "verified",
       "outlets": [
+        "Oil Price",
+        "USA Today",
+        "Sullivan & Cromwell",
+        "The White House"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2022-02",
+      "published_ist": "2026-12-02T15:00:00+05:30",
+      "headline": "Tusk: pichhli sarkar ne phone tape kiye",
+      "detail": "Poland ke PM Donald Tusk ne kaha pichhli PiS sarkar ne Pegasus se unke phone illegally tape kiye, 2014-19 me European Council adhyaksh rehte hue bhi; sansadiya jaanch ke nateeje ke baad ye aarop laga, PiS ne galat kaam se inkaar kiya.",
+      "category": "World",
+      "exam_angle": "Poland; Pegasus; Donald Tusk; surveillance; EU",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/polands-tusk-says-previous-government-wiretapped-his-phone-calls-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
         "Reuters",
-        "Al Jazeera",
-        "WAM"
+        "Politico",
+        "RMF24"
       ],
       "image": null,
       "image_credit": null
@@ -56,6 +75,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261202-1922-01",
+      "published_ist": "2026-12-02T14:00:00+05:30",
+      "headline": "UAE Sudan Quad se bahar",
+      "detail": "UAE ne Sudan yuddh khatm karne wale chaar-deshi Quad se turant bahar nikalne ka elan kiya; uski shartein — bina shart yuddh-viram aur nagrik sarkar — par sahmati nahi bani.",
+      "category": "World",
+      "exam_angle": "Sudan; Quad; UAE; RSF",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "WAM"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-1822-02",
       "published_ist": "2026-12-02T13:40:00+05:30",
       "headline": "Kharkiv bus station par missile hamla",
@@ -75,76 +112,38 @@
       "image_credit": null
     },
     {
-      "id": "world-20261202-1822-03",
-      "published_ist": "2026-12-02T07:30:00+05:30",
-      "headline": "Huang ki Congress me 12 ghante sunvai",
-      "detail": "Nvidia CEO Jensen Huang ne China ko chip niryat aur kathit Chinese jasus se sambandh par House samitiyon ke saamne lagbhag 12 ghante gawahi di; sansadon ne jawabon par asantosh jataya.",
+      "id": "world-20261202-2022-01",
+      "published_ist": "2026-12-02T13:00:00+05:30",
+      "headline": "Ukraine ka Russia par bada drone hamla",
+      "detail": "Ukraine ne raat bhar Russia par bade paimane par drone hamla kiya; Russia ne 850 se zyada drones giraye ka dawa kiya, Bryansk me ek nagrik gaadi par hamle me 3 log mare.",
       "category": "World",
-      "exam_angle": "Nvidia; Jensen Huang; US Congress; China; chip export control",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
+      "exam_angle": "Ukraine; Russia; drone warfare; Bryansk",
+      "source": "France 24",
+      "source_url": "https://www.modernghana.com/news/1549847/massive-ukraine-drone-attack-kills-at-least-three.html",
       "genuineness": "verified",
       "outlets": [
-        "Nikkei Asia",
-        "Le Monde",
-        "Reuters",
-        "New York Post"
+        "France 24",
+        "AFP",
+        "Devdiscourse",
+        "News Central"
       ],
       "image": null,
       "image_credit": null
     },
     {
-      "id": "world-20261202-1722-01",
-      "published_ist": "2026-12-02T07:00:00+05:30",
-      "headline": "China ne antariksh hathiyar test kiya",
-      "detail": "China ne October ke ant me low-Earth orbit me ek kinetic space weapon test kiya, Pentagon ne pushti ki; hathiyar doosre satellite par missile ya projectile se hamla kar sakta hai.",
+      "id": "world-20261202-2022-03",
+      "published_ist": "2026-12-02T09:00:00+05:30",
+      "headline": "Yemen me Saudi hamle, Sanaa-Hodeida nishane",
+      "detail": "Houthi media ke mutabik Saudi gathbandhan ke hamlo ne Sanaa, Hodeida aur Taiz ke paas Alturba ko nishana banaya; gathbandhan ne pushti nahi ki, jabki Yemeni sarkari fauj ne Taiz aur Lahj me 19 hamlo ki pushti ki.",
       "category": "World",
-      "exam_angle": "China; space weapon; kinetic ASAT; Pentagon; low-Earth orbit",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/international/article-916768",
+      "exam_angle": "Yemen; Saudi Arabia; Houthis; Red Sea; Sanaa",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/houthi-media-report-saudi-strikes-on-several-cities-in-yemen/article71768041.ece",
       "genuineness": "verified",
       "outlets": [
-        "Reuters",
-        "The Jerusalem Post",
-        "NHK",
-        "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1722-02",
-      "published_ist": "2026-12-01T22:30:00+05:30",
-      "headline": "Estonia ne Russia se seema band ki",
-      "detail": "Estonia ne Russia ke saath apni saari sadak seema chaukiyan kam se kam chhah mahine ke liye band kar di; raksha company par aagajani ki koshish ke baad Moscow par tod-phod ka aarop laga.",
-      "category": "World",
-      "exam_angle": "Estonia; Russia; NATO; hybrid warfare; border closure",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "Defense News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1622-01",
-      "published_ist": "2026-12-02T15:50:00+05:30",
-      "headline": "US House ne energy bill pass kiya",
-      "detail": "US House ne 249-176 se Bipartisan American Affordability and Jobs Act pass kiya; urja aur buniyadi dhancha projects ki manjuri tez hogi, bill ab Trump ke hastakshar ke liye gaya.",
-      "category": "World",
-      "exam_angle": "US Congress; BAAJA; permitting reform; energy infrastructure; NEPA",
-      "source": "Oil Price",
-      "source_url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Oil Price",
-        "USA Today",
-        "Sullivan & Cromwell",
-        "The White House"
+        "AFP",
+        "France 24",
+        "Gulf News"
       ],
       "image": null,
       "image_credit": null
@@ -204,6 +203,25 @@
       "image_credit": null
     },
     {
+      "id": "world-20261202-1822-03",
+      "published_ist": "2026-12-02T07:30:00+05:30",
+      "headline": "Huang ki Congress me 12 ghante sunvai",
+      "detail": "Nvidia CEO Jensen Huang ne China ko chip niryat aur kathit Chinese jasus se sambandh par House samitiyon ke saamne lagbhag 12 ghante gawahi di; sansadon ne jawabon par asantosh jataya.",
+      "category": "World",
+      "exam_angle": "Nvidia; Jensen Huang; US Congress; China; chip export control",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
+      "genuineness": "verified",
+      "outlets": [
+        "Nikkei Asia",
+        "Le Monde",
+        "Reuters",
+        "New York Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-0822-01",
       "published_ist": "2026-12-02T07:30:00+05:30",
       "headline": "Thai court ne Thaksin ki bari barkarar rakhi",
@@ -217,6 +235,25 @@
         "Reuters",
         "Khaosod English",
         "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1722-01",
+      "published_ist": "2026-12-02T07:00:00+05:30",
+      "headline": "China ne antariksh hathiyar test kiya",
+      "detail": "China ne October ke ant me low-Earth orbit me ek kinetic space weapon test kiya, Pentagon ne pushti ki; hathiyar doosre satellite par missile ya projectile se hamla kar sakta hai.",
+      "category": "World",
+      "exam_angle": "China; space weapon; kinetic ASAT; Pentagon; low-Earth orbit",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/international/article-916768",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post",
+        "NHK",
+        "Times Now"
       ],
       "image": null,
       "image_credit": null
@@ -398,40 +435,6 @@
         "Wall Street Journal",
         "Al Jazeera",
         "Fast Company"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0822-04",
-      "published_ist": "2026-12-02T03:02:00+05:30",
-      "headline": "Texas me do masjidon me aag, jaanch",
-      "detail": "Texas ke Edinburg aur Weslaco me do masjidon me aag lagi; ek masjid tabah, doosri ko bhaari nuksan; CAIR ne $10,000 inaam diya, FBI jaanch me shaamil.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/fires-damage-two-mosques-texas-sparking-calls-investigation-2026-12-02/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0922-02",
-      "published_ist": "2026-12-02T02:40:00+05:30",
-      "headline": "Nigeria me hamlo me 50 se zyada mare",
-      "detail": "Nigeria ke Niger State ke Borgu jile me do din ke samanvit hamlo me 50 se zyada log mare; AFP ko mili khufiya report me 52 mauton ka zikr hai.",
-      "category": "World",
-      "exam_angle": "Nigeria; Niger State; banditry; Borgu; Kambari-Fulani",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/gangs-kill-over-50-in-coordinated-attacks-in-central-nigeria-intel-report-resident-3014828",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Sahara Reporters"
       ],
       "image": null,
       "image_credit": null
