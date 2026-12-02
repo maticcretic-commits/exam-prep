@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-02T13:23:54+05:30",
+  "updated_ist": "2026-12-02T14:24:05+05:30",
   "items": [
     {
       "id": "world-20261202-1322-01",
@@ -86,6 +86,24 @@
         "Reuters",
         "RNZ",
         "Post Courier"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1422-01",
+      "published_ist": "2026-12-02T06:30:00+05:30",
+      "headline": "Kim ne Xi se Beijing me mulakat ki",
+      "detail": "Kim Jong Un ne pehli rajkiya yatra par Beijing me Xi Jinping se mulakat ki; dono ne samprabhuta aur suraksha ki sanyukt raksha par sahmati jatayi.",
+      "category": "World",
+      "exam_angle": "North Korea; China; Kim Jong Un; Xi Jinping; Beijing summit",
+      "source": "Yonhap News Agency",
+      "source_url": "https://m-en.yna.co.kr/view/AEN20261202001452315",
+      "genuineness": "verified",
+      "outlets": [
+        "Yonhap News Agency",
+        "Xinhua",
+        "KCNA"
       ],
       "image": null,
       "image_credit": null
@@ -195,6 +213,23 @@
         "CNN",
         "The Times of India",
         "TRT World"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1422-02",
+      "published_ist": "2026-12-02T04:30:00+05:30",
+      "headline": "Caspian me jahaz dooba, 15 lapata",
+      "detail": "Iran ke Anzali bandargah ke paas Russian makka le ja raha jahaz Darya-ye Morvarid doob gaya; 15 crew lapata hain, 2 ko bachaya gaya aur bachav jaari hai.",
+      "category": "World",
+      "exam_angle": "Caspian Sea; Iran; Anzali; merchant shipping",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/cargo-ship-carrying-russian-corn-sinks-off-irans-caspian-port-anzali-15-crew-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Roya News"
       ],
       "image": null,
       "image_credit": null
@@ -400,42 +435,6 @@
         "OHCHR",
         "Reuters",
         "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0622-03",
-      "published_ist": "2026-12-01T21:25:00+05:30",
-      "headline": "Ford Germany me car banana band karega",
-      "detail": "Ford ne kaha ki woh June 2028 tak Cologne plant me car utpadan band kar dega — lagbhag 100 saal baad — unchi lagat aur Chinese pratispardha ke karan, lagbhag 2,300 naukriyan jayengi.",
-      "category": "World",
-      "exam_angle": "Ford; Germany; automobile industry; EV transition; China competition",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Wall Street Journal",
-        "Business Standard"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2122-01",
-      "published_ist": "2026-12-01T17:58:00+05:30",
-      "headline": "Mauritania ke paas naav doobi, 224 mare",
-      "detail": "Bargny se Spain ja rahi naav me 395 log the, 171 bache; Senegal ke adhikari ke mutabik kam se kam 224 mare. (Updated: mrityu sankhya badhi; yatri sankhya par aakde alag-alag hain.)",
-      "category": "World",
-      "exam_angle": "Senegal; Mauritania; Atlantic migration route; Spain",
-      "source": "Deccan Chronicle",
-      "source_url": "https://www.deccanchronicle.com/amp/world/at-least-50-senegalese-migrants-die-after-boat-capsizes-off-mauritania-2009763",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Reuters",
-        "BBC"
       ],
       "image": null,
       "image_credit": null
