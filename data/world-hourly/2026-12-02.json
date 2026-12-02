@@ -734,6 +734,61 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261202-2022-01",
+      "published_ist": "2026-12-02T13:00:00+05:30",
+      "headline": "Ukraine ka Russia par bada drone hamla",
+      "detail": "Ukraine ne raat bhar Russia par bade paimane par drone hamla kiya; Russia ne 850 se zyada drones giraye ka dawa kiya, Bryansk me ek nagrik gaadi par hamle me 3 log mare.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; drone warfare; Bryansk",
+      "source": "France 24",
+      "source_url": "https://www.modernghana.com/news/1549847/massive-ukraine-drone-attack-kills-at-least-three.html",
+      "genuineness": "verified",
+      "outlets": [
+        "France 24",
+        "AFP",
+        "Devdiscourse",
+        "News Central"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2022-02",
+      "published_ist": "2026-12-02T15:00:00+05:30",
+      "headline": "Tusk: pichhli sarkar ne phone tape kiye",
+      "detail": "Poland ke PM Donald Tusk ne kaha pichhli PiS sarkar ne Pegasus se unke phone illegally tape kiye, 2014-19 me European Council adhyaksh rehte hue bhi; sansadiya jaanch ke nateeje ke baad ye aarop laga, PiS ne galat kaam se inkaar kiya.",
+      "category": "World",
+      "exam_angle": "Poland; Pegasus; Donald Tusk; surveillance; EU",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/polands-tusk-says-previous-government-wiretapped-his-phone-calls-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Politico",
+        "RMF24"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2022-03",
+      "published_ist": "2026-12-02T09:00:00+05:30",
+      "headline": "Yemen me Saudi hamle, Sanaa-Hodeida nishane",
+      "detail": "Houthi media ke mutabik Saudi gathbandhan ke hamlo ne Sanaa, Hodeida aur Taiz ke paas Alturba ko nishana banaya; gathbandhan ne pushti nahi ki, jabki Yemeni sarkari fauj ne Taiz aur Lahj me 19 hamlo ki pushti ki.",
+      "category": "World",
+      "exam_angle": "Yemen; Saudi Arabia; Houthis; Red Sea; Sanaa",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/houthi-media-report-saudi-strikes-on-several-cities-in-yemen/article71768041.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "France 24",
+        "Gulf News"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
