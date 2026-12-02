@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-02T21:27:23+05:30",
+  "updated_ist": "2026-12-02T22:23:48+05:30",
   "items": [
     {
       "id": "world-20261202-2122-03",
@@ -50,6 +50,24 @@
       "outlets": [
         "Reuters",
         "US Treasury"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2222-03",
+      "published_ist": "2026-12-02T16:03:00+05:30",
+      "headline": "Pope Leo: West Bank hamle 'naslvaadi'",
+      "detail": "Pope Leo XIV ne West Bank ke girjagharon par hamlo ko naslvaadi aur Isaai-virodhi bataya aur sabhi Falasteeniyon ke liye dharmik swatantrata ki maang ki.",
+      "category": "World",
+      "exam_angle": "Pope Leo XIV; West Bank; dharmik swatantrata",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "CNN",
+        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
@@ -179,6 +197,42 @@
         "AFP",
         "Devdiscourse",
         "News Central"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2222-01",
+      "published_ist": "2026-12-02T12:57:00+05:30",
+      "headline": "Kim-Xi: samprubhuta raksha par sahmati",
+      "detail": "Beijing me Kim Jong Un aur Xi Jinping ne apni samprubhuta aur suraksha ki sanyukt raksha par sahmati jatai; Kim ne sambandhon ko sabse khaas aur tikau bataya.",
+      "category": "World",
+      "exam_angle": "North Korea-China sambandh; Kim ki pehli state visit",
+      "source": "Yonhap",
+      "source_url": "https://m-en.yna.co.kr/view/AEN20261202001455315",
+      "genuineness": "verified",
+      "outlets": [
+        "Yonhap",
+        "Xinhua",
+        "The Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2222-02",
+      "published_ist": "2026-12-02T10:14:00+05:30",
+      "headline": "Sonko ko aajivan karavas ki saza",
+      "detail": "Swiss appeal court ne Gambia ke poorv grih mantri Ousman Sonko ki 20 saal ki saza badhakar aajivan karavas kar di; Jammeh kaal me manavta ke khilaf apradhon me doshi paye gaye.",
+      "category": "World",
+      "exam_angle": "Universal jurisdiction; Gambia; crimes against humanity",
+      "source": "PapaLinc",
+      "source_url": "https://papalinc.com/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/",
+      "genuineness": "verified",
+      "outlets": [
+        "PapaLinc",
+        "Swiss Observer",
+        "Future Media News"
       ],
       "image": null,
       "image_credit": null
@@ -379,61 +433,6 @@
         "AP",
         "Reuters",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1122-01",
-      "published_ist": "2026-12-02T06:00:00+05:30",
-      "headline": "Canada hack: 1.25 lakh files chori",
-      "detail": "Canada ke videsh mantralaya ke export-permit system NEXCOL se 1,25,000 files chori hui; mantri Anita Anand ne AI-enabled hamle ki baat kahi, 4,600 log aur sanstha prabhavit hue.",
-      "category": "World",
-      "exam_angle": "Canada; cyberattack; NEXCOL; AI-enabled tools; Global Affairs Canada",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "Engadget"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0622-01",
-      "published_ist": "2026-12-02T05:33:00+05:30",
-      "headline": "Warren Buffett ka 96 saal me nidhan",
-      "detail": "Berkshire Hathaway ne mangalvar ko kaha ki 'Oracle of Omaha' Warren Buffett ka 96 saal ki umr me nidhan ho gaya; unhone company ko ek sangharsh kar rahi kapda mill se $1.1 trillion ke samrajya me badla.",
-      "category": "World",
-      "exam_angle": "Warren Buffett; Berkshire Hathaway; value investing; Oracle of Omaha",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "The Wall Street Journal",
-        "Barron's"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1122-02",
-      "published_ist": "2026-12-02T05:00:00+05:30",
-      "headline": "Trump: Iran se koi samjhauta nahi",
-      "detail": "Rashtrapati Trump ne kaha America Iran se kisi bhi tarah ka samjhauta nahi chahta; Iran ne Khadi deshon ke tel niryat rokne ki dhamki di.",
-      "category": "World",
-      "exam_angle": "US-Iran war; Donald Trump; Strait of Hormuz",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Arab News",
-        "WVLT"
       ],
       "image": null,
       "image_credit": null
