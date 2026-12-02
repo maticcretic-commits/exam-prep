@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-02T20:30:23+05:30",
+  "updated_ist": "2026-12-02T21:27:23+05:30",
   "items": [
+    {
+      "id": "world-20261202-2122-03",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "France: Lecornu ne 49.3 par pehla kadam uthaya",
+      "detail": "France ke PM Lecornu ne 2027 budget bina vote pass karane ke liye Article 49.3 par charcha ki; antim faisla abhi nahi hua.",
+      "category": "World",
+      "exam_angle": "France ka Article 49.3; hung parliament",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/french-pm-takes-step-towards-passing-budget-without-vote-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "QNC News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2122-01",
+      "published_ist": "2026-12-02T17:30:00+05:30",
+      "headline": "Israel ne Arrow-4 missile test safal kiya",
+      "detail": "Israel ne naye Arrow-4 missile defence system ka pehla flight test safal kiya; ab iska bade paimane par utpadan tez hoga.",
+      "category": "World",
+      "exam_angle": "Israel missile defence; Arrow-4; Iron Dome",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israel-says-tests-new-arrow-4-missile-defence-system-success-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times of Israel",
+        "Al Arabiya",
+        "Calcalist"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2122-02",
+      "published_ist": "2026-12-02T17:00:00+05:30",
+      "headline": "US Treasury: Iran par pratibandh asar kar rahe",
+      "detail": "Treasury ne kaha Iran ko alag karne ka abhiyan kaam kar raha hai; Feb 2025 se 1,700 lakshyon par pratibandh lage, aur kadam aane wale hain.",
+      "category": "World",
+      "exam_angle": "Iran par US pratibandh; Operation Economic Outcast",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "US Treasury"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-1622-01",
       "published_ist": "2026-12-02T15:50:00+05:30",
@@ -381,60 +434,6 @@
         "Al Jazeera",
         "Arab News",
         "WVLT"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0822-03",
-      "published_ist": "2026-12-02T04:38:00+05:30",
-      "headline": "US House ne Epstein files bill pass kiya",
-      "detail": "US House ne 419-4 se doosra Epstein Files Transparency Act pass kiya; peedit, rajya aur sansad ab DOJ ke rok par court me chunauti de sakenge, bill ab Senate jayega.",
-      "category": "World",
-      "exam_angle": "Epstein Files Transparency Act; US Congress; discharge petition",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/01/politics/house-passes-epstein-files-bill?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "The Times of India",
-        "TRT World"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1422-02",
-      "published_ist": "2026-12-02T04:30:00+05:30",
-      "headline": "Caspian me jahaz dooba, 15 lapata",
-      "detail": "Iran ke Anzali bandargah ke paas Russian makka le ja raha jahaz Darya-ye Morvarid doob gaya; 15 crew lapata hain, 2 ko bachaya gaya aur bachav jaari hai.",
-      "category": "World",
-      "exam_angle": "Caspian Sea; Iran; Anzali; merchant shipping",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/cargo-ship-carrying-russian-corn-sinks-off-irans-caspian-port-anzali-15-crew-2026-12-02/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Roya News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1122-04",
-      "published_ist": "2026-12-02T04:00:00+05:30",
-      "headline": "Schumer phir Senate Democratic neta",
-      "detail": "Senate Democrats ne Chuck Schumer ko 38-12 se phir neta chuna; Chris Van Hollen ki chunauti haar gaye.",
-      "category": "World",
-      "exam_angle": "US Senate; Chuck Schumer; Chris Van Hollen",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Wall Street Journal",
-        "Al Jazeera",
-        "Fast Company"
       ],
       "image": null,
       "image_credit": null
