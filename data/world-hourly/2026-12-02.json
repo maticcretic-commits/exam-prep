@@ -642,6 +642,62 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261202-1822-01",
+      "published_ist": "2026-12-02T14:45:00+05:30",
+      "headline": "Rubio: Ukraine yuddh NATO tak phail sakta",
+      "detail": "US videsh mantri Marco Rubio ne Brussels me NATO mantriyon se kaha ki Ukraine yuddh ke phailne ka khatra badh gaya hai; isse 'lagbhag akalpaneeya' khatre paida honge.",
+      "category": "World",
+      "exam_angle": "NATO; Rubio; Ukraine; Russia; Brussels",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1822-02",
+      "published_ist": "2026-12-02T13:40:00+05:30",
+      "headline": "Kharkiv bus station par missile hamla",
+      "detail": "Russia ne Kharkiv ke central bus station par Banderol missile se hamla kiya; 6 log mare aur 13 ghayal hue, mayor Ihor Terekhov ne bataya.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; Kharkiv; Banderol missile",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Kyiv Independent",
+        "Ukrinform"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1822-03",
+      "published_ist": "2026-12-02T07:30:00+05:30",
+      "headline": "Huang ki Congress me 12 ghante sunvai",
+      "detail": "Nvidia CEO Jensen Huang ne China ko chip niryat aur kathit Chinese jasus se sambandh par House samitiyon ke saamne lagbhag 12 ghante gawahi di; sansadon ne jawabon par asantosh jataya.",
+      "category": "World",
+      "exam_angle": "Nvidia; Jensen Huang; US Congress; China; chip export control",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
+      "genuineness": "verified",
+      "outlets": [
+        "Nikkei Asia",
+        "Le Monde",
+        "Reuters",
+        "New York Post"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
