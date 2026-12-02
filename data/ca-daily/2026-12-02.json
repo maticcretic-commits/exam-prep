@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 191,
+   "video_hi": "czvNNeWFrGM",
+   "video_hinglish": "czvNNeWFrGM",
+   "capsules": [
+    {
+     "id": "ca-ep191-s1",
+     "headline_hi": "GST sangrah 27 pratishat badha",
+     "headline_hinglish": "GST sangrah 27 pratishat badha",
+     "detail_hi": "November 2026 mein GST sangrah 2.16 lakh crore rupaye raha, tyohari maang se pichhle saal se 27 pratishat zyada.",
+     "detail_hinglish": "November 2026 mein GST sangrah 2.16 lakh crore rupaye raha, tyohari maang se pichhle saal se 27 pratishat zyada.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep191-s2",
+     "headline_hi": "Rajya Sabha mein Mahila Aarakshan Bill pesh",
+     "headline_hinglish": "Rajya Sabha mein Mahila Aarakshan Bill pesh",
+     "detail_hi": "Meghwal ne Mahila Aarakshan aur Seema Nirdharan ke teen vidheyak pesh kiye; BJD ne samarthan diya.",
+     "detail_hinglish": "Meghwal ne Mahila Aarakshan aur Seema Nirdharan ke teen vidheyak pesh kiye; BJD ne samarthan diya.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep191-s3",
+     "headline_hi": "Atiqa Mir bani pehli Asian Rising Star",
+     "headline_hinglish": "Atiqa Mir bani pehli Asian Rising Star",
+     "detail_hi": "Bharat ki young karting racer Atiqa Mir ne FIA Girls on Track Rising Star award jeeta, aisa karne wali pehli Asian bani.",
+     "detail_hinglish": "Bharat ki young karting racer Atiqa Mir ne FIA Girls on Track Rising Star award jeeta, aisa karne wali pehli Asian bani.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep191-s4",
+     "headline_hi": "Digital Life Certificate: 1.94 crore praman patra",
+     "headline_hinglish": "Digital Life Certificate: 1.94 crore praman patra",
+     "detail_hi": "Abhiyan 5 mein 1 April se 30 November tak 1.94 crore praman patra bane, pichhle saal se 25.82 pratishat zyada.",
+     "detail_hinglish": "Abhiyan 5 mein 1 April se 30 November tak 1.94 crore praman patra bane, pichhle saal se 25.82 pratishat zyada.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep191-s5",
+     "headline_hi": "Air India mein 30,000 crore ka nivesh",
+     "headline_hinglish": "Air India mein 30,000 crore ka nivesh",
+     "detail_hi": "Tata Sons aur Singapore Airlines agle do saal mein Air India mein 30,000 crore rupaye se zyada ka nivesh karenge.",
+     "detail_hinglish": "Tata Sons aur Singapore Airlines agle do saal mein Air India mein 30,000 crore rupaye se zyada ka nivesh karenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep191-mcq",
+    "q_hi": "November 2026 mein GST sangrah mein pichhle saal ke mukable kitni badhotri hui?",
+    "q_hinglish": "November 2026 mein GST sangrah mein pichhle saal ke mukable kitni badhotri hui?",
+    "options_hi": [
+     "17 pratishat",
+     "27 pratishat",
+     "37 pratishat",
+     "47 pratishat"
+    ],
+    "options_hinglish": [
+     "17 pratishat",
+     "27 pratishat",
+     "37 pratishat",
+     "47 pratishat"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
