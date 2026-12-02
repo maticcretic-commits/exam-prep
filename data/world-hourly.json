@@ -1,6 +1,42 @@
 {
-  "updated_ist": "2026-12-02T18:24:06+05:30",
+  "updated_ist": "2026-12-02T19:24:18+05:30",
   "items": [
+    {
+      "id": "world-20261202-1922-01",
+      "published_ist": "2026-12-02T14:00:00+05:30",
+      "headline": "UAE Sudan Quad se bahar",
+      "detail": "UAE ne Sudan yuddh khatm karne wale chaar-deshi Quad se turant bahar nikalne ka elan kiya; uski shartein — bina shart yuddh-viram aur nagrik sarkar — par sahmati nahi bani.",
+      "category": "World",
+      "exam_angle": "Sudan; Quad; UAE; RSF",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "WAM"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1922-02",
+      "published_ist": "2026-12-02T15:00:00+05:30",
+      "headline": "West Bank me 6 basti chaukiyan girayi",
+      "detail": "Israel ki sena ne West Bank me 6 gair-kanuni basti chaukiyan girai aur 13 basne walon ko giraftar kiya; ye girjagharon par hamlo ke ek din baad hui karvai hai.",
+      "category": "World",
+      "exam_angle": "West Bank; Israel; basti chaukiyan",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-troops-demolish-six-settler-outposts-military-says-rare-west-bank-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times of Israel",
+        "The Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-1822-01",
       "published_ist": "2026-12-02T14:45:00+05:30",
@@ -396,44 +432,6 @@
       "outlets": [
         "AFP",
         "Sahara Reporters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1222-04",
-      "published_ist": "2026-12-02T02:22:00+05:30",
-      "headline": "LA me toofan, emergency ghoshit",
-      "detail": "Los Angeles ki mayor Karen Bass ne bhayankar toofan se pehle local emergency ghoshit ki; aag se jhulse pahadi ilakon me baadh aur malbe ka khatra, evacuation orders jaari.",
-      "category": "World",
-      "exam_angle": "United States; Los Angeles; flash floods; National Weather Service; El Nino",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/environment/powerful-storm-hits-southern-california-forecasters-warn-dangerous-flooding-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Weather Network",
-        "NPR"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0722-02",
-      "published_ist": "2026-12-02T02:06:00+05:30",
-      "headline": "Saudi-Qatar ne raksha samjhauta sign kiya",
-      "detail": "Saudi Arabia aur Qatar ne Riyadh me raksha sahyog samjhauta sign kiya; Saudi raksha mantri Khalid bin Salman ne kaha dono desh sainya sahyog badhayenge, samjhaute ka pura text abhi public nahi hua.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Qatar; defence cooperation; Gulf; West Asia",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3014824",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "The Jerusalem Post",
-        "Al Jazeera",
-        "Sabq",
-        "Qatar Tribune"
       ],
       "image": null,
       "image_credit": null
