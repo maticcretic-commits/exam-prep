@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-02T07:24:53+05:30",
+  "updated_ist": "2026-12-02T08:24:56+05:30",
   "items": [
+    {
+      "id": "world-20261202-0822-01",
+      "published_ist": "2026-12-02T07:30:00+05:30",
+      "headline": "Thai court ne Thaksin ki bari barkarar rakhi",
+      "detail": "Thailand ki appeal court ne poorv PM Thaksin Shinawatra ko 2015 ke interview par royal insult (Section 112) case me bari barkarar rakhi; saboot nakafi paye gaye.",
+      "category": "World",
+      "exam_angle": "Thailand; Section 112; lese-majeste; Thaksin Shinawatra",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/thai-court-upholds-acquittal-ex-pm-thaksin-in-royal-insult-case-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Khaosod English",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-0722-01",
       "published_ist": "2026-12-02T06:51:00+05:30",
@@ -20,6 +38,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261202-0822-02",
+      "published_ist": "2026-12-02T06:30:00+05:30",
+      "headline": "PNG sansad ne Bougainville azadi thukrayi",
+      "detail": "Papua New Guinea ki sansad ne 81-25 se Bougainville ki 2019 azadi janmat ki pushti se inkaar kiya; 97.7% ne azadi ke paksh me vote diya tha, PM Marape ne 15 saal ke self-government ka rasta diya.",
+      "category": "World",
+      "exam_angle": "Bougainville; Papua New Guinea; referendum; self-determination",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "RNZ",
+        "Post Courier"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-0622-01",
       "published_ist": "2026-12-02T05:33:00+05:30",
       "headline": "Warren Buffett ka 96 saal me nidhan",
@@ -34,6 +70,41 @@
         "CNN",
         "The Wall Street Journal",
         "Barron's"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0822-03",
+      "published_ist": "2026-12-02T04:38:00+05:30",
+      "headline": "US House ne Epstein files bill pass kiya",
+      "detail": "US House ne 419-4 se doosra Epstein Files Transparency Act pass kiya; peedit, rajya aur sansad ab DOJ ke rok par court me chunauti de sakenge, bill ab Senate jayega.",
+      "category": "World",
+      "exam_angle": "Epstein Files Transparency Act; US Congress; discharge petition",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/01/politics/house-passes-epstein-files-bill?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "The Times of India",
+        "TRT World"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0822-04",
+      "published_ist": "2026-12-02T03:02:00+05:30",
+      "headline": "Texas me do masjidon me aag, jaanch",
+      "detail": "Texas ke Edinburg aur Weslaco me do masjidon me aag lagi; ek masjid tabah, doosri ko bhaari nuksan; CAIR ne $10,000 inaam diya, FBI jaanch me shaamil.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/fires-damage-two-mosques-texas-sparking-calls-investigation-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Times Now"
       ],
       "image": null,
       "image_credit": null
@@ -311,138 +382,6 @@
         "Reuters",
         "UK Government",
         "Kyiv Independent"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-02",
-      "published_ist": "2026-12-01T05:30:00+05:30",
-      "headline": "West Bank me do church par hamla",
-      "detail": "Taybeh aur Aboud me Israeli basahgaron ne do church par hamla kiya, ek me aag lagayi aur diwaron par 'religious war' likha; America ke rajdoot ne giraftari ki mang ki.",
-      "category": "World",
-      "exam_angle": "West Bank; Israel; Palestine; Latin Patriarchate; settler violence",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Haaretz",
-        "Al Jazeera",
-        "Times of Israel",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2122-03",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Board of Peace ne Trump ko brief kiya",
-      "detail": "Israel ne Gaza me International Stabilization Force ki pilot tainati ko manzoori di; Morocco, Kosovo, Albania shamil, tainati January se sambhav.",
-      "category": "World",
-      "exam_angle": "Board of Peace; Gaza; International Stabilization Force; Israel; 20-point peace plan",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "AFP",
-        "The Week",
-        "The Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2122-04",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Fort Hood hamlaawar ki phaansi tal gayi",
-      "detail": "Judge ne 3 Dec ki firing squad phaansi roki; Hasan ko 1 June 2027 tak habeas yachika daakhil karne ka samay mila.",
-      "category": "World",
-      "exam_angle": "USA; Fort Hood 2009; military death sentence; habeas corpus; firing squad",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com/story/news/state/texas/2026/12/01/nidal-hasan-execution-delay-fort-hood-shooting-texas/93030863007/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "USA Today",
-        "Wall Street Journal",
-        "Military.com"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2022-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Iraq: 7 French nagrikon ko umr kaid",
-      "detail": "Iraq ki adalat ne IS me shamil hone par 7 French nagrikon ko umr kaid aur 3 ko 15 saal ki saza di; inme 2016 Nice hamle ki zimmedari lene wali awaaz wala Adrien Guihal bhi hai, September se ab tak 45 French nagrikon ko saza mil chuki hai.",
-      "category": "World",
-      "exam_angle": "Iraq; Islamic State; France; counter-terrorism trials; Nice attack 2016",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/iraq-hands-life-terms-to-seven-more-french-nationals-over-daesh-membership-3014559",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Xinhua",
-        "Al Arabiya"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2022-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Israel: pehli baar maut ki saza ki maang",
-      "detail": "Israel ki sainya abhiyojan ne West Bank me Israeli ki hatya ke aaropi Qadri Samara ke liye maut ki saza maangi; May 2026 se lagu naye kanoon ke tahat ye pehla mamla hai, saza 90 din me amal me aani hai.",
-      "category": "World",
-      "exam_angle": "Israel; West Bank; death penalty law; military courts",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/israeli-prosecutor-formally-seeks-first-death-penalty-against-palestinian-3014655",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Al Jazeera",
-        "Times of Israel",
-        "Haaretz"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1922-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "LA me toofan: emergency, 215 ghar khali",
-      "detail": "Los Angeles ki mayor Karen Bass ne bhari toofan se pehle local emergency ghoshit ki; aag se jale ilakon me lagbhag 215 sampattiyon ko khali karne ka order, NWS ne 4 me se 4 star ki flash flood chetavni di.",
-      "category": "World",
-      "exam_angle": "USA; Los Angeles; flash floods; National Weather Service; wildfire burn scars",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com/story/news/weather/2026/11/30/la-storms-work-from-home-order/93017817007/",
-      "genuineness": "verified",
-      "outlets": [
-        "USA Today",
-        "Moneycontrol",
-        "MyNewsLA"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1822-01",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Myanmar: ICJ faisle ke baad bhi hamle",
-      "detail": "UN manvadhikar pramukh Volker Turk ne kaha ICJ ke narsanhar wale faisle ke baad bhi Myanmar sena ke hawai hamle jaari hain; pichhle guruvar se lagbhag 80 nagrik mare, jinme school, shaadi sthal aur aawasiya ilake par hamle bhi hue.",
-      "category": "World",
-      "exam_angle": "Myanmar; ICJ; Rohingya; genocide; UN human rights",
-      "source": "OHCHR",
-      "source_url": "https://www.ohchr.org/en/press-releases/2026/11/myanmar-turk-says-appalled-unabated-military-violence-post-icj-ruling",
-      "genuineness": "verified",
-      "outlets": [
-        "OHCHR",
-        "Reuters",
-        "Agence France-Presse",
-        "Yeni Safak"
       ],
       "image": null,
       "image_credit": null
