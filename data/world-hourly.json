@@ -1,6 +1,61 @@
 {
-  "updated_ist": "2026-12-02T16:24:52+05:30",
+  "updated_ist": "2026-12-02T17:23:40+05:30",
   "items": [
+    {
+      "id": "world-20261202-1722-01",
+      "published_ist": "2026-12-02T07:00:00+05:30",
+      "headline": "China ne antariksh hathiyar test kiya",
+      "detail": "China ne October ke ant me low-Earth orbit me ek kinetic space weapon test kiya, Pentagon ne pushti ki; hathiyar doosre satellite par missile ya projectile se hamla kar sakta hai.",
+      "category": "World",
+      "exam_angle": "China; space weapon; kinetic ASAT; Pentagon; low-Earth orbit",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/international/article-916768",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post",
+        "NHK",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1722-02",
+      "published_ist": "2026-12-01T22:30:00+05:30",
+      "headline": "Estonia ne Russia se seema band ki",
+      "detail": "Estonia ne Russia ke saath apni saari sadak seema chaukiyan kam se kam chhah mahine ke liye band kar di; raksha company par aagajani ki koshish ke baad Moscow par tod-phod ka aarop laga.",
+      "category": "World",
+      "exam_angle": "Estonia; Russia; NATO; hybrid warfare; border closure",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "Defense News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1722-03",
+      "published_ist": "2026-12-01T17:57:00+05:30",
+      "headline": "Hormuz me tanker par drone hamla",
+      "detail": "Hormuz Strait se nikalte samay Liberia-flagged tanker MT LEADER par drone hamla hua; 10 Bharatiya navikon samet poora crew surakshit hai, mantri Sarbananda Sonowal ne bataya.",
+      "category": "World",
+      "exam_angle": "Strait of Hormuz; maritime security; drone attack; shipping",
+      "source": "The Print",
+      "source_url": "https://theprint.in/economy/oil-tanker-carrying-10-indian-seafarers-targeted-in-drone-attack-in-strait-of-hormuz/3114376/",
+      "genuineness": "verified",
+      "outlets": [
+        "The Print",
+        "The Tribune",
+        "Deccan Herald"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-1622-01",
       "published_ist": "2026-12-02T15:50:00+05:30",
@@ -379,64 +434,6 @@
         "CNN",
         "The Wall Street Journal",
         "Le Monde"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1022-01",
-      "published_ist": "2026-12-01T23:57:00+05:30",
-      "headline": "Kyiv par din me hamla, 5 mare",
-      "detail": "Russia ne din ke ujaale me Kyiv par 40 missile aur lagbhag 100 drone daage; 5 log mare, 58 ghayal hue aur bijli dhacha bhi nuksan me aaya.",
-      "category": "World",
-      "exam_angle": "Ukraine war; Kyiv; Russia",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-strikes-kill-five-zelenskyy-kyiv-6597116",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "Reuters",
-        "Kyiv Post",
-        "Radio Free Europe/Radio Liberty",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1022-02",
-      "published_ist": "2026-12-01T23:11:00+05:30",
-      "headline": "Turkey S-400 chhodega, F-35 milega",
-      "detail": "Trump ne kaha Turkey apna Russian S-400 system hatayega, tab America use F-35 fighter jet bechega; sauda tabhi pakka hoga jab transfer verify ho aur Congress roke na.",
-      "category": "World",
-      "exam_angle": "Turkey; NATO; F-35; S-400; US-Turkey relations",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "The Wall Street Journal",
-        "Air & Space Forces Magazine",
-        "The Jerusalem Post",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1222-02",
-      "published_ist": "2026-12-01T23:09:00+05:30",
-      "headline": "Eisenkot ne gathbandhan samjhaute poore kiye",
-      "detail": "Israel ke vipaksh neta Gadi Eisenkot ne saare gathbandhan samjhaute poore karne aur Trump se pehli baat-cheet ke baad jald sarkar banane ka daava kiya; unke paas abhi bahumat nahi hai.",
-      "category": "World",
-      "exam_angle": "Israel; Gadi Eisenkot; Benjamin Netanyahu; Knesset; coalition government",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/world/eisenkot-israel-government-netanyahu-coalition-trump-6596901",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "AFP",
-        "Axios"
       ],
       "image": null,
       "image_credit": null
