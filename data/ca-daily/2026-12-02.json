@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 189,
+   "video_hi": "Kkv7WLFqPWU",
+   "video_hinglish": "Kkv7WLFqPWU",
+   "capsules": [
+    {
+     "id": "ca-ep189-s1",
+     "headline_hi": "Warren Buffett nahi rahe: 96 saal ke the",
+     "headline_hinglish": "Warren Buffett nahi rahe: 96 saal ke the",
+     "detail_hi": "Berkshire Hathaway ke poorv CEO Warren Buffett ka 1 December ko 96 saal ki umar mein nidhan hua.",
+     "detail_hinglish": "Berkshire Hathaway ke poorv CEO Warren Buffett ka 1 December ko 96 saal ki umar mein nidhan hua.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep189-s2",
+     "headline_hi": "Bharat-America trade deal antim charan mein",
+     "headline_hinglish": "Bharat-America trade deal antim charan mein",
+     "detail_hi": "MEA ne kaha: dono desh santulit samjhote ke liye baatchit kar rahe hain; America ke vartakar Delhi mein hain.",
+     "detail_hinglish": "MEA ne kaha: dono desh santulit samjhote ke liye baatchit kar rahe hain; America ke vartakar Delhi mein hain.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep189-s3",
+     "headline_hi": "Commercial LPG mehenga, ATF sasta hua",
+     "headline_hinglish": "Commercial LPG mehenga, ATF sasta hua",
+     "detail_hi": "19-kg commercial LPG 20 rupaye mehenga hokar 2,840 rupaye ka hua; ATF 23.5 rupaye sasta.",
+     "detail_hinglish": "19-kg commercial LPG 20 rupaye mehenga hokar 2,840 rupaye ka hua; ATF 23.5 rupaye sasta.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep189-s4",
+     "headline_hi": "PSLV ki wapsi: January 2027 launch",
+     "headline_hinglish": "PSLV ki wapsi: January 2027 launch",
+     "detail_hi": "Do lagatar asafaltaon ke baad ISRO ne PSLV ki January 2027 mein launch ka lakshya rakha hai.",
+     "detail_hinglish": "Do lagatar asafaltaon ke baad ISRO ne PSLV ki January 2027 mein launch ka lakshya rakha hai.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep189-s5",
+     "headline_hi": "1971 yuddh: MEA ka sakht jawab",
+     "headline_hinglish": "1971 yuddh: MEA ka sakht jawab",
+     "detail_hi": "MEA ne kaha: 1971 mein Bharat ki bhoomika dastavezi itihas hai, koi raay nahi.",
+     "detail_hinglish": "MEA ne kaha: 1971 mein Bharat ki bhoomika dastavezi itihas hai, koi raay nahi.",
+     "category_hi": "History",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep189-mcq",
+    "q_hi": "Warren Buffett ne Berkshire Hathaway ke CEO ke roop mein kab tak kaam kiya?",
+    "q_hinglish": "Warren Buffett ne Berkshire Hathaway ke CEO ke roop mein kab tak kaam kiya?",
+    "options_hi": [
+     "2023 ke ant tak",
+     "2025 ke ant tak",
+     "2024 ke ant tak",
+     "2026 ke ant tak"
+    ],
+    "options_hinglish": [
+     "2023 ke ant tak",
+     "2025 ke ant tak",
+     "2024 ke ant tak",
+     "2026 ke ant tak"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
