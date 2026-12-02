@@ -2,6 +2,83 @@
   "date": "2026-12-02",
   "items": [
     {
+      "id": "world-20261202-0722-01",
+      "published_ist": "2026-12-02T06:51:00+05:30",
+      "headline": "UNGA: Israel ki maujoodgi khatm karne ka prastav",
+      "detail": "UN General Assembly ne 151-8 se prastav pass kiya jo Israel se Palestinian ilake me apni 'gair-kanuni' maujoodgi khatm karne aur do-rashtra samadhan ka samarthan karta hai; Golan par alag prastav 138-7 se pass hua.",
+      "category": "World",
+      "exam_angle": "UN General Assembly; Palestine; Israel; two-state solution; Golan Heights; ICJ",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Anadolu Agency",
+        "NewsMadeClear"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0722-02",
+      "published_ist": "2026-12-02T02:06:00+05:30",
+      "headline": "Saudi-Qatar ne raksha samjhauta sign kiya",
+      "detail": "Saudi Arabia aur Qatar ne Riyadh me raksha sahyog samjhauta sign kiya; Saudi raksha mantri Khalid bin Salman ne kaha dono desh sainya sahyog badhayenge, samjhaute ka pura text abhi public nahi hua.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Qatar; defence cooperation; Gulf; West Asia",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3014824",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "The Jerusalem Post",
+        "Al Jazeera",
+        "Sabq",
+        "Qatar Tribune"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0722-03",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "'Slopaganda' Oxford ka 2026 Word of Year",
+      "detail": "Oxford University Press ne 'slopaganda' ko 2026 ka Word of the Year chuna — AI se bana low-quality prachar jo social media par tezi se failta hai; is shabd ka istemal pichhle saal se 1,300% badha.",
+      "category": "World",
+      "exam_angle": "Oxford Word of the Year 2026; slopaganda; AI; misinformation; Oxford University Press",
+      "source": "Oxford University Press",
+      "source_url": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+      "genuineness": "verified",
+      "outlets": [
+        "Oxford University Press",
+        "Al Jazeera",
+        "The Hindu",
+        "Philstar"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0722-04",
+      "published_ist": "2026-12-01T11:30:00+05:30",
+      "headline": "Kim Jong Un ki pehli China state visit",
+      "detail": "Uttar Korea ke neta Kim Jong Un pehli baar state visit par Beijing pahunche; Xi Jinping se mulaqat me dono ne aarthik aur rannitik sambandh majboot karne par baat ki.",
+      "category": "World",
+      "exam_angle": "North Korea; China; Kim Jong Un; Xi Jinping; state visit; Korean Peninsula",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "CNN",
+        "Yonhap",
+        "Channel News Asia",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-0622-01",
       "published_ist": "2026-12-02T05:33:00+05:30",
       "headline": "Warren Buffett ka 96 saal me nidhan",
