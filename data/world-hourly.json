@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-02T06:26:59+05:30",
+  "updated_ist": "2026-12-02T07:24:53+05:30",
   "items": [
+    {
+      "id": "world-20261202-0722-01",
+      "published_ist": "2026-12-02T06:51:00+05:30",
+      "headline": "UNGA: Israel ki maujoodgi khatm karne ka prastav",
+      "detail": "UN General Assembly ne 151-8 se prastav pass kiya jo Israel se Palestinian ilake me apni 'gair-kanuni' maujoodgi khatm karne aur do-rashtra samadhan ka samarthan karta hai; Golan par alag prastav 138-7 se pass hua.",
+      "category": "World",
+      "exam_angle": "UN General Assembly; Palestine; Israel; two-state solution; Golan Heights; ICJ",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Anadolu Agency",
+        "NewsMadeClear"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-0622-01",
       "published_ist": "2026-12-02T05:33:00+05:30",
@@ -16,6 +34,26 @@
         "CNN",
         "The Wall Street Journal",
         "Barron's"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0722-02",
+      "published_ist": "2026-12-02T02:06:00+05:30",
+      "headline": "Saudi-Qatar ne raksha samjhauta sign kiya",
+      "detail": "Saudi Arabia aur Qatar ne Riyadh me raksha sahyog samjhauta sign kiya; Saudi raksha mantri Khalid bin Salman ne kaha dono desh sainya sahyog badhayenge, samjhaute ka pura text abhi public nahi hua.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Qatar; defence cooperation; Gulf; West Asia",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-and-qatar-sign-defense-cooperation-agreement-3014824",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "The Jerusalem Post",
+        "Al Jazeera",
+        "Sabq",
+        "Qatar Tribune"
       ],
       "image": null,
       "image_credit": null
@@ -58,6 +96,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261201-2122-01",
+      "published_ist": "2026-12-01T17:58:00+05:30",
+      "headline": "Mauritania ke paas naav doobi, 224 mare",
+      "detail": "Bargny se Spain ja rahi naav me 395 log the, 171 bache; Senegal ke adhikari ke mutabik kam se kam 224 mare. (Updated: mrityu sankhya badhi; yatri sankhya par aakde alag-alag hain.)",
+      "category": "World",
+      "exam_angle": "Senegal; Mauritania; Atlantic migration route; Spain",
+      "source": "Deccan Chronicle",
+      "source_url": "https://www.deccanchronicle.com/amp/world/at-least-50-senegalese-migrants-die-after-boat-capsizes-off-mauritania-2009763",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Associated Press",
+        "Reuters",
+        "BBC"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-0622-04",
       "published_ist": "2026-12-01T16:30:00+05:30",
       "headline": "Spain: Sanchez ne party neta pad chhoda",
@@ -71,6 +127,43 @@
         "CNN",
         "Reuters",
         "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-2122-02",
+      "published_ist": "2026-12-01T13:08:00+05:30",
+      "headline": "UN: HDI pragati 35 saal me sabse dhimi",
+      "detail": "2025 me HDI sirf 0.001 badha; 'very high' star 2030 se khisak kar 2060 ho gaya, UNDP ki 2026 report me kaha gaya.",
+      "category": "World",
+      "exam_angle": "UNDP Human Development Report 2026; HDI — health, education, income; Planetary Hazards Index",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/un-report-shows-historic-low-progress-human-development-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "UNDP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0722-03",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "'Slopaganda' Oxford ka 2026 Word of Year",
+      "detail": "Oxford University Press ne 'slopaganda' ko 2026 ka Word of the Year chuna — AI se bana low-quality prachar jo social media par tezi se failta hai; is shabd ka istemal pichhle saal se 1,300% badha.",
+      "category": "World",
+      "exam_angle": "Oxford Word of the Year 2026; slopaganda; AI; misinformation; Oxford University Press",
+      "source": "Oxford University Press",
+      "source_url": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+      "genuineness": "verified",
+      "outlets": [
+        "Oxford University Press",
+        "Al Jazeera",
+        "The Hindu",
+        "Philstar"
       ],
       "image": null,
       "image_credit": null
@@ -94,6 +187,117 @@
       "image_credit": null
     },
     {
+      "id": "world-20261201-1922-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "China ne robot export par rok lagayi",
+      "detail": "China ne 29 December se kuchh advanced legged robot, unke parts aur software ke export par licence zaroori kar di; rashtriya suraksha ka hawala, humanoid robot aam taur par chhoot me.",
+      "category": "World",
+      "exam_angle": "China; export controls; robotics; dual-use technology; US-China tech rivalry",
+      "source": "Kyodo News",
+      "source_url": "https://english.kyodonews.net/articles/-/93131",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyodo News",
+        "South China Morning Post",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1822-03",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Australia me visa fee me $1,000 badhotri",
+      "detail": "Australia ne desh ke andar se visa badalne par A$1,500 (lagbhag $1,000) extra fee lagayi; student visa ki kul fee A$4,000 hui — Bharatiya chhatron par bhi lagu, 9 visa shreniyon par asar.",
+      "category": "World",
+      "exam_angle": "Australia; visa; migration; Indian students",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/australia-imposes-1000-onshore-visa-fee-curb-migration-visa-overstays-2026-12-01/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1722-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Estonia ne Russia se seema band ki",
+      "detail": "Todhphodh ki koshish ke baad Estonia ne Russia se apni saari seema chaukiyan kam se kam chhah mahine ke liye band kar di; Narva me concrete block aur kanteeli taar lagayi gayi.",
+      "category": "World",
+      "exam_angle": "Estonia; Russia; NATO; EU; sabotage; hybrid warfare",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Associated Press",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1722-04",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Trump ne Eisenkot se pehli baat ki",
+      "detail": "Trump ne Israel ke agle PM banne ki koshish kar rahe Gadi Eisenkot se pehli baar phone par baat ki; Iran, Hamas ko hathiyar-mukt karne aur Abraham Accords par charcha hui.",
+      "category": "World",
+      "exam_angle": "Israel; US; Trump; Eisenkot; Netanyahu; Abraham Accords",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Jerusalem Post",
+        "CNN",
+        "Al Jazeera",
+        "Ynet"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261201-1722-03",
+      "published_ist": "2026-12-01T11:51:00+05:30",
+      "headline": "Canada sarkar par AI cyber hamla",
+      "detail": "Canada sarkar ne kaha uske network me AI tools se hua ghuspaith pakda gaya; videsh mantralaya ki export permit wali system 25 November ko breach hui aur kuchh sarkari website band ho sakti hain.",
+      "category": "World",
+      "exam_angle": "Canada; cybersecurity; AI-enabled cyberattack; export permits",
+      "source": "Associated Press",
+      "source_url": "https://www.krvs.org/npr-news/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Associated Press",
+        "Government of Canada"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-0722-04",
+      "published_ist": "2026-12-01T11:30:00+05:30",
+      "headline": "Kim Jong Un ki pehli China state visit",
+      "detail": "Uttar Korea ke neta Kim Jong Un pehli baar state visit par Beijing pahunche; Xi Jinping se mulaqat me dono ne aarthik aur rannitik sambandh majboot karne par baat ki.",
+      "category": "World",
+      "exam_angle": "North Korea; China; Kim Jong Un; Xi Jinping; state visit; Korean Peninsula",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "CNN",
+        "Yonhap",
+        "Channel News Asia",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261201-2222-02",
       "published_ist": "2026-12-01T09:30:00+05:30",
       "headline": "Kyiv me UK rajdoot ke ghar par hamla",
@@ -112,37 +316,21 @@
       "image_credit": null
     },
     {
-      "id": "world-20261201-2122-01",
-      "published_ist": "2026-12-01T17:58:00+05:30",
-      "headline": "Mauritania ke paas naav doobi, 224 mare",
-      "detail": "Bargny se Spain ja rahi naav me 395 log the, 171 bache; Senegal ke adhikari ke mutabik kam se kam 224 mare. (Updated: mrityu sankhya badhi; yatri sankhya par aakde alag-alag hain.)",
+      "id": "world-20261201-1722-02",
+      "published_ist": "2026-12-01T05:30:00+05:30",
+      "headline": "West Bank me do church par hamla",
+      "detail": "Taybeh aur Aboud me Israeli basahgaron ne do church par hamla kiya, ek me aag lagayi aur diwaron par 'religious war' likha; America ke rajdoot ne giraftari ki mang ki.",
       "category": "World",
-      "exam_angle": "Senegal; Mauritania; Atlantic migration route; Spain",
-      "source": "Deccan Chronicle",
-      "source_url": "https://www.deccanchronicle.com/amp/world/at-least-50-senegalese-migrants-die-after-boat-capsizes-off-mauritania-2009763",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Reuters",
-        "BBC"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2122-02",
-      "published_ist": "2026-12-01T13:08:00+05:30",
-      "headline": "UN: HDI pragati 35 saal me sabse dhimi",
-      "detail": "2025 me HDI sirf 0.001 badha; 'very high' star 2030 se khisak kar 2060 ho gaya, UNDP ki 2026 report me kaha gaya.",
-      "category": "World",
-      "exam_angle": "UNDP Human Development Report 2026; HDI — health, education, income; Planetary Hazards Index",
+      "exam_angle": "West Bank; Israel; Palestine; Latin Patriarchate; settler violence",
       "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/un-report-shows-historic-low-progress-human-development-2026-12-01/",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
       "genuineness": "verified",
       "outlets": [
         "Reuters",
+        "Haaretz",
         "Al Jazeera",
-        "UNDP"
+        "Times of Israel",
+        "Associated Press"
       ],
       "image": null,
       "image_credit": null
@@ -223,78 +411,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261201-2022-03",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Yemen jang: 'kal khatm ho sakti hai'",
-      "detail": "Saudi netritva wale gathbandhan ne kaha Houthi UN samarthit shanti yojana maan lein to Yemen ki jang kal khatm ho sakti hai; Houthi ne yuddh-viram ka prastav diya hai, ladai abhi jaari hai.",
-      "category": "World",
-      "exam_angle": "Yemen; Houthis; Saudi Arabia; UN peace roadmap; West Asia",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2022-04",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Swiss ne hathiyar niryat niyam dheele kiye",
-      "detail": "Switzerland ke matdaataon ne 54.3% se hathiyar niryat par rok dheeli karne ko manzoori di; ab 36 saathi deshon ko hathiyar beche ja sakenge, Ukraine ko seedha ya paroksh roop se nahi.",
-      "category": "World",
-      "exam_angle": "Switzerland; referendum; arms exports; neutrality; War Materiel Act",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Swissinfo",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-2022-05",
-      "published_ist": "2026-11-29T12:00:00+05:30",
-      "headline": "Balochistan: 11 koyla mazdooron ki hatya",
-      "detail": "Balochistan ke Kohlu jile me bandukdhariyon ne 11 koyla mazdooron ka apharan kar hatya kar di; marne walon me 7 Afghan nagrik the, kisi sangathan ne zimmedari nahi li.",
-      "category": "World",
-      "exam_angle": "Pakistan; Balochistan; militancy; Chamalang coal mines",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Dawn",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1922-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "China ne robot export par rok lagayi",
-      "detail": "China ne 29 December se kuchh advanced legged robot, unke parts aur software ke export par licence zaroori kar di; rashtriya suraksha ka hawala, humanoid robot aam taur par chhoot me.",
-      "category": "World",
-      "exam_angle": "China; export controls; robotics; dual-use technology; US-China tech rivalry",
-      "source": "Kyodo News",
-      "source_url": "https://english.kyodonews.net/articles/-/93131",
-      "genuineness": "verified",
-      "outlets": [
-        "Kyodo News",
-        "South China Morning Post",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261201-1922-02",
       "published_ist": "2026-11-30T12:00:00+05:30",
       "headline": "LA me toofan: emergency, 215 ghar khali",
@@ -327,119 +443,6 @@
         "Reuters",
         "Agence France-Presse",
         "Yeni Safak"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1822-02",
-      "published_ist": "2026-11-30T12:00:00+05:30",
-      "headline": "Sarkozy ki 5 saal ki saza barkarar",
-      "detail": "Paris appeal court ne poorv rashtrapati Nicolas Sarkozy ki 5 saal ki jail saza barkarar rakhi — 2007 chunav ke liye Libya se paise lene ki sajish me doshi; turant jail nahi hogi, woh France ki sabse badi court me appeal karenge.",
-      "category": "World",
-      "exam_angle": "France; Sarkozy; Libya; Gaddafi; Court of Cassation",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/paris-appeals-court-sentences-sarkozy-five-years-jail-2026-11-30/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "CNN",
-        "Dawn",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1822-03",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Australia me visa fee me $1,000 badhotri",
-      "detail": "Australia ne desh ke andar se visa badalne par A$1,500 (lagbhag $1,000) extra fee lagayi; student visa ki kul fee A$4,000 hui — Bharatiya chhatron par bhi lagu, 9 visa shreniyon par asar.",
-      "category": "World",
-      "exam_angle": "Australia; visa; migration; Indian students",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/australia-imposes-1000-onshore-visa-fee-curb-migration-visa-overstays-2026-12-01/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-01",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Estonia ne Russia se seema band ki",
-      "detail": "Todhphodh ki koshish ke baad Estonia ne Russia se apni saari seema chaukiyan kam se kam chhah mahine ke liye band kar di; Narva me concrete block aur kanteeli taar lagayi gayi.",
-      "category": "World",
-      "exam_angle": "Estonia; Russia; NATO; EU; sabotage; hybrid warfare",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Associated Press",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-02",
-      "published_ist": "2026-12-01T05:30:00+05:30",
-      "headline": "West Bank me do church par hamla",
-      "detail": "Taybeh aur Aboud me Israeli basahgaron ne do church par hamla kiya, ek me aag lagayi aur diwaron par 'religious war' likha; America ke rajdoot ne giraftari ki mang ki.",
-      "category": "World",
-      "exam_angle": "West Bank; Israel; Palestine; Latin Patriarchate; settler violence",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Haaretz",
-        "Al Jazeera",
-        "Times of Israel",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-03",
-      "published_ist": "2026-12-01T11:51:00+05:30",
-      "headline": "Canada sarkar par AI cyber hamla",
-      "detail": "Canada sarkar ne kaha uske network me AI tools se hua ghuspaith pakda gaya; videsh mantralaya ki export permit wali system 25 November ko breach hui aur kuchh sarkari website band ho sakti hain.",
-      "category": "World",
-      "exam_angle": "Canada; cybersecurity; AI-enabled cyberattack; export permits",
-      "source": "Associated Press",
-      "source_url": "https://www.krvs.org/npr-news/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Government of Canada"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261201-1722-04",
-      "published_ist": "2026-12-01T12:00:00+05:30",
-      "headline": "Trump ne Eisenkot se pehli baat ki",
-      "detail": "Trump ne Israel ke agle PM banne ki koshish kar rahe Gadi Eisenkot se pehli baar phone par baat ki; Iran, Hamas ko hathiyar-mukt karne aur Abraham Accords par charcha hui.",
-      "category": "World",
-      "exam_angle": "Israel; US; Trump; Eisenkot; Netanyahu; Abraham Accords",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israels-eisenkot-speaks-with-trump-coalition-talks-gain-steam-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Jerusalem Post",
-        "CNN",
-        "Al Jazeera",
-        "Ynet"
       ],
       "image": null,
       "image_credit": null
