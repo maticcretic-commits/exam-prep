@@ -368,6 +368,79 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261202-1122-01",
+      "published_ist": "2026-12-02T06:00:00+05:30",
+      "headline": "Canada hack: 1.25 lakh files chori",
+      "detail": "Canada ke videsh mantralaya ke export-permit system NEXCOL se 1,25,000 files chori hui; mantri Anita Anand ne AI-enabled hamle ki baat kahi, 4,600 log aur sanstha prabhavit hue.",
+      "category": "World",
+      "exam_angle": "Canada; cyberattack; NEXCOL; AI-enabled tools; Global Affairs Canada",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Channel News Asia",
+        "Engadget"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1122-02",
+      "published_ist": "2026-12-02T05:00:00+05:30",
+      "headline": "Trump: Iran se koi samjhauta nahi",
+      "detail": "Rashtrapati Trump ne kaha America Iran se kisi bhi tarah ka samjhauta nahi chahta; Iran ne Khadi deshon ke tel niryat rokne ki dhamki di.",
+      "category": "World",
+      "exam_angle": "US-Iran war; Donald Trump; Strait of Hormuz",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Arab News",
+        "WVLT"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1122-03",
+      "published_ist": "2026-12-01T22:00:00+05:30",
+      "headline": "UN: Lebanon me Israel ne yuddh-apradh kiye",
+      "detail": "UN Human Rights report ne kaha Israel ne Lebanon me yuddh-apradh aur manavta-virodhi apraadh ke 'reasonable grounds' paye; Hezbollah ke nagrikon par hamle bhi yuddh-apradh ho sakte hain.",
+      "category": "World",
+      "exam_angle": "UN Human Rights; OHCHR; Lebanon; war crimes; Volker Türk",
+      "source": "OHCHR",
+      "source_url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
+      "genuineness": "verified",
+      "outlets": [
+        "OHCHR",
+        "Reuters",
+        "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1122-04",
+      "published_ist": "2026-12-02T04:00:00+05:30",
+      "headline": "Schumer phir Senate Democratic neta",
+      "detail": "Senate Democrats ne Chuck Schumer ko 38-12 se phir neta chuna; Chris Van Hollen ki chunauti haar gaye.",
+      "category": "World",
+      "exam_angle": "US Senate; Chuck Schumer; Chris Van Hollen",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Wall Street Journal",
+        "Al Jazeera",
+        "Fast Company"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
