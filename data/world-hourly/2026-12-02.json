@@ -789,6 +789,59 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261202-2122-01",
+      "published_ist": "2026-12-02T17:30:00+05:30",
+      "headline": "Israel ne Arrow-4 missile test safal kiya",
+      "detail": "Israel ne naye Arrow-4 missile defence system ka pehla flight test safal kiya; ab iska bade paimane par utpadan tez hoga.",
+      "category": "World",
+      "exam_angle": "Israel missile defence; Arrow-4; Iron Dome",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israel-says-tests-new-arrow-4-missile-defence-system-success-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times of Israel",
+        "Al Arabiya",
+        "Calcalist"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2122-02",
+      "published_ist": "2026-12-02T17:00:00+05:30",
+      "headline": "US Treasury: Iran par pratibandh asar kar rahe",
+      "detail": "Treasury ne kaha Iran ko alag karne ka abhiyan kaam kar raha hai; Feb 2025 se 1,700 lakshyon par pratibandh lage, aur kadam aane wale hain.",
+      "category": "World",
+      "exam_angle": "Iran par US pratibandh; Operation Economic Outcast",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "US Treasury"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-2122-03",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "France: Lecornu ne 49.3 par pehla kadam uthaya",
+      "detail": "France ke PM Lecornu ne 2027 budget bina vote pass karane ke liye Article 49.3 par charcha ki; antim faisla abhi nahi hua.",
+      "category": "World",
+      "exam_angle": "France ka Article 49.3; hung parliament",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/french-pm-takes-step-towards-passing-budget-without-vote-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "QNC News"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
