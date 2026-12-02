@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-02T14:24:47+05:30",
+  "updated_ist": "2026-12-02T15:24:07+05:30",
   "items": [
     {
       "id": "world-20261202-1322-01",
@@ -15,6 +15,25 @@
         "Reuters",
         "The Sun",
         "El País"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261202-1522-01",
+      "published_ist": "2026-12-02T08:16:00+05:30",
+      "headline": "Lutnick ne Nvidia sunvai se mana kiya",
+      "detail": "US vanijya mantri Howard Lutnick ne Nvidia chip niryat par Senate Banking Committee ke saamne pesh hone se mana kar diya; adhyaksh Tim Scott ne kaha ve unhe bulane ke liye taiyar hain.",
+      "category": "World",
+      "exam_angle": "US-China chip export controls; Nvidia; Megaspeed",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/article71767704.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "USA Today",
+        "The Hindu",
+        "Associated Press"
       ],
       "image": null,
       "image_credit": null
@@ -417,24 +436,6 @@
         "OHCHR",
         "Reuters",
         "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0622-03",
-      "published_ist": "2026-12-01T21:25:00+05:30",
-      "headline": "Ford Germany me car banana band karega",
-      "detail": "Ford ne kaha ki woh June 2028 tak Cologne plant me car utpadan band kar dega — lagbhag 100 saal baad — unchi lagat aur Chinese pratispardha ke karan, lagbhag 2,300 naukriyan jayengi.",
-      "category": "World",
-      "exam_angle": "Ford; Germany; automobile industry; EV transition; China competition",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Wall Street Journal",
-        "Business Standard"
       ],
       "image": null,
       "image_credit": null
