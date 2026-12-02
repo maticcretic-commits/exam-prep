@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-03",
+ "date_hi": "3 December 2026",
+ "date_en": "3 December 2026",
+ "episodes": [
+  {
+   "episode": 192,
+   "video_hi": "sEdkmXPnGFg",
+   "video_hinglish": "sEdkmXPnGFg",
+   "capsules": [
+    {
+     "id": "ca-ep192-s1",
+     "headline_hi": "Navy banayegi nayi parmanu pandubbi",
+     "headline_hinglish": "Navy banayegi nayi parmanu pandubbi",
+     "detail_hi": "Navy Chief Admiral Krishna Swaminathan ne kaha Bharat swadeshi design ki nayi peedhi ki parmanu pandubbi banayega.",
+     "detail_hinglish": "Navy Chief Admiral Krishna Swaminathan ne kaha Bharat swadeshi design ki nayi peedhi ki parmanu pandubbi banayega.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep192-s2",
+     "headline_hi": "GDP growth 7.9 pratishat, duniya mein sabse tez",
+     "headline_hinglish": "GDP growth 7.9 pratishat, duniya mein sabse tez",
+     "detail_hi": "July-September 2026-27 mein GDP 7.9 pratishat badhi, manufacturing aur construction ki majbooti se.",
+     "detail_hinglish": "July-September 2026-27 mein GDP 7.9 pratishat badhi, manufacturing aur construction ki majbooti se.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep192-s3",
+     "headline_hi": "ISRO ka GSLV-F18, NavIC upagrah safal",
+     "headline_hinglish": "ISRO ka GSLV-F18, NavIC upagrah safal",
+     "detail_hi": "ISRO ne GSLV-F18 se NVS-03 navigation upagrah safal taur par launch kiya, Bharat ki swadeshi NavIC pranali aur mazboot hui.",
+     "detail_hinglish": "ISRO ne GSLV-F18 se NVS-03 navigation upagrah safal taur par launch kiya, Bharat ki swadeshi NavIC pranali aur mazboot hui.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep192-s4",
+     "headline_hi": "Jagannath Nayak bane naye DRDO pramukh",
+     "headline_hinglish": "Jagannath Nayak bane naye DRDO pramukh",
+     "detail_hi": "Vigyanik Jagannath Nayak ko DRDO ka naya pramukh niyukt kiya gaya.",
+     "detail_hinglish": "Vigyanik Jagannath Nayak ko DRDO ka naya pramukh niyukt kiya gaya.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep192-s5",
+     "headline_hi": "Char mahila mukkebaaz World Cup final mein",
+     "headline_hinglish": "Char mahila mukkebaaz World Cup final mein",
+     "detail_hi": "Jyoti Gulia, Poonam, Saneh aur Alfia Pathan ne World Boxing Cup Finals mein jagah banayi.",
+     "detail_hinglish": "Jyoti Gulia, Poonam, Saneh aur Alfia Pathan ne World Boxing Cup Finals mein jagah banayi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep192-mcq",
+    "q_hi": "July-September 2026-27 mein Bharat ki GDP growth kitni rahi?",
+    "q_hinglish": "July-September 2026-27 mein Bharat ki GDP growth kitni rahi?",
+    "options_hi": [
+     "6.9 pratishat",
+     "7.8 pratishat",
+     "7.9 pratishat",
+     "8.9 pratishat"
+    ],
+    "options_hinglish": [
+     "6.9 pratishat",
+     "7.8 pratishat",
+     "7.9 pratishat",
+     "8.9 pratishat"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
