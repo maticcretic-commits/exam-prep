@@ -1,6 +1,98 @@
 {
- "updated_ist": "2026-12-03T18:27:56+05:30",
+ "updated_ist": "2026-12-03T19:31:04+05:30",
  "items": [
+  {
+   "id": "world-20261203-1922-01",
+   "published_ist": "2026-12-03T18:00:00+05:30",
+   "headline": "Denmark France ke parmanu raksha samjhaute me shamil",
+   "detail": "Denmark ki PM Frederiksen Paris me Macron se mili, parmanu nirodh par sahyog ke ghoshna-patra par hastakshar karne ki yojana hai; Denmark me parmanu hathiyar nahi rakhe jayenge.",
+   "category": "World",
+   "exam_angle": "France parmanu nirodh; European suraksha; NATO",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "EU Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-1922-02",
+   "published_ist": "2026-12-03T14:23:00+05:30",
+   "headline": "Hormuz me tanker mine se takraya",
+   "detail": "IRGC ne kaha Hormuz se nikalte samay ek tel tanker samudri mine se takra kar phat gaya aur aag lag gayi; jahaz ki pehchan nahi batayi gayi.",
+   "category": "World",
+   "exam_angle": "Hormuz jaladmaru; Iran-US tanav; samudri suraksha",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Gulf News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-1922-03",
+   "published_ist": "2026-12-02T18:00:00+05:30",
+   "headline": "UBL UAE shakhaon se dollar pahunch band",
+   "detail": "US Treasury ne kaha Jan 2024 se UBL UAE ne Iran se jude shadow banking network ke liye $775 million se zyada ke lenden kiye; FinCEN ne dollar pahunch band karne ka prastav rakha, Pakistan ki shakhaon par asar nahi.",
+   "category": "World",
+   "exam_angle": "Iran pratibandh; FinCEN; shadow banking; UBL",
+   "source": "US Treasury",
+   "source_url": "https://home.treasury.gov/news/press-releases/sb0702",
+   "genuineness": "verified",
+   "outlets": [
+    "US Treasury",
+    "Reuters",
+    "Dawn",
+    "The Hindu BusinessLine"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-1922-04",
+   "published_ist": "2026-12-02T18:00:00+05:30",
+   "headline": "France: garibi 20 saal me sabse zyada",
+   "detail": "Observatory of Inequalities ki report ke mutabik France me 56 lakh log garibi me jee rahe hain, 20 saal me sabse zyada; INSEE ke hisab se 98 lakh, yaani aabadi ka 15.4%.",
+   "category": "World",
+   "exam_angle": "France; garibi; Observatory of Inequalities; INSEE",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/business/poverty-in-france-hits-20-year-high-how-the-world-s-seventh-largest-economy-is-struggling-with-inequality-14094383.html/amp",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Moneycontrol",
+    "The Times of India"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-1922-05",
+   "published_ist": "2026-12-02T18:00:00+05:30",
+   "headline": "Kuwait hamla: radar ne drone nahi pakda",
+   "detail": "US Army ki sameeksha ke mutabik 1 March ko Kuwait ke Port Shuaiba par Iranian drone hamle me 6 sainik mare, radar ne drone pakda hi nahi; koi anushasanatmak karvai ki sifarish nahi.",
+   "category": "World",
+   "exam_angle": "Iran yuddh; Kuwait; drone hamla; US Army",
+   "source": "The New Indian Express",
+   "source_url": "https://www.newindianexpress.com/world/2026/Dec/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "The Straits Times",
+    "Fox News",
+    "The New Indian Express"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261203-1722-01",
    "published_ist": "2026-12-03T15:34:00+05:30",
