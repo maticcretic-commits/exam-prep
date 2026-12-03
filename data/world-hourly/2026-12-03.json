@@ -32,7 +32,7 @@
    "genuineness": "corroborated",
    "outlets": [
     "Reuters",
-    "S\u00fcddeutsche Zeitung / NDR / WDR"
+    "Süddeutsche Zeitung / NDR / WDR"
    ],
    "image": null,
    "image_credit": null
@@ -396,7 +396,7 @@
    "id": "world-20261203-1122-03",
    "published_ist": "2026-12-01T18:00:00+05:30",
    "headline": "'Slopaganda' Oxford Word of the Year 2026",
-   "detail": "Oxford University Press ne 'slopaganda' ko 2026 ka Word of the Year chuna \u2014 AI se bani halki prachar samagri jo online tezi se phailti hai; iska istemal pichhle saal 1,300% badha.",
+   "detail": "Oxford University Press ne 'slopaganda' ko 2026 ka Word of the Year chuna — AI se bani halki prachar samagri jo online tezi se phailti hai; iska istemal pichhle saal 1,300% badha.",
    "category": "World",
    "exam_angle": "Oxford Word of the Year 2026; slopaganda; AI; OUP",
    "source": "Moneycontrol",
@@ -513,10 +513,10 @@
   {
    "id": "world-20261203-1222-04",
    "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "November 2026: duniya pehli baar 2\u00b0C paar",
-   "detail": "Copernicus ke aankdon ke mutabik November 2026 ka ausat tapman pre-industrial star se 2.05\u00b0C zyada raha \u2014 pehla mahina jab duniya 2\u00b0C ki seema paar kar gayi, Paris Agreement ki upari seema se 0.05\u00b0C upar.",
+   "headline": "November 2026: duniya pehli baar 2°C paar",
+   "detail": "Copernicus ke aankdon ke mutabik November 2026 ka ausat tapman pre-industrial star se 2.05°C zyada raha — pehla mahina jab duniya 2°C ki seema paar kar gayi, Paris Agreement ki upari seema se 0.05°C upar.",
    "category": "World",
-   "exam_angle": "Copernicus; Paris Agreement; 2\u00b0C; El Ni\u00f1o; climate change",
+   "exam_angle": "Copernicus; Paris Agreement; 2°C; El Niño; climate change",
    "source": "The Hindu",
    "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
    "genuineness": "verified",
@@ -629,7 +629,7 @@
    "headline": "UN: teen deshon me akaal ka khatra",
    "detail": "UN mahasachiv Guterres ne chetaya ki Somalia, South Sudan aur Sudan me akaal ke sanket 'flashing red' hain; madad me 2.8 billion dollar ki kami hai.",
    "category": "World",
-   "exam_angle": "UN; Ant\u00f3nio Guterres; Horn of Africa; famine; Sudan; South Sudan; Somalia",
+   "exam_angle": "UN; António Guterres; Horn of Africa; famine; Sudan; South Sudan; Somalia",
    "source": "UN News",
    "source_url": "https://news.un.org/en/story/2026/12/1168919",
    "genuineness": "verified",
@@ -772,7 +772,7 @@
    "id": "world-20261203-1622-02",
    "published_ist": "2026-12-03T12:20:00+05:30",
    "headline": "Kyiv mall hamle me 4 mare",
-   "detail": "Obolon jile ke shopping centre ki chhat par hamla hua, aag lagi; 4 mare, 7 se zyada ghayal \u2014 teesre din lagatar hamle.",
+   "detail": "Obolon jile ke shopping centre ki chhat par hamla hua, aag lagi; 4 mare, 7 se zyada ghayal — teesre din lagatar hamle.",
    "category": "World",
    "exam_angle": "Russia-Ukraine yuddh; nagrik lakshya",
    "source": "Reuters",
@@ -857,7 +857,7 @@
    "genuineness": "verified",
    "outlets": [
     "Qatar Tribune",
-    "T\u00fcrkiye Today",
+    "Türkiye Today",
     "Safety4Sea",
     "Gulf News",
     "AFP"
@@ -1087,7 +1087,96 @@
    ],
    "image": "../images/world/world-20261203-2022-01.jpg",
    "image_credit": "Inquirer"
+  },
+  {
+   "id": "world-20261203-2122-01",
+   "published_ist": "2026-12-03T18:00:00+05:30",
+   "headline": "Vatican report: Church me abuse dab raha hai",
+   "detail": "Vatican ki bal suraksha samiti ki teesri salana report me kaha gaya ki padriyon ke youn shoshan ke mamle abhi bhi dabaye ja rahe hain aur peediton ko chup rehne ke liye dhamkaya gaya.",
+   "category": "World",
+   "exam_angle": "Vatican; Pontifical Commission for the Protection of Minors; Catholic Church; youn shoshan",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/vatican-panel-faults-catholic-church-gaslighting-abuse-victims-2026-12-03/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AP",
+    "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-2122-02",
+   "published_ist": "2026-12-03T14:00:00+05:30",
+   "headline": "Germany ne Russian rajdut ko bulaya",
+   "detail": "Kyiv me German dutavas ke paas drone hamle se nuksan ke baad Germany ne Russia ke rajdut ko Berlin me talab kiya; videsh mantri Wadephul ne hamle ko uksane wala bataya.",
+   "category": "World",
+   "exam_angle": "Germany; Russia-Ukraine yuddh; rajnaitik sambandh; OSCE",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "CNN"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-2122-03",
+   "published_ist": "2026-12-03T13:00:00+05:30",
+   "headline": "Sabse majboot El Niño 2027 tak rahega",
+   "detail": "WMO ne kaha 1950 ke baad ka sabse majboot El Niño March 2027 tak lagbhag pakka rahega, jisse 2027 me charam garmi, baadh aur sookhe se 4.9 crore logon par khadya sankat ka khatra hai.",
+   "category": "World",
+   "exam_angle": "El Niño; WMO; jalvayu parivartan; khadya suraksha",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/",
+   "genuineness": "verified",
+   "outlets": [
+    "WMO",
+    "Reuters",
+    "UN News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-2122-04",
+   "published_ist": "2026-12-03T09:46:00+05:30",
+   "headline": "Malaysia ke poorv PM Muhyiddin bari",
+   "detail": "Kuala Lumpur High Court ne poorv PM Muhyiddin Yassin ko rajadroh ke aarop se bari kar diya; Pahang ke Sultan ki maafi ke baad abhiyojan ne aarop wapas liya tha.",
+   "category": "World",
+   "exam_angle": "Malaysia; Muhyiddin Yassin; rajadroh kanoon; Pahang Sultan",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/malaysias-ex-pm-muhyiddin-acquitted-sedition-charge-lawyer-says-2026-12-03/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Malaysiakini",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-2122-05",
+   "published_ist": "2026-12-03T02:00:00+05:30",
+   "headline": "Mexico: vipaksh ne chunav aayog me dera dala",
+   "detail": "Mexico me vipakshi sansadon ne chunav aayog INE ke sabha kaksh me tambu laga liye; seat-bantware ke niyamon ke khilaf 6 December ko 45 shaharon me pradarshan ki ghoshna hui.",
+   "category": "World",
+   "exam_angle": "Mexico; INE; chunav sudhar; Morena",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/americas/mexico-lawmakers-camp-inside-electoral-authority-nationwide-protests-planned-2026-12-02/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Journaily"
+   ],
+   "image": null,
+   "image_credit": null
   }
  ],
- "updated_ist": "2026-12-03T20:36:56+05:30"
+ "updated_ist": "2026-12-03T21:25:30+05:30"
 }
