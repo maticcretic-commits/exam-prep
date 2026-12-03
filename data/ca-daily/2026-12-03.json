@@ -142,6 +142,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 194,
+   "video_hi": "ozBWHxnUzWc",
+   "video_hinglish": "ozBWHxnUzWc",
+   "capsules": [
+    {
+     "id": "ca-ep194-s1",
+     "headline_hi": "Delimitation par Shah: dakshin seats kam nahi",
+     "headline_hinglish": "Delimitation par Shah: dakshin seats kam nahi",
+     "detail_hi": "Rajya Sabha mein Shah ne kaha, dakshin ki Lok Sabha seats kam nahi hongi; SC/ST seats 50 pratishat badhengi.",
+     "detail_hinglish": "Rajya Sabha mein Shah ne kaha, dakshin ki Lok Sabha seats kam nahi hongi; SC/ST seats 50 pratishat badhengi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep194-s2",
+     "headline_hi": "Services PMI 56, paanch mahine ka uchh star",
+     "headline_hinglish": "Services PMI 56, paanch mahine ka uchh star",
+     "detail_hi": "November mein Services PMI 56.0 par pahuncha, paanch mahine ka uchh star; gharelu aur export demand badhi.",
+     "detail_hinglish": "November mein Services PMI 56.0 par pahuncha, paanch mahine ka uchh star; gharelu aur export demand badhi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep194-s3",
+     "headline_hi": "Census 2027: khud ginati ka portal shuru",
+     "headline_hinglish": "Census 2027: khud ginati ka portal shuru",
+     "detail_hi": "Kendriya sarkar ne Census 2027 ke liye self-enumeration portal shuru kiya; nagrik khud apni jankari bhar sakenge.",
+     "detail_hinglish": "Kendriya sarkar ne Census 2027 ke liye self-enumeration portal shuru kiya; nagrik khud apni jankari bhar sakenge.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep194-s4",
+     "headline_hi": "Deepar Beel: 38.9 sq km eco-sensitive zone",
+     "headline_hinglish": "Deepar Beel: 38.9 sq km eco-sensitive zone",
+     "detail_hi": "Deepar Beel ke aas-paas 38.9 varg km eco-sensitive zone ghoshit; mining aur pradooshan wale udyog par rok.",
+     "detail_hinglish": "Deepar Beel ke aas-paas 38.9 varg km eco-sensitive zone ghoshit; mining aur pradooshan wale udyog par rok.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep194-s5",
+     "headline_hi": "DRDO ke naye adhyaksh Jagannath Nayak",
+     "headline_hinglish": "DRDO ke naye adhyaksh Jagannath Nayak",
+     "detail_hi": "Missile vaigyanik Jagannath Nayak DRDO ke naye adhyaksh bane; chhah mahine se khali pad bhara, adhyaksh aur sachiv ke pad alag.",
+     "detail_hinglish": "Missile vaigyanik Jagannath Nayak DRDO ke naye adhyaksh bane; chhah mahine se khali pad bhara, adhyaksh aur sachiv ke pad alag.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep194-mcq",
+    "q_hi": "Delimitation ke baad SC/ST ke liye arakshit seats kitne pratishat badhengi?",
+    "q_hinglish": "Delimitation ke baad SC/ST ke liye arakshit seats kitne pratishat badhengi?",
+    "options_hi": [
+     "25 pratishat",
+     "40 pratishat",
+     "50 pratishat",
+     "60 pratishat"
+    ],
+    "options_hinglish": [
+     "25 pratishat",
+     "40 pratishat",
+     "50 pratishat",
+     "60 pratishat"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
