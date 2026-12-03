@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-04",
+ "date_hi": "4 December 2026",
+ "date_en": "4 December 2026",
+ "episodes": [
+  {
+   "episode": 196,
+   "video_hi": "KK__OLKp3jk",
+   "video_hinglish": "KK__OLKp3jk",
+   "capsules": [
+    {
+     "id": "ca-ep196-s1",
+     "headline_hi": "Delimitation package pass, Sansad sthagit",
+     "headline_hinglish": "Delimitation package pass, Sansad sthagit",
+     "detail_hi": "Samvidhan Sanshodhan, Seema nirdharan aur UT Bill pass; Sansad sine die sthagit hui.",
+     "detail_hinglish": "Samvidhan Sanshodhan, Seema nirdharan aur UT Bill pass; Sansad sine die sthagit hui.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep196-s2",
+     "headline_hi": "IDBI bikri par desh bhar bank hadtaal",
+     "headline_hinglish": "IDBI bikri par desh bhar bank hadtaal",
+     "detail_hi": "Dhai lakh karmchari hadtaal par; saath pratishat hissedari Fairfax ko bechne ka virodh.",
+     "detail_hinglish": "Dhai lakh karmchari hadtaal par; saath pratishat hissedari Fairfax ko bechne ka virodh.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep196-s3",
+     "headline_hi": "Services PMI paanch mahine ke shikhar par",
+     "headline_hinglish": "Services PMI paanch mahine ke shikhar par",
+     "detail_hi": "November mein services ki raftaar badhi; naye order aur rozgar mein sudhaar dikha.",
+     "detail_hinglish": "November mein services ki raftaar badhi; naye order aur rozgar mein sudhaar dikha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep196-s4",
+     "headline_hi": "CAT 2026 ki answer key jaari hui",
+     "headline_hinglish": "CAT 2026 ki answer key jaari hui",
+     "detail_hi": "Provisional answer key aur response sheet jaari; ummeedvaar objection de sakte hain.",
+     "detail_hinglish": "Provisional answer key aur response sheet jaari; ummeedvaar objection de sakte hain.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep196-s5",
+     "headline_hi": "Abhishek Sharma 140: Punjab ne Mumbai haraya",
+     "headline_hinglish": "Abhishek Sharma 140: Punjab ne Mumbai haraya",
+     "detail_hi": "52 gendon par 140 run, 12 chauke, 11 chhakke; Punjab 70 run se jeeta.",
+     "detail_hinglish": "52 gendon par 140 run, 12 chauke, 11 chhakke; Punjab 70 run se jeeta.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep196-mcq",
+    "q_hi": "IDBI Bank ki 60 pratishat hissedari kis company ko bechi ja rahi hai?",
+    "q_hinglish": "IDBI Bank ki 60 pratishat hissedari kis company ko bechi ja rahi hai?",
+    "options_hi": [
+     "LIC",
+     "HDFC Bank",
+     "Fairfax Financial Holdings",
+     "State Bank of India"
+    ],
+    "options_hinglish": [
+     "LIC",
+     "HDFC Bank",
+     "Fairfax Financial Holdings",
+     "State Bank of India"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
