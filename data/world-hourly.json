@@ -1,6 +1,65 @@
 {
-  "updated_ist": "2026-12-03T07:24:21+05:30",
+  "updated_ist": "2026-12-03T08:24:21+05:30",
   "items": [
+    {
+      "id": "world-20261203-0822-01",
+      "published_ist": "2026-12-02T17:55:00+05:30",
+      "headline": "China ne antariksh hathiyar test kiya",
+      "detail": "Pentagon ne pushti ki ki China ne October ke aakhir me ek orbital kinetic hathiyar test kiya, jo doosre satellite par missile ya projectile se hamla kar sakta hai; Beijing ne iski pushti nahi ki hai.",
+      "category": "World",
+      "exam_angle": "China; space weapon; Pentagon; US Space Force; orbital kinetic weapon",
+      "source": "The Hindu BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/news/world/pentagon-says-china-recently-tested-space-weapon/article71767673.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "Le Monde",
+        "The Guardian",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0822-02",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "US Supreme Court me AR-15 pratibandh par sunvai",
+      "detail": "Court ne Connecticut aur Cook County ke AR-15 pratibandh par do ghante se zyada sunvai ki; chaar conservative nyayadhish pratibandh ke khilaf dikhe, teen liberal samarthan me, faisla June ke ant tak aane ki ummeed hai.",
+      "category": "World",
+      "exam_angle": "US Supreme Court; Second Amendment; AR-15; gun control; Connecticut; Cook County",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/united-states/us-supreme-court-conservatives-sceptical-of-bans-on-assault-rifles",
+      "genuineness": "verified",
+      "outlets": [
+        "AP",
+        "Bloomberg Law",
+        "The Straits Times",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0822-03",
+      "published_ist": "2026-12-01T02:16:00+05:30",
+      "headline": "Lebanon me Assad ke general ki giraftari",
+      "detail": "Lebanon ne Assad ke saabiq general Bassam al-Hassan ko French warrant par giraftar kiya; un par 2013 ke Ghouta chemical hamle aur patrakar Austin Tice ke agwa ka aarop hai.",
+      "category": "World",
+      "exam_angle": "Syria; Austin Tice; Ghouta chemical attack; France; Interpol; Bassam al-Hassan",
+      "source": "NPR",
+      "source_url": "https://www.wcmu.org/national-world-news/2026-11-30/former-syrian-general-wanted-for-crimes-against-humanity-arrested-in-lebanon",
+      "genuineness": "verified",
+      "outlets": [
+        "NPR",
+        "BBC",
+        "Al Jazeera",
+        "The Times of Israel",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261203-0722-01",
       "published_ist": "2026-12-01T12:00:00+05:30",
@@ -83,8 +142,8 @@
     {
       "id": "world-20261203-0622-01",
       "published_ist": "2026-12-02T18:00:00+05:30",
-      "headline": "Kyiv hamle me 9 mare, German dutavas ko nuksan",
-      "detail": "Russia ke din-bhar ke drone hamlo me Kyiv me 9 log mare aur 59 ghayal hue; German dutavas aur National Opera ke paas aag lagi, koi karmchari ghayal nahi hua.",
+      "headline": "Ukraine hamlo me 24 mare, dutavas ko nuksan",
+      "detail": "Russia ke din-bhar ke drone hamlo me pure Ukraine me kam se kam 24 log mare aur 90 ghayal hue; Kyiv kshetra me 10 aur Kharkiv bus station par 6 mare, German dutavas ko nuksan pahuncha. (Updated: pehle Kyiv me 9 marne ki khabar thi.)",
       "category": "World",
       "exam_angle": "Ukraine; Russia; Kyiv; German Embassy; Geran-5 drone",
       "source": "Kyiv Independent",
@@ -94,7 +153,8 @@
         "Kyiv Independent",
         "The Straits Times",
         "Arab News",
-        "New York Post"
+        "New York Post",
+        "The Times of India"
       ],
       "image": null,
       "image_credit": null
@@ -385,60 +445,6 @@
         "AFP",
         "France 24",
         "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1322-01",
-      "published_ist": "2026-12-02T08:30:00+05:30",
-      "headline": "Barcelona ke paas aag, 4 mare",
-      "detail": "Barcelona ke paas Sant Boi de Llobregat me ek residential building me aag se kam se kam 4 log mare aur 11 ghayal hue; ek ki haalat gambhir hai.",
-      "category": "World",
-      "exam_angle": "Spain; Barcelona; building fire; Catalonia",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/least-4-killed-11-injured-building-fire-near-spains-barcelona-2026-12-02/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Sun",
-        "El País"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1522-01",
-      "published_ist": "2026-12-02T08:16:00+05:30",
-      "headline": "Lutnick ne Nvidia sunvai se mana kiya",
-      "detail": "US vanijya mantri Howard Lutnick ne Nvidia chip niryat par Senate Banking Committee ke saamne pesh hone se mana kar diya; adhyaksh Tim Scott ne kaha ve unhe bulane ke liye taiyar hain.",
-      "category": "World",
-      "exam_angle": "US-China chip export controls; Nvidia; Megaspeed",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/article71767704.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "USA Today",
-        "The Hindu",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0922-01",
-      "published_ist": "2026-12-02T08:00:00+05:30",
-      "headline": "Sumatra baadh: 712 mare, 507 lapata",
-      "detail": "Indonesia ke Sumatra me baadh-bhuskhalan se 712 log mare, 507 lapata hain; BNPB ne Aceh, North Sumatra aur West Sumatra me bachav jaari hone ki baat kahi.",
-      "category": "World",
-      "exam_angle": "Indonesia; Sumatra floods; Cyclone Senyar; BNPB; disaster management",
-      "source": "Indonesia Business Post",
-      "source_url": "https://indonesiabusinesspost.com/5742/society-environment-and-culture/death-toll-from-sumatra-floods-landslides-rises-to-712",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Indonesia Business Post",
-        "Xinhua"
       ],
       "image": null,
       "image_credit": null
