@@ -660,6 +660,95 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261203-1522-01",
+      "published_ist": "2026-12-03T10:03:00+05:30",
+      "headline": "Nepal baadh: mrityu sankhya 5,366 hui",
+      "detail": "August ki glacial baadh me lapata 3,915 logon ko Nepal ne mrit ghoshit kiya, kul mrityu sankhya 5,366 hui.",
+      "category": "World",
+      "exam_angle": "GLOF; Nepal-China seema; aapda prabandhan",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Agence France-Presse",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1522-02",
+      "published_ist": "2026-12-02T19:30:00+05:30",
+      "headline": "Assad ke sahayogi ko France pratyarpit kiya",
+      "detail": "Lebanon ne 2013 ke sarin hamle ke aaropi poorv general Bassam al-Hassan ko France ko saunp diya.",
+      "category": "World",
+      "exam_angle": "Chemical Weapons Convention; antarrashtriya apradh nyay",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/lebanon-extradites-former-assad-adviser-france-over-2013-sarin-attacks-sources-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Arab News",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1522-03",
+      "published_ist": "2026-12-03T04:15:00+05:30",
+      "headline": "Texas me chhota viman ghar par gira",
+      "detail": "Dallas ke paas Scurry me Beechcraft Baron viman ek ghar se takraya aur aag lag gayi, kisi ke hatahat hone ki pushti nahi.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Fox News",
+      "source_url": "https://foxnews.com/us/plane-crashes-texas-home-sparking-fire-massive-emergency-response",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Fox News",
+        "Business Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1522-04",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Trump ne Syria ko sainya sahayata ki manjuri di",
+      "detail": "Trump ne Syria ko Ameriki sainya sahayata, hathiyar aur seva paane ke yogya ghoshit kiya; turant hathiyar bhejne ki baat nahi.",
+      "category": "World",
+      "exam_angle": "Amerika-Syria sambandh; pratibandh hatana",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/trump-clears-syria-receive-us-military-assistance-latest-step-towards-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post",
+        "Gulf News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1522-05",
+      "published_ist": "2026-12-03T03:22:00+05:30",
+      "headline": "Beirut me Hezbollah samarthakon ka dusri shaam pradarshan",
+      "detail": "Visfotak taskari mamle ko court bhejne ke faisle ke khilaf Hezbollah samarthakon ne Beirut me dusri shaam pradarshan kiya.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/hezbollah-supporters-protest-beirut-second-evening-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
