@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 193,
+   "video_hi": "MgTimPUI-kk",
+   "video_hinglish": "MgTimPUI-kk",
+   "capsules": [
+    {
+     "id": "ca-ep193-s1",
+     "headline_hi": "Aravalli par 100-metre niyam kharij hua",
+     "headline_hinglish": "Aravalli par 100-metre niyam kharij hua",
+     "detail_hi": "Supreme Court panel ne 100-metre niyam kharij kiya; chhah rajyon ki 94.4 pratishat pahadiyan suraksha se bahar ho jati.",
+     "detail_hinglish": "Supreme Court panel ne 100-metre niyam kharij kiya; chhah rajyon ki 94.4 pratishat pahadiyan suraksha se bahar ho jati.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep193-s2",
+     "headline_hi": "RBI MPC baithak: byaaj dar par faisla kal",
+     "headline_hinglish": "RBI MPC baithak: byaaj dar par faisla kal",
+     "detail_hi": "RBI MPC ki teen din ki baithak chal rahi hai; repo rate 5.50 pratishat par hai, faisla 4 December ko aayega.",
+     "detail_hinglish": "RBI MPC ki teen din ki baithak chal rahi hai; repo rate 5.50 pratishat par hai, faisla 4 December ko aayega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep193-s3",
+     "headline_hi": "Kim Jong Un ka Beijing mein aitihasik daura",
+     "headline_hinglish": "Kim Jong Un ka Beijing mein aitihasik daura",
+     "detail_hi": "Kim Jong Un 15 saal mein pehli baar China ki sarkari yatra par Beijing pahunche; Xi Jinping ne 21-gun salute se swagat kiya.",
+     "detail_hinglish": "Kim Jong Un 15 saal mein pehli baar China ki sarkari yatra par Beijing pahunche; Xi Jinping ne 21-gun salute se swagat kiya.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep193-s4",
+     "headline_hi": "Bharat ka pehla private tokamak PRAGYA",
+     "headline_hinglish": "Bharat ka pehla private tokamak PRAGYA",
+     "detail_hi": "Bengaluru startup Pranos Fusion ne PRAGYA banaya, Bharat ka pehla niji tokamak; ye fusion plasma ke niyantran ka testbed hai.",
+     "detail_hinglish": "Bengaluru startup Pranos Fusion ne PRAGYA banaya, Bharat ka pehla niji tokamak; ye fusion plasma ke niyantran ka testbed hai.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep193-s5",
+     "headline_hi": "Gukesh ka draw, Sindarov se do point peeche",
+     "headline_hinglish": "Gukesh ka draw, Sindarov se do point peeche",
+     "detail_hi": "Chess Championship ke saatve game mein Gukesh ne draw khela; Sindarov 4.5-2.5 se aage, aathva game aaj shaam.",
+     "detail_hinglish": "Chess Championship ke saatve game mein Gukesh ne draw khela; Sindarov 4.5-2.5 se aage, aathva game aaj shaam.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep193-mcq",
+    "q_hi": "100-metre niyam se Aravalli ki kitni pratishat pahadiyan suraksha se bahar ho jati?",
+    "q_hinglish": "100-metre niyam se Aravalli ki kitni pratishat pahadiyan suraksha se bahar ho jati?",
+    "options_hi": [
+     "54.4 pratishat",
+     "74.4 pratishat",
+     "84.4 pratishat",
+     "94.4 pratishat"
+    ],
+    "options_hinglish": [
+     "54.4 pratishat",
+     "74.4 pratishat",
+     "84.4 pratishat",
+     "94.4 pratishat"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
