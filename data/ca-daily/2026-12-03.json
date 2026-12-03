@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 195,
+   "video_hi": "45nQq5dOsog",
+   "video_hinglish": "45nQq5dOsog",
+   "capsules": [
+    {
+     "id": "ca-ep195-s1",
+     "headline_hi": "Delimitation Bill Rajya Sabha se pass, 177-65",
+     "headline_hinglish": "Delimitation Bill Rajya Sabha se pass, 177-65",
+     "detail_hi": "Rajya Sabha mein 177-65 se Bill pass; Lok Sabha 850 seats tak badhegi, 33 pratishat mahila arakshan 2029 se.",
+     "detail_hinglish": "Rajya Sabha mein 177-65 se Bill pass; Lok Sabha 850 seats tak badhegi, 33 pratishat mahila arakshan 2029 se.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep195-s2",
+     "headline_hi": "Voter list: Form 6, 8 par sakht jaanch",
+     "headline_hinglish": "Voter list: Form 6, 8 par sakht jaanch",
+     "detail_hi": "Chunav se pehle Form 6 aur Form 8 par field verification aur personal hearing anivarya; bulk form par rok.",
+     "detail_hinglish": "Chunav se pehle Form 6 aur Form 8 par field verification aur personal hearing anivarya; bulk form par rok.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep195-s3",
+     "headline_hi": "ISRO ne LVM3 se BlueBird launch kiya",
+     "headline_hinglish": "ISRO ne LVM3 se BlueBird launch kiya",
+     "detail_hi": "Sriharikota se America ke BlueBird Block-2 satellite ko Low Earth Orbit mein bheja gaya.",
+     "detail_hinglish": "Sriharikota se America ke BlueBird Block-2 satellite ko Low Earth Orbit mein bheja gaya.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep195-s4",
+     "headline_hi": "Shafali 69*: India ne Sri Lanka ko haraya",
+     "headline_hinglish": "Shafali 69*: India ne Sri Lanka ko haraya",
+     "detail_hi": "Doosre T20 mein saat wicket se jeet kar India ne paanch match ki series mein 2-0 ki badhat banayi.",
+     "detail_hinglish": "Doosre T20 mein saat wicket se jeet kar India ne paanch match ki series mein 2-0 ki badhat banayi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep195-s5",
+     "headline_hi": "ICAO Council mein Bharat phir chuna gaya",
+     "headline_hinglish": "ICAO Council mein Bharat phir chuna gaya",
+     "detail_hi": "Bharat ko ICAO Council mein sabse zyada mandates mein se ek mila; Civil Aviation Minister ne jankari di.",
+     "detail_hinglish": "Bharat ko ICAO Council mein sabse zyada mandates mein se ek mila; Civil Aviation Minister ne jankari di.",
+     "category_hi": "International",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep195-mcq",
+    "q_hi": "Rajya Sabha mein Delimitation Bill ke paksh mein kitne vote pade?",
+    "q_hinglish": "Rajya Sabha mein Delimitation Bill ke paksh mein kitne vote pade?",
+    "options_hi": [
+     "165",
+     "177",
+     "189",
+     "201"
+    ],
+    "options_hinglish": [
+     "165",
+     "177",
+     "189",
+     "201"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
