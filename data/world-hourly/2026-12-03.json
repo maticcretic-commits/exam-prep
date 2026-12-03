@@ -55,6 +55,85 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261203-0722-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Warren Buffett ka nidhan, 96 saal",
+      "detail": "Berkshire Hathaway ne 1 December ko bataya ki uske Chairman Emeritus Warren Buffett ka 96 saal ki umar me shantipurna nidhan hua; unhone ek textile company ko trillion-dollar samrajya me badla tha.",
+      "category": "World",
+      "exam_angle": "Berkshire Hathaway; Warren Buffett; Oracle of Omaha; value investing",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "Berkshire Hathaway",
+        "CNN",
+        "Reuters",
+        "The Hindu",
+        "WSJ"
+      ],
+      "image": "../images/world/world-20261203-0722-01.jpg",
+      "image_credit": "Anthony Quintano, CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+      "id": "world-20261203-0722-02",
+      "published_ist": "2026-12-02T09:58:00+05:30",
+      "headline": "Mauritania ke paas naav doobi, 224 mare",
+      "detail": "Senegal se Spain ja rahi naav Mauritania ke paas palat gayi; 395 log sawaar the, sirf 171 bache aur kam se kam 224 ki maut hui.",
+      "category": "World",
+      "exam_angle": "Mauritania; Senegal; Canary Islands; Atlantic migration route; Nouadhibou",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/senegal-migrant-boat-capsizes-off-mauritania-on-atlantic-route-to-spain-14064014.html",
+      "genuineness": "verified",
+      "outlets": [
+        "BBC",
+        "Firstpost",
+        "Vatican News",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0722-03",
+      "published_ist": "2026-12-02T20:00:00+05:30",
+      "headline": "Congress ne Epstein files bill pass kiya",
+      "detail": "US Congress ne doosra Epstein files bill pass kiya; peedit aur rajya ab Justice Department se roke gaye kagaz ke liye mukadma kar sakenge, bill ab Trump ke paas jayega.",
+      "category": "World",
+      "exam_angle": "Epstein Files Transparency Act; US Congress; Justice Department",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com/politics/policy/house-passes-bill-promising-more-access-to-epstein-files-2932cc39",
+      "genuineness": "verified",
+      "outlets": [
+        "WSJ",
+        "CNN",
+        "AP",
+        "Al Jazeera",
+        "Dawn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0722-04",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Syria ko US sainya sahayata ki manjuri",
+      "detail": "Trump ne 20 November ke faisle me Syria ko US sainya sahayata ke yogya ghoshit kiya; faisla 2 December ko Federal Register me chhapa, magar koi hathiyar package abhi ghoshit nahi hua.",
+      "category": "World",
+      "exam_angle": "Syria; US military assistance; Federal Register; Ahmed al-Sharaa",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/trump-clears-syria-receive-us-military-assistance-latest-step-towards-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Ynet",
+        "Jerusalem Post",
+        "TRT World",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
