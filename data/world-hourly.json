@@ -1,6 +1,85 @@
 {
-  "updated_ist": "2026-12-03T06:25:49+05:30",
+  "updated_ist": "2026-12-03T07:24:21+05:30",
   "items": [
+    {
+      "id": "world-20261203-0722-01",
+      "published_ist": "2026-12-01T12:00:00+05:30",
+      "headline": "Warren Buffett ka nidhan, 96 saal",
+      "detail": "Berkshire Hathaway ne 1 December ko bataya ki uske Chairman Emeritus Warren Buffett ka 96 saal ki umar me shantipurna nidhan hua; unhone ek textile company ko trillion-dollar samrajya me badla tha.",
+      "category": "World",
+      "exam_angle": "Berkshire Hathaway; Warren Buffett; Oracle of Omaha; value investing",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "Berkshire Hathaway",
+        "CNN",
+        "Reuters",
+        "The Hindu",
+        "WSJ"
+      ],
+      "image": "../images/world/world-20261203-0722-01.jpg",
+      "image_credit": "Anthony Quintano, CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+      "id": "world-20261203-0722-02",
+      "published_ist": "2026-12-02T09:58:00+05:30",
+      "headline": "Mauritania ke paas naav doobi, 224 mare",
+      "detail": "Senegal se Spain ja rahi naav Mauritania ke paas palat gayi; 395 log sawaar the, sirf 171 bache aur kam se kam 224 ki maut hui.",
+      "category": "World",
+      "exam_angle": "Mauritania; Senegal; Canary Islands; Atlantic migration route; Nouadhibou",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/senegal-migrant-boat-capsizes-off-mauritania-on-atlantic-route-to-spain-14064014.html",
+      "genuineness": "verified",
+      "outlets": [
+        "BBC",
+        "Firstpost",
+        "Vatican News",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0722-03",
+      "published_ist": "2026-12-02T20:00:00+05:30",
+      "headline": "Congress ne Epstein files bill pass kiya",
+      "detail": "US Congress ne doosra Epstein files bill pass kiya; peedit aur rajya ab Justice Department se roke gaye kagaz ke liye mukadma kar sakenge, bill ab Trump ke paas jayega.",
+      "category": "World",
+      "exam_angle": "Epstein Files Transparency Act; US Congress; Justice Department",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com/politics/policy/house-passes-bill-promising-more-access-to-epstein-files-2932cc39",
+      "genuineness": "verified",
+      "outlets": [
+        "WSJ",
+        "CNN",
+        "AP",
+        "Al Jazeera",
+        "Dawn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0722-04",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Syria ko US sainya sahayata ki manjuri",
+      "detail": "Trump ne 20 November ke faisle me Syria ko US sainya sahayata ke yogya ghoshit kiya; faisla 2 December ko Federal Register me chhapa, magar koi hathiyar package abhi ghoshit nahi hua.",
+      "category": "World",
+      "exam_angle": "Syria; US military assistance; Federal Register; Ahmed al-Sharaa",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/trump-clears-syria-receive-us-military-assistance-latest-step-towards-2026-12-02/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Ynet",
+        "Jerusalem Post",
+        "TRT World",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261203-0622-01",
       "published_ist": "2026-12-02T18:00:00+05:30",
@@ -360,62 +439,6 @@
       "outlets": [
         "Indonesia Business Post",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1822-03",
-      "published_ist": "2026-12-02T07:30:00+05:30",
-      "headline": "Huang ki Congress me 12 ghante sunvai",
-      "detail": "Nvidia CEO Jensen Huang ne China ko chip niryat aur kathit Chinese jasus se sambandh par House samitiyon ke saamne lagbhag 12 ghante gawahi di; sansadon ne jawabon par asantosh jataya.",
-      "category": "World",
-      "exam_angle": "Nvidia; Jensen Huang; US Congress; China; chip export control",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
-      "genuineness": "verified",
-      "outlets": [
-        "Nikkei Asia",
-        "Le Monde",
-        "Reuters",
-        "New York Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0822-01",
-      "published_ist": "2026-12-02T07:30:00+05:30",
-      "headline": "Thai court ne Thaksin ki bari barkarar rakhi",
-      "detail": "Thailand ki appeal court ne poorv PM Thaksin Shinawatra ko 2015 ke interview par royal insult (Section 112) case me bari barkarar rakhi; saboot nakafi paye gaye.",
-      "category": "World",
-      "exam_angle": "Thailand; Section 112; lese-majeste; Thaksin Shinawatra",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/thai-court-upholds-acquittal-ex-pm-thaksin-in-royal-insult-case-2026-12-02/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Khaosod English",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1722-01",
-      "published_ist": "2026-12-02T07:00:00+05:30",
-      "headline": "China ne antariksh hathiyar test kiya",
-      "detail": "China ne October ke ant me low-Earth orbit me ek kinetic space weapon test kiya, Pentagon ne pushti ki; hathiyar doosre satellite par missile ya projectile se hamla kar sakta hai.",
-      "category": "World",
-      "exam_angle": "China; space weapon; kinetic ASAT; Pentagon; low-Earth orbit",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/international/article-916768",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Jerusalem Post",
-        "NHK",
-        "Times Now"
       ],
       "image": null,
       "image_credit": null
