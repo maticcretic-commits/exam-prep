@@ -1,6 +1,85 @@
 {
-  "updated_ist": "2026-12-03T09:25:58+05:30",
+  "updated_ist": "2026-12-03T10:24:12+05:30",
   "items": [
+    {
+      "id": "world-20261203-1025-02",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Cape Town godam me 122 shav mile",
+      "detail": "Cape Town me antim sanskar ghotala jaanch me kul 122 shav mile, jinme 112 ek godam me the; parivaron ko farzi antim sanskar praman-patra aur raakh di gayi thi, chaar dhokhadhadi ke mamle darj hue.",
+      "category": "World",
+      "exam_angle": "South Africa; Cape Town; funeral fraud; SAPS",
+      "source": "Mail & Guardian",
+      "source_url": "https://mg.co.za/news/south-africa/2026-12-02-122-bodies-under-investigation-in-cape-town/",
+      "genuineness": "verified",
+      "outlets": [
+        "Mail & Guardian",
+        "IOL",
+        "Eyewitness News",
+        "Xinhua",
+        "Free Malaysia Today"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1025-01",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "PNG ne Bougainville ki azadi thukrai",
+      "detail": "Papua New Guinea ki sansad ne 81-25 se Bougainville ki azadi ke 2019 janmat ko manzoori dene se mana kar diya, jisme 97.7% matdano ne alag hone ke paksh me vote diya tha.",
+      "category": "World",
+      "exam_angle": "Bougainville; Papua New Guinea; 2019 referendum; 97.7%",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence",
+      "genuineness": "verified",
+      "outlets": [
+        "Nikkei Asia",
+        "Al Jazeera",
+        "Channel News Asia",
+        "NBC PNG",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1025-03",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "UNGA: Israel Filasteen se kabza khatm kare",
+      "detail": "UN Mahasabha ne 151-8 se prastav pass kar Israel se Filasteeni kshetra me 'gair-kanuni' upasthiti khatm karne aur do-rajya samadhan ka samarthan karne ko kaha; America aur Israel ne virodh me vote diya.",
+      "category": "World",
+      "exam_angle": "UNGA; Palestine; two-state solution; 151-8 vote",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Ahram Online",
+        "Anadolu Agency",
+        "The Express Tribune",
+        "Qatar Tribune"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1025-04",
+      "published_ist": "2026-12-02T10:30:00+05:30",
+      "headline": "Estonia hawai kshetra me 39 Ukrainian drone",
+      "detail": "Estonia ke raksha mantri Martin Herem ne bataya ki is saal 39 Ukrainian drone desh ke hawai kshetra me aaye, jinme se 6 zameen par gire; unke mutabik ye galti se bhatke the, jaanboojhkar nahi.",
+      "category": "World",
+      "exam_angle": "Estonia; NATO; Ukraine; drone; Martin Herem",
+      "source": "Ukrainska Pravda",
+      "source_url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065614/",
+      "genuineness": "verified",
+      "outlets": [
+        "Ukrainska Pravda",
+        "ERR",
+        "Daily Baltic",
+        "European Pravda"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261203-0922-01",
       "published_ist": "2026-12-03T06:00:00+05:30",
@@ -371,82 +450,6 @@
         "Yonhap",
         "Xinhua",
         "The Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-0722-04",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "Syria ko US sainya sahayata ki manjuri",
-      "detail": "Trump ne 20 November ke faisle me Syria ko US sainya sahayata ke yogya ghoshit kiya; faisla 2 December ko Federal Register me chhapa, magar koi hathiyar package abhi ghoshit nahi hua.",
-      "category": "World",
-      "exam_angle": "Syria; US military assistance; Federal Register; Ahmed al-Sharaa",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/trump-clears-syria-receive-us-military-assistance-latest-step-towards-2026-12-02/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Ynet",
-        "Jerusalem Post",
-        "TRT World",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-0622-04",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "EU ne Arab Sagar me shadow fleet tanker roka",
-      "detail": "EU ki Operation Atalanta ne Arab Sagar me pehli baar Russia ke shadow fleet ke tanker Soufia 1 par chadhkar jaanch ki; jahaz bina jhande ke chal raha tha aur use aage jaane diya gaya.",
-      "category": "World",
-      "exam_angle": "EU; Operation Atalanta; shadow fleet; UNCLOS Article 110; Arabian Sea",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/eu-naval-force-boards-suspected-russian-shadow-fleet-vessel-in-arabian-sea-3014963",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "USNI News",
-        "Naval News",
-        "gCaptain"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-2222-02",
-      "published_ist": "2026-12-02T10:14:00+05:30",
-      "headline": "Sonko ko aajivan karavas ki saza",
-      "detail": "Swiss appeal court ne Gambia ke poorv grih mantri Ousman Sonko ki 20 saal ki saza badhakar aajivan karavas kar di; Jammeh kaal me manavta ke khilaf apradhon me doshi paye gaye.",
-      "category": "World",
-      "exam_angle": "Universal jurisdiction; Gambia; crimes against humanity",
-      "source": "PapaLinc",
-      "source_url": "https://papalinc.com/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/",
-      "genuineness": "verified",
-      "outlets": [
-        "PapaLinc",
-        "Swiss Observer",
-        "Future Media News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-0722-02",
-      "published_ist": "2026-12-02T09:58:00+05:30",
-      "headline": "Mauritania ke paas naav doobi, 224 mare",
-      "detail": "Senegal se Spain ja rahi naav Mauritania ke paas palat gayi; 395 log sawaar the, sirf 171 bache aur kam se kam 224 ki maut hui.",
-      "category": "World",
-      "exam_angle": "Mauritania; Senegal; Canary Islands; Atlantic migration route; Nouadhibou",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/senegal-migrant-boat-capsizes-off-mauritania-on-atlantic-route-to-spain-14064014.html",
-      "genuineness": "verified",
-      "outlets": [
-        "BBC",
-        "Firstpost",
-        "Vatican News",
-        "Times Now"
       ],
       "image": null,
       "image_credit": null
