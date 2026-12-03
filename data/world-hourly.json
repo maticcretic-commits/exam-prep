@@ -1,6 +1,62 @@
 {
-  "updated_ist": "2026-12-03T13:25:59+05:30",
+  "updated_ist": "2026-12-03T14:25:15+05:30",
   "items": [
+    {
+      "id": "world-20261203-1425-01",
+      "published_ist": "2026-12-01T00:00:00+05:30",
+      "headline": "El Salvador me 563 gang sadasyon ka trial",
+      "detail": "Barrio 18 gang ke 563 aaropiyon par 14,497 apradhon ka saamuhik mukadma shuru hua; ye Bukele ki karwai me saal ka doosra bada mass trial hai.",
+      "category": "World",
+      "exam_angle": "El Salvador; Barrio 18; Nayib Bukele; mass trial; CECOT",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "AFP",
+        "dpa"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1425-02",
+      "published_ist": "2026-12-02T00:00:00+05:30",
+      "headline": "UN: teen deshon me akaal ka khatra",
+      "detail": "UN mahasachiv Guterres ne chetaya ki Somalia, South Sudan aur Sudan me akaal ke sanket 'flashing red' hain; madad me 2.8 billion dollar ki kami hai.",
+      "category": "World",
+      "exam_angle": "UN; António Guterres; Horn of Africa; famine; Sudan; South Sudan; Somalia",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/12/1168919",
+      "genuineness": "verified",
+      "outlets": [
+        "UN News",
+        "Al Jazeera",
+        "AP",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1425-03",
+      "published_ist": "2026-12-01T00:00:00+05:30",
+      "headline": "Saudi Arabia-Qatar raksha samjhauta",
+      "detail": "Saudi Arabia aur Qatar ne Riyadh me raksha sahyog samjhauta sign kiya; dono desh sainya samanvay aur sanyukt taiyari badhayenge.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Qatar; defence cooperation; Riyadh; Gulf",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Saudi Press Agency",
+        "Arab News",
+        "Al Arabiya"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261203-1325-01",
       "published_ist": "2026-12-03T07:30:00+05:30",
@@ -402,60 +458,6 @@
         "TRT World",
         "SANA",
         "Daily Sabah"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-2122-02",
-      "published_ist": "2026-12-02T17:00:00+05:30",
-      "headline": "US Treasury: Iran par pratibandh asar kar rahe",
-      "detail": "Treasury ne kaha Iran ko alag karne ka abhiyan kaam kar raha hai; Feb 2025 se 1,700 lakshyon par pratibandh lage, aur kadam aane wale hain.",
-      "category": "World",
-      "exam_angle": "Iran par US pratibandh; Operation Economic Outcast",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "US Treasury"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-2222-03",
-      "published_ist": "2026-12-02T16:03:00+05:30",
-      "headline": "Pope Leo: West Bank hamle 'naslvaadi'",
-      "detail": "Pope Leo XIV ne West Bank ke girjagharon par hamlo ko naslvaadi aur Isaai-virodhi bataya aur sabhi Falasteeniyon ke liye dharmik swatantrata ki maang ki.",
-      "category": "World",
-      "exam_angle": "Pope Leo XIV; West Bank; dharmik swatantrata",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "The Hindu",
-        "CNN",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1622-01",
-      "published_ist": "2026-12-02T15:50:00+05:30",
-      "headline": "US House ne energy bill pass kiya",
-      "detail": "US House ne 249-176 se Bipartisan American Affordability and Jobs Act pass kiya; urja aur buniyadi dhancha projects ki manjuri tez hogi, bill ab Trump ke hastakshar ke liye gaya.",
-      "category": "World",
-      "exam_angle": "US Congress; BAAJA; permitting reform; energy infrastructure; NEPA",
-      "source": "Oil Price",
-      "source_url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Oil Price",
-        "USA Today",
-        "Sullivan & Cromwell",
-        "The White House"
       ],
       "image": null,
       "image_credit": null
