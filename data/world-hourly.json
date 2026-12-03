@@ -1,6 +1,42 @@
 {
-  "updated_ist": "2026-12-02T22:23:48+05:30",
+  "updated_ist": "2026-12-03T06:24:47+05:30",
   "items": [
+    {
+      "id": "world-20261203-0622-01",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Kyiv hamle me 9 mare, German dutavas ko nuksan",
+      "detail": "Russia ke din-bhar ke drone hamlo me Kyiv me 9 log mare aur 59 ghayal hue; German dutavas aur National Opera ke paas aag lagi, koi karmchari ghayal nahi hua.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; Kyiv; German Embassy; Geran-5 drone",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "The Straits Times",
+        "Arab News",
+        "New York Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0622-02",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Germany ki 6.7 billion euro antariksh raksha yojana",
+      "detail": "Germany ne antariksh me sainya kshamata ke liye 6.7 billion euro ka package sansad me lane ki yojana banayi; 2029 tak antariksh me yuddh-taiyari ka lakshya hai.",
+      "category": "World",
+      "exam_angle": "Germany; space defence; Bundeswehr; EU security",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/germany-plans-7-billion-space-defence-package-media-report-2026-12-02/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Süddeutsche Zeitung / NDR / WDR"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261202-2122-03",
       "published_ist": "2026-12-02T18:00:00+05:30",
@@ -220,6 +256,44 @@
       "image_credit": null
     },
     {
+      "id": "world-20261203-0622-03",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Warren Buffett ka 96 saal me nidhan",
+      "detail": "Berkshire Hathaway ne elan kiya 'Oracle of Omaha' Warren Buffett ka 1 December ko 96 saal ki umar me nidhan ho gaya; unhone ek textile company ko trillion-dollar samrajya banaya tha.",
+      "category": "World",
+      "exam_angle": "Warren Buffett; Berkshire Hathaway; Oracle of Omaha",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "Berkshire Hathaway",
+        "Reuters",
+        "The Hindu",
+        "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0622-04",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "EU ne Arab Sagar me shadow fleet tanker roka",
+      "detail": "EU ki Operation Atalanta ne Arab Sagar me pehli baar Russia ke shadow fleet ke tanker Soufia 1 par chadhkar jaanch ki; jahaz bina jhande ke chal raha tha aur use aage jaane diya gaya.",
+      "category": "World",
+      "exam_angle": "EU; Operation Atalanta; shadow fleet; UNCLOS Article 110; Arabian Sea",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/eu-naval-force-boards-suspected-russian-shadow-fleet-vessel-in-arabian-sea-3014963",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "USNI News",
+        "Naval News",
+        "gCaptain"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261202-2222-02",
       "published_ist": "2026-12-02T10:14:00+05:30",
       "headline": "Sonko ko aajivan karavas ki saza",
@@ -361,78 +435,6 @@
         "The Jerusalem Post",
         "NHK",
         "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0722-01",
-      "published_ist": "2026-12-02T06:51:00+05:30",
-      "headline": "UNGA: Israel ki maujoodgi khatm karne ka prastav",
-      "detail": "UN General Assembly ne 151-8 se prastav pass kiya jo Israel se Palestinian ilake me apni 'gair-kanuni' maujoodgi khatm karne aur do-rashtra samadhan ka samarthan karta hai; Golan par alag prastav 138-7 se pass hua.",
-      "category": "World",
-      "exam_angle": "UN General Assembly; Palestine; Israel; two-state solution; Golan Heights; ICJ",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Anadolu Agency",
-        "NewsMadeClear"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0822-02",
-      "published_ist": "2026-12-02T06:30:00+05:30",
-      "headline": "PNG sansad ne Bougainville azadi thukrayi",
-      "detail": "Papua New Guinea ki sansad ne 81-25 se Bougainville ki 2019 azadi janmat ki pushti se inkaar kiya; 97.7% ne azadi ke paksh me vote diya tha, PM Marape ne 15 saal ke self-government ka rasta diya.",
-      "category": "World",
-      "exam_angle": "Bougainville; Papua New Guinea; referendum; self-determination",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "RNZ",
-        "Post Courier"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-1222-03",
-      "published_ist": "2026-12-02T06:22:00+05:30",
-      "headline": "China ne robot niryat par rok lagayi",
-      "detail": "China ne 29 December se kuch taangon wale robot aur unse judi takneek par niryat niyantran lagaya; sainya istemal ki aashanka ke chalte niryatakon ko licence lena hoga.",
-      "category": "World",
-      "exam_angle": "China; export controls; legged robots; dual-use technology; MOFCOM",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/east-asia/china-imposes-export-controls-robots-unitree-shares-plunge-6598526",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "South China Morning Post",
-        "Kyodo News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261202-0922-03",
-      "published_ist": "2026-12-02T06:14:00+05:30",
-      "headline": "Ukraine shanti vaarta me 'badi pragati'",
-      "detail": "Trump ke doot Jared Kushner ne Senate briefing ke baad kaha Ukraine shanti vaarta me 'badi pragati' hui; Zelensky ne Trump se mulakat ki taiyari ki baat kahi.",
-      "category": "World",
-      "exam_angle": "Ukraine; Russia; Geneva peace plan; Kushner; Witkoff; security guarantees",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/trump-envoy-says-progress-made-in-ukraine-talks-democrats-skeptical-3014840",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "Reuters",
-        "Xinhua"
       ],
       "image": null,
       "image_credit": null
