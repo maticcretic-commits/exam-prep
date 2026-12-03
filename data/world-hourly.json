@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-03T17:23:29+05:30",
+ "updated_ist": "2026-12-03T18:27:56+05:30",
  "items": [
   {
    "id": "world-20261203-1722-01",
@@ -22,6 +22,24 @@
    "image_credit": null
   },
   {
+   "id": "world-20261203-1622-01",
+   "published_ist": "2026-12-03T13:47:00+05:30",
+   "headline": "Ukraine ne Russia par saikdon drone chhode",
+   "detail": "Russia ne kaha usne 918 drone giraye, Moscow ke paas 66; Rostov me train seva thapp hui.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh; drone yuddh",
+   "source": "CNA",
+   "source_url": "https://www.channelnewsasia.com/world/ukraine-hits-russia-hundreds-drones-6601536",
+   "genuineness": "verified",
+   "outlets": [
+    "Channel News Asia",
+    "Arab News",
+    "ETV Bharat"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261203-1722-02",
    "published_ist": "2026-12-03T12:41:00+05:30",
    "headline": "Poland ne Russian jasusi viman roka",
@@ -36,24 +54,6 @@
     "Kyiv Independent",
     "Ukrinform",
     "MIA"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1622-01",
-   "published_ist": "2026-12-03T13:47:00+05:30",
-   "headline": "Ukraine ne Russia par saikdon drone chhode",
-   "detail": "Russia ne kaha usne 918 drone giraye, Moscow ke paas 66; Rostov me train seva thapp hui.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; drone yuddh",
-   "source": "CNA",
-   "source_url": "https://www.channelnewsasia.com/world/ukraine-hits-russia-hundreds-drones-6601536",
-   "genuineness": "verified",
-   "outlets": [
-    "Channel News Asia",
-    "Arab News",
-    "ETV Bharat"
    ],
    "image": null,
    "image_credit": null
@@ -79,63 +79,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261203-1622-03",
-   "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "Israel ne West Bank me 6 basti chaukiyan girayi",
-   "detail": "Sena ne kaha Ramallah ke paas bina manjuri bani 6 chaukiyan girayi, 13 basne wale giraftar; charch par hamlo ke baad karwai.",
-   "category": "World",
-   "exam_angle": "Israel-Palestine; West Bank",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/israeli-troops-demolish-six-settler-outposts-military-says-rare-west-bank-2026-12-02/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Arab News",
-    "An-Nahar",
-    "Haaretz"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1622-04",
-   "published_ist": "2026-12-02T12:57:00+05:30",
-   "headline": "Beijing me Kim aur Xi ki shikhar baithak",
-   "detail": "Kim ki pehli rajkiya China yatra par dono ne sarvbhaumikta aur suraksha ki raksha par sahmati jatai.",
-   "category": "World",
-   "exam_angle": "China-North Korea sambandh",
-   "source": "Yonhap",
-   "source_url": "https://m-en.yna.co.kr/view/AEN20261202001455315",
-   "genuineness": "verified",
-   "outlets": [
-    "Yonhap",
-    "Asia News Network",
-    "Korea JoongAng Daily",
-    "Korea Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1622-05",
-   "published_ist": "2026-12-02T12:02:00+05:30",
-   "headline": "PNG ne Bougainville ki azadi thukrayi",
-   "detail": "Sansad ne 81-25 se 2019 janmat sangrah ko manjur karne se mana kiya; 97.7% ne azadi ke paksh me vote diya tha.",
-   "category": "World",
-   "exam_angle": "Bougainville janmat sangrah; alagavvad",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Nikkei Asia",
-    "Channel News Asia",
-    "NBC Papua New Guinea"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261203-1522-01",
    "published_ist": "2026-12-03T10:03:00+05:30",
    "headline": "Nepal baadh: mrityu sankhya 5,366 hui",
@@ -148,6 +91,25 @@
    "outlets": [
     "Agence France-Presse",
     "The Hindu"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-1822-01",
+   "published_ist": "2026-12-03T10:00:00+05:30",
+   "headline": "Pakistan Houthi hamlo par Saudi ka saath dega",
+   "detail": "Raksha mantri Khawaja Asif ne kaha Pakistan jald hi Houthi hamlo ke jawab me Saudi Arabia ke saath khada hoga; sena ki ek tukdi pehle hi Riyadh ke liye ravaana ho chuki hai.",
+   "category": "World",
+   "exam_angle": "Pakistan-Saudi Arabia; Makkah raksha samjhauta; Houthi",
+   "source": "PTI",
+   "source_url": "https://www.telegraphindia.com/world/pakistan-vows-to-help-saudi-arabia-counter-houthi-attacks-cites-treaty-and-religious-duty/cid/2192500",
+   "genuineness": "verified",
+   "outlets": [
+    "PTI",
+    "Business Standard",
+    "Pakistan Today",
+    "The Nation"
    ],
    "image": null,
    "image_credit": null
@@ -232,6 +194,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261203-1822-02",
+   "published_ist": "2026-12-03T04:03:00+05:30",
+   "headline": "Israel: Eisenkot-Netanyahu me ekta par takrar",
+   "detail": "Sarkar banane ki koshish me Eisenkot ne kaha Netanyahu ne ekta sarkar par thos baat-cheet se mana kar diya; 6 December tak sarkar banane ki samay-seema hai.",
+   "category": "World",
+   "exam_angle": "Israel; Gadi Eisenkot; Benjamin Netanyahu; sarkar gathan",
+   "source": "AP",
+   "source_url": "https://www.dtnext.in/news/world/eisenkot-and-netanyahu-trade-accusations-as-clock-ticks-on-forming-a-new-government-in-israel",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "Haaretz",
+    "The Jerusalem Post",
+    "ANI"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261203-1522-05",
    "published_ist": "2026-12-03T03:22:00+05:30",
    "headline": "Beirut me Hezbollah samarthakon ka dusri shaam pradarshan",
@@ -263,6 +244,24 @@
     "Reuters",
     "Al Jazeera",
     "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261203-1822-03",
+   "published_ist": "2026-12-02T21:00:00+05:30",
+   "headline": "Gaza toofan me 20,000 tent doobe",
+   "detail": "Sardi ke toofan me Gaza me 20,000 se zyada tent doob gaye ya kharab hue; Nasser Hospital ki emergency seva band hui aur 2,000 imaratein girne ke khatre me hain.",
+   "category": "World",
+   "exam_angle": "Gaza; sardiyon ka toofan; manaviya sankat",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Haaretz",
+    "Anadolu"
    ],
    "image": null,
    "image_credit": null
@@ -325,135 +324,39 @@
    "image_credit": null
   },
   {
-   "id": "world-20261203-1522-04",
+   "id": "world-20261203-1822-04",
    "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "Trump ne Syria ko sainya sahayata ki manjuri di",
-   "detail": "Trump ne Syria ko Ameriki sainya sahayata, hathiyar aur seva paane ke yogya ghoshit kiya; turant hathiyar bhejne ki baat nahi.",
+   "headline": "Canada ke raksha portal par AI cyber hamla",
+   "detail": "NEXCOL pranali me ghuspaith se lagbhag 1,25,000 dastavez prabhavit hue aur 4,600 logon-sangathanon ko suchit kiya gaya; AI wale auzaron ke istemal ka shak hai.",
    "category": "World",
-   "exam_angle": "Amerika-Syria sambandh; pratibandh hatana",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/trump-clears-syria-receive-us-military-assistance-latest-step-towards-2026-12-02/",
+   "exam_angle": "Canada; NEXCOL; AI cyber hamla; raksha niryat niyantran",
+   "source": "AIN",
+   "source_url": "https://en.ain.ua/2026/12/02/hackers-stole-more-than-125000-files-from-the-canadian-governments-defence-export-system/",
    "genuineness": "verified",
    "outlets": [
-    "Reuters",
-    "The Jerusalem Post",
-    "Gulf News"
+    "AIN",
+    "The Canadian Press",
+    "1arabia",
+    "Global Affairs Canada"
    ],
    "image": null,
    "image_credit": null
   },
   {
-   "id": "world-20261203-1222-02",
+   "id": "world-20261203-1822-05",
    "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "UAE Sudan shanti Quad se alag hua",
-   "detail": "UAE ne turant prabhav se Sudan yuddh khatm karne wale chaar-deshiya Quad se hatne ki ghoshna ki; tatkal yuddh-viram aur nagrik sarkar par sahmati na banne ka hawala diya, Quad me ab America, Saudi Arabia aur Egypt bache.",
+   "headline": "Gambia me kanche se rashtrapati chunav",
+   "detail": "5 December ko Gambia me rashtrapati chunav hoga; matdata kagaz ki jagah kancha drum me dalenge, aur Barrow teesre karyakal ke liye maidan me hain.",
    "category": "World",
-   "exam_angle": "Sudan; UAE; Quad; RSF; yuddh-viram",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "Arab News",
-    "Gulf News",
-    "UAE Foreign Ministry"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1222-03",
-   "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "Congress me Nvidia CEO Huang se sawal-jawab",
-   "detail": "Nvidia CEO Jensen Huang ne Congress me kaha unhone sandigdh Chinese jasus Alice Huang ko koi gupt jankari nahi di; sansadon ne unke jawab ko asantoshjanak bataya, aur unhone mana ki kuch pratibandhit chip China pahunche.",
-   "category": "World",
-   "exam_angle": "Nvidia; Jensen Huang; US Congress; chip export control; China",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Le Monde",
-    "The Hindu",
-    "Moneycontrol"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1222-04",
-   "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "November 2026: duniya pehli baar 2°C paar",
-   "detail": "Copernicus ke aankdon ke mutabik November 2026 ka ausat tapman pre-industrial star se 2.05°C zyada raha — pehla mahina jab duniya 2°C ki seema paar kar gayi, Paris Agreement ki upari seema se 0.05°C upar.",
-   "category": "World",
-   "exam_angle": "Copernicus; Paris Agreement; 2°C; El Niño; climate change",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "AFP",
-    "AP",
-    "The Hindu",
-    "Business Standard",
-    "Dawn"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1222-05",
-   "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "Hasina ki wapsi par giraftari ki dhamki",
-   "detail": "Bangladesh ke PM Tarique Rahman ke sahayak Rashed Khan ne kaha Hasina lautin to giraftar hongi aur maut ki saza live dikhane ka dawa kiya; Hasina ne 16 December ki wapsi taal kar 31 December tak lautne ki baat kahi.",
-   "category": "World",
-   "exam_angle": "Sheikh Hasina; Bangladesh; Tarique Rahman; death sentence; Victory Day",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/hasina-delays-december-return-to-bangladesh-amid-unrest/article71771864.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "The Economic Times",
-    "Moneycontrol",
-    "NDTV"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1122-01",
-   "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "NATO me Russian missile rokne par matbhed",
-   "detail": "Poland ne prastav diya ki NATO sahyogi Ukraine ke upar se aane wale Russian missile girayein; America ke Rubio ne yuddh phailne ki chetavni di, sahyogiyon me is par sahmati nahi bani.",
-   "category": "World",
-   "exam_angle": "NATO; Poland; Russia-Ukraine war; Marco Rubio; Mark Rutte",
+   "exam_angle": "Gambia; marble voting; Adama Barrow",
    "source": "AP",
-   "source_url": "https://www.military.com/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+   "source_url": "https://dailypioneer.com/world/gambians-prepare-to-vote-with-marbles-as-president-seeks-third-term",
    "genuineness": "verified",
    "outlets": [
     "AP",
-    "EUobserver",
-    "Brussels Signal",
-    "AFP"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261203-1122-05",
-   "published_ist": "2026-12-02T18:00:00+05:30",
-   "headline": "Putin: Armenia EU ya Moscow chune",
-   "detail": "Kremlin me Putin ne PM Pashinyan se kaha Armenia ek saath EU aur Russia ke netritva wale Eurasian Economic Union dono ka sadasya nahi reh sakta; Pashinyan ne kaha Armenia ko Russian sainya adde ki zaroorat nahi.",
-   "category": "World",
-   "exam_angle": "Armenia; Russia; EU; EAEU; Nikol Pashinyan; Gyumri base",
-   "source": "The New Indian Express",
-   "source_url": "https://www.newindianexpress.com/world/2026/Dec/02/armenian-pm-to-meet-putin-as-ties-fray",
-   "genuineness": "verified",
-   "outlets": [
-    "The New Indian Express",
-    "ITDC India",
-    "AzerNews",
-    "NEWS.am"
+    "Modern Ghana",
+    "Talk Africa",
+    "African Elections"
    ],
    "image": null,
    "image_credit": null
