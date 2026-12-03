@@ -1,6 +1,105 @@
 {
-  "updated_ist": "2026-12-03T11:23:44+05:30",
+  "updated_ist": "2026-12-03T12:24:12+05:30",
   "items": [
+    {
+      "id": "world-20261203-1222-01",
+      "published_ist": "2026-12-03T04:29:00+05:30",
+      "headline": "Houthi missile ka malba Riyadh me gira",
+      "detail": "Saudi hawai raksha ne Riyadh ki ore aaye Houthi cruise missile ko rok kar gira diya; malba ek office tower par gira aur 2 Saudi aur 2 Egyptian nagrik ghayal hue, chotein halki se madhyam hain.",
+      "category": "World",
+      "exam_angle": "Houthi; Saudi Arabia; Riyadh; cruise missile; Saudi Civil Defence",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Arab News",
+        "Reuters",
+        "Gulf News",
+        "Al Arabiya",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1222-02",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "UAE Sudan shanti Quad se alag hua",
+      "detail": "UAE ne turant prabhav se Sudan yuddh khatm karne wale chaar-deshiya Quad se hatne ki ghoshna ki; tatkal yuddh-viram aur nagrik sarkar par sahmati na banne ka hawala diya, Quad me ab America, Saudi Arabia aur Egypt bache.",
+      "category": "World",
+      "exam_angle": "Sudan; UAE; Quad; RSF; yuddh-viram",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "Arab News",
+        "Gulf News",
+        "UAE Foreign Ministry"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1222-03",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Congress me Nvidia CEO Huang se sawal-jawab",
+      "detail": "Nvidia CEO Jensen Huang ne Congress me kaha unhone sandigdh Chinese jasus Alice Huang ko koi gupt jankari nahi di; sansadon ne unke jawab ko asantoshjanak bataya, aur unhone mana ki kuch pratibandhit chip China pahunche.",
+      "category": "World",
+      "exam_angle": "Nvidia; Jensen Huang; US Congress; chip export control; China",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Le Monde",
+        "The Hindu",
+        "Moneycontrol"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1222-04",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "November 2026: duniya pehli baar 2°C paar",
+      "detail": "Copernicus ke aankdon ke mutabik November 2026 ka ausat tapman pre-industrial star se 2.05°C zyada raha — pehla mahina jab duniya 2°C ki seema paar kar gayi, Paris Agreement ki upari seema se 0.05°C upar.",
+      "category": "World",
+      "exam_angle": "Copernicus; Paris Agreement; 2°C; El Niño; climate change",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "AP",
+        "The Hindu",
+        "Business Standard",
+        "Dawn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-1222-05",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Hasina ki wapsi par giraftari ki dhamki",
+      "detail": "Bangladesh ke PM Tarique Rahman ke sahayak Rashed Khan ne kaha Hasina lautin to giraftar hongi aur maut ki saza live dikhane ka dawa kiya; Hasina ne 16 December ki wapsi taal kar 31 December tak lautne ki baat kahi.",
+      "category": "World",
+      "exam_angle": "Sheikh Hasina; Bangladesh; Tarique Rahman; death sentence; Victory Day",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/hasina-delays-december-return-to-bangladesh-amid-unrest/article71771864.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "The Economic Times",
+        "Moneycontrol",
+        "NDTV"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261203-1122-01",
       "published_ist": "2026-12-02T18:00:00+05:30",
@@ -16,65 +115,6 @@
         "EUobserver",
         "Brussels Signal",
         "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1122-02",
-      "published_ist": "2026-12-01T18:00:00+05:30",
-      "headline": "Warren Buffett 96 saal ki umr me nidhan",
-      "detail": "Berkshire Hathaway ne ghoshna ki 'Oracle of Omaha' Warren Buffett ka 1 December ko 96 saal ki umr me nidhan ho gaya; unhone 1965 se company ko duniya ke sabse bade samuhon me badla, Greg Abel ab CEO hain.",
-      "category": "World",
-      "exam_angle": "Warren Buffett; Berkshire Hathaway; Oracle of Omaha; Greg Abel",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "Berkshire Hathaway",
-        "The Hindu",
-        "Nikkei Asia",
-        "Business Standard",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1122-03",
-      "published_ist": "2026-12-01T18:00:00+05:30",
-      "headline": "'Slopaganda' Oxford Word of the Year 2026",
-      "detail": "Oxford University Press ne 'slopaganda' ko 2026 ka Word of the Year chuna — AI se bani halki prachar samagri jo online tezi se phailti hai; iska istemal pichhle saal 1,300% badha.",
-      "category": "World",
-      "exam_angle": "Oxford Word of the Year 2026; slopaganda; AI; OUP",
-      "source": "Moneycontrol",
-      "source_url": "https://www.moneycontrol.com/shorts/education/slopaganda-is-oxford-word-of-the-year-2026-what-does-the-term-mean-and-how-is-ai-spreading-propaganda",
-      "genuineness": "verified",
-      "outlets": [
-        "Oxford University Press",
-        "Moneycontrol",
-        "The Economic Times",
-        "1440"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1122-04",
-      "published_ist": "2026-12-01T18:00:00+05:30",
-      "headline": "Michael Caine 93 saal ki umr me nidhan",
-      "detail": "Do baar Oscar jeetne wale British abhineta Michael Caine ka 1 December ko London me ghar par 93 saal ki umr me nidhan ho gaya; unka career lagbhag 200 filmon tak phaila.",
-      "category": "World",
-      "exam_angle": "Michael Caine; Oscar; Alfie; The Dark Knight",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/01/entertainment/michael-caine-death?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Le Monde",
-        "WSJ",
-        "USA Today",
-        "The Daily Star"
       ],
       "image": null,
       "image_credit": null
@@ -114,65 +154,6 @@
         "Eyewitness News",
         "Xinhua",
         "Free Malaysia Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1025-01",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "PNG ne Bougainville ki azadi thukrai",
-      "detail": "Papua New Guinea ki sansad ne 81-25 se Bougainville ki azadi ke 2019 janmat ko manzoori dene se mana kar diya, jisme 97.7% matdano ne alag hone ke paksh me vote diya tha.",
-      "category": "World",
-      "exam_angle": "Bougainville; Papua New Guinea; 2019 referendum; 97.7%",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence",
-      "genuineness": "verified",
-      "outlets": [
-        "Nikkei Asia",
-        "Al Jazeera",
-        "Channel News Asia",
-        "NBC PNG",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1025-03",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "UNGA: Israel Filasteen se kabza khatm kare",
-      "detail": "UN Mahasabha ne 151-8 se prastav pass kar Israel se Filasteeni kshetra me 'gair-kanuni' upasthiti khatm karne aur do-rajya samadhan ka samarthan karne ko kaha; America aur Israel ne virodh me vote diya.",
-      "category": "World",
-      "exam_angle": "UNGA; Palestine; two-state solution; 151-8 vote",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Ahram Online",
-        "Anadolu Agency",
-        "The Express Tribune",
-        "Qatar Tribune"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1025-04",
-      "published_ist": "2026-12-02T10:30:00+05:30",
-      "headline": "Estonia hawai kshetra me 39 Ukrainian drone",
-      "detail": "Estonia ke raksha mantri Martin Herem ne bataya ki is saal 39 Ukrainian drone desh ke hawai kshetra me aaye, jinme se 6 zameen par gire; unke mutabik ye galti se bhatke the, jaanboojhkar nahi.",
-      "category": "World",
-      "exam_angle": "Estonia; NATO; Ukraine; drone; Martin Herem",
-      "source": "Ukrainska Pravda",
-      "source_url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065614/",
-      "genuineness": "verified",
-      "outlets": [
-        "Ukrainska Pravda",
-        "ERR",
-        "Daily Baltic",
-        "European Pravda"
       ],
       "image": null,
       "image_credit": null
