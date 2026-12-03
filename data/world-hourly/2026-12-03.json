@@ -134,6 +134,85 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261203-0822-01",
+      "published_ist": "2026-12-02T17:55:00+05:30",
+      "headline": "China ne antariksh hathiyar test kiya",
+      "detail": "Pentagon ne pushti ki ki China ne October ke aakhir me ek orbital kinetic hathiyar test kiya, jo doosre satellite par missile ya projectile se hamla kar sakta hai; Beijing ne iski pushti nahi ki hai.",
+      "category": "World",
+      "exam_angle": "China; space weapon; Pentagon; US Space Force; orbital kinetic weapon",
+      "source": "The Hindu BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/news/world/pentagon-says-china-recently-tested-space-weapon/article71767673.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "Le Monde",
+        "The Guardian",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0822-02",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "US Supreme Court me AR-15 pratibandh par sunvai",
+      "detail": "Court ne Connecticut aur Cook County ke AR-15 pratibandh par do ghante se zyada sunvai ki; chaar conservative nyayadhish pratibandh ke khilaf dikhe, teen liberal samarthan me, faisla June ke ant tak aane ki ummeed hai.",
+      "category": "World",
+      "exam_angle": "US Supreme Court; Second Amendment; AR-15; gun control; Connecticut; Cook County",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/united-states/us-supreme-court-conservatives-sceptical-of-bans-on-assault-rifles",
+      "genuineness": "verified",
+      "outlets": [
+        "AP",
+        "Bloomberg Law",
+        "The Straits Times",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0822-03",
+      "published_ist": "2026-12-01T02:16:00+05:30",
+      "headline": "Lebanon me Assad ke general ki giraftari",
+      "detail": "Lebanon ne Assad ke saabiq general Bassam al-Hassan ko French warrant par giraftar kiya; un par 2013 ke Ghouta chemical hamle aur patrakar Austin Tice ke agwa ka aarop hai.",
+      "category": "World",
+      "exam_angle": "Syria; Austin Tice; Ghouta chemical attack; France; Interpol; Bassam al-Hassan",
+      "source": "NPR",
+      "source_url": "https://www.wcmu.org/national-world-news/2026-11-30/former-syrian-general-wanted-for-crimes-against-humanity-arrested-in-lebanon",
+      "genuineness": "verified",
+      "outlets": [
+        "NPR",
+        "BBC",
+        "Al Jazeera",
+        "The Times of Israel",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261203-0622-01",
+      "published_ist": "2026-12-02T18:00:00+05:30",
+      "headline": "Ukraine hamlo me 24 mare, dutavas ko nuksan",
+      "detail": "Russia ke din-bhar ke drone hamlo me pure Ukraine me kam se kam 24 log mare aur 90 ghayal hue; Kyiv kshetra me 10 aur Kharkiv bus station par 6 mare, German dutavas ko nuksan pahuncha. (Updated: pehle Kyiv me 9 marne ki khabar thi.)",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; Kyiv; German Embassy; Geran-5 drone",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "The Straits Times",
+        "Arab News",
+        "New York Post",
+        "The Times of India"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
