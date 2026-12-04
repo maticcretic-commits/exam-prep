@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 198,
+   "video_hi": "uQjYq2pVAXw",
+   "video_hinglish": "uQjYq2pVAXw",
+   "capsules": [
+    {
+     "id": "ca-ep198-s1",
+     "headline_hi": "RBI ne repo rate pachaas basis point badhaya",
+     "headline_hinglish": "RBI ne repo rate pachaas basis point badhaya",
+     "detail_hi": "Repo rate paanch dashamlav paanch se chhe pratishat hua; mehngai chhe pratishat se upar hai.",
+     "detail_hinglish": "Repo rate paanch dashamlav paanch se chhe pratishat hua; mehngai chhe pratishat se upar hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep198-s2",
+     "headline_hi": "Navy Day par Kochi mein shakti pradarshan",
+     "headline_hinglish": "Navy Day par Kochi mein shakti pradarshan",
+     "detail_hi": "Ernakulam Wharf par yuddhpot, MARCOS aur drone show; bees jahaz Arab Sagar mein tainaat.",
+     "detail_hinglish": "Ernakulam Wharf par yuddhpot, MARCOS aur drone show; bees jahaz Arab Sagar mein tainaat.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep198-s3",
+     "headline_hi": "Kuno mein cheete ke chaar shavak paida hue",
+     "headline_hinglish": "Kuno mein cheete ke chaar shavak paida hue",
+     "detail_hi": "Botswana ki KOMG 2 ne chaar December ko janm diya; Bharat mein cheeton ki sankhya chhiyaasath hui.",
+     "detail_hinglish": "Botswana ki KOMG 2 ne chaar December ko janm diya; Bharat mein cheeton ki sankhya chhiyaasath hui.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep198-s4",
+     "headline_hi": "UP PCS pariksha chhe December ko hi hogi",
+     "headline_hinglish": "UP PCS pariksha chhe December ko hi hogi",
+     "detail_hi": "Allahabad High Court ne rok se mana kiya; aath lakh unasi hazaar ummidwaar, parinaam par rok.",
+     "detail_hinglish": "Allahabad High Court ne rok se mana kiya; aath lakh unasi hazaar ummidwaar, parinaam par rok.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep198-s5",
+     "headline_hi": "CAT 2026 ki answer key jaari hui",
+     "headline_hinglish": "CAT 2026 ki answer key jaari hui",
+     "detail_hi": "IIM Indore ne teen December ko key jaari ki; aapatti aath se dus December tak.",
+     "detail_hinglish": "IIM Indore ne teen December ko key jaari ki; aapatti aath se dus December tak.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep198-mcq",
+    "q_hi": "RBI ne repo rate mein kitni badhotri ki hai?",
+    "q_hinglish": "RBI ne repo rate mein kitni badhotri ki hai?",
+    "options_hi": [
+     "25 basis point",
+     "50 basis point",
+     "75 basis point",
+     "100 basis point"
+    ],
+    "options_hinglish": [
+     "25 basis point",
+     "50 basis point",
+     "75 basis point",
+     "100 basis point"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
