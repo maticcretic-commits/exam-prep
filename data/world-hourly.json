@@ -1,6 +1,95 @@
 {
-  "updated_ist": "2026-12-04T06:26:05+05:30",
+  "updated_ist": "2026-12-04T07:27:40+05:30",
   "items": [
+    {
+      "id": "world-20261204-0722-01",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Kim ki China yatra khatm, ghar laute",
+      "detail": "Kim Jong Un apni pehli rajkiya China yatra poori karke subah train se North Korea laute; KCNA ke mutabik yatra se dono deshon ke sambandh naye daur me pahunche.",
+      "category": "World",
+      "exam_angle": "North Korea; Kim Jong Un; China; Xi Jinping; pehli rajkiya yatra",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/north-koreas-kim-says-china-visit-advanced-ties-new-stage-returns-home-2026-12-03/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "KCNA"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0722-02",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Nvidia CEO se Senate me chip par sawal",
+      "detail": "Nvidia ke CEO Jensen Huang ne US Senate me mana ki unke AI chip wale computer China taskari ho rahe hain; dono dalon ke senators ne rashtriya suraksha par sawal uthaye.",
+      "category": "World",
+      "exam_angle": "Nvidia; Jensen Huang; AI chip; China; US Senate; niryaat niyantran",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "WSJ"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0722-03",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "France ka sabse garam saal 2026",
+      "detail": "Météo-France ke mutabik France me 2026 ka ausat tapman 15°C raha, 1900 se sabse garam saal; is saal lagbhag ek lakh hectare jungle aag me jal gaya.",
+      "category": "World",
+      "exam_angle": "France; Météo-France; jalvayu parivartan; heatwave; Copernicus",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/france-sweltered-through-hottest-year-record-2026-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0722-04",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Haiti me gang se bijli kendra wapas",
+      "detail": "Haiti ke suraksha balon aur El Salvador ke sainikon ne Carrefour me gang ke kabze se bijli kendra aur Coast Guard mukhyalaya wapas liya; Rashtrapati Bukele ne ise badi jeet bataya.",
+      "category": "World",
+      "exam_angle": "Haiti; El Salvador; Nayib Bukele; Carrefour; gang hinsa",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "SBS"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0722-05",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Mauritania naav haadsa, 100 se zyada mare",
+      "detail": "Senegal se Spain ja rahi pravasi naav Mauritania ke paas palat gayi, 100 se zyada log mare; IOM ke mutabik naav me khana-paani khatm ho gaya tha.",
+      "category": "World",
+      "exam_angle": "Senegal; Mauritania; Canary Islands; IOM; pravasi marg",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/12/1168916",
+      "genuineness": "verified",
+      "outlets": [
+        "UN News",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261204-0622-01",
       "published_ist": "2026-12-03T17:31:00+05:30",
@@ -342,100 +431,6 @@
         "The Straits Times",
         "Fox News",
         "The New Indian Express"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1722-01",
-      "published_ist": "2026-12-03T15:34:00+05:30",
-      "headline": "Istanbul ke paas malvahak jahaz fasa",
-      "detail": "Toofan me Alya Beren jahaz Kilyos tat par atak gaya aur pani bharne laga; 10 navik surakshit nikale gaye.",
-      "category": "World",
-      "exam_angle": "Bosphorus samudri marg; nauvahan suraksha",
-      "source": "Qatar Tribune",
-      "source_url": "https://www.qatar-tribune.com/article/267631/world/storm-drives-freighter-ashore-off-istanbul-rescue-team-dispatched",
-      "genuineness": "verified",
-      "outlets": [
-        "Qatar Tribune",
-        "Türkiye Today",
-        "Safety4Sea",
-        "Gulf News",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1622-01",
-      "published_ist": "2026-12-03T13:47:00+05:30",
-      "headline": "Ukraine ne Russia par saikdon drone chhode",
-      "detail": "Russia ne kaha usne 918 drone giraye, Moscow ke paas 66; Rostov me train seva thapp hui.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; drone yuddh",
-      "source": "CNA",
-      "source_url": "https://www.channelnewsasia.com/world/ukraine-hits-russia-hundreds-drones-6601536",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "Arab News",
-        "ETV Bharat"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1722-02",
-      "published_ist": "2026-12-03T12:41:00+05:30",
-      "headline": "Poland ne Russian jasusi viman roka",
-      "detail": "Baltic Sagar me Il-20 viman transponder band aur bina flight plan ke mila, Polish ladaku vimanon ne use lautaya; do din me dusri aisi ghatna.",
-      "category": "World",
-      "exam_angle": "NATO-Russia tanav; Baltic suraksha",
-      "source": "Militarnyi",
-      "source_url": "https://militarnyi.com/en/news/polish-fighter-jets-intercept-russian-il-20-40-km-from-the-eba-city/",
-      "genuineness": "verified",
-      "outlets": [
-        "Militarnyi",
-        "Kyiv Independent",
-        "Ukrinform",
-        "MIA"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1622-02",
-      "published_ist": "2026-12-03T12:20:00+05:30",
-      "headline": "Kyiv mall hamle me 4 mare",
-      "detail": "Obolon jile ke shopping centre ki chhat par hamla hua, aag lagi; 4 mare, 7 se zyada ghayal — teesre din lagatar hamle.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; nagrik lakshya",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Kyiv Independent",
-        "Kyiv Post",
-        "AsiaOne",
-        "Ukrainska Pravda"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1522-01",
-      "published_ist": "2026-12-03T10:03:00+05:30",
-      "headline": "Nepal baadh: mrityu sankhya 5,366 hui",
-      "detail": "August ki glacial baadh me lapata 3,915 logon ko Nepal ne mrit ghoshit kiya, kul mrityu sankhya 5,366 hui.",
-      "category": "World",
-      "exam_angle": "GLOF; Nepal-China seema; aapda prabandhan",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Agence France-Presse",
-        "The Hindu"
       ],
       "image": null,
       "image_credit": null
