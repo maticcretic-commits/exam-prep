@@ -1,6 +1,42 @@
 {
-  "updated_ist": "2026-12-04T18:35:00+05:30",
+  "updated_ist": "2026-12-04T19:30:00+05:30",
   "items": [
+    {
+      "id": "world-20261204-1922-01",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Papua dangon me 64 mare, hazaron beghar",
+      "detail": "Indonesia ke Papua me swatantrata se jude do din ke dangon me 64 log mare gaye, 69 ghayal hue; police ke mutabik 11,100 se zyada log beghar hue, sabse zyada 39 mautein Wamena me hui.",
+      "category": "World",
+      "exam_angle": "Indonesia; Papua; Wamena; danga; visthapit",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AP",
+        "Channel News Asia",
+        "Moneycontrol"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-1922-02",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Iran nakabandi me 163 jahaz wapas mode",
+      "detail": "US Central Command ne kaha 3 December tak uski sena ne Iran ke bandargahon ki nakabandi me 163 vyaparik jahaz wapas mode; USS Donald Cook aur USS Wayne E. Meyer gasht par hain.",
+      "category": "World",
+      "exam_angle": "America; Iran; CENTCOM; nakabandi; Hormuz",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+      "genuineness": "verified",
+      "outlets": [
+        "Gulf News",
+        "Sabq",
+        "Middle East Eye"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261204-1823-01",
       "published_ist": "2026-12-04T15:30:00+05:30",
@@ -399,44 +435,6 @@
         "UN News",
         "Le Monde",
         "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1322-03",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Serbia: Vucic ki party ne chunav boycott kiya",
-      "detail": "Serbia ki satta se hati SNS party ne 27 December ke rashtrapati chunav ka boycott kiya; Student List ke ummidwar Radomir Saicic ab sabse aage hain.",
-      "category": "World",
-      "exam_angle": "Serbia; Aleksandar Vučić; Student List; Radomir Saičić",
-      "source": "Economic Times",
-      "source_url": "https://economictimes.indiatimes.com/news/international/world-news/serbias-ex-leader-to-boycott-presidential-vote-upping-chances-for-students-candidate/articleshow/136437960.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Arab News",
-        "Euronews",
-        "DPA"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1322-04",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Poland ko Kremlin ki jawabi chetavni",
-      "detail": "Kremlin ne kaha Ukraine ke upar Russian missile girane par Poland ko 'symmetrical' jawab milega; NATO me is prastav par abhi sahmati nahi hai.",
-      "category": "World",
-      "exam_angle": "Russia; Poland; NATO; Dmitry Peskov; missile interception",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
-      "genuineness": "verified",
-      "outlets": [
-        "Kyiv Independent",
-        "AFP",
-        "Interfax",
-        "Reuters"
       ],
       "image": null,
       "image_credit": null
