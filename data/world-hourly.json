@@ -1,6 +1,96 @@
 {
-  "updated_ist": "2026-12-04T08:26:38+05:30",
+  "updated_ist": "2026-12-04T09:25:12+05:30",
   "items": [
+    {
+      "id": "world-20261204-0922-01",
+      "published_ist": "2026-12-04T06:30:00+05:30",
+      "headline": "Kyiv me teesre din hamla, mall par strike",
+      "detail": "Russia ke teesre din ke hamlo me Kyiv ke ek shopping mall par strike hui, chaar log mare gaye.",
+      "category": "World",
+      "exam_angle": "Ukraine; Kyiv; Russia; shopping mall strike",
+      "source": "Malay Mail",
+      "source_url": "https://www.bangsar.net.my/russian-attacks-on-kyiv-intensify-as-diplomatic-tensions-over-ukraine-mount/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Guardian",
+        "Malay Mail",
+        "Le Temps"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0922-02",
+      "published_ist": "2026-12-03T23:00:00+05:30",
+      "headline": "Mexico me 13 adhikari giraftar, chaar mayor shamil",
+      "detail": "Operation Enjambre me Mexico rajya ke 13 vartaman aur poorv adhikari giraftar hue, jinme chaar maujooda mayor aur do police pramukh shamil hain; jabran vasuli aur apharan ke aarop hain.",
+      "category": "World",
+      "exam_angle": "Mexico; Operation Enjambre; organised crime; extortion",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/mexico-detains-13-public-servants-probes-links-organized-crime-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "El País",
+        "Milenio"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0922-03",
+      "published_ist": "2026-12-03T23:00:00+05:30",
+      "headline": "Bolton ko paanch saal ki saza ki maang",
+      "detail": "America ke poorv rashtriya suraksha salaahkar John Bolton ko aaj saza sunayi jayegi; abhiyojakon ne classified jaankari rakhne ke mamle me paanch saal ki jail ki maang ki hai.",
+      "category": "World",
+      "exam_angle": "United States; John Bolton; Espionage Act; classified documents",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "AFP",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0922-04",
+      "published_ist": "2026-12-04T06:30:00+05:30",
+      "headline": "Russia ne UK-France ke rajdooton ko bulaya",
+      "detail": "Russia ne Britain aur France ke rajdooton ko Moscow me bulaya; farzi transcript par vivad hai jisme Macron aur Britain ke PM ki baatchit ka daava hai, dono deshon ne use jhootha bataya.",
+      "category": "World",
+      "exam_angle": "Russia; United Kingdom; France; Ukraine war diplomacy",
+      "source": "Malay Mail",
+      "source_url": "https://www.bangsar.net.my/russian-attacks-on-kyiv-intensify-as-diplomatic-tensions-over-ukraine-mount/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "The Guardian",
+        "Malay Mail"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0922-05",
+      "published_ist": "2026-12-04T06:00:00+05:30",
+      "headline": "Russia ne America ko patrakar par chetavni di",
+      "detail": "Russia ne America se Channel One ke patrakar Mikhail Akinchenko ko turant riha karne ki maang ki; Moscow ne kaha ki rihaai na hui to jawabi kadam uthaye jayenge.",
+      "category": "World",
+      "exam_angle": "Russia; United States; press freedom; Channel One",
+      "source": "Reuters",
+      "source_url": "https://www.devdiscourse.com/article/international/4016255-reuters-world-news-summary",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Guardian",
+        "Vietnam.vn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261204-0822-01",
       "published_ist": "2026-12-03T23:00:00+05:30",
@@ -339,95 +429,6 @@
         "WMO",
         "Reuters",
         "UN News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-2122-04",
-      "published_ist": "2026-12-03T09:46:00+05:30",
-      "headline": "Malaysia ke poorv PM Muhyiddin bari",
-      "detail": "Kuala Lumpur High Court ne poorv PM Muhyiddin Yassin ko rajadroh ke aarop se bari kar diya; Pahang ke Sultan ki maafi ke baad abhiyojan ne aarop wapas liya tha.",
-      "category": "World",
-      "exam_angle": "Malaysia; Muhyiddin Yassin; rajadroh kanoon; Pahang Sultan",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/malaysias-ex-pm-muhyiddin-acquitted-sedition-charge-lawyer-says-2026-12-03/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Malaysiakini",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-2122-05",
-      "published_ist": "2026-12-03T02:00:00+05:30",
-      "headline": "Mexico: vipaksh ne chunav aayog me dera dala",
-      "detail": "Mexico me vipakshi sansadon ne chunav aayog INE ke sabha kaksh me tambu laga liye; seat-bantware ke niyamon ke khilaf 6 December ko 45 shaharon me pradarshan ki ghoshna hui.",
-      "category": "World",
-      "exam_angle": "Mexico; INE; chunav sudhar; Morena",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/mexico-lawmakers-camp-inside-electoral-authority-nationwide-protests-planned-2026-12-02/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Journaily"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-2022-01",
-      "published_ist": "2026-12-03T15:00:00+05:30",
-      "headline": "Duterte ke ICC trial me Ressa ki gawahi",
-      "detail": "ICC me Duterte ke khilaf trial ke chauthe din pehli gawah Maria Ressa ne judges ke sawalon ka jawab diya; Duterte ne teen aaropon me khud ko begunah bataya hai.",
-      "category": "World",
-      "exam_angle": "Duterte; ICC; Philippines; Maria Ressa; crimes against humanity",
-      "source": "Inquirer",
-      "source_url": "https://globalnation.inquirer.net/351189/curtain-raiser-duterte-icc-trial-day-4-maria-ressa-faces-judges-questions/amp",
-      "genuineness": "verified",
-      "outlets": [
-        "Inquirer",
-        "Firstpost",
-        "The Independent SG"
-      ],
-      "image": "../images/world/world-20261203-2022-01.jpg",
-      "image_credit": "Inquirer"
-    },
-    {
-      "id": "world-20261203-1922-01",
-      "published_ist": "2026-12-03T18:00:00+05:30",
-      "headline": "Denmark France ke parmanu raksha samjhaute me shamil",
-      "detail": "Denmark ki PM Frederiksen Paris me Macron se mili, parmanu nirodh par sahyog ke ghoshna-patra par hastakshar karne ki yojana hai; Denmark me parmanu hathiyar nahi rakhe jayenge.",
-      "category": "World",
-      "exam_angle": "France parmanu nirodh; European suraksha; NATO",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "EU Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1922-02",
-      "published_ist": "2026-12-03T14:23:00+05:30",
-      "headline": "Hormuz me tanker mine se takraya",
-      "detail": "IRGC ne kaha Hormuz se nikalte samay ek tel tanker samudri mine se takra kar phat gaya aur aag lag gayi; jahaz ki pehchan nahi batayi gayi.",
-      "category": "World",
-      "exam_angle": "Hormuz jaladmaru; Iran-US tanav; samudri suraksha",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Gulf News"
       ],
       "image": null,
       "image_credit": null
