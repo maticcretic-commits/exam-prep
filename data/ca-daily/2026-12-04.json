@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 199,
+   "video_hi": "ykyRizs7jYg",
+   "video_hinglish": "ykyRizs7jYg",
+   "capsules": [
+    {
+     "id": "ca-ep199-s1",
+     "headline_hi": "Amarinder Singh BJP chhod Congress mein laute",
+     "headline_hinglish": "Amarinder Singh BJP chhod Congress mein laute",
+     "detail_hi": "Congress mein wapsi ki; Rahul Gandhi ne unhe BJP ka pasandida neta kaha tha.",
+     "detail_hinglish": "Congress mein wapsi ki; Rahul Gandhi ne unhe BJP ka pasandida neta kaha tha.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep199-s2",
+     "headline_hi": "Bharat ka ek trillion dollar niryaat lakshya",
+     "headline_hinglish": "Bharat ka ek trillion dollar niryaat lakshya",
+     "detail_hi": "2026-27 tak ek trillion dollar niryaat ka lakshya; vaishvik hissedari badhegi.",
+     "detail_hinglish": "2026-27 tak ek trillion dollar niryaat ka lakshya; vaishvik hissedari badhegi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep199-s3",
+     "headline_hi": "NEET-UG cutoff par Supreme Court mein sunvai",
+     "headline_hinglish": "NEET-UG cutoff par Supreme Court mein sunvai",
+     "detail_hi": "Chhatron ki yachika par sunvai hogi; qualifying marks kam karne ki maang hai.",
+     "detail_hinglish": "Chhatron ki yachika par sunvai hogi; qualifying marks kam karne ki maang hai.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep199-s4",
+     "headline_hi": "Atiqa Mir ne FIA Girls on Track jeeta",
+     "headline_hinglish": "Atiqa Mir ne FIA Girls on Track jeeta",
+     "detail_hi": "Italy mein junior category jeeti; aisa karne wali pehli Asian racer bani.",
+     "detail_hinglish": "Italy mein junior category jeeti; aisa karne wali pehli Asian racer bani.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep199-s5",
+     "headline_hi": "BIRAC ne biotech ko 485 crore diye",
+     "headline_hinglish": "BIRAC ne biotech ko 485 crore diye",
+     "detail_hi": "Paanch ventures ko 485.20 crore mile; bioeconomy 195.3 billion dollar ki hui.",
+     "detail_hinglish": "Paanch ventures ko 485.20 crore mile; bioeconomy 195.3 billion dollar ki hui.",
+     "category_hi": "Science",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep199-mcq",
+    "q_hi": "Bharat ne kis vitt varsh tak ek trillion dollar ke niryaat ka lakshya rakha hai?",
+    "q_hinglish": "Bharat ne kis vitt varsh tak ek trillion dollar ke niryaat ka lakshya rakha hai?",
+    "options_hi": [
+     "2025-26",
+     "2027-28",
+     "2026-27",
+     "2028-29"
+    ],
+    "options_hinglish": [
+     "2025-26",
+     "2027-28",
+     "2026-27",
+     "2028-29"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
