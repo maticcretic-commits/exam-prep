@@ -1,6 +1,79 @@
 {
-  "updated_ist": "2026-12-04T16:22:00+05:30",
+  "updated_ist": "2026-12-04T17:24:00+05:30",
   "items": [
+    {
+      "id": "world-20261204-1722-01",
+      "published_ist": "2026-12-03T20:23:00+05:30",
+      "headline": "Trump ne Hegseth hatane ki khabar nakari",
+      "detail": "Trump ne Truth Social par Washington Post ki report ko 'jhoothi' bataya, jisme kaha gaya tha ki ve raksha mantri Pete Hegseth ki jagah kisi aur ko lane par vichar kar rahe hain; unhone kaha ve Hegseth ke kaam se 'bahut khush' hain.",
+      "category": "World",
+      "exam_angle": "USA; Donald Trump; Pete Hegseth; Pentagon; Washington Post",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "USA Today",
+        "Arab News",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-1722-02",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Europe ki garmi se €112 arab ka nuksan",
+      "detail": "2026 ki garmi, sukha aur baadh se EU ki arthvyavastha ko €112 arab ka nuksan hoga, Nature journal me chhapi study ne kaha; France ko sabse zyada €29 arab ka nuksan, aur 2030 tak nuksan €304 arab tak pahunch sakta hai.",
+      "category": "World",
+      "exam_angle": "EU; climate change; heatwave; Nature journal; European Central Bank",
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/en/environment/article/2026/12/04/europe-s-hottest-summer-on-record-estimated-to-cost-nearly-112-billion-with-france-hardest-hit_6794779_114.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Le Monde",
+        "Nature",
+        "The Wall Street Journal",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-1722-03",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Bitcoin ek din me 14% gira",
+      "detail": "Bitcoin 3 December ko ek din me lagbhag 14% girkar $53,000 se neeche aaya, FTX ke baad sabse badi ek-din ki girawat; NSA ki encryption chetavni ke baad $100 arab se zyada crypto bazaar se gaya.",
+      "category": "World",
+      "exam_angle": "Bitcoin; cryptocurrency; NSA; post-quantum cryptography",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "genuineness": "verified",
+      "outlets": [
+        "Decrypt",
+        "Moneycontrol",
+        "Crypto Briefing"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-1722-04",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Estonia me Russian sampatti khareed par rok",
+      "detail": "Estonia ke grih mantralaya ne 1 January 2027 se bina sthayi nivaas wale Russian aur Belarusian nagrikon ke sampatti khareedne par rok ka masuda pesh kiya; lagbhag 9,000 log aur saalana 600 saude prabhavit honge.",
+      "category": "World",
+      "exam_angle": "Estonia; Russia; Belarus; property law; national security",
+      "source": "Hromadske",
+      "source_url": "https://hromadske.ua/en/world/275443-estonia-plans-to-restrict-russian-and-belarusian-real-estate-purchases-over-security-risks",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Hromadske",
+        "EuropeSays"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261204-1622-01",
       "published_ist": "2026-12-04T13:42:00+05:30",
@@ -367,81 +440,6 @@
         "The New Voice of Ukraine",
         "Ukrinform",
         "Euronews"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1122-01",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "Germany ka 6.7 arab euro antariksh raksha package",
-      "detail": "Germany apni sena ki antariksh kshamata ke liye 6.7 arab euro ka package sansad me pesh karega; isme jasusi upagrah, jammer aur laser pranaliyan shamil hongi, aur 2029 tak antariksh me yuddh-taiyari ka lakshya hai.",
-      "category": "World",
-      "exam_angle": "Germany; space defence; Bundestag",
-      "source": "The Straits Times",
-      "source_url": "https://www.straitstimes.com/world/europe/germany-plans-7-billion-space-defence-package-media-report",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Süddeutsche Zeitung",
-        "NDR/WDR",
-        "Defence24"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1122-02",
-      "published_ist": "2026-12-02T22:17:00+05:30",
-      "headline": "Senate ne dusra Epstein files bill pass kiya",
-      "detail": "America ki Senate ne dusra Epstein Files Transparency Act sarvasammati se pass kar Trump ke paas bhej diya; isse peedit aur rajya DOJ se roki gayi files ke liye mukadma kar sakenge, Trump ke hastakshar par faisla baaki hai.",
-      "category": "World",
-      "exam_angle": "USA; Epstein Files Transparency Act; Senate",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Associated Press",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1122-03",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "Syria ko US sainya sahayata ki manjuri",
-      "detail": "Rashtrapati Trump ne Syria ko America ki sainya sahayata, raksha upkaran aur sewaon ke yogya ghoshit kiya; dastavej me koi hathiyar ya rakam tay nahi hui, pehle Congress ki manjuri chahiye hogi.",
-      "category": "World",
-      "exam_angle": "Syria; USA; military assistance",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Anadolu",
-        "Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1122-04",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "West Bank: 6 basti dhwast, basne wale laute",
-      "detail": "Israel ki sena ne West Bank me hinsa ka kendra batakar chhah avaidh basti dhwast ki aur 13 basne walon ko giraftar kiya; agle din basne wale wapas aakar tambu phir se laga liye, jise aalochak pratikataatmak bata rahe hain.",
-      "category": "World",
-      "exam_angle": "Israel; West Bank; settler outposts",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/settlers-return-west-bank-outposts-after-israeli-raid-2026-12-03/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Channel News Asia"
       ],
       "image": null,
       "image_credit": null
