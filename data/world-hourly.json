@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-04T07:27:40+05:30",
+  "updated_ist": "2026-12-04T08:26:38+05:30",
   "items": [
+    {
+      "id": "world-20261204-0822-01",
+      "published_ist": "2026-12-03T23:00:00+05:30",
+      "headline": "Gaza me 60 din me 500 videshi sainik",
+      "detail": "Trump ke Board of Peace ke tahat International Stabilisation Force ke commander General Jasper Jeffers ne kaha ki 60 din ke andar Rafah me 500 sainik tainat honge; Morocco, Kosovo aur Albania ne hissa lene par sahmati di, magar koi American sainik Gaza nahi jayega.",
+      "category": "World",
+      "exam_angle": "Gaza; International Stabilisation Force; Board of Peace; Rafah; Jasper Jeffers",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2048905",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Dawn",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0822-02",
+      "published_ist": "2026-12-04T06:52:00+05:30",
+      "headline": "Rubio: Russia shanti par gambhir nahi",
+      "detail": "America ke videsh mantri Marco Rubio ne NATO sahyogiyon se kaha ki Russia Ukraine shanti samjhaute par gambhir nahi hai; isi beech Witkoff aur Kushner ne Washington me Britain, France aur Germany ke salaahkaron se baatcheet ki.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; Marco Rubio; NATO",
+      "source": "Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/world/20261204/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Wall Street Journal",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0822-03",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Assad ke sahyogi par France me aarop",
+      "detail": "France ne Assad ke poorv salaahkar Bassam al-Hassan par 2013 ke Ghouta sarin hamle me manavta ke khilaf apraadh aur yuddh apraadh me sahyog ka aarop lagaya; unhe Lebanon se pratyarpan ke baad hirasat me rakha gaya hai.",
+      "category": "World",
+      "exam_angle": "Syria; Ghouta; sarin; universal jurisdiction; Bassam al-Hassan",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/france-opens-investigation-into-former-assad-adviser-hassan-over-war-crimes-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times of Israel",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261204-0722-01",
       "published_ist": "2026-12-03T12:00:00+05:30",
@@ -375,62 +428,6 @@
         "Reuters",
         "Al Jazeera",
         "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1922-03",
-      "published_ist": "2026-12-02T18:00:00+05:30",
-      "headline": "UBL UAE shakhaon se dollar pahunch band",
-      "detail": "US Treasury ne kaha Jan 2024 se UBL UAE ne Iran se jude shadow banking network ke liye $775 million se zyada ke lenden kiye; FinCEN ne dollar pahunch band karne ka prastav rakha, Pakistan ki shakhaon par asar nahi.",
-      "category": "World",
-      "exam_angle": "Iran pratibandh; FinCEN; shadow banking; UBL",
-      "source": "US Treasury",
-      "source_url": "https://home.treasury.gov/news/press-releases/sb0702",
-      "genuineness": "verified",
-      "outlets": [
-        "US Treasury",
-        "Reuters",
-        "Dawn",
-        "The Hindu BusinessLine"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1922-04",
-      "published_ist": "2026-12-02T18:00:00+05:30",
-      "headline": "France: garibi 20 saal me sabse zyada",
-      "detail": "Observatory of Inequalities ki report ke mutabik France me 56 lakh log garibi me jee rahe hain, 20 saal me sabse zyada; INSEE ke hisab se 98 lakh, yaani aabadi ka 15.4%.",
-      "category": "World",
-      "exam_angle": "France; garibi; Observatory of Inequalities; INSEE",
-      "source": "Moneycontrol",
-      "source_url": "https://www.moneycontrol.com/news/business/poverty-in-france-hits-20-year-high-how-the-world-s-seventh-largest-economy-is-struggling-with-inequality-14094383.html/amp",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Moneycontrol",
-        "The Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1922-05",
-      "published_ist": "2026-12-02T18:00:00+05:30",
-      "headline": "Kuwait hamla: radar ne drone nahi pakda",
-      "detail": "US Army ki sameeksha ke mutabik 1 March ko Kuwait ke Port Shuaiba par Iranian drone hamle me 6 sainik mare, radar ne drone pakda hi nahi; koi anushasanatmak karvai ki sifarish nahi.",
-      "category": "World",
-      "exam_angle": "Iran yuddh; Kuwait; drone hamla; US Army",
-      "source": "The New Indian Express",
-      "source_url": "https://www.newindianexpress.com/world/2026/Dec/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "The Straits Times",
-        "Fox News",
-        "The New Indian Express"
       ],
       "image": null,
       "image_credit": null
