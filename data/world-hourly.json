@@ -1,6 +1,81 @@
 {
-  "updated_ist": "2026-12-03T22:27:23+05:30",
+  "updated_ist": "2026-12-04T06:26:05+05:30",
   "items": [
+    {
+      "id": "world-20261204-0622-01",
+      "published_ist": "2026-12-03T17:31:00+05:30",
+      "headline": "Turkey me 5.5 ka bhukamp, Ankara bhi hila",
+      "detail": "Çorum ke İskilip jile me 5.5 magnitude ka bhukamp aaya, jhatke Ankara tak mehsoos hue; AFAD ke mutabik koi hatahat nahi, kuch gharon ko halki kshati pahunchi.",
+      "category": "World",
+      "exam_angle": "Turkey; Çorum; AFAD; bhukamp; Ankara",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-central-turkey-afad-says-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Bianet",
+        "Daily Sabah",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0622-02",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Hasina ki wapsi tali, live phansi ki dhamki",
+      "detail": "Sheikh Hasina ne 16 December ki wapsi 31 December tak taali, ticket na milne ka hawala diya; PM Tarique Rahman ke sahayak Rashed Khan ne kaha lautne par giraftari hogi aur phansi ka live prasaran hoga.",
+      "category": "World",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Tarique Rahman; International Crimes Tribunal",
+      "source": "CNBC TV18",
+      "source_url": "https://www.cnbctv18.com/world/hasina-delays-bangladesh-return-pm-aide-says-execution-preparations-underway-live-telecast-planned-20047171.htm",
+      "genuineness": "verified",
+      "outlets": [
+        "CNBC TV18",
+        "Moneycontrol",
+        "ABP Live",
+        "Daily Pioneer"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0622-03",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "UAE Sudan shanti samuh Quad se bahar",
+      "detail": "UAE ne Sudan yuddh khatm karne wale chaar-deshi Quad samuh se hatne ki ghoshna ki, sahmati na banne ka hawala diya; America, Egypt aur Saudi Arabia samuh me bane rahenge.",
+      "category": "World",
+      "exam_angle": "UAE; Sudan; Quad; RSF; grih yuddh",
+      "source": "Modern Ghana",
+      "source_url": "https://www.modernghana.com/news/1550409/sudan-welcomes-uae-exit-from-group-seeking-to.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "ANI",
+        "Modern Ghana"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-0622-04",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Nobel shanti samiti pramukh ko dusra karyakal nahi",
+      "detail": "Norway ki satta-dhari Labour Party ne Nobel Shanti Puraskar samiti ke adhyaksh Jørgen Watne Frydnes ko dusra karyakal dene se mana kar diya, 125 saal me pehli baar; 10 December ko ve Navi Pillay ko puraskar denge.",
+      "category": "World",
+      "exam_angle": "Nobel Peace Prize; Norway; Jørgen Watne Frydnes; Navi Pillay",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/02/europe/nobel-prize-leader-ousted-trump-intl-hnk?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Firstpost",
+        "The Hindu",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261203-2222-01",
       "published_ist": "2026-12-03T16:49:00+05:30",
@@ -361,86 +436,6 @@
       "outlets": [
         "Agence France-Presse",
         "The Hindu"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1822-01",
-      "published_ist": "2026-12-03T10:00:00+05:30",
-      "headline": "Pakistan Houthi hamlo par Saudi ka saath dega",
-      "detail": "Raksha mantri Khawaja Asif ne kaha Pakistan jald hi Houthi hamlo ke jawab me Saudi Arabia ke saath khada hoga; sena ki ek tukdi pehle hi Riyadh ke liye ravaana ho chuki hai.",
-      "category": "World",
-      "exam_angle": "Pakistan-Saudi Arabia; Makkah raksha samjhauta; Houthi",
-      "source": "PTI",
-      "source_url": "https://www.telegraphindia.com/world/pakistan-vows-to-help-saudi-arabia-counter-houthi-attacks-cites-treaty-and-religious-duty/cid/2192500",
-      "genuineness": "verified",
-      "outlets": [
-        "PTI",
-        "Business Standard",
-        "Pakistan Today",
-        "The Nation"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1325-01",
-      "published_ist": "2026-12-03T07:30:00+05:30",
-      "headline": "South Korea: purv pratham mahila ki saza barkarar",
-      "detail": "Supreme Court ne purv pratham mahila Kim Keon Hee ki 5 saal ki saza barkarar rakhi; kul saza ab 9 saal hui.",
-      "category": "World",
-      "exam_angle": "South Korea; Kim Keon Hee; Yoon Suk Yeol; corruption case",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/south-koreas-supreme-court-upholds-5-year-prison-term-former-first-lady-kim-2026-12-03/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Yonhap",
-        "Korea Herald",
-        "Korea Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-0922-01",
-      "published_ist": "2026-12-03T06:00:00+05:30",
-      "headline": "Trump ne $1.5 trillion sainya budget manga",
-      "detail": "Trump ne Congress se fiscal 2027 ke liye $1.5 trillion ka raksha budget manjur karne ko kaha, China par badhat banaye rakhne ka hawala diya; unhone dawa kiya China $4 trillion se zyada kharch kar raha hai.",
-      "category": "World",
-      "exam_angle": "US defence budget; Trump; China; fiscal 2027",
-      "source": "Business Standard",
-      "source_url": "https://www.business-standard.com/world-news/trump-urges-congress-to-approve-1-5-trn-military-budget-to-match-china-126120300046_1.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Moneycontrol",
-        "Business Standard",
-        "The Times of India",
-        "Firstpost",
-        "TRT World",
-        "Washington Examiner"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261203-1222-01",
-      "published_ist": "2026-12-03T04:29:00+05:30",
-      "headline": "Houthi missile ka malba Riyadh me gira",
-      "detail": "Saudi hawai raksha ne Riyadh ki ore aaye Houthi cruise missile ko rok kar gira diya; malba ek office tower par gira aur 2 Saudi aur 2 Egyptian nagrik ghayal hue, chotein halki se madhyam hain.",
-      "category": "World",
-      "exam_angle": "Houthi; Saudi Arabia; Riyadh; cruise missile; Saudi Civil Defence",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Arab News",
-        "Reuters",
-        "Gulf News",
-        "Al Arabiya",
-        "The Straits Times"
       ],
       "image": null,
       "image_credit": null
