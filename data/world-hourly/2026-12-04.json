@@ -791,7 +791,61 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261204-1622-01",
+      "published_ist": "2026-12-04T13:42:00+05:30",
+      "headline": "France-Russia me farzi transcript par takraar",
+      "detail": "France ne Russia ke charge d'affaires ko bulaya, jab Moscow ne Macron-Burnham ki farzi call transcript ko asli bataya; London aur Paris ne use nakli kaha, Russia ne dono deshon ke rajduton ko bhi bulaya.",
+      "category": "World",
+      "exam_angle": "France; Russia; UK; Macron; disinformation; diplomacy",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Arabiya",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-1622-02",
+      "published_ist": "2026-12-03T20:30:00+05:30",
+      "headline": "Huang ne mana: Nvidia chip China taskari",
+      "detail": "America ki Senate Banking Committee ke samne Nvidia ke CEO Jensen Huang ne mana ki unke advanced AI chip China me taskari ho rahe hain; unpar aarop hai ki chip pratibandh todkar China pahunche.",
+      "category": "World",
+      "exam_angle": "USA; Nvidia; Jensen Huang; AI chips; export controls; China",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Le Monde",
+        "Nikkei Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-1622-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Abby Choi hatya: pati, sasural ko umar kaid",
+      "detail": "Hong Kong High Court ki jury ne model Abby Choi ki hatya me unke pati Alex Kwong aur do sasural walon ko doshi mana; teeno ko umar kaid ki saza mili.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+      "genuineness": "verified",
+      "outlets": [
+        "South China Morning Post",
+        "Al Jazeera",
+        "The Standard"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-04T15:24:21+05:30"
+  "updated_ist": "2026-12-04T16:22:00+05:30"
 }
