@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 197,
+   "video_hi": "S-klhtR9CLk",
+   "video_hinglish": "S-klhtR9CLk",
+   "capsules": [
+    {
+     "id": "ca-ep197-s1",
+     "headline_hi": "Flipkart ke naye CEO Rohit Bhagat",
+     "headline_hinglish": "Flipkart ke naye CEO Rohit Bhagat",
+     "detail_hi": "February 2027 se charge lenge; BlackRock Asia-Pacific ke chairman rahe hain.",
+     "detail_hinglish": "February 2027 se charge lenge; BlackRock Asia-Pacific ke chairman rahe hain.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep197-s2",
+     "headline_hi": "Jagannath Nayak bane DRDO ke chief",
+     "headline_hinglish": "Jagannath Nayak bane DRDO ke chief",
+     "detail_hi": "Do December ko charge liya; chhe mahine se khaali pad bhara gaya.",
+     "detail_hinglish": "Do December ko charge liya; chhe mahine se khaali pad bhara gaya.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep197-s3",
+     "headline_hi": "Gagan Narang bane IOA ke adhyaksh",
+     "headline_hinglish": "Gagan Narang bane IOA ke adhyaksh",
+     "detail_hi": "Bina chunav ke jeete; pehle Olympic medallist adhyaksh, PT Usha ki jagah.",
+     "detail_hinglish": "Bina chunav ke jeete; pehle Olympic medallist adhyaksh, PT Usha ki jagah.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep197-s4",
+     "headline_hi": "Maharashtra mein chaar baagh mare mile",
+     "headline_hinglish": "Maharashtra mein chaar baagh mare mile",
+     "detail_hi": "Umred sanctuary mein do din mein mile; zeher ki aashanka, jaanch jaari hai.",
+     "detail_hinglish": "Umred sanctuary mein do din mein mile; zeher ki aashanka, jaanch jaari hai.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep197-s5",
+     "headline_hi": "UP mein ganne ka daam pachaas badha",
+     "headline_hinglish": "UP mein ganne ka daam pachaas badha",
+     "detail_hi": "Agaiti ganne ka SAP chaar sau se chaar sau pachaas rupaye prati quintal hua.",
+     "detail_hinglish": "Agaiti ganne ka SAP chaar sau se chaar sau pachaas rupaye prati quintal hua.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep197-mcq",
+    "q_hi": "Flipkart ke naye CEO kaun bane hain?",
+    "q_hinglish": "Flipkart ke naye CEO kaun bane hain?",
+    "options_hi": [
+     "Kalyan Krishnamurthy",
+     "Rohit Bhagat",
+     "Binny Bansal",
+     "Sachin Bansal"
+    ],
+    "options_hinglish": [
+     "Kalyan Krishnamurthy",
+     "Rohit Bhagat",
+     "Binny Bansal",
+     "Sachin Bansal"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
