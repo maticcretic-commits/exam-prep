@@ -1,6 +1,43 @@
 {
-  "updated_ist": "2026-12-04T19:30:00+05:30",
+  "updated_ist": "2026-12-04T20:31:00+05:30",
   "items": [
+    {
+      "id": "world-20261204-2031-01",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Shehbaz Tehran me, Iran-America baatchit ka prastav",
+      "detail": "Pakistan ke PM Shehbaz Sharif Tehran me 18th ECO shikhar sammelan me pahunche, Rashtrapati Pezeshkian se mile aur Iran-America tanav kam karne ke liye Islamabad me phir baatchit ka prastav diya; Pakistan ne 2026-27 ke liye ECO ki adhyakshata sambhali.",
+      "category": "World",
+      "exam_angle": "Pakistan; Shehbaz Sharif; ECO; Tehran; Iran-America; Pezeshkian",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2048980",
+      "genuineness": "verified",
+      "outlets": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News",
+        "Gulf News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261204-2031-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Trump: nayi sarkar ke baad Israel-Iran hamle theek",
+      "detail": "Trump ne kaha nayi Israel sarkar banne ke baad Iran par phir hamle 'certainly make sense'; unhone abhi hamle ki manjuri nahi di aur faisla naye saal tak talne ka sanket diya.",
+      "category": "World",
+      "exam_angle": "USA; Donald Trump; Israel; Iran; Netanyahu; Eisenkot",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/middle-east/iran-news/article-917124",
+      "genuineness": "verified",
+      "outlets": [
+        "The Jerusalem Post",
+        "Gulf News",
+        "ANI"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261204-1922-01",
       "published_ist": "2026-12-04T12:00:00+05:30",
@@ -113,16 +150,17 @@
       "id": "world-20261204-1823-05",
       "published_ist": "2026-12-04T10:56:00+05:30",
       "headline": "Bangladesh me hamla, jawan shaheed, 6 lapata",
-      "detail": "Bangladesh ke Bandarban me KNF ke hamle me sena ke Corporal Firoz shaheed hue; 4 seema rakshak aur 2 driver lapata hain, bachav abhiyan jaari hai.",
+      "detail": "Bangladesh ke Bandarban me KNF-UPDF ke hamle me ab 4 jawan shaheed hue — Corporal Firoz aur 3 BGB jawan jinki laashein mili; 1 seema rakshak aur 2 driver abhi lapata hain, bachav abhiyan jaari hai. (Sudhar: pehle 1 shaheed, 6 lapata bataya gaya tha.)",
       "category": "World",
       "exam_angle": "Bangladesh; Bandarban; KNF; Bharat-Myanmar seema",
-      "source": "UNB",
-      "source_url": "https://unb.com.bd/category/Bangladesh/army-member-killed-in-gunfight-with-knf-in-bandarban-six-missing/201949",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/four-security-personnel-killed-in-separatist-led-ambush-in-bangladesh-hills/article71776329.ece",
       "genuineness": "verified",
       "outlets": [
-        "UNB",
-        "Times of India",
-        "TBS News"
+        "The Hindu",
+        "Prothom Alo",
+        "TRT World",
+        "Xinhua"
       ],
       "image": null,
       "image_credit": null
@@ -397,44 +435,6 @@
         "The Straits Times",
         "Firstpost",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1322-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Gonzalez do saal baad Venezuela laute",
-      "detail": "Venezuela ke vipakshi neta Edmundo Gonzalez do saal se zyada ke nirvaasan ke baad Spain se Caracas laute; Nobel vijeta Maria Corina Machado ne unka swagat kiya.",
-      "category": "World",
-      "exam_angle": "Venezuela; Edmundo González; María Corina Machado; 2024 election",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Reuters",
-        "Al Jazeera",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1322-02",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "1950 ke baad sabse tez El Niño",
-      "detail": "WMO ne kaha 2026-27 ka El Niño 1950 se sabse majboot hai; March 2027 tak jaari rehne ki lagbhag 100% sambhavna hai, aur 2027 aur garam hoga.",
-      "category": "World",
-      "exam_angle": "WMO; El Niño; climate change; Celeste Saulo",
-      "source": "WMO",
-      "source_url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
-      "genuineness": "verified",
-      "outlets": [
-        "WMO",
-        "UN News",
-        "Le Monde",
-        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
