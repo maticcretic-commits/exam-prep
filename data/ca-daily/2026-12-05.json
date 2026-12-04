@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-05",
+ "date_hi": "5 December 2026",
+ "date_en": "5 December 2026",
+ "episodes": [
+  {
+   "episode": 200,
+   "video_hi": "Qenpr4zeKWk",
+   "video_hinglish": "Qenpr4zeKWk",
+   "capsules": [
+    {
+     "id": "ca-ep200-s1",
+     "headline_hi": "Mehndi UNESCO list mein, Bharat ki 17th entry",
+     "headline_hinglish": "Mehndi UNESCO list mein, Bharat ki 17th entry",
+     "detail_hi": "Teen December ko Xiamen mein faisla hua; Bharat ki kul entries sattrah hui.",
+     "detail_hinglish": "Teen December ko Xiamen mein faisla hua; Bharat ki kul entries sattrah hui.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep200-s2",
+     "headline_hi": "Bharat-Angola ke beech saat samjhaute hue",
+     "headline_hinglish": "Bharat-Angola ke beech saat samjhaute hue",
+     "detail_hi": "Doosri Joint Commission baithak ke baad havaai seva, shiksha aur paryatan par samjhaute hue.",
+     "detail_hinglish": "Doosri Joint Commission baithak ke baad havaai seva, shiksha aur paryatan par samjhaute hue.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep200-s3",
+     "headline_hi": "Exam Prep Karo: JEE-NEET ki muft taiyari shuru",
+     "headline_hinglish": "Exam Prep Karo: JEE-NEET ki muft taiyari shuru",
+     "detail_hi": "Shiksha Mantralaya ka muft portal; JEE crash course IIT Kanpur ke saath.",
+     "detail_hinglish": "Shiksha Mantralaya ka muft portal; JEE crash course IIT Kanpur ke saath.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep200-s4",
+     "headline_hi": "Dilli ki hawa khatarnak, AQI chaar sau sadsath",
+     "headline_hinglish": "Dilli ki hawa khatarnak, AQI chaar sau sadsath",
+     "detail_hi": "Shukravar subah AQI 467 raha; aapaatkaaleen pradushan-rodhi upaay shuru hue.",
+     "detail_hinglish": "Shukravar subah AQI 467 raha; aapaatkaaleen pradushan-rodhi upaay shuru hue.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep200-s5",
+     "headline_hi": "World Boxing Cup mein Bharat ko baarah padak",
+     "headline_hinglish": "World Boxing Cup mein Bharat ko baarah padak",
+     "detail_hi": "Tashkent mein chaar rajat aur aath kansya mile; chaar mahila mukkebaaz final mein haari.",
+     "detail_hinglish": "Tashkent mein chaar rajat aur aath kansya mile; chaar mahila mukkebaaz final mein haari.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep200-mcq",
+    "q_hi": "Exam Prep Karo portal kisne banaya hai?",
+    "q_hinglish": "Exam Prep Karo portal kisne banaya hai?",
+    "options_hi": [
+     "IIT Madras",
+     "IIT Kanpur",
+     "IIT Delhi",
+     "IIT Bombay"
+    ],
+    "options_hinglish": [
+     "IIT Madras",
+     "IIT Kanpur",
+     "IIT Delhi",
+     "IIT Bombay"
+    ],
+    "answer_index": 0
+   }
+  }
+ ]
+}
