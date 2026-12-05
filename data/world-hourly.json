@@ -1,6 +1,46 @@
 {
-  "updated_ist": "2026-12-05T21:26:35+05:30",
+  "updated_ist": "2026-12-05T22:22:00+05:30",
   "items": [
+    {
+      "id": "world-20261205-2222-01",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Wall Street gira, S&P 1.47% toota",
+      "detail": "Nvidia 7.8% gira aur OpenAI ki revenue chinta se S&P 500 1.47% aur Nasdaq 2.37% gira; kamzor jobs report ke baad Fed par nazar hai.",
+      "category": "World",
+      "exam_angle": "AI trade par sawal; US Fed ki December baithak se pehle bazaar gira",
+      "source": "Moneycontrol",
+      "source_url": "https://www.moneycontrol.com/news/business/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries-14096556.html/amp",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "The Wall Street Journal",
+        "Chosun Ilbo",
+        "The Economic Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-2222-02",
+      "published_ist": "2026-12-05T16:48:00+05:30",
+      "headline": "Beirut me Hezbollah ke pradarshan, sadkein band",
+      "detail": "Hezbollah pramukh Qassem ne 'astitva bachane ki ladai' ka elan kiya; paanchve din pradarshan jaari, 13 giraftar aur kai sainik ghayal.",
+      "category": "World",
+      "exam_angle": "Lebanon; Hezbollah; Paschim Asia me tanav",
+      "source": "Haaretz",
+      "source_url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-05/ty-article/.premium/hezbollah-chief-announces-move-to-defend-our-existence-amid-beirut-protests/000001a2-466b-deb1-adee-fe7f0d310000",
+      "genuineness": "verified",
+      "outlets": [
+        "Haaretz",
+        "Dawn",
+        "The Times of Israel",
+        "L'Orient-Le Jour",
+        "Assam Tribune"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-2126-01",
       "published_ist": "2026-12-05T12:00:00+05:30",
@@ -398,44 +438,6 @@
         "Wall Street Journal",
         "Reuters",
         "Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1422-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Lagarde bani World Economic Forum ki adhyaksh",
-      "detail": "ECB ki nikalti adhyaksh Christine Lagarde ko World Economic Forum ka agla chair chuna gaya; woh March 2027 ke dusre hisse me pad sambhalengi, ECB ki naitik samiti ki manzoori par nirbhar.",
-      "category": "World",
-      "exam_angle": "World Economic Forum; Davos; Christine Lagarde; ECB",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Wall Street Journal",
-        "Al Jazeera",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1323-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Trump ki Iran ko hamle ki dhamki",
-      "detail": "Trump ne Reagan Forum me kaha Iran se sthaayi samjhauta ho, varna America phir hamla karega; Iran ke rashtrapati Pezeshkian ne vaarta ki taiyaari dikhayi.",
-      "category": "World",
-      "exam_angle": "America; Iran; Trump; Reagan Forum; Hormuz; sthaayi samjhauta",
-      "source": "Asianet Newsable (ANI)",
-      "source_url": "https://newsable.asianetnews.com/world/trump-warns-iran-of-further-us-military-action-amid-high-tensions-articleshow-754ghuy",
-      "genuineness": "verified",
-      "outlets": [
-        "ANI/Asianet News",
-        "Al Jazeera",
-        "Gulf News",
-        "The Business Times"
       ],
       "image": null,
       "image_credit": null
