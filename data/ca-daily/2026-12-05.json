@@ -72,6 +72,76 @@
     ],
     "answer_index": 0
    }
+  },
+  {
+   "episode": 201,
+   "video_hi": "EoU6iIb2JK8",
+   "video_hinglish": "EoU6iIb2JK8",
+   "capsules": [
+    {
+     "id": "ca-ep201-s1",
+     "headline_hi": "CEC kanoon par Supreme Court ki badi bench",
+     "headline_hinglish": "CEC kanoon par Supreme Court ki badi bench",
+     "detail_hi": "Do hazaar tees ke kanoon par sunvai hogi; chayan panel mein CJI ki jagah Cabinet Mantri aaye the.",
+     "detail_hinglish": "Do hazaar tees ke kanoon par sunvai hogi; chayan panel mein CJI ki jagah Cabinet Mantri aaye the.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep201-s2",
+     "headline_hi": "Kerala mein ragging par do saal ki saza",
+     "headline_hinglish": "Kerala mein ragging par do saal ki saza",
+     "detail_hi": "Campus ragging ke khilaf sakht kanoon pass; doshiyon ko do saal tak ki jail hogi.",
+     "detail_hinglish": "Campus ragging ke khilaf sakht kanoon pass; doshiyon ko do saal tak ki jail hogi.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep201-s3",
+     "headline_hi": "Bharat-America vyapar vaarta Dilli mein jaari",
+     "headline_hinglish": "Bharat-America vyapar vaarta Dilli mein jaari",
+     "detail_hi": "Dilli mein dvipakshiya vyapar samjhote par baatchit jaari; teesre deshon se Chinese samaan par chinta.",
+     "detail_hinglish": "Dilli mein dvipakshiya vyapar samjhote par baatchit jaari; teesre deshon se Chinese samaan par chinta.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep201-s4",
+     "headline_hi": "India Biennale chhabbees Dilli mein shuru hua",
+     "headline_hinglish": "India Biennale chhabbees Dilli mein shuru hua",
+     "detail_hi": "Desh ka bada kala mahotsav aaj se Dilli mein; kala aur sanskriti ka sangam dikhega.",
+     "detail_hinglish": "Desh ka bada kala mahotsav aaj se Dilli mein; kala aur sanskriti ka sangam dikhega.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep201-s5",
+     "headline_hi": "Assam mein chaubees lakh grameen ghar poore",
+     "headline_hinglish": "Assam mein chaubees lakh grameen ghar poore",
+     "detail_hi": "PMAY-G ke tahat kul chaubees lakh ghar poore; May ikkis se bees lakh ghar bane.",
+     "detail_hinglish": "PMAY-G ke tahat kul chaubees lakh ghar poore; May ikkis se bees lakh ghar bane.",
+     "category_hi": "Schemes",
+     "category_en": "Schemes"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep201-mcq",
+    "q_hi": "CEC niyukti kanoon 2023 mein CJI ki jagah chayan panel mein kaun aaya?",
+    "q_hinglish": "CEC niyukti kanoon 2023 mein CJI ki jagah chayan panel mein kaun aaya?",
+    "options_hi": [
+     "Lok Sabha Speaker",
+     "Rajya Sabha Sabhapati",
+     "Rashtrapati",
+     "Kendriya Cabinet Mantri"
+    ],
+    "options_hinglish": [
+     "Lok Sabha Speaker",
+     "Rajya Sabha Sabhapati",
+     "Rashtrapati",
+     "Kendriya Cabinet Mantri"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
