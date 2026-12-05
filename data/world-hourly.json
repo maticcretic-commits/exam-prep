@@ -1,6 +1,85 @@
 {
-  "updated_ist": "2026-12-05T06:25:42+05:30",
+  "updated_ist": "2026-12-05T07:24:40+05:30",
   "items": [
+    {
+      "id": "world-20261205-0722-01",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Fujairah ke paas tanker me aag, kai ghayal",
+      "detail": "Fujairah se 9 nautical mile poorv ek tanker ke engine room me aag lagi, kai chalak-dal ke log ghayal hue; UKMTO ne kaha aag ki wajah abhi pusht nahi hui, jabki IRGC ne Hormuz me teen tanker par surang hamle ka dawa kiya.",
+      "category": "World",
+      "exam_angle": "Hormuz; Fujairah; UKMTO; IRGC; tel vyapar",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
+      "genuineness": "verified",
+      "outlets": [
+        "UKMTO",
+        "Arab News",
+        "Rudaw",
+        "Al Jazeera",
+        "Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0722-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Lagarde bani WEF ki nayi adhyaksh",
+      "detail": "World Economic Forum ne ECB pramukh Christine Lagarde ko apna agla adhyaksh chuna; ve March ke dusre pakhwade me pad sambhalengi, ECB se 7 February ko alag hone ke baad.",
+      "category": "World",
+      "exam_angle": "WEF; Davos; Christine Lagarde; ECB",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Xinhua",
+        "The Straits Times",
+        "Dawn",
+        "Geo News",
+        "SCMP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0722-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "America ne Hormuz me doosra Iranian drone giraya",
+      "detail": "CENTCOM ne kaha America ne Hormuz me surang bichhane ki koshish kar rahe doosre Iranian samudri drone ko 3 December ko nasht kiya; is hafte ki ye doosri aisi karvai hai.",
+      "category": "World",
+      "exam_angle": "America; Iran; CENTCOM; Hormuz; sea drone",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828",
+      "genuineness": "verified",
+      "outlets": [
+        "Gulf News",
+        "Xinhua",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0722-04",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Kyiv hamle me 24 mare, German dutavas kshatigrast",
+      "detail": "Budhvar ko Ukraine bhar me Russian hamlo me kam se kam 24 log mare gaye aur 90 ghayal hue; Kyiv me German dutavas aur National Opera ko nuksan pahuncha, Germany ne Russian rajdut ko bulaya.",
+      "category": "World",
+      "exam_angle": "Ukraine; Kyiv; Russia; German dutavas; IRIS-T",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/russia-attacks-kyiv-as-diplomatic-hostilities-intensify-3015161",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Malay Mail",
+        "Khmer Times",
+        "Manila Times",
+        "Daily Sun"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-0622-01",
       "published_ist": "2026-12-04T12:00:00+05:30",
@@ -364,79 +443,6 @@
         "Prothom Alo",
         "TRT World",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1722-01",
-      "published_ist": "2026-12-03T20:23:00+05:30",
-      "headline": "Trump ne Hegseth hatane ki khabar nakari",
-      "detail": "Trump ne Truth Social par Washington Post ki report ko 'jhoothi' bataya, jisme kaha gaya tha ki ve raksha mantri Pete Hegseth ki jagah kisi aur ko lane par vichar kar rahe hain; unhone kaha ve Hegseth ke kaam se 'bahut khush' hain.",
-      "category": "World",
-      "exam_angle": "USA; Donald Trump; Pete Hegseth; Pentagon; Washington Post",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "USA Today",
-        "Arab News",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1722-02",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Europe ki garmi se €112 arab ka nuksan",
-      "detail": "2026 ki garmi, sukha aur baadh se EU ki arthvyavastha ko €112 arab ka nuksan hoga, Nature journal me chhapi study ne kaha; France ko sabse zyada €29 arab ka nuksan, aur 2030 tak nuksan €304 arab tak pahunch sakta hai.",
-      "category": "World",
-      "exam_angle": "EU; climate change; heatwave; Nature journal; European Central Bank",
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/en/environment/article/2026/12/04/europe-s-hottest-summer-on-record-estimated-to-cost-nearly-112-billion-with-france-hardest-hit_6794779_114.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Le Monde",
-        "Nature",
-        "The Wall Street Journal",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1722-03",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Bitcoin ek din me 14% gira",
-      "detail": "Bitcoin 3 December ko ek din me lagbhag 14% girkar $53,000 se neeche aaya, FTX ke baad sabse badi ek-din ki girawat; NSA ki encryption chetavni ke baad $100 arab se zyada crypto bazaar se gaya.",
-      "category": "World",
-      "exam_angle": "Bitcoin; cryptocurrency; NSA; post-quantum cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-      "genuineness": "verified",
-      "outlets": [
-        "Decrypt",
-        "Moneycontrol",
-        "Crypto Briefing"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1722-04",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Estonia me Russian sampatti khareed par rok",
-      "detail": "Estonia ke grih mantralaya ne 1 January 2027 se bina sthayi nivaas wale Russian aur Belarusian nagrikon ke sampatti khareedne par rok ka masuda pesh kiya; lagbhag 9,000 log aur saalana 600 saude prabhavit honge.",
-      "category": "World",
-      "exam_angle": "Estonia; Russia; Belarus; property law; national security",
-      "source": "Hromadske",
-      "source_url": "https://hromadske.ua/en/world/275443-estonia-plans-to-restrict-russian-and-belarusian-real-estate-purchases-over-security-risks",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Hromadske",
-        "EuropeSays"
       ],
       "image": null,
       "image_credit": null
