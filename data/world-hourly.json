@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-05T16:22:00+05:30",
+  "updated_ist": "2026-12-05T17:23:36+05:30",
   "items": [
+    {
+      "id": "world-20261205-1722-01",
+      "published_ist": "2026-12-05T16:41:00+05:30",
+      "headline": "Houthi missile se Farasan bandargah par hamla",
+      "detail": "Saudi-led coalition ne kaha Houthi ballistic missile Farasan Port ke floating pier par gira; halka nuksan hua, koi ghayal nahi.",
+      "category": "World",
+      "exam_angle": "Red Sea me shipping suraksha aur Houthi hamle.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Xinhua",
+        "Deccan Herald"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1722-02",
+      "published_ist": "2026-12-05T15:49:00+05:30",
+      "headline": "Fujairah ke paas Bharatiya tanker par hamla",
+      "detail": "MT DESH VIRAAT par Fujairah Anchorage ke paas projectile hamla hua; 33 Bharatiya navik surakshit hain.",
+      "category": "World",
+      "exam_angle": "Khadi me vyaparik jahazon par hamle aur freedom of navigation.",
+      "source": "Assam Tribune",
+      "source_url": "https://assamtribune.com/national/indian-tanker-with-33-seafarers-targeted-in-projectile-attack-off-uae-all-safe-1623634",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Assam Tribune",
+        "WION"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1722-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Nvidia ki quarterly filing tali, jaanch jaari",
+      "detail": "Nvidia ne SEC ko quarterly report dene me deri ki; board jaanch ke baad internal controls me material weaknesses mili.",
+      "category": "World",
+      "exam_angle": "AI chips par export control aur corporate governance.",
+      "source": "The Wall Street Journal",
+      "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "genuineness": "verified",
+      "outlets": [
+        "The Wall Street Journal",
+        "Reuters",
+        "Gizmodo"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-1622-01",
       "published_ist": "2026-12-05T12:00:00+05:30",
@@ -388,61 +441,6 @@
         "Reuters",
         "The Wall Street Journal",
         "Investopedia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Papua dango me 62 mare, 11,000 beghar",
-      "detail": "Indonesia ke Papua kshetra me do din ke dango me kam se kam 62 log mare gaye aur 69 ghayal hue; police ke mutabik 11,000 se zyada log visthapit hue.",
-      "category": "World",
-      "exam_angle": "Papua; Indonesia; alagavvad; aantarik suraksha",
-      "source": "NHK",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261205de86673/",
-      "genuineness": "verified",
-      "outlets": [
-        "Xinhua",
-        "NHK",
-        "Reuters",
-        "Channel News Asia",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Russia ke parmanu kendra me aag, 5 mare",
-      "detail": "Sarov ke parmanu hathiyar anusandhan kendra me aag lagne se paanch karmchari mare gaye; adhikariyon ke mutabik vikiran ka koi khatra nahi hai.",
-      "category": "World",
-      "exam_angle": "Sarov; VNIIEF; Russia; parmanu anusandhan",
-      "source": "Reuters",
-      "source_url": "https://www.devdiscourse.com/article/international/4016890-reuters-world-news-summary",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "OECD: duniya ki arthvyavastha 3.2% badhegi",
-      "detail": "OECD ne 2026 ke liye vaishvik vikas anumaan badha kar 3.2% kar diya, jo September ke 2.9% se zyada hai; 2027 aur 2028 me 3.3% vikas ki ummeed hai.",
-      "category": "World",
-      "exam_angle": "OECD Economic Outlook; vaishvik vikas; G20 mudrasfeeti",
-      "source": "OECD",
-      "source_url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
-      "genuineness": "verified",
-      "outlets": [
-        "OECD",
-        "Reuters",
-        "Xinhua"
       ],
       "image": null,
       "image_credit": null
