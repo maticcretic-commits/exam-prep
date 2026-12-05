@@ -768,6 +768,60 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261205-1722-01",
+      "published_ist": "2026-12-05T16:41:00+05:30",
+      "headline": "Houthi missile se Farasan bandargah par hamla",
+      "detail": "Saudi-led coalition ne kaha Houthi ballistic missile Farasan Port ke floating pier par gira; halka nuksan hua, koi ghayal nahi.",
+      "category": "World",
+      "exam_angle": "Red Sea me shipping suraksha aur Houthi hamle.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Xinhua",
+        "Deccan Herald"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1722-02",
+      "published_ist": "2026-12-05T15:49:00+05:30",
+      "headline": "Fujairah ke paas Bharatiya tanker par hamla",
+      "detail": "MT DESH VIRAAT par Fujairah Anchorage ke paas projectile hamla hua; 33 Bharatiya navik surakshit hain.",
+      "category": "World",
+      "exam_angle": "Khadi me vyaparik jahazon par hamle aur freedom of navigation.",
+      "source": "Assam Tribune",
+      "source_url": "https://assamtribune.com/national/indian-tanker-with-33-seafarers-targeted-in-projectile-attack-off-uae-all-safe-1623634",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Assam Tribune",
+        "WION"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1722-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Nvidia ki quarterly filing tali, jaanch jaari",
+      "detail": "Nvidia ne SEC ko quarterly report dene me deri ki; board jaanch ke baad internal controls me material weaknesses mili.",
+      "category": "World",
+      "exam_angle": "AI chips par export control aur corporate governance.",
+      "source": "The Wall Street Journal",
+      "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "genuineness": "verified",
+      "outlets": [
+        "The Wall Street Journal",
+        "Reuters",
+        "Gizmodo"
+      ],
+      "image": null,
+      "image_credit": null
     }
-  ]
+  ],
+  "updated_ist": "2026-12-05T17:23:20+05:30"
 }
