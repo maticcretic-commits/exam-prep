@@ -1,6 +1,82 @@
 {
- "updated_ist": "2026-12-05T18:27:53+05:30",
+ "updated_ist": "2026-12-05T19:23:41+05:30",
  "items": [
+  {
+   "id": "world-20261205-1922-01",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Bolton ko chhah mahine ki jail",
+   "detail": "Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko vargikrit jankari galat tareeke se rakhne par chhah mahine ki jail aur $2.25 million jurmana sunaaya gaya; pension bhi jabt hogi.",
+   "category": "World",
+   "exam_angle": "USA; John Bolton; classified information; national security adviser",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/04/politics/john-bolton-sentencing?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "The Wall Street Journal",
+    "USA Today",
+    "The Hindu"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1922-02",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Sarov parmanu kendra me visfot, paanch mare",
+   "detail": "Russia ke Sarov sthit parmanu hathiyar anusandhan kendra me barud ke visfot aur aag se paanch karmchari mare; adhikariyon ne kaha koi vikiran nahi nikla aur aas-paas koi khatra nahi hai.",
+   "category": "World",
+   "exam_angle": "Russia; Sarov; Rosatom; IAEA; nuclear weapons research",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "CNN",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1922-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "EU: Russia ke hamle yuddh aparadh ho sakte",
+   "detail": "EU ne Ukraine me nagrikon aur nagrik dhanchon par Russia ke vyavasthit hamlo ki ninda ki aur kaha ye yuddh aparadh ho sakte hain; Russia par naye pratibandh bhi lagaye gaye.",
+   "category": "World",
+   "exam_angle": "EU; Russia-Ukraine war; war crimes; Kaja Kallas",
+   "source": "Council of the EU",
+   "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
+   "genuineness": "verified",
+   "outlets": [
+    "Council of the EU",
+    "Agence France-Presse",
+    "Anadolu Agency",
+    "Interfax-Ukraine"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1922-04",
+   "published_ist": "2026-12-03T12:00:00+05:30",
+   "headline": "Abiy Ahmed baneinge Ethiopia ke rashtrapati",
+   "detail": "Ethiopia ki sansad ne samvidhan sanshodhan manzoor kiya; pradhan mantri Abiy Ahmed 9 April 2027 ko karyakari rashtrapati banenge aur chhah saal ka karyakal hoga.",
+   "category": "World",
+   "exam_angle": "Ethiopia; Abiy Ahmed; constitutional amendment; Article 39",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "Anadolu Agency",
+    "Modern Ghana"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261205-1822-01",
    "published_ist": "2026-12-04T12:00:00+05:30",
@@ -366,82 +442,6 @@
     "Arab News",
     "Gulf News",
     "Kuwait Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1227-02",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Ukraine shanti vaarta ko EU-NATO taiyaar",
-   "detail": "America, EU, NATO, Ukraine aur paanch European deshon ne sanyukt bayan me kaha ve Russia se shanti vaarta ke liye poori tarah taiyaar hain aur Moscow se vaarta ki tareekh tay karne ko kaha.",
-   "category": "World",
-   "exam_angle": "Ukraine; Russia; NATO; EU; Witkoff; Kushner; shanti vaarta",
-   "source": "European Council",
-   "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
-   "genuineness": "verified",
-   "outlets": [
-    "European Council",
-    "AFP",
-    "Ukrainska Pravda",
-    "Ukrinform",
-    "TASS"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1227-03",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "China ka antariksh hathiyar parikshan, missile nishana",
-   "detail": "Reuters ke mutabik China ne October me Shiyan-33 upagrah se dharti se chhode gaye missile ki taraf hathiyar chalakar use rokne ki koshish ki; parikshan safal raha ya nahi, pusht nahi hua.",
-   "category": "World",
-   "exam_angle": "China; Shiyan-33; antariksh hathiyar; America; Golden Dome",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "The Economic Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1227-04",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "Huang ne 260 baar kaha 'yaad nahi'",
-   "detail": "America ki do House samitiyon ne Nvidia CEO Jensen Huang ki band kamre me gawahi ka 253-page transcript jaari kiya; unhone 'I do not recall' 138 baar aur 'I don't know' 122 baar kaha.",
-   "category": "World",
-   "exam_angle": "America; Nvidia; Jensen Huang; China; AI chips; export controls",
-   "source": "WION",
-   "source_url": "https://www.wionews.com/world/jensen-huang-nvidia-testimony-i-do-not-recall-alice-huang-china-1796439037672",
-   "genuineness": "verified",
-   "outlets": [
-    "WION",
-    "Fox Business",
-    "Arab News",
-    "The Daily Star",
-    "Associated Press"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1124-01",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "Waltz bane White House press secretary",
-   "detail": "Trump ne UN rajdut Mike Waltz ko White House press secretary banaya; ve 1 January 2027 se pad sambhalenge, Karoline Leavitt ki jagah lenge.",
-   "category": "World",
-   "exam_angle": "America; Mike Waltz; White House; press secretary",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "CNN",
-    "The Wall Street Journal",
-    "Associated Press"
    ],
    "image": null,
    "image_credit": null
