@@ -142,6 +142,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 202,
+   "video_hi": "I7b_J6msZH8",
+   "video_hinglish": "I7b_J6msZH8",
+   "capsules": [
+    {
+     "id": "ca-ep202-s1",
+     "headline_hi": "RBI ne repo rate badhakar chhah pratishat kiya",
+     "headline_hinglish": "RBI ne repo rate badhakar chhah pratishat kiya",
+     "detail_hi": "Mehangai par kabu ke liye Monetary Policy Committee ne repo rate pachaas basis point badhakar chhah pratishat kiya.",
+     "detail_hinglish": "Mehangai par kabu ke liye Monetary Policy Committee ne repo rate pachaas basis point badhakar chhah pratishat kiya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep202-s2",
+     "headline_hi": "Sansad ka Winter Session ikkis December se",
+     "headline_hinglish": "Sansad ka Winter Session ikkis December se",
+     "detail_hi": "Sansad ka Winter Session ikkis se tees December tak chalega; vipaksh ne chhote session par sawal uthaye.",
+     "detail_hinglish": "Sansad ka Winter Session ikkis se tees December tak chalega; vipaksh ne chhote session par sawal uthaye.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep202-s3",
+     "headline_hi": "Kuno mein chaar cheetah shavak, kul chhiyaasath",
+     "headline_hinglish": "Kuno mein chaar cheetah shavak, kul chhiyaasath",
+     "detail_hi": "Kuno National Park mein chaar cheetah shavak paida hue; desh mein cheeton ki kul sankhya chhiyaasath hui.",
+     "detail_hinglish": "Kuno National Park mein chaar cheetah shavak paida hue; desh mein cheeton ki kul sankhya chhiyaasath hui.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep202-s4",
+     "headline_hi": "Exam Prep Karo portal muft mein shuru",
+     "headline_hinglish": "Exam Prep Karo portal muft mein shuru",
+     "detail_hi": "Shiksha Mantralaya ne muft portal shuru kiya; pravesh aur bharti pariksha ki taiyari mein madad milegi.",
+     "detail_hinglish": "Shiksha Mantralaya ne muft portal shuru kiya; pravesh aur bharti pariksha ki taiyari mein madad milegi.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep202-s5",
+     "headline_hi": "Gukesh ka nauva game draw, khitaab ki jung jaari",
+     "headline_hinglish": "Gukesh ka nauva game draw, khitaab ki jung jaari",
+     "detail_hi": "World Chess Championship ke nauvein game mein Gukesh aur Sindarov ke beech draw raha.",
+     "detail_hinglish": "World Chess Championship ke nauvein game mein Gukesh aur Sindarov ke beech draw raha.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep202-mcq",
+    "q_hi": "RBI ne repo rate mein kitni badhotri ki hai?",
+    "q_hinglish": "RBI ne repo rate mein kitni badhotri ki hai?",
+    "options_hi": [
+     "Pachees basis point",
+     "Pachaas basis point",
+     "Pachhattar basis point",
+     "Sau basis point"
+    ],
+    "options_hinglish": [
+     "Pachees basis point",
+     "Pachaas basis point",
+     "Pachhattar basis point",
+     "Sau basis point"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
