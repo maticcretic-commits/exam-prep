@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-06",
+ "date_hi": "6 December 2026",
+ "date_en": "6 December 2026",
+ "episodes": [
+  {
+   "episode": 204,
+   "video_hi": "IroSGybMDP8",
+   "video_hinglish": "IroSGybMDP8",
+   "capsules": [
+    {
+     "id": "ca-ep204-s1",
+     "headline_hi": "IIAS Governance Index mein Bharat bavanvein sthan par",
+     "headline_hinglish": "IIAS Governance Index mein Bharat bavanvein sthan par",
+     "detail_hi": "Ek sau chaunsath deshon ki pehli IIAS Governance Index mein Bharat bavanvein sthan par raha.",
+     "detail_hinglish": "Ek sau chaunsath deshon ki pehli IIAS Governance Index mein Bharat bavanvein sthan par raha.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep204-s2",
+     "headline_hi": "Mehendi ko UNESCO ki virasat soochi mein jagah",
+     "headline_hinglish": "Mehendi ko UNESCO ki virasat soochi mein jagah",
+     "detail_hi": "Henna ko UNESCO ki Amoort Sanskritik Virasat soochi mein shamil kiya gaya, Bharat ka satrahvaan tatva bana.",
+     "detail_hinglish": "Henna ko UNESCO ki Amoort Sanskritik Virasat soochi mein shamil kiya gaya, Bharat ka satrahvaan tatva bana.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep204-s3",
+     "headline_hi": "Modi gyarah December ko Canada vyapar samjhote par",
+     "headline_hinglish": "Modi gyarah December ko Canada vyapar samjhote par",
+     "detail_hi": "Pradhan Mantri Modi gyarah aur baarah December ko Canada jayenge, bada vyapar samjhota tay hoga.",
+     "detail_hinglish": "Pradhan Mantri Modi gyarah aur baarah December ko Canada jayenge, bada vyapar samjhota tay hoga.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep204-s4",
+     "headline_hi": "KL Rahul bane Bharat ke naye ODI up-kaptan",
+     "headline_hinglish": "KL Rahul bane Bharat ke naye ODI up-kaptan",
+     "detail_hi": "KL Rahul ko Sri Lanka series ke liye Bharat ka ODI up-kaptan banaya gaya, Shreyas Iyer ki jagah li.",
+     "detail_hinglish": "KL Rahul ko Sri Lanka series ke liye Bharat ka ODI up-kaptan banaya gaya, Shreyas Iyer ki jagah li.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep204-s5",
+     "headline_hi": "RBI ne repo rate badhakar chhah pratishat kiya",
+     "headline_hinglish": "RBI ne repo rate badhakar chhah pratishat kiya",
+     "detail_hi": "RBI ne repo rate pachaas basis point badhakar chhah pratishat kar diya, mahangai par nazar rakhi.",
+     "detail_hinglish": "RBI ne repo rate pachaas basis point badhakar chhah pratishat kar diya, mahangai par nazar rakhi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep204-mcq",
+    "q_hi": "IIAS Governance Index 2026 mein Bharat ki rank kya hai?",
+    "q_hinglish": "IIAS Governance Index 2026 mein Bharat ki rank kya hai?",
+    "options_hi": [
+     "Bayalisvein sthan",
+     "Bavanvein sthan",
+     "Basaathvein sthan",
+     "Bahattarvein sthan"
+    ],
+    "options_hinglish": [
+     "Bayalisvein sthan",
+     "Bavanvein sthan",
+     "Basaathvein sthan",
+     "Bahattarvein sthan"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
