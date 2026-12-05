@@ -1,6 +1,78 @@
 {
-  "updated_ist": "2026-12-05T09:24:29+05:30",
+  "updated_ist": "2026-12-05T10:27:35+05:30",
   "items": [
+    {
+      "id": "world-20261205-1027-01",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Papua dango me 62 mare, 11,000 beghar",
+      "detail": "Indonesia ke Papua kshetra me do din ke dango me kam se kam 62 log mare gaye aur 69 ghayal hue; police ke mutabik 11,000 se zyada log visthapit hue.",
+      "category": "World",
+      "exam_angle": "Papua; Indonesia; alagavvad; aantarik suraksha",
+      "source": "NHK",
+      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261205de86673/",
+      "genuineness": "verified",
+      "outlets": [
+        "Xinhua",
+        "NHK",
+        "Reuters",
+        "Channel News Asia",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Russia ke parmanu kendra me aag, 5 mare",
+      "detail": "Sarov ke parmanu hathiyar anusandhan kendra me aag lagne se paanch karmchari mare gaye; adhikariyon ke mutabik vikiran ka koi khatra nahi hai.",
+      "category": "World",
+      "exam_angle": "Sarov; VNIIEF; Russia; parmanu anusandhan",
+      "source": "Reuters",
+      "source_url": "https://www.devdiscourse.com/article/international/4016890-reuters-world-news-summary",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "OECD: duniya ki arthvyavastha 3.2% badhegi",
+      "detail": "OECD ne 2026 ke liye vaishvik vikas anumaan badha kar 3.2% kar diya, jo September ke 2.9% se zyada hai; 2027 aur 2028 me 3.3% vikas ki ummeed hai.",
+      "category": "World",
+      "exam_angle": "OECD Economic Outlook; vaishvik vikas; G20 mudrasfeeti",
+      "source": "OECD",
+      "source_url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+      "genuineness": "verified",
+      "outlets": [
+        "OECD",
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-04",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "America me khasra ke 6,943 case",
+      "detail": "CDC ke mutabik America me 2026 me ab tak khasra ke 6,943 case darj hue, 2025 se teen guna zyada; 775 mareez aspatal me bharti hue.",
+      "category": "World",
+      "exam_angle": "CDC; khasra; America; swasthya",
+      "source": "CDC",
+      "source_url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Xinhua",
+        "New Kerala"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-0924-01",
       "published_ist": "2026-12-04T12:00:00+05:30",
@@ -375,78 +447,6 @@
         "Reuters",
         "Al Jazeera",
         "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-2122-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Netanyahu ne ekta sarkar ke liye samjhauta diya",
-      "detail": "Netanyahu ne 7 October hamle par jaanch aur nyayik sudhar rokne ka prastav dekar Eisenkot ko pehle pradhanmantri banne ka mauka diya, jabki Eisenkot ki sarkar banane ki samay-seema Ravivar ko khatm ho rahi hai.",
-      "category": "World",
-      "exam_angle": "Israel; Netanyahu; Eisenkot; ekta sarkar; 7 October jaanch",
-      "source": "CGTN",
-      "source_url": "https://news.cgtn.com/news/2026-12-04/news-1SBAuC21ROU/p.html",
-      "genuineness": "verified",
-      "outlets": [
-        "CGTN",
-        "Haaretz",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-2122-03",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Democrats ko House me 260 seeton ka bahumat",
-      "detail": "Minnesota me Jake Johnson ne dobara ginati ke baad Republican Brad Finstad ko lagbhag 320 voton se harakar Democrats ko 1990 ke baad sabse badi House bahumat dilayi.",
-      "category": "World",
-      "exam_angle": "America; House; Democrats; Minnesota; Jake Johnson",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/03/minnesota-recount-democrat-jake-johnson-victory/93079089007/",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "USA Today",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-2122-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Shipping carbon tax par phir koi samjhauta nahi",
-      "detail": "UN ki shipping agency IMO ki baatchit bina samjhaute khatm hui, America aur Saudi ke virodh se carbon pricing 2029 se pehle lagu nahi ho payega.",
-      "category": "World",
-      "exam_angle": "IMO; shipping; carbon tax; jalvayu; Net-Zero Framework",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Bloomberg"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-2031-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Shehbaz Tehran me, Iran-America baatchit ka prastav",
-      "detail": "Pakistan ke PM Shehbaz Sharif Tehran me 18th ECO shikhar sammelan me pahunche, Rashtrapati Pezeshkian se mile aur Iran-America tanav kam karne ke liye Islamabad me phir baatchit ka prastav diya; Pakistan ne 2026-27 ke liye ECO ki adhyakshata sambhali.",
-      "category": "World",
-      "exam_angle": "Pakistan; Shehbaz Sharif; ECO; Tehran; Iran-America; Pezeshkian",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2048980",
-      "genuineness": "verified",
-      "outlets": [
-        "Dawn",
-        "Express Tribune",
-        "Geo News",
-        "Gulf News"
       ],
       "image": null,
       "image_credit": null
