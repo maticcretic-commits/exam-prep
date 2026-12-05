@@ -1,6 +1,101 @@
 {
-  "updated_ist": "2026-12-05T08:24:39+05:30",
+  "updated_ist": "2026-12-05T09:24:29+05:30",
   "items": [
+    {
+      "id": "world-20261205-0924-01",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Putin Florida G20 me nahi aayenge",
+      "detail": "Trump ne kaha Putin 14-15 December ko Florida me G20 shikhar sammelan me nahi aayenge; Russia ki taraf se videsh mantri Lavrov pratinidhitva karenge.",
+      "category": "World",
+      "exam_angle": "G20; Putin; Trump; Lavrov; Florida; Ukraine",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "NHK",
+        "Arab News",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0924-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Bolton ko chhah mahine ki jail",
+      "detail": "America ki adalat ne Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko gopniya dastavezon ke galat istemal par chhah mahine ki jail aur $2.25 million jurmana sunaya; sajaa 8 February 2027 se shuru hogi.",
+      "category": "World",
+      "exam_angle": "America; John Bolton; Espionage Act; classified information",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Al Jazeera",
+        "The Wall Street Journal",
+        "USA Today"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0924-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Madagascar: bhagode rashtrapati par warrant",
+      "detail": "Madagascar ki bhrashtachar-virodhi adalat ne poorv rashtrapati Andry Rajoelina aur poorv PM Christian Ntsay ke khilaf giraftari warrant jaari kiya; Iran ko viman dene ke aarop me warrant Interpol ko bheja gaya.",
+      "category": "World",
+      "exam_angle": "Madagascar; Rajoelina; Interpol; Iran; sanctions",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/madagascar-court-issues-international-warrant-ex-president-2026-12-04/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Free Malaysia Today",
+        "Punch",
+        "APA"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0924-04",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Gonzalez 27 mahine baad Venezuela laute",
+      "detail": "Venezuela ke vipakshi neta Edmundo Gonzalez 27 mahine ke nirvasan ke baad Spain se Caracas laute; unhe Nobel vijeta Maria Corina Machado ne airport par swagat kiya.",
+      "category": "World",
+      "exam_angle": "Venezuela; Edmundo Gonzalez; Machado; Delcy Rodriguez",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "SCMP",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0924-05",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "Gaza me 500 sainik, 60 din me tainati",
+      "detail": "America ke netritva wali International Stabilization Force ke 500 sainik 60 din ke andar Gaza me tainat honge; pehla dal Rafah me base banayega aur Hamas ko nirastra karna uska kaam hoga.",
+      "category": "World",
+      "exam_angle": "Gaza; ISF; Board of Peace; Hamas; Rafah",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Channel News Asia",
+        "The Wall Street Journal"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-0824-01",
       "published_ist": "2026-12-02T12:00:00+05:30",
@@ -352,96 +447,6 @@
         "Express Tribune",
         "Geo News",
         "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-2031-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Trump: nayi sarkar ke baad Israel-Iran hamle theek",
-      "detail": "Trump ne kaha nayi Israel sarkar banne ke baad Iran par phir hamle 'certainly make sense'; unhone abhi hamle ki manjuri nahi di aur faisla naye saal tak talne ka sanket diya.",
-      "category": "World",
-      "exam_angle": "USA; Donald Trump; Israel; Iran; Netanyahu; Eisenkot",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/middle-east/iran-news/article-917124",
-      "genuineness": "verified",
-      "outlets": [
-        "The Jerusalem Post",
-        "Gulf News",
-        "ANI"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1922-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Papua dangon me 64 mare, hazaron beghar",
-      "detail": "Indonesia ke Papua me swatantrata se jude do din ke dangon me 64 log mare gaye, 69 ghayal hue; police ke mutabik 11,100 se zyada log beghar hue, sabse zyada 39 mautein Wamena me hui.",
-      "category": "World",
-      "exam_angle": "Indonesia; Papua; Wamena; danga; visthapit",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "Channel News Asia",
-        "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1922-02",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Iran nakabandi me 163 jahaz wapas mode",
-      "detail": "US Central Command ne kaha 3 December tak uski sena ne Iran ke bandargahon ki nakabandi me 163 vyaparik jahaz wapas mode; USS Donald Cook aur USS Wayne E. Meyer gasht par hain.",
-      "category": "World",
-      "exam_angle": "America; Iran; CENTCOM; nakabandi; Hormuz",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
-      "genuineness": "verified",
-      "outlets": [
-        "Gulf News",
-        "Sabq",
-        "Middle East Eye"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1823-01",
-      "published_ist": "2026-12-04T15:30:00+05:30",
-      "headline": "Sarov parmanu kendra me aag, 5 mare",
-      "detail": "Russia ke Sarov sthit parmanu shodh kendra me aag lagi, 5 karmchari mare gaye; kendra ne kaha vikiran samanya hai aur koi khatra nahi.",
-      "category": "World",
-      "exam_angle": "Russia; Sarov; Arzamas-16; parmanu hathiyar kendra; Rosatom",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261204-1823-02",
-      "published_ist": "2026-12-04T15:42:00+05:30",
-      "headline": "Riyadh par Houthi missile dusri raat roki",
-      "detail": "Saudi netritva wale gathbandhan ne Riyadh ki taraf aaye Houthi cruise missile ko dusri lagatar raat roka; pehli raat ke malbe se 4 log ghayal hue the.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Riyadh; Houthi; Yemen; missile raksha",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Gulf News",
-        "Reuters"
       ],
       "image": null,
       "image_credit": null
