@@ -715,6 +715,59 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261205-1622-01",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "China surang aag me 26 mare",
+      "detail": "Fujian ki Jikeng surang me truck me aag lagne se 26 log mare, zyadatar peeche wali bus ke yatri the; truck driver giraftar, jaanch jaari hai.",
+      "category": "World",
+      "exam_angle": "China; Fujian; Jikeng Tunnel; sadak suraksha; aapda",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Channel News Asia",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1622-02",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Bitcoin $42,000 se neeche gira",
+      "detail": "Bitcoin lagbhag teen saal me pehli baar $42,000 se neeche gira; do din me crypto bazaar se $400 billion se zyada saaf hue aur $2 billion se zyada ke leveraged positions liquidate hue.",
+      "category": "World",
+      "exam_angle": "Bitcoin; cryptocurrency; quantum computing; ETF; arthvyavastha",
+      "source": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Bloomberg",
+        "TradingView"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1622-03",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "UN pramukh chunaav par CELAC ki appeal",
+      "detail": "Latin America-Caribbean samuh ne Suraksha Parishad se naye UN mahasachiv jaldi chunne ko kaha; Guterres 31 December ko pad chhodenge, parishad paanch mahine se deadlocked hai.",
+      "category": "World",
+      "exam_angle": "UN; mahasachiv; CELAC; Suraksha Parishad; Guterres; Grynspan",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/latin-america-caribbean-bloc-urges-un-pick-new-chief-quickly-says-we-have-merit-2026-12-04/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "CELAC"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
