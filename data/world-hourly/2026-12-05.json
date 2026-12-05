@@ -156,6 +156,60 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261205-0824-01",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Congo me Ebola: 12,550 case, 6,209 maut",
+      "detail": "WHO ne kaha 2 December tak Congo me Ebola ke 12,550 pusht case aur 6,209 maut hue; Africa CDC ne kaha keval Congo me hi sakriya sankraman jaari hai.",
+      "category": "World",
+      "exam_angle": "Ebola; Bundibugyo virus; WHO; Africa CDC; DRC",
+      "source": "WHO",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "genuineness": "verified",
+      "outlets": [
+        "WHO",
+        "Africa CDC",
+        "US CDC"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0824-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Farzi call par Russia ne doot bulaye",
+      "detail": "Russia ne farzi Macron-Burnham call ke transcript par Britain aur France ke rajdooton ko bulaya; London aur Paris ne call ko nakli batakar kharij kiya.",
+      "category": "World",
+      "exam_angle": "Russia; Britain; France; Ukraine; Macron; fake transcript",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "CNN",
+        "Moneycontrol"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-0824-03",
+      "published_ist": "2026-12-02T12:00:00+05:30",
+      "headline": "Horn of Africa: akaal ka khatra, $2.8bn appeal",
+      "detail": "UN mahasachiv Guterres ne Somalia, South Sudan aur Sudan me akaal ke khatre par $2.8 billion ki madad ki appeal ki; teeno deshon ki yojnayein aadhi bhi funded nahi hain.",
+      "category": "World",
+      "exam_angle": "UN; Guterres; Horn of Africa; akaal; Sudan; Somalia",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/12/1168919",
+      "genuineness": "verified",
+      "outlets": [
+        "UN News",
+        "Associated Press",
+        "Akashvani"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
