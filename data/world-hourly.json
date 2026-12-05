@@ -1,6 +1,83 @@
 {
-  "updated_ist": "2026-12-05T11:24:45+05:30",
+  "updated_ist": "2026-12-05T12:27:41+05:30",
   "items": [
+    {
+      "id": "world-20261205-1227-01",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Riyadh ki taraf Houthi missile-dron giraaye",
+      "detail": "Saudi netritva wale gathbandhan ne Riyadh ki taraf daage gaye Houthi ballistic missile aur drone ko rok kar nasht kar diya; is hafte Riyadh par hamle badhe hain.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Houthi; Riyadh; Yemen; missile defence",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Arab News",
+        "Gulf News",
+        "Kuwait Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1227-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Ukraine shanti vaarta ko EU-NATO taiyaar",
+      "detail": "America, EU, NATO, Ukraine aur paanch European deshon ne sanyukt bayan me kaha ve Russia se shanti vaarta ke liye poori tarah taiyaar hain aur Moscow se vaarta ki tareekh tay karne ko kaha.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; NATO; EU; Witkoff; Kushner; shanti vaarta",
+      "source": "European Council",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+      "genuineness": "verified",
+      "outlets": [
+        "European Council",
+        "AFP",
+        "Ukrainska Pravda",
+        "Ukrinform",
+        "TASS"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1227-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "China ka antariksh hathiyar parikshan, missile nishana",
+      "detail": "Reuters ke mutabik China ne October me Shiyan-33 upagrah se dharti se chhode gaye missile ki taraf hathiyar chalakar use rokne ki koshish ki; parikshan safal raha ya nahi, pusht nahi hua.",
+      "category": "World",
+      "exam_angle": "China; Shiyan-33; antariksh hathiyar; America; Golden Dome",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The Economic Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1227-04",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Huang ne 260 baar kaha 'yaad nahi'",
+      "detail": "America ki do House samitiyon ne Nvidia CEO Jensen Huang ki band kamre me gawahi ka 253-page transcript jaari kiya; unhone 'I do not recall' 138 baar aur 'I don't know' 122 baar kaha.",
+      "category": "World",
+      "exam_angle": "America; Nvidia; Jensen Huang; China; AI chips; export controls",
+      "source": "WION",
+      "source_url": "https://www.wionews.com/world/jensen-huang-nvidia-testimony-i-do-not-recall-alice-huang-china-1796439037672",
+      "genuineness": "verified",
+      "outlets": [
+        "WION",
+        "Fox Business",
+        "Arab News",
+        "The Daily Star",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-1124-01",
       "published_ist": "2026-12-05T12:00:00+05:30",
@@ -370,83 +447,6 @@
         "Khmer Times",
         "Manila Times",
         "Daily Sun"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Reko Diq khadan par hamla, bandhak banaye",
-      "detail": "Balochistan me Barrick ki Reko Diq khadan ke shivir par hamla hua, videshi nagrikon samet kai log bandhak banaye gaye; suraksha balon ka abhiyan jaari hai, bandhakon ki sankhya abhi pusht nahi hui.",
-      "category": "World",
-      "exam_angle": "Pakistan; Balochistan; Reko Diq; Barrick; BLA; BLF",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Geo News",
-        "TRT World",
-        "NDTV"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Hormuz ke paas F-16 gira, pilot bachaya gaya",
-      "detail": "Hormuz jaladmaru ke paas mission par ek American F-16 gira; pilot ko ek drone boat ne surakshit bachaya, Trump ne kaha pilot theek hai; girne ki wajah abhi jaanch me hai.",
-      "category": "World",
-      "exam_angle": "America; Iran; Hormuz; F-16; drone boat",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Wall Street Journal",
-        "Reuters",
-        "Military Times",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Tunisia ke paas naav doobi, 23 pravasi mare",
-      "detail": "Tunisia ke tat par pravasiyon ki naav doobne se kam se kam 23 log mare gaye, jinme chaar bachche bhi the; 15 ko bachaya gaya, lapata logon ki talash jaari hai.",
-      "category": "World",
-      "exam_angle": "Tunisia; Mediterranean; pravasi; Mahdia",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "Arab News",
-        "Al Jazeera",
-        "Deccan Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Fort Hood doshi Hasan ki phansi tay",
-      "detail": "America ki Supreme Court ne 2009 Fort Hood hamle ke doshi Nidal Hasan ki phansi par rok se inkar kiya; Shanivar ko firing squad se phansi hogi — 65 saal me America ki pehli sainya phansi.",
-      "category": "World",
-      "exam_angle": "America; Fort Hood; Nidal Hasan; Supreme Court; firing squad",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/international/article-917148",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Jerusalem Post",
-        "The Well News"
       ],
       "image": null,
       "image_credit": null
