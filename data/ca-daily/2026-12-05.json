@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 203,
+   "video_hi": "zX_Na_EC0QY",
+   "video_hinglish": "zX_Na_EC0QY",
+   "capsules": [
+    {
+     "id": "ca-ep203-s1",
+     "headline_hi": "Seema Nirdharan Bill par tehraah rajyon ki sahamati",
+     "headline_hinglish": "Seema Nirdharan Bill par tehraah rajyon ki sahamati",
+     "detail_hi": "Lok Sabha vistaar aur teentees pratishat mahila aarakshan wale Bill par tehraah rajya sahamati ke liye satra bulayenge.",
+     "detail_hinglish": "Lok Sabha vistaar aur teentees pratishat mahila aarakshan wale Bill par tehraah rajya sahamati ke liye satra bulayenge.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep203-s2",
+     "headline_hi": "NavIC ko chaar satellite, NVS-03 chaalu",
+     "headline_hinglish": "NavIC ko chaar satellite, NVS-03 chaalu",
+     "detail_hi": "NVS-03 satellite chaalu hone se NavIC ke chaar satellite kaam karne lage.",
+     "detail_hinglish": "NVS-03 satellite chaalu hone se NavIC ke chaar satellite kaam karne lage.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep203-s3",
+     "headline_hi": "Punjab nikay chunav mein AAP ki badi jeet",
+     "headline_hinglish": "Punjab nikay chunav mein AAP ki badi jeet",
+     "detail_hi": "Patiala, Dharmkot aur Baghapurana mein AAP ne baavan mein se paintalis seatein jeetin.",
+     "detail_hinglish": "Patiala, Dharmkot aur Baghapurana mein AAP ne baavan mein se paintalis seatein jeetin.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep203-s4",
+     "headline_hi": "Andhra pehli baar Mushtaq Ali final mein",
+     "headline_hinglish": "Andhra pehli baar Mushtaq Ali final mein",
+     "detail_hi": "Andhra ne Punjab ko paanch wicket se harakar pehli baar Syed Mushtaq Ali Trophy final mein jagah banayi.",
+     "detail_hinglish": "Andhra ne Punjab ko paanch wicket se harakar pehli baar Syed Mushtaq Ali Trophy final mein jagah banayi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep203-s5",
+     "headline_hi": "Pyaaz ke daam mahine bhar mein iktalees pratishat gire",
+     "headline_hinglish": "Pyaaz ke daam mahine bhar mein iktalees pratishat gire",
+     "detail_hi": "Desh bhar mein pyaaz ka ausat mandi bhav chaar hazaar chhah sau se girkar do hazaar saat sau rupaye prati quintal hua.",
+     "detail_hinglish": "Desh bhar mein pyaaz ka ausat mandi bhav chaar hazaar chhah sau se girkar do hazaar saat sau rupaye prati quintal hua.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep203-mcq",
+    "q_hi": "Seema Nirdharan Bill mein mahilaon ke liye kitne pratishat aarakshan ka pravdhan hai?",
+    "q_hinglish": "Seema Nirdharan Bill mein mahilaon ke liye kitne pratishat aarakshan ka pravdhan hai?",
+    "options_hi": [
+     "Pachees pratishat",
+     "Tees pratishat",
+     "Teentees pratishat",
+     "Pachas pratishat"
+    ],
+    "options_hinglish": [
+     "Pachees pratishat",
+     "Tees pratishat",
+     "Teentees pratishat",
+     "Pachas pratishat"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
