@@ -305,6 +305,78 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-01",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Papua dango me 62 mare, 11,000 beghar",
+      "detail": "Indonesia ke Papua kshetra me do din ke dango me kam se kam 62 log mare gaye aur 69 ghayal hue; police ke mutabik 11,000 se zyada log visthapit hue.",
+      "category": "World",
+      "exam_angle": "Papua; Indonesia; alagavvad; aantarik suraksha",
+      "source": "NHK",
+      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261205de86673/",
+      "genuineness": "verified",
+      "outlets": [
+        "Xinhua",
+        "NHK",
+        "Reuters",
+        "Channel News Asia",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Russia ke parmanu kendra me aag, 5 mare",
+      "detail": "Sarov ke parmanu hathiyar anusandhan kendra me aag lagne se paanch karmchari mare gaye; adhikariyon ke mutabik vikiran ka koi khatra nahi hai.",
+      "category": "World",
+      "exam_angle": "Sarov; VNIIEF; Russia; parmanu anusandhan",
+      "source": "Reuters",
+      "source_url": "https://www.devdiscourse.com/article/international/4016890-reuters-world-news-summary",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-03",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "OECD: duniya ki arthvyavastha 3.2% badhegi",
+      "detail": "OECD ne 2026 ke liye vaishvik vikas anumaan badha kar 3.2% kar diya, jo September ke 2.9% se zyada hai; 2027 aur 2028 me 3.3% vikas ki ummeed hai.",
+      "category": "World",
+      "exam_angle": "OECD Economic Outlook; vaishvik vikas; G20 mudrasfeeti",
+      "source": "OECD",
+      "source_url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+      "genuineness": "verified",
+      "outlets": [
+        "OECD",
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1027-04",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "America me khasra ke 6,943 case",
+      "detail": "CDC ke mutabik America me 2026 me ab tak khasra ke 6,943 case darj hue, 2025 se teen guna zyada; 775 mareez aspatal me bharti hue.",
+      "category": "World",
+      "exam_angle": "CDC; khasra; America; swasthya",
+      "source": "CDC",
+      "source_url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Xinhua",
+        "New Kerala"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
