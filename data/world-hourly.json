@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-05T15:24:00+05:30",
+  "updated_ist": "2026-12-05T16:22:00+05:30",
   "items": [
+    {
+      "id": "world-20261205-1622-01",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "China surang aag me 26 mare",
+      "detail": "Fujian ki Jikeng surang me truck me aag lagne se 26 log mare, zyadatar peeche wali bus ke yatri the; truck driver giraftar, jaanch jaari hai.",
+      "category": "World",
+      "exam_angle": "China; Fujian; Jikeng Tunnel; sadak suraksha; aapda",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Channel News Asia",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1622-02",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Bitcoin $42,000 se neeche gira",
+      "detail": "Bitcoin lagbhag teen saal me pehli baar $42,000 se neeche gira; do din me crypto bazaar se $400 billion se zyada saaf hue aur $2 billion se zyada ke leveraged positions liquidate hue.",
+      "category": "World",
+      "exam_angle": "Bitcoin; cryptocurrency; quantum computing; ETF; arthvyavastha",
+      "source": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Bloomberg",
+        "TradingView"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1622-03",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "UN pramukh chunaav par CELAC ki appeal",
+      "detail": "Latin America-Caribbean samuh ne Suraksha Parishad se naye UN mahasachiv jaldi chunne ko kaha; Guterres 31 December ko pad chhodenge, parishad paanch mahine se deadlocked hai.",
+      "category": "World",
+      "exam_angle": "UN; mahasachiv; CELAC; Suraksha Parishad; Guterres; Grynspan",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/latin-america-caribbean-bloc-urges-un-pick-new-chief-quickly-says-we-have-merit-2026-12-04/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "CELAC"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-1524-01",
       "published_ist": "2026-12-05T12:00:00+05:30",
@@ -390,62 +443,6 @@
         "OECD",
         "Reuters",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "America me khasra ke 6,943 case",
-      "detail": "CDC ke mutabik America me 2026 me ab tak khasra ke 6,943 case darj hue, 2025 se teen guna zyada; 775 mareez aspatal me bharti hue.",
-      "category": "World",
-      "exam_angle": "CDC; khasra; America; swasthya",
-      "source": "CDC",
-      "source_url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Xinhua",
-        "New Kerala"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Putin Florida G20 me nahi aayenge",
-      "detail": "Trump ne kaha Putin 14-15 December ko Florida me G20 shikhar sammelan me nahi aayenge; Russia ki taraf se videsh mantri Lavrov pratinidhitva karenge.",
-      "category": "World",
-      "exam_angle": "G20; Putin; Trump; Lavrov; Florida; Ukraine",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "NHK",
-        "Arab News",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Bolton ko chhah mahine ki jail",
-      "detail": "America ki adalat ne Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko gopniya dastavezon ke galat istemal par chhah mahine ki jail aur $2.25 million jurmana sunaya; sajaa 8 February 2027 se shuru hogi.",
-      "category": "World",
-      "exam_angle": "America; John Bolton; Espionage Act; classified information",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Al Jazeera",
-        "The Wall Street Journal",
-        "USA Today"
       ],
       "image": null,
       "image_credit": null
