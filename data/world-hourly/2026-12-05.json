@@ -1,827 +1,882 @@
 {
-  "date": "2026-12-05",
-  "items": [
-    {
-      "id": "world-20261205-0622-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Reko Diq khadan par hamla, bandhak banaye",
-      "detail": "Balochistan me Barrick ki Reko Diq khadan ke shivir par hamla hua, videshi nagrikon samet kai log bandhak banaye gaye; suraksha balon ka abhiyan jaari hai, bandhakon ki sankhya abhi pusht nahi hui.",
-      "category": "World",
-      "exam_angle": "Pakistan; Balochistan; Reko Diq; Barrick; BLA; BLF",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Geo News",
-        "TRT World",
-        "NDTV"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Hormuz ke paas F-16 gira, pilot bachaya gaya",
-      "detail": "Hormuz jaladmaru ke paas mission par ek American F-16 gira; pilot ko ek drone boat ne surakshit bachaya, Trump ne kaha pilot theek hai; girne ki wajah abhi jaanch me hai.",
-      "category": "World",
-      "exam_angle": "America; Iran; Hormuz; F-16; drone boat",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Wall Street Journal",
-        "Reuters",
-        "Military Times",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Tunisia ke paas naav doobi, 23 pravasi mare",
-      "detail": "Tunisia ke tat par pravasiyon ki naav doobne se kam se kam 23 log mare gaye, jinme chaar bachche bhi the; 15 ko bachaya gaya, lapata logon ki talash jaari hai.",
-      "category": "World",
-      "exam_angle": "Tunisia; Mediterranean; pravasi; Mahdia",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Straits Times",
-        "Arab News",
-        "Al Jazeera",
-        "Deccan Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0622-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Fort Hood doshi Hasan ki phansi tay",
-      "detail": "America ki Supreme Court ne 2009 Fort Hood hamle ke doshi Nidal Hasan ki phansi par rok se inkar kiya; Shanivar ko firing squad se phansi hogi — 65 saal me America ki pehli sainya phansi.",
-      "category": "World",
-      "exam_angle": "America; Fort Hood; Nidal Hasan; Supreme Court; firing squad",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/international/article-917148",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Jerusalem Post",
-        "The Well News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0722-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Fujairah ke paas tanker me aag, kai ghayal",
-      "detail": "Fujairah se 9 nautical mile poorv ek tanker ke engine room me aag lagi, kai chalak-dal ke log ghayal hue; UKMTO ne kaha aag ki wajah abhi pusht nahi hui, jabki IRGC ne Hormuz me teen tanker par surang hamle ka dawa kiya.",
-      "category": "World",
-      "exam_angle": "Hormuz; Fujairah; UKMTO; IRGC; tel vyapar",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
-      "genuineness": "verified",
-      "outlets": [
-        "UKMTO",
-        "Arab News",
-        "Rudaw",
-        "Al Jazeera",
-        "Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0722-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Lagarde bani WEF ki nayi adhyaksh",
-      "detail": "World Economic Forum ne ECB pramukh Christine Lagarde ko apna agla adhyaksh chuna; ve March ke dusre pakhwade me pad sambhalengi, ECB se 7 February ko alag hone ke baad.",
-      "category": "World",
-      "exam_angle": "WEF; Davos; Christine Lagarde; ECB",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Xinhua",
-        "The Straits Times",
-        "Dawn",
-        "Geo News",
-        "SCMP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0722-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "America ne Hormuz me doosra Iranian drone giraya",
-      "detail": "CENTCOM ne kaha America ne Hormuz me surang bichhane ki koshish kar rahe doosre Iranian samudri drone ko 3 December ko nasht kiya; is hafte ki ye doosri aisi karvai hai.",
-      "category": "World",
-      "exam_angle": "America; Iran; CENTCOM; Hormuz; sea drone",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828",
-      "genuineness": "verified",
-      "outlets": [
-        "Gulf News",
-        "Xinhua",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0722-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Kyiv hamle me 24 mare, German dutavas kshatigrast",
-      "detail": "Budhvar ko Ukraine bhar me Russian hamlo me kam se kam 24 log mare gaye aur 90 ghayal hue; Kyiv me German dutavas aur National Opera ko nuksan pahuncha, Germany ne Russian rajdut ko bulaya.",
-      "category": "World",
-      "exam_angle": "Ukraine; Kyiv; Russia; German dutavas; IRIS-T",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/russia-attacks-kyiv-as-diplomatic-hostilities-intensify-3015161",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Malay Mail",
-        "Khmer Times",
-        "Manila Times",
-        "Daily Sun"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0824-01",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "Congo me Ebola: 12,550 case, 6,209 maut",
-      "detail": "WHO ne kaha 2 December tak Congo me Ebola ke 12,550 pusht case aur 6,209 maut hue; Africa CDC ne kaha keval Congo me hi sakriya sankraman jaari hai.",
-      "category": "World",
-      "exam_angle": "Ebola; Bundibugyo virus; WHO; Africa CDC; DRC",
-      "source": "WHO",
-      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
-      "genuineness": "verified",
-      "outlets": [
-        "WHO",
-        "Africa CDC",
-        "US CDC"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0824-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Farzi call par Russia ne doot bulaye",
-      "detail": "Russia ne farzi Macron-Burnham call ke transcript par Britain aur France ke rajdooton ko bulaya; London aur Paris ne call ko nakli batakar kharij kiya.",
-      "category": "World",
-      "exam_angle": "Russia; Britain; France; Ukraine; Macron; fake transcript",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0824-03",
-      "published_ist": "2026-12-02T12:00:00+05:30",
-      "headline": "Horn of Africa: akaal ka khatra, $2.8bn appeal",
-      "detail": "UN mahasachiv Guterres ne Somalia, South Sudan aur Sudan me akaal ke khatre par $2.8 billion ki madad ki appeal ki; teeno deshon ki yojnayein aadhi bhi funded nahi hain.",
-      "category": "World",
-      "exam_angle": "UN; Guterres; Horn of Africa; akaal; Sudan; Somalia",
-      "source": "UN News",
-      "source_url": "https://news.un.org/en/story/2026/12/1168919",
-      "genuineness": "verified",
-      "outlets": [
-        "UN News",
-        "Associated Press",
-        "Akashvani"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Putin Florida G20 me nahi aayenge",
-      "detail": "Trump ne kaha Putin 14-15 December ko Florida me G20 shikhar sammelan me nahi aayenge; Russia ki taraf se videsh mantri Lavrov pratinidhitva karenge.",
-      "category": "World",
-      "exam_angle": "G20; Putin; Trump; Lavrov; Florida; Ukraine",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "NHK",
-        "Arab News",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Bolton ko chhah mahine ki jail",
-      "detail": "America ki adalat ne Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko gopniya dastavezon ke galat istemal par chhah mahine ki jail aur $2.25 million jurmana sunaya; sajaa 8 February 2027 se shuru hogi.",
-      "category": "World",
-      "exam_angle": "America; John Bolton; Espionage Act; classified information",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Al Jazeera",
-        "The Wall Street Journal",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Madagascar: bhagode rashtrapati par warrant",
-      "detail": "Madagascar ki bhrashtachar-virodhi adalat ne poorv rashtrapati Andry Rajoelina aur poorv PM Christian Ntsay ke khilaf giraftari warrant jaari kiya; Iran ko viman dene ke aarop me warrant Interpol ko bheja gaya.",
-      "category": "World",
-      "exam_angle": "Madagascar; Rajoelina; Interpol; Iran; sanctions",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/madagascar-court-issues-international-warrant-ex-president-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Free Malaysia Today",
-        "Punch",
-        "APA"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-04",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Gonzalez 27 mahine baad Venezuela laute",
-      "detail": "Venezuela ke vipakshi neta Edmundo Gonzalez 27 mahine ke nirvasan ke baad Spain se Caracas laute; unhe Nobel vijeta Maria Corina Machado ne airport par swagat kiya.",
-      "category": "World",
-      "exam_angle": "Venezuela; Edmundo Gonzalez; Machado; Delcy Rodriguez",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "SCMP",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-05",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Gaza me 500 sainik, 60 din me tainati",
-      "detail": "America ke netritva wali International Stabilization Force ke 500 sainik 60 din ke andar Gaza me tainat honge; pehla dal Rafah me base banayega aur Hamas ko nirastra karna uska kaam hoga.",
-      "category": "World",
-      "exam_angle": "Gaza; ISF; Board of Peace; Hamas; Rafah",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "The Wall Street Journal"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-01",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Papua dango me 62 mare, 11,000 beghar",
-      "detail": "Indonesia ke Papua kshetra me do din ke dango me kam se kam 62 log mare gaye aur 69 ghayal hue; police ke mutabik 11,000 se zyada log visthapit hue.",
-      "category": "World",
-      "exam_angle": "Papua; Indonesia; alagavvad; aantarik suraksha",
-      "source": "NHK",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261205de86673/",
-      "genuineness": "verified",
-      "outlets": [
-        "Xinhua",
-        "NHK",
-        "Reuters",
-        "Channel News Asia",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Russia ke parmanu kendra me aag, 5 mare",
-      "detail": "Sarov ke parmanu hathiyar anusandhan kendra me aag lagne se paanch karmchari mare gaye; adhikariyon ke mutabik vikiran ka koi khatra nahi hai.",
-      "category": "World",
-      "exam_angle": "Sarov; VNIIEF; Russia; parmanu anusandhan",
-      "source": "Reuters",
-      "source_url": "https://www.devdiscourse.com/article/international/4016890-reuters-world-news-summary",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "OECD: duniya ki arthvyavastha 3.2% badhegi",
-      "detail": "OECD ne 2026 ke liye vaishvik vikas anumaan badha kar 3.2% kar diya, jo September ke 2.9% se zyada hai; 2027 aur 2028 me 3.3% vikas ki ummeed hai.",
-      "category": "World",
-      "exam_angle": "OECD Economic Outlook; vaishvik vikas; G20 mudrasfeeti",
-      "source": "OECD",
-      "source_url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
-      "genuineness": "verified",
-      "outlets": [
-        "OECD",
-        "Reuters",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1027-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "America me khasra ke 6,943 case",
-      "detail": "CDC ke mutabik America me 2026 me ab tak khasra ke 6,943 case darj hue, 2025 se teen guna zyada; 775 mareez aspatal me bharti hue.",
-      "category": "World",
-      "exam_angle": "CDC; khasra; America; swasthya",
-      "source": "CDC",
-      "source_url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Xinhua",
-        "New Kerala"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1124-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Waltz bane White House press secretary",
-      "detail": "Trump ne UN rajdut Mike Waltz ko White House press secretary banaya; ve 1 January 2027 se pad sambhalenge, Karoline Leavitt ki jagah lenge.",
-      "category": "World",
-      "exam_angle": "America; Mike Waltz; White House; press secretary",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "The Wall Street Journal",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1124-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Uttar Korea ki parmanu pandubbi antim charan me",
-      "detail": "Seoul ke sainya khufiya vibhag ke mutabik Uttar Korea ki pehli parmanu pandubbi ka bahari nirman antim charan me hai; 8,700 ton ki pandubbi me reactor laga hai ya nahi, abhi pusht nahi hua.",
-      "category": "World",
-      "exam_angle": "Uttar Korea; parmanu pandubbi; Seoul; Kim Jong Un",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-s-first-nuclear-submarine-in-final-stage-seoul-says",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The War Zone",
-        "Yonhap"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1124-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Eisenkot agle hafte sarkar banayenge",
-      "detail": "Israel ke poorv sena pramukh Gadi Eisenkot ne agle hafte nayi sarkar banane ka vada kiya aur Netanyahu ke ekta prastav ko thukraya; vifal rahe to naye chunav ki chetavni di.",
-      "category": "World",
-      "exam_angle": "Israel; Gadi Eisenkot; Netanyahu; Yashar",
-      "source": "Haaretz",
-      "source_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-04/ty-article/.premium/eisenkot-vows-to-form-minority-government-next-week-if-broad-coalition-fails/000001a2-4177-df29-afbb-7fffb1c80000",
-      "genuineness": "verified",
-      "outlets": [
-        "Haaretz",
-        "The Times",
-        "WION"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1124-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "America me November me 6,000 naukriyan ghatin",
-      "detail": "America me November me 6,000 naukriyan ghatin, jabki berozgari dar 4.0% raha; Fed ki 9 December ki baithak se pehle kamzor report aayi.",
-      "category": "World",
-      "exam_angle": "America; berozgari; Fed; nonfarm payrolls",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Wall Street Journal",
-        "Investopedia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1227-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Riyadh ki taraf Houthi missile-dron giraaye",
-      "detail": "Saudi netritva wale gathbandhan ne Riyadh ki taraf daage gaye Houthi ballistic missile aur drone ko rok kar nasht kar diya; is hafte Riyadh par hamle badhe hain.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Houthi; Riyadh; Yemen; missile defence",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Arab News",
-        "Gulf News",
-        "Kuwait Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1227-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Ukraine shanti vaarta ko EU-NATO taiyaar",
-      "detail": "America, EU, NATO, Ukraine aur paanch European deshon ne sanyukt bayan me kaha ve Russia se shanti vaarta ke liye poori tarah taiyaar hain aur Moscow se vaarta ki tareekh tay karne ko kaha.",
-      "category": "World",
-      "exam_angle": "Ukraine; Russia; NATO; EU; Witkoff; Kushner; shanti vaarta",
-      "source": "European Council",
-      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
-      "genuineness": "verified",
-      "outlets": [
-        "European Council",
-        "AFP",
-        "Ukrainska Pravda",
-        "Ukrinform",
-        "TASS"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1227-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "China ka antariksh hathiyar parikshan, missile nishana",
-      "detail": "Reuters ke mutabik China ne October me Shiyan-33 upagrah se dharti se chhode gaye missile ki taraf hathiyar chalakar use rokne ki koshish ki; parikshan safal raha ya nahi, pusht nahi hua.",
-      "category": "World",
-      "exam_angle": "China; Shiyan-33; antariksh hathiyar; America; Golden Dome",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "The Economic Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1227-04",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Huang ne 260 baar kaha 'yaad nahi'",
-      "detail": "America ki do House samitiyon ne Nvidia CEO Jensen Huang ki band kamre me gawahi ka 253-page transcript jaari kiya; unhone 'I do not recall' 138 baar aur 'I don't know' 122 baar kaha.",
-      "category": "World",
-      "exam_angle": "America; Nvidia; Jensen Huang; China; AI chips; export controls",
-      "source": "WION",
-      "source_url": "https://www.wionews.com/world/jensen-huang-nvidia-testimony-i-do-not-recall-alice-huang-china-1796439037672",
-      "genuineness": "verified",
-      "outlets": [
-        "WION",
-        "Fox Business",
-        "Arab News",
-        "The Daily Star",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1323-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Trump ki Iran ko hamle ki dhamki",
-      "detail": "Trump ne Reagan Forum me kaha Iran se sthaayi samjhauta ho, varna America phir hamla karega; Iran ke rashtrapati Pezeshkian ne vaarta ki taiyaari dikhayi.",
-      "category": "World",
-      "exam_angle": "America; Iran; Trump; Reagan Forum; Hormuz; sthaayi samjhauta",
-      "source": "Asianet Newsable (ANI)",
-      "source_url": "https://newsable.asianetnews.com/world/trump-warns-iran-of-further-us-military-action-amid-high-tensions-articleshow-754ghuy",
-      "genuineness": "verified",
-      "outlets": [
-        "ANI/Asianet News",
-        "Al Jazeera",
-        "Gulf News",
-        "The Business Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1323-02",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Lutnick ne Nvidia jaanch aarop nakare",
-      "detail": "America ke vanijya mantri Lutnick ne Nvidia chip jaanch me dakhal ke aaropon ko 'farzi' bataya; Trump ne samarthan diya, saansad Ro Khanna ne mahaabhiyog ki maang ki.",
-      "category": "World",
-      "exam_angle": "America; Lutnick; Nvidia; China; export controls; mahaabhiyog",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/us/nvidia-china-chip-row-puts-howard-lutnick-under-fire-trumps-commerce-secy-defiant-ahead-of-us-hearing/articleshow/136469734.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "The Times of India",
-        "The Tribune (ANI)",
-        "Inshorts",
-        "Techstrong IT"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1323-03",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "F-16 giraane ka daava, kaaran jaanch me",
-      "detail": "Hormuz ke paas gire F-16 ke pilot ko drone naav ne bachaya; Pentagon ke mutabik Iranian missile se girna sambhav hai, Iran ne pehle apni vayu raksha phir dostana golibari ka daava kiya; kaaran ki jaanch jaari hai.",
-      "category": "World",
-      "exam_angle": "America; Iran; F-16; Hormuz; CENTCOM; vayu raksha",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
-      "genuineness": "verified",
-      "outlets": [
-        "The Wall Street Journal",
-        "CNN",
-        "Al Jazeera",
-        "Arab News",
-        "The Washington Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1422-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Reko Diq khaan par hamla, bandhak sankat",
-      "detail": "Balochistan me BLF ne Barrick ki Reko Diq khaan par hamla karke lagbhag 30 karmchari bandhak banaye, jinme do Australian bhi hain; hamle me paanch log mare aur suraksha balon ka rescue operation jaari hai.",
-      "category": "World",
-      "exam_angle": "Pakistan; Balochistan; Reko Diq; Barrick; BLF; bandhak sankat",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "South China Morning Post",
-        "Arab News",
-        "ANI"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1422-02",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Tunisia kinare naav doobi, 23 pravasi mare",
-      "detail": "Tunisia ke purvi kinare Mahdia ke paas pravasiyon ki naav doobne se kam se kam 23 log mare, jinme chaar bachche bhi hain; 15 ko bachaya gaya aur laapata logon ki talaash jaari hai.",
-      "category": "World",
-      "exam_angle": "Tunisia; Mahdia; pravasi; Bhoomadhya Sagar; naav haadsa",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency",
-        "AFP",
-        "CGTN Africa"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1422-03",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Fort Hood hamlaavar ki phansi ko hari jhandi",
-      "detail": "America ki Supreme Court ne 2009 Fort Hood hamle ke doshi Nidal Hasan ki firing squad se phansi par rok lagane se mana kar diya; phansi shanivaar ko hogi, 65 saal me pehli sainya phansi.",
-      "category": "World",
-      "exam_angle": "America; Fort Hood; Nidal Hasan; Supreme Court; sainya phansi",
-      "source": "Associated Press",
-      "source_url": "https://www.wvlt.tv/2026/12/04/supreme-court-allows-firing-squad-execution-fort-hood-shooter-nidal-hasan-continue/",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Wall Street Journal",
-        "Reuters",
-        "Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1422-04",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Lagarde bani World Economic Forum ki adhyaksh",
-      "detail": "ECB ki nikalti adhyaksh Christine Lagarde ko World Economic Forum ka agla chair chuna gaya; woh March 2027 ke dusre hisse me pad sambhalengi, ECB ki naitik samiti ki manzoori par nirbhar.",
-      "category": "World",
-      "exam_angle": "World Economic Forum; Davos; Christine Lagarde; ECB",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Wall Street Journal",
-        "Al Jazeera",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1524-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "China ke hacker, AI se CIA-FBI me ghuse",
-      "detail": "China se jude hackers ne AI tool Artex se CIA, FBI aur America ke Krishi Vibhag ke system me ghuspaith ki; kitni jaankari chori hui, abhi pusht nahi hua, China ne aarop nakare.",
-      "category": "World",
-      "exam_angle": "China; cyber hamla; Artex; CIA; FBI; America; AI",
-      "source": "News18",
-      "source_url": "https://www.news18.com/world/china-hackers-ai-breach-cia-fbi-networks-artex-ws-l-10453657.html",
-      "genuineness": "verified",
-      "outlets": [
-        "The New York Times",
-        "Associated Press",
-        "Interesting Engineering"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1524-02",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Huang 10 December ko House Intel ke saamne",
-      "detail": "Nvidia CEO Jensen Huang 10 December ko America ki House Intelligence Committee ke saamne band kamre me gawahi denge; China ko chip aur jasusi ke aaropon par sawal honge.",
-      "category": "World",
-      "exam_angle": "America; Nvidia; Jensen Huang; House Intelligence Committee; China; export controls",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "House Intelligence Committee",
-        "TRT World"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1524-03",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Russian helicopter par Japan ne jet bheje",
-      "detail": "Japan ne Senkaku dweepon ke paas Russian yuddhpot se ude helicopter ke baad ladaku jet bheje; 10 saal se zyada me pehli aisi ghatna hai.",
-      "category": "World",
-      "exam_angle": "Japan; Senkaku; Russia; East China Sea; ASDF",
-      "source": "The Japan Times",
-      "source_url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "The Japan Times",
-        "Kyodo News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1622-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "China surang aag me 26 mare",
-      "detail": "Fujian ki Jikeng surang me truck me aag lagne se 26 log mare, zyadatar peeche wali bus ke yatri the; truck driver giraftar, jaanch jaari hai.",
-      "category": "World",
-      "exam_angle": "China; Fujian; Jikeng Tunnel; sadak suraksha; aapda",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Channel News Asia",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1622-02",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Bitcoin $42,000 se neeche gira",
-      "detail": "Bitcoin lagbhag teen saal me pehli baar $42,000 se neeche gira; do din me crypto bazaar se $400 billion se zyada saaf hue aur $2 billion se zyada ke leveraged positions liquidate hue.",
-      "category": "World",
-      "exam_angle": "Bitcoin; cryptocurrency; quantum computing; ETF; arthvyavastha",
-      "source": "Business Standard",
-      "source_url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Bloomberg",
-        "TradingView"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1622-03",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "UN pramukh chunaav par CELAC ki appeal",
-      "detail": "Latin America-Caribbean samuh ne Suraksha Parishad se naye UN mahasachiv jaldi chunne ko kaha; Guterres 31 December ko pad chhodenge, parishad paanch mahine se deadlocked hai.",
-      "category": "World",
-      "exam_angle": "UN; mahasachiv; CELAC; Suraksha Parishad; Guterres; Grynspan",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/latin-america-caribbean-bloc-urges-un-pick-new-chief-quickly-says-we-have-merit-2026-12-04/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "CELAC"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1722-01",
-      "published_ist": "2026-12-05T16:41:00+05:30",
-      "headline": "Houthi missile se Farasan bandargah par hamla",
-      "detail": "Saudi-led coalition ne kaha Houthi ballistic missile Farasan Port ke floating pier par gira; halka nuksan hua, koi ghayal nahi.",
-      "category": "World",
-      "exam_angle": "Red Sea me shipping suraksha aur Houthi hamle.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Xinhua",
-        "Deccan Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1722-02",
-      "published_ist": "2026-12-05T15:49:00+05:30",
-      "headline": "Fujairah ke paas Bharatiya tanker par hamla",
-      "detail": "MT DESH VIRAAT par Fujairah Anchorage ke paas projectile hamla hua; 33 Bharatiya navik surakshit hain.",
-      "category": "World",
-      "exam_angle": "Khadi me vyaparik jahazon par hamle aur freedom of navigation.",
-      "source": "Assam Tribune",
-      "source_url": "https://assamtribune.com/national/indian-tanker-with-33-seafarers-targeted-in-projectile-attack-off-uae-all-safe-1623634",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Assam Tribune",
-        "WION"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1722-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Nvidia ki quarterly filing tali, jaanch jaari",
-      "detail": "Nvidia ne SEC ko quarterly report dene me deri ki; board jaanch ke baad internal controls me material weaknesses mili.",
-      "category": "World",
-      "exam_angle": "AI chips par export control aur corporate governance.",
-      "source": "The Wall Street Journal",
-      "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "genuineness": "verified",
-      "outlets": [
-        "The Wall Street Journal",
-        "Reuters",
-        "Gizmodo"
-      ],
-      "image": null,
-      "image_credit": null
-    }
-  ],
-  "updated_ist": "2026-12-05T17:23:20+05:30"
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "world-20261205-0622-01",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Reko Diq khadan par hamla, bandhak banaye",
+   "detail": "Balochistan me Barrick ki Reko Diq khadan ke shivir par hamla hua, videshi nagrikon samet kai log bandhak banaye gaye; suraksha balon ka abhiyan jaari hai, bandhakon ki sankhya abhi pusht nahi hui.",
+   "category": "World",
+   "exam_angle": "Pakistan; Balochistan; Reko Diq; Barrick; BLA; BLF",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Geo News",
+    "TRT World",
+    "NDTV"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0622-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Hormuz ke paas F-16 gira, pilot bachaya gaya",
+   "detail": "Hormuz jaladmaru ke paas mission par ek American F-16 gira; pilot ko ek drone boat ne surakshit bachaya, Trump ne kaha pilot theek hai; girne ki wajah abhi jaanch me hai.",
+   "category": "World",
+   "exam_angle": "America; Iran; Hormuz; F-16; drone boat",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "The Wall Street Journal",
+    "Reuters",
+    "Military Times",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0622-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Tunisia ke paas naav doobi, 23 pravasi mare",
+   "detail": "Tunisia ke tat par pravasiyon ki naav doobne se kam se kam 23 log mare gaye, jinme chaar bachche bhi the; 15 ko bachaya gaya, lapata logon ki talash jaari hai.",
+   "category": "World",
+   "exam_angle": "Tunisia; Mediterranean; pravasi; Mahdia",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "Arab News",
+    "Al Jazeera",
+    "Deccan Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0622-04",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Fort Hood doshi Hasan ki phansi tay",
+   "detail": "America ki Supreme Court ne 2009 Fort Hood hamle ke doshi Nidal Hasan ki phansi par rok se inkar kiya; Shanivar ko firing squad se phansi hogi — 65 saal me America ki pehli sainya phansi.",
+   "category": "World",
+   "exam_angle": "America; Fort Hood; Nidal Hasan; Supreme Court; firing squad",
+   "source": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/international/article-917148",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Jerusalem Post",
+    "The Well News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0722-01",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Fujairah ke paas tanker me aag, kai ghayal",
+   "detail": "Fujairah se 9 nautical mile poorv ek tanker ke engine room me aag lagi, kai chalak-dal ke log ghayal hue; UKMTO ne kaha aag ki wajah abhi pusht nahi hui, jabki IRGC ne Hormuz me teen tanker par surang hamle ka dawa kiya.",
+   "category": "World",
+   "exam_angle": "Hormuz; Fujairah; UKMTO; IRGC; tel vyapar",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
+   "genuineness": "verified",
+   "outlets": [
+    "UKMTO",
+    "Arab News",
+    "Rudaw",
+    "Al Jazeera",
+    "Times of India"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0722-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Lagarde bani WEF ki nayi adhyaksh",
+   "detail": "World Economic Forum ne ECB pramukh Christine Lagarde ko apna agla adhyaksh chuna; ve March ke dusre pakhwade me pad sambhalengi, ECB se 7 February ko alag hone ke baad.",
+   "category": "World",
+   "exam_angle": "WEF; Davos; Christine Lagarde; ECB",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Xinhua",
+    "The Straits Times",
+    "Dawn",
+    "Geo News",
+    "SCMP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0722-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "America ne Hormuz me doosra Iranian drone giraya",
+   "detail": "CENTCOM ne kaha America ne Hormuz me surang bichhane ki koshish kar rahe doosre Iranian samudri drone ko 3 December ko nasht kiya; is hafte ki ye doosri aisi karvai hai.",
+   "category": "World",
+   "exam_angle": "America; Iran; CENTCOM; Hormuz; sea drone",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828",
+   "genuineness": "verified",
+   "outlets": [
+    "Gulf News",
+    "Xinhua",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0722-04",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Kyiv hamle me 24 mare, German dutavas kshatigrast",
+   "detail": "Budhvar ko Ukraine bhar me Russian hamlo me kam se kam 24 log mare gaye aur 90 ghayal hue; Kyiv me German dutavas aur National Opera ko nuksan pahuncha, Germany ne Russian rajdut ko bulaya.",
+   "category": "World",
+   "exam_angle": "Ukraine; Kyiv; Russia; German dutavas; IRIS-T",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/world/russia-attacks-kyiv-as-diplomatic-hostilities-intensify-3015161",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Malay Mail",
+    "Khmer Times",
+    "Manila Times",
+    "Daily Sun"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0824-01",
+   "published_ist": "2026-12-02T12:00:00+05:30",
+   "headline": "Congo me Ebola: 12,550 case, 6,209 maut",
+   "detail": "WHO ne kaha 2 December tak Congo me Ebola ke 12,550 pusht case aur 6,209 maut hue; Africa CDC ne kaha keval Congo me hi sakriya sankraman jaari hai.",
+   "category": "World",
+   "exam_angle": "Ebola; Bundibugyo virus; WHO; Africa CDC; DRC",
+   "source": "WHO",
+   "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+   "genuineness": "verified",
+   "outlets": [
+    "WHO",
+    "Africa CDC",
+    "US CDC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0824-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Farzi call par Russia ne doot bulaye",
+   "detail": "Russia ne farzi Macron-Burnham call ke transcript par Britain aur France ke rajdooton ko bulaya; London aur Paris ne call ko nakli batakar kharij kiya.",
+   "category": "World",
+   "exam_angle": "Russia; Britain; France; Ukraine; Macron; fake transcript",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "CNN",
+    "Moneycontrol"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0824-03",
+   "published_ist": "2026-12-02T12:00:00+05:30",
+   "headline": "Horn of Africa: akaal ka khatra, $2.8bn appeal",
+   "detail": "UN mahasachiv Guterres ne Somalia, South Sudan aur Sudan me akaal ke khatre par $2.8 billion ki madad ki appeal ki; teeno deshon ki yojnayein aadhi bhi funded nahi hain.",
+   "category": "World",
+   "exam_angle": "UN; Guterres; Horn of Africa; akaal; Sudan; Somalia",
+   "source": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168919",
+   "genuineness": "verified",
+   "outlets": [
+    "UN News",
+    "Associated Press",
+    "Akashvani"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0924-01",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Putin Florida G20 me nahi aayenge",
+   "detail": "Trump ne kaha Putin 14-15 December ko Florida me G20 shikhar sammelan me nahi aayenge; Russia ki taraf se videsh mantri Lavrov pratinidhitva karenge.",
+   "category": "World",
+   "exam_angle": "G20; Putin; Trump; Lavrov; Florida; Ukraine",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "NHK",
+    "Arab News",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0924-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Bolton ko chhah mahine ki jail",
+   "detail": "America ki adalat ne Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko gopniya dastavezon ke galat istemal par chhah mahine ki jail aur $2.25 million jurmana sunaya; sajaa 8 February 2027 se shuru hogi.",
+   "category": "World",
+   "exam_angle": "America; John Bolton; Espionage Act; classified information",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "Al Jazeera",
+    "The Wall Street Journal",
+    "USA Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0924-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Madagascar: bhagode rashtrapati par warrant",
+   "detail": "Madagascar ki bhrashtachar-virodhi adalat ne poorv rashtrapati Andry Rajoelina aur poorv PM Christian Ntsay ke khilaf giraftari warrant jaari kiya; Iran ko viman dene ke aarop me warrant Interpol ko bheja gaya.",
+   "category": "World",
+   "exam_angle": "Madagascar; Rajoelina; Interpol; Iran; sanctions",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/madagascar-court-issues-international-warrant-ex-president-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Free Malaysia Today",
+    "Punch",
+    "APA"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0924-04",
+   "published_ist": "2026-12-03T12:00:00+05:30",
+   "headline": "Gonzalez 27 mahine baad Venezuela laute",
+   "detail": "Venezuela ke vipakshi neta Edmundo Gonzalez 27 mahine ke nirvasan ke baad Spain se Caracas laute; unhe Nobel vijeta Maria Corina Machado ne airport par swagat kiya.",
+   "category": "World",
+   "exam_angle": "Venezuela; Edmundo Gonzalez; Machado; Delcy Rodriguez",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "SCMP",
+    "Anadolu Agency"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-0924-05",
+   "published_ist": "2026-12-03T12:00:00+05:30",
+   "headline": "Gaza me 500 sainik, 60 din me tainati",
+   "detail": "America ke netritva wali International Stabilization Force ke 500 sainik 60 din ke andar Gaza me tainat honge; pehla dal Rafah me base banayega aur Hamas ko nirastra karna uska kaam hoga.",
+   "category": "World",
+   "exam_angle": "Gaza; ISF; Board of Peace; Hamas; Rafah",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Channel News Asia",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1027-01",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Papua dango me 62 mare, 11,000 beghar",
+   "detail": "Indonesia ke Papua kshetra me do din ke dango me kam se kam 62 log mare gaye aur 69 ghayal hue; police ke mutabik 11,000 se zyada log visthapit hue.",
+   "category": "World",
+   "exam_angle": "Papua; Indonesia; alagavvad; aantarik suraksha",
+   "source": "NHK",
+   "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261205de86673/",
+   "genuineness": "verified",
+   "outlets": [
+    "Xinhua",
+    "NHK",
+    "Reuters",
+    "Channel News Asia",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1027-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Russia ke parmanu kendra me aag, 5 mare",
+   "detail": "Sarov ke parmanu hathiyar anusandhan kendra me aag lagne se paanch karmchari mare gaye; adhikariyon ke mutabik vikiran ka koi khatra nahi hai.",
+   "category": "World",
+   "exam_angle": "Sarov; VNIIEF; Russia; parmanu anusandhan",
+   "source": "Reuters",
+   "source_url": "https://www.devdiscourse.com/article/international/4016890-reuters-world-news-summary",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1027-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "OECD: duniya ki arthvyavastha 3.2% badhegi",
+   "detail": "OECD ne 2026 ke liye vaishvik vikas anumaan badha kar 3.2% kar diya, jo September ke 2.9% se zyada hai; 2027 aur 2028 me 3.3% vikas ki ummeed hai.",
+   "category": "World",
+   "exam_angle": "OECD Economic Outlook; vaishvik vikas; G20 mudrasfeeti",
+   "source": "OECD",
+   "source_url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+   "genuineness": "verified",
+   "outlets": [
+    "OECD",
+    "Reuters",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1027-04",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "America me khasra ke 6,943 case",
+   "detail": "CDC ke mutabik America me 2026 me ab tak khasra ke 6,943 case darj hue, 2025 se teen guna zyada; 775 mareez aspatal me bharti hue.",
+   "category": "World",
+   "exam_angle": "CDC; khasra; America; swasthya",
+   "source": "CDC",
+   "source_url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Xinhua",
+    "New Kerala"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1124-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Waltz bane White House press secretary",
+   "detail": "Trump ne UN rajdut Mike Waltz ko White House press secretary banaya; ve 1 January 2027 se pad sambhalenge, Karoline Leavitt ki jagah lenge.",
+   "category": "World",
+   "exam_angle": "America; Mike Waltz; White House; press secretary",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "The Wall Street Journal",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1124-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Uttar Korea ki parmanu pandubbi antim charan me",
+   "detail": "Seoul ke sainya khufiya vibhag ke mutabik Uttar Korea ki pehli parmanu pandubbi ka bahari nirman antim charan me hai; 8,700 ton ki pandubbi me reactor laga hai ya nahi, abhi pusht nahi hua.",
+   "category": "World",
+   "exam_angle": "Uttar Korea; parmanu pandubbi; Seoul; Kim Jong Un",
+   "source": "Nikkei Asia",
+   "source_url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-s-first-nuclear-submarine-in-final-stage-seoul-says",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The War Zone",
+    "Yonhap"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1124-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Eisenkot agle hafte sarkar banayenge",
+   "detail": "Israel ke poorv sena pramukh Gadi Eisenkot ne agle hafte nayi sarkar banane ka vada kiya aur Netanyahu ke ekta prastav ko thukraya; vifal rahe to naye chunav ki chetavni di.",
+   "category": "World",
+   "exam_angle": "Israel; Gadi Eisenkot; Netanyahu; Yashar",
+   "source": "Haaretz",
+   "source_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-04/ty-article/.premium/eisenkot-vows-to-form-minority-government-next-week-if-broad-coalition-fails/000001a2-4177-df29-afbb-7fffb1c80000",
+   "genuineness": "verified",
+   "outlets": [
+    "Haaretz",
+    "The Times",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1124-04",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "America me November me 6,000 naukriyan ghatin",
+   "detail": "America me November me 6,000 naukriyan ghatin, jabki berozgari dar 4.0% raha; Fed ki 9 December ki baithak se pehle kamzor report aayi.",
+   "category": "World",
+   "exam_angle": "America; berozgari; Fed; nonfarm payrolls",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Wall Street Journal",
+    "Investopedia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1227-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Riyadh ki taraf Houthi missile-dron giraaye",
+   "detail": "Saudi netritva wale gathbandhan ne Riyadh ki taraf daage gaye Houthi ballistic missile aur drone ko rok kar nasht kar diya; is hafte Riyadh par hamle badhe hain.",
+   "category": "World",
+   "exam_angle": "Saudi Arabia; Houthi; Riyadh; Yemen; missile defence",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "Arab News",
+    "Gulf News",
+    "Kuwait Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1227-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Ukraine shanti vaarta ko EU-NATO taiyaar",
+   "detail": "America, EU, NATO, Ukraine aur paanch European deshon ne sanyukt bayan me kaha ve Russia se shanti vaarta ke liye poori tarah taiyaar hain aur Moscow se vaarta ki tareekh tay karne ko kaha.",
+   "category": "World",
+   "exam_angle": "Ukraine; Russia; NATO; EU; Witkoff; Kushner; shanti vaarta",
+   "source": "European Council",
+   "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+   "genuineness": "verified",
+   "outlets": [
+    "European Council",
+    "AFP",
+    "Ukrainska Pravda",
+    "Ukrinform",
+    "TASS"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1227-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "China ka antariksh hathiyar parikshan, missile nishana",
+   "detail": "Reuters ke mutabik China ne October me Shiyan-33 upagrah se dharti se chhode gaye missile ki taraf hathiyar chalakar use rokne ki koshish ki; parikshan safal raha ya nahi, pusht nahi hua.",
+   "category": "World",
+   "exam_angle": "China; Shiyan-33; antariksh hathiyar; America; Golden Dome",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "The Economic Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1227-04",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Huang ne 260 baar kaha 'yaad nahi'",
+   "detail": "America ki do House samitiyon ne Nvidia CEO Jensen Huang ki band kamre me gawahi ka 253-page transcript jaari kiya; unhone 'I do not recall' 138 baar aur 'I don't know' 122 baar kaha.",
+   "category": "World",
+   "exam_angle": "America; Nvidia; Jensen Huang; China; AI chips; export controls",
+   "source": "WION",
+   "source_url": "https://www.wionews.com/world/jensen-huang-nvidia-testimony-i-do-not-recall-alice-huang-china-1796439037672",
+   "genuineness": "verified",
+   "outlets": [
+    "WION",
+    "Fox Business",
+    "Arab News",
+    "The Daily Star",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1323-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Trump ki Iran ko hamle ki dhamki",
+   "detail": "Trump ne Reagan Forum me kaha Iran se sthaayi samjhauta ho, varna America phir hamla karega; Iran ke rashtrapati Pezeshkian ne vaarta ki taiyaari dikhayi.",
+   "category": "World",
+   "exam_angle": "America; Iran; Trump; Reagan Forum; Hormuz; sthaayi samjhauta",
+   "source": "Asianet Newsable (ANI)",
+   "source_url": "https://newsable.asianetnews.com/world/trump-warns-iran-of-further-us-military-action-amid-high-tensions-articleshow-754ghuy",
+   "genuineness": "verified",
+   "outlets": [
+    "ANI/Asianet News",
+    "Al Jazeera",
+    "Gulf News",
+    "The Business Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1323-02",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Lutnick ne Nvidia jaanch aarop nakare",
+   "detail": "America ke vanijya mantri Lutnick ne Nvidia chip jaanch me dakhal ke aaropon ko 'farzi' bataya; Trump ne samarthan diya, saansad Ro Khanna ne mahaabhiyog ki maang ki.",
+   "category": "World",
+   "exam_angle": "America; Lutnick; Nvidia; China; export controls; mahaabhiyog",
+   "source": "The Times of India",
+   "source_url": "https://timesofindia.indiatimes.com/world/us/nvidia-china-chip-row-puts-howard-lutnick-under-fire-trumps-commerce-secy-defiant-ahead-of-us-hearing/articleshow/136469734.cms",
+   "genuineness": "verified",
+   "outlets": [
+    "The Times of India",
+    "The Tribune (ANI)",
+    "Inshorts",
+    "Techstrong IT"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1323-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "F-16 giraane ka daava, kaaran jaanch me",
+   "detail": "Hormuz ke paas gire F-16 ke pilot ko drone naav ne bachaya; Pentagon ke mutabik Iranian missile se girna sambhav hai, Iran ne pehle apni vayu raksha phir dostana golibari ka daava kiya; kaaran ki jaanch jaari hai.",
+   "category": "World",
+   "exam_angle": "America; Iran; F-16; Hormuz; CENTCOM; vayu raksha",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+   "genuineness": "verified",
+   "outlets": [
+    "The Wall Street Journal",
+    "CNN",
+    "Al Jazeera",
+    "Arab News",
+    "The Washington Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1422-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Reko Diq khaan par hamla, bandhak sankat",
+   "detail": "Balochistan me BLF ne Barrick ki Reko Diq khaan par hamla karke lagbhag 30 karmchari bandhak banaye, jinme do Australian bhi hain; hamle me paanch log mare aur suraksha balon ka rescue operation jaari hai.",
+   "category": "World",
+   "exam_angle": "Pakistan; Balochistan; Reko Diq; Barrick; BLF; bandhak sankat",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "South China Morning Post",
+    "Arab News",
+    "ANI"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1422-02",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Tunisia kinare naav doobi, 23 pravasi mare",
+   "detail": "Tunisia ke purvi kinare Mahdia ke paas pravasiyon ki naav doobne se kam se kam 23 log mare, jinme chaar bachche bhi hain; 15 ko bachaya gaya aur laapata logon ki talaash jaari hai.",
+   "category": "World",
+   "exam_angle": "Tunisia; Mahdia; pravasi; Bhoomadhya Sagar; naav haadsa",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Anadolu Agency",
+    "AFP",
+    "CGTN Africa"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1422-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Fort Hood hamlaavar ki phansi ko hari jhandi",
+   "detail": "America ki Supreme Court ne 2009 Fort Hood hamle ke doshi Nidal Hasan ki firing squad se phansi par rok lagane se mana kar diya; phansi shanivaar ko hogi, 65 saal me pehli sainya phansi.",
+   "category": "World",
+   "exam_angle": "America; Fort Hood; Nidal Hasan; Supreme Court; sainya phansi",
+   "source": "Associated Press",
+   "source_url": "https://www.wvlt.tv/2026/12/04/supreme-court-allows-firing-squad-execution-fort-hood-shooter-nidal-hasan-continue/",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Wall Street Journal",
+    "Reuters",
+    "Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1422-04",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Lagarde bani World Economic Forum ki adhyaksh",
+   "detail": "ECB ki nikalti adhyaksh Christine Lagarde ko World Economic Forum ka agla chair chuna gaya; woh March 2027 ke dusre hisse me pad sambhalengi, ECB ki naitik samiti ki manzoori par nirbhar.",
+   "category": "World",
+   "exam_angle": "World Economic Forum; Davos; Christine Lagarde; ECB",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Wall Street Journal",
+    "Al Jazeera",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1524-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "China ke hacker, AI se CIA-FBI me ghuse",
+   "detail": "China se jude hackers ne AI tool Artex se CIA, FBI aur America ke Krishi Vibhag ke system me ghuspaith ki; kitni jaankari chori hui, abhi pusht nahi hua, China ne aarop nakare.",
+   "category": "World",
+   "exam_angle": "China; cyber hamla; Artex; CIA; FBI; America; AI",
+   "source": "News18",
+   "source_url": "https://www.news18.com/world/china-hackers-ai-breach-cia-fbi-networks-artex-ws-l-10453657.html",
+   "genuineness": "verified",
+   "outlets": [
+    "The New York Times",
+    "Associated Press",
+    "Interesting Engineering"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1524-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Huang 10 December ko House Intel ke saamne",
+   "detail": "Nvidia CEO Jensen Huang 10 December ko America ki House Intelligence Committee ke saamne band kamre me gawahi denge; China ko chip aur jasusi ke aaropon par sawal honge.",
+   "category": "World",
+   "exam_angle": "America; Nvidia; Jensen Huang; House Intelligence Committee; China; export controls",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "House Intelligence Committee",
+    "TRT World"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1524-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Russian helicopter par Japan ne jet bheje",
+   "detail": "Japan ne Senkaku dweepon ke paas Russian yuddhpot se ude helicopter ke baad ladaku jet bheje; 10 saal se zyada me pehli aisi ghatna hai.",
+   "category": "World",
+   "exam_angle": "Japan; Senkaku; Russia; East China Sea; ASDF",
+   "source": "The Japan Times",
+   "source_url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "The Japan Times",
+    "Kyodo News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1622-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "China surang aag me 26 mare",
+   "detail": "Fujian ki Jikeng surang me truck me aag lagne se 26 log mare, zyadatar peeche wali bus ke yatri the; truck driver giraftar, jaanch jaari hai.",
+   "category": "World",
+   "exam_angle": "China; Fujian; Jikeng Tunnel; sadak suraksha; aapda",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Channel News Asia",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1622-02",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Bitcoin $42,000 se neeche gira",
+   "detail": "Bitcoin lagbhag teen saal me pehli baar $42,000 se neeche gira; do din me crypto bazaar se $400 billion se zyada saaf hue aur $2 billion se zyada ke leveraged positions liquidate hue.",
+   "category": "World",
+   "exam_angle": "Bitcoin; cryptocurrency; quantum computing; ETF; arthvyavastha",
+   "source": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Bloomberg",
+    "TradingView"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1622-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "UN pramukh chunaav par CELAC ki appeal",
+   "detail": "Latin America-Caribbean samuh ne Suraksha Parishad se naye UN mahasachiv jaldi chunne ko kaha; Guterres 31 December ko pad chhodenge, parishad paanch mahine se deadlocked hai.",
+   "category": "World",
+   "exam_angle": "UN; mahasachiv; CELAC; Suraksha Parishad; Guterres; Grynspan",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/latin-america-caribbean-bloc-urges-un-pick-new-chief-quickly-says-we-have-merit-2026-12-04/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "CELAC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1722-01",
+   "published_ist": "2026-12-05T16:41:00+05:30",
+   "headline": "Houthi missile se Farasan bandargah par hamla",
+   "detail": "Saudi-led coalition ne kaha Houthi ballistic missile Farasan Port ke floating pier par gira; halka nuksan hua, koi ghayal nahi.",
+   "category": "World",
+   "exam_angle": "Red Sea me shipping suraksha aur Houthi hamle.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Xinhua",
+    "Deccan Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1722-02",
+   "published_ist": "2026-12-05T15:49:00+05:30",
+   "headline": "Fujairah ke paas Bharatiya tanker par hamla",
+   "detail": "MT DESH VIRAAT par Fujairah Anchorage ke paas projectile hamla hua; 33 Bharatiya navik surakshit hain.",
+   "category": "World",
+   "exam_angle": "Khadi me vyaparik jahazon par hamle aur freedom of navigation.",
+   "source": "Assam Tribune",
+   "source_url": "https://assamtribune.com/national/indian-tanker-with-33-seafarers-targeted-in-projectile-attack-off-uae-all-safe-1623634",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Assam Tribune",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1722-03",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Nvidia ki quarterly filing tali, jaanch jaari",
+   "detail": "Nvidia ne SEC ko quarterly report dene me deri ki; board jaanch ke baad internal controls me material weaknesses mili.",
+   "category": "World",
+   "exam_angle": "AI chips par export control aur corporate governance.",
+   "source": "The Wall Street Journal",
+   "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "genuineness": "verified",
+   "outlets": [
+    "The Wall Street Journal",
+    "Reuters",
+    "Gizmodo"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1822-01",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Billie Holiday ko maranoparant maafi",
+   "detail": "Trump ne jazz gayika Billie Holiday ko 1947 ke nashili dawa mamle me maranoparant maafi di; ye is hafte ki 63 maafi aur saja-kami me se ek hai.",
+   "category": "World",
+   "exam_angle": "America; Billie Holiday; Trump; maranoparant maafi",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/media-telecom/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction-2026-12-04/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "Moneycontrol"
+   ],
+   "image": "../images/world/world-20261205-1822-01.jpg",
+   "image_credit": "William P. Gottlieb, public domain (Wikimedia Commons)"
+  },
+  {
+   "id": "world-20261205-1822-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Havana ke upar parcha giraane wala viman",
+   "detail": "Canada ke pilot ne chhote viman se Havana ke upar swatantrata ke parcha giraye; Cuba ne ise hawai seema ka ullanghan bataya, pilot Florida me bina aarop riha hua.",
+   "category": "World",
+   "exam_angle": "Cuba; Havana; America; hawai seema",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1822-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Wall Street par 23 ghante trading shuru",
+   "detail": "Nasdaq aur NYSE Arca Ravivar raat se hafte me paanch din 23 ghante share trading shuru karenge; raat 9 baje se subah 4 baje tak naya session hoga.",
+   "category": "World",
+   "exam_angle": "America; Nasdaq; NYSE; share market; 23/5 trading",
+   "source": "MarketWatch",
+   "source_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239",
+   "genuineness": "verified",
+   "outlets": [
+    "The Wall Street Journal",
+    "MarketWatch",
+    "Fast Company",
+    "Investor's Business Daily"
+   ],
+   "image": null,
+   "image_credit": null
+  }
+ ],
+ "updated_ist": "2026-12-05T18:27:53+05:30"
 }
