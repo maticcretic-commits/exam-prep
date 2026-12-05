@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-05T14:22:00+05:30",
+  "updated_ist": "2026-12-05T15:24:00+05:30",
   "items": [
+    {
+      "id": "world-20261205-1524-01",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "China ke hacker, AI se CIA-FBI me ghuse",
+      "detail": "China se jude hackers ne AI tool Artex se CIA, FBI aur America ke Krishi Vibhag ke system me ghuspaith ki; kitni jaankari chori hui, abhi pusht nahi hua, China ne aarop nakare.",
+      "category": "World",
+      "exam_angle": "China; cyber hamla; Artex; CIA; FBI; America; AI",
+      "source": "News18",
+      "source_url": "https://www.news18.com/world/china-hackers-ai-breach-cia-fbi-networks-artex-ws-l-10453657.html",
+      "genuineness": "verified",
+      "outlets": [
+        "The New York Times",
+        "Associated Press",
+        "Interesting Engineering"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1524-02",
+      "published_ist": "2026-12-04T12:00:00+05:30",
+      "headline": "Huang 10 December ko House Intel ke saamne",
+      "detail": "Nvidia CEO Jensen Huang 10 December ko America ki House Intelligence Committee ke saamne band kamre me gawahi denge; China ko chip aur jasusi ke aaropon par sawal honge.",
+      "category": "World",
+      "exam_angle": "America; Nvidia; Jensen Huang; House Intelligence Committee; China; export controls",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "House Intelligence Committee",
+        "TRT World"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-1524-03",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Russian helicopter par Japan ne jet bheje",
+      "detail": "Japan ne Senkaku dweepon ke paas Russian yuddhpot se ude helicopter ke baad ladaku jet bheje; 10 saal se zyada me pehli aisi ghatna hai.",
+      "category": "World",
+      "exam_angle": "Japan; Senkaku; Russia; East China Sea; ASDF",
+      "source": "The Japan Times",
+      "source_url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "The Japan Times",
+        "Kyodo News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-1422-01",
       "published_ist": "2026-12-05T12:00:00+05:30",
@@ -393,62 +446,6 @@
         "Al Jazeera",
         "The Wall Street Journal",
         "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-03",
-      "published_ist": "2026-12-04T12:00:00+05:30",
-      "headline": "Madagascar: bhagode rashtrapati par warrant",
-      "detail": "Madagascar ki bhrashtachar-virodhi adalat ne poorv rashtrapati Andry Rajoelina aur poorv PM Christian Ntsay ke khilaf giraftari warrant jaari kiya; Iran ko viman dene ke aarop me warrant Interpol ko bheja gaya.",
-      "category": "World",
-      "exam_angle": "Madagascar; Rajoelina; Interpol; Iran; sanctions",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/madagascar-court-issues-international-warrant-ex-president-2026-12-04/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Free Malaysia Today",
-        "Punch",
-        "APA"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-04",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Gonzalez 27 mahine baad Venezuela laute",
-      "detail": "Venezuela ke vipakshi neta Edmundo Gonzalez 27 mahine ke nirvasan ke baad Spain se Caracas laute; unhe Nobel vijeta Maria Corina Machado ne airport par swagat kiya.",
-      "category": "World",
-      "exam_angle": "Venezuela; Edmundo Gonzalez; Machado; Delcy Rodriguez",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "SCMP",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-0924-05",
-      "published_ist": "2026-12-03T12:00:00+05:30",
-      "headline": "Gaza me 500 sainik, 60 din me tainati",
-      "detail": "America ke netritva wali International Stabilization Force ke 500 sainik 60 din ke andar Gaza me tainat honge; pehla dal Rafah me base banayega aur Hamas ko nirastra karna uska kaam hoga.",
-      "category": "World",
-      "exam_angle": "Gaza; ISF; Board of Peace; Hamas; Rafah",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "The Wall Street Journal"
       ],
       "image": null,
       "image_credit": null
