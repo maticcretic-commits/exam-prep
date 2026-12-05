@@ -1,6 +1,60 @@
 {
-  "updated_ist": "2026-12-05T20:30:54+05:30",
+  "updated_ist": "2026-12-05T21:26:35+05:30",
   "items": [
+    {
+      "id": "world-20261205-2126-01",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Gambia me chunav, Barrow teesri baar daavedaar",
+      "detail": "Aaj Gambia me rashtrapati chunav ke liye matdan hua; Barrow teesre karyakal ke liye khade hain aur 11 lakh se zyada matdata hain.",
+      "category": "World",
+      "exam_angle": "Gambia; paschim Africa; rashtrapati chunav; marble voting",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Moneycontrol",
+        "The New Indian Express"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-2126-02",
+      "published_ist": "2026-12-03T12:00:00+05:30",
+      "headline": "El Nino: 1950 ke baad sabse takatvar",
+      "detail": "WMO ne kaha 2026-27 ka El Nino 1950 ke baad sabse takatvar hai aur 2027 tak bana rahega.",
+      "category": "World",
+      "exam_angle": "El Nino; WMO; jalvayu; 1950 ke baad sabse takatvar",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "UN News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261205-2126-03",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "Gaza me baadh, meningitis ke 570 case",
+      "detail": "Gaza me baarish se 12 visthapit shivir doob gaye aur WHO ke mutabik October se meningitis ke 570 se zyada case mile.",
+      "category": "World",
+      "exam_angle": "Gaza; WHO; meningitis; manaviya sankat",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "UN News",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261205-2030-01",
       "published_ist": "2026-12-05T00:40:00+05:30",
@@ -382,65 +436,6 @@
         "Al Jazeera",
         "Gulf News",
         "The Business Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1323-02",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Lutnick ne Nvidia jaanch aarop nakare",
-      "detail": "America ke vanijya mantri Lutnick ne Nvidia chip jaanch me dakhal ke aaropon ko 'farzi' bataya; Trump ne samarthan diya, saansad Ro Khanna ne mahaabhiyog ki maang ki.",
-      "category": "World",
-      "exam_angle": "America; Lutnick; Nvidia; China; export controls; mahaabhiyog",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/us/nvidia-china-chip-row-puts-howard-lutnick-under-fire-trumps-commerce-secy-defiant-ahead-of-us-hearing/articleshow/136469734.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "The Times of India",
-        "The Tribune (ANI)",
-        "Inshorts",
-        "Techstrong IT"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1323-03",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "F-16 giraane ka daava, kaaran jaanch me",
-      "detail": "Hormuz ke paas gire F-16 ke pilot ko drone naav ne bachaya; Pentagon ke mutabik Iranian missile se girna sambhav hai, Iran ne pehle apni vayu raksha phir dostana golibari ka daava kiya; kaaran ki jaanch jaari hai.",
-      "category": "World",
-      "exam_angle": "America; Iran; F-16; Hormuz; CENTCOM; vayu raksha",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
-      "genuineness": "verified",
-      "outlets": [
-        "The Wall Street Journal",
-        "CNN",
-        "Al Jazeera",
-        "Arab News",
-        "The Washington Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261205-1227-01",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "Riyadh ki taraf Houthi missile-dron giraaye",
-      "detail": "Saudi netritva wale gathbandhan ne Riyadh ki taraf daage gaye Houthi ballistic missile aur drone ko rok kar nasht kar diya; is hafte Riyadh par hamle badhe hain.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Houthi; Riyadh; Yemen; missile defence",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Arab News",
-        "Gulf News",
-        "Kuwait Times"
       ],
       "image": null,
       "image_credit": null
