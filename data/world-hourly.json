@@ -1,6 +1,63 @@
 {
- "updated_ist": "2026-12-06T09:24:49+05:30",
+ "updated_ist": "2026-12-06T10:26:41+05:30",
  "items": [
+  {
+   "id": "world-20261206-1026-01",
+   "published_ist": "2026-12-04T19:00:00+05:30",
+   "headline": "America me November me 6,000 naukriyan gayin",
+   "detail": "America me November me 6,000 naukriyan khatm huin jabki anuman 90,000 badhne ka tha; berozgari 4% par aa gayi, lagbhag do saal me sabse kam.",
+   "category": "World",
+   "exam_angle": "America; BLS jobs report; berozgari 4%; Fed ki December baithak",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+   "genuineness": "verified",
+   "outlets": [
+    "The Wall Street Journal",
+    "Al Jazeera",
+    "CNN",
+    "USA Today",
+    "Reuters"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1026-02",
+   "published_ist": "2026-12-04T12:00:00+05:30",
+   "headline": "Russia parmanu kendra me dhamaka, 5 mare",
+   "detail": "Sarov ke parmanu hathiyaar kendra me barood fatne se aag lagi, 5 karmchari mare; adhikariyon ne kaha radiation samanya hai, koi khatra nahi.",
+   "category": "World",
+   "exam_angle": "Russia; Sarov; Rosatom; IAEA; parmanu kendra",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Al Jazeera",
+    "CNN",
+    "Arab News",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1026-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Senkaku paas Russian helicopter par Japan alert",
+   "detail": "Japan ne ladaku viman udaye jab Russian jahaaz se helicopter Senkaku dweepon ke paas uda; 10 saal me pehli aisi ghatna hai.",
+   "category": "World",
+   "exam_angle": "Japan; Senkaku; Russia; purvi China sagar",
+   "source": "The Japan Times",
+   "source_url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "The Japan Times",
+    "Kyodo News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261206-0922-01",
    "published_ist": "2026-12-05T12:00:00+05:30",
@@ -16,44 +73,6 @@
     "NHK",
     "Associated Press",
     "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-0922-02",
-   "published_ist": "2026-12-05T00:18:00+05:30",
-   "headline": "Bolton ko chhah mahine ki jail",
-   "detail": "Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko classified jaankari galat tareeke se rakhne par chhah mahine ki jail aur $2.25 million jurmana mila.",
-   "category": "World",
-   "exam_angle": "America; John Bolton; classified documents; Trump prashasan",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "CNN",
-    "The Wall Street Journal",
-    "USA Today",
-    "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-0922-03",
-   "published_ist": "2026-12-04T09:41:00+05:30",
-   "headline": "Uttar Korea ki parmanu pandubbi antim charan me",
-   "detail": "Seoul ki sainya khufiya agency ne kaha Uttar Korea ki pehli parmanu-chalit pandubbi ka bahari hissa antim nirman charan me hai; reactor laga ya nahi, abhi pushti nahi hui.",
-   "category": "World",
-   "exam_angle": "Uttar Korea; parmanu pandubbi; Seoul; Kim Jong Un",
-   "source": "Nikkei Asia",
-   "source_url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-s-first-nuclear-submarine-in-final-stage-seoul-says",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia",
-    "Maeil Business Newspaper"
    ],
    "image": null,
    "image_credit": null
@@ -429,23 +448,6 @@
    "outlets": [
     "Bloomberg",
     "TradingView"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1622-03",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "UN pramukh chunaav par CELAC ki appeal",
-   "detail": "Latin America-Caribbean samuh ne Suraksha Parishad se naye UN mahasachiv jaldi chunne ko kaha; Guterres 31 December ko pad chhodenge, parishad paanch mahine se deadlocked hai.",
-   "category": "World",
-   "exam_angle": "UN; mahasachiv; CELAC; Suraksha Parishad; Guterres; Grynspan",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/latin-america-caribbean-bloc-urges-un-pick-new-chief-quickly-says-we-have-merit-2026-12-04/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "CELAC"
    ],
    "image": null,
    "image_credit": null
