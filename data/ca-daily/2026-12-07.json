@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-07",
+ "date_hi": "7 December 2026",
+ "date_en": "7 December 2026",
+ "episodes": [
+  {
+   "episode": 208,
+   "video_hi": "KQhONbDysgI",
+   "video_hinglish": "KQhONbDysgI",
+   "capsules": [
+    {
+     "id": "ca-ep208-s1",
+     "headline_hi": "NVS-03 se NavIC seva phir bahal hui",
+     "headline_hinglish": "NVS-03 se NavIC seva phir bahal hui",
+     "detail_hi": "Teen December ko NVS-03 chalu hua, chaar satellite se NavIC ki PNT seva phir shuru hui.",
+     "detail_hinglish": "Teen December ko NVS-03 chalu hua, chaar satellite se NavIC ki PNT seva phir shuru hui.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep208-s2",
+     "headline_hi": "Mumbai ko mili pehli electric water taxi Devyaan",
+     "headline_hinglish": "Mumbai ko mili pehli electric water taxi Devyaan",
+     "detail_hi": "Gateway of India se Mandwa sirf pachchis minute mein, teen sau chalees kilometer ka network banega.",
+     "detail_hinglish": "Gateway of India se Mandwa sirf pachchis minute mein, teen sau chalees kilometer ka network banega.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep208-s3",
+     "headline_hi": "CBSE board exam mein CCTV ab anivarya hua",
+     "headline_hinglish": "CBSE board exam mein CCTV ab anivarya hua",
+     "detail_hi": "Dasvi aur barahvi ke kendron par camera zaroori, recording do mahine tak surakshit rahegi.",
+     "detail_hinglish": "Dasvi aur barahvi ke kendron par camera zaroori, recording do mahine tak surakshit rahegi.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep208-s4",
+     "headline_hi": "U-19 mahila team ne England ko 5-0 haraya",
+     "headline_hinglish": "U-19 mahila team ne England ko 5-0 haraya",
+     "detail_hi": "Surat mein Uma Kashvi ke teen wicket aur Shreya Chavan ke untaalees run se clean sweep hua.",
+     "detail_hinglish": "Surat mein Uma Kashvi ke teen wicket aur Shreya Chavan ke untaalees run se clean sweep hua.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep208-s5",
+     "headline_hi": "December mein FPI ne barah hazaar crore lagaye",
+     "headline_hinglish": "December mein FPI ne barah hazaar crore lagaye",
+     "detail_hi": "December ke pehle chaar dinon mein videshi niveshakon ne share bazaar mein barah hazaar saat sau teentees crore lagaye.",
+     "detail_hinglish": "December ke pehle chaar dinon mein videshi niveshakon ne share bazaar mein barah hazaar saat sau teentees crore lagaye.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep208-mcq",
+    "q_hi": "NavIC ki seva bahal karne ke liye kam se kam kitne satellite chahiye?",
+    "q_hinglish": "NavIC ki seva bahal karne ke liye kam se kam kitne satellite chahiye?",
+    "options_hi": [
+     "Do",
+     "Teen",
+     "Chaar",
+     "Aath"
+    ],
+    "options_hinglish": [
+     "Do",
+     "Teen",
+     "Chaar",
+     "Aath"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
