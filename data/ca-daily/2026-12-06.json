@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 207,
+   "video_hi": "JVx5NpTbGWg",
+   "video_hinglish": "JVx5NpTbGWg",
+   "capsules": [
+    {
+     "id": "ca-ep207-s1",
+     "headline_hi": "PM Modi ne Thirupparankundram mandir mein pooja ki",
+     "headline_hinglish": "PM Modi ne Thirupparankundram mandir mein pooja ki",
+     "detail_hi": "PM Modi ne Madurai ke Thirupparankundram mandir mein Bhagwan Murugan ki pooja ki, helicopter se Deepathoon par phool barsaye.",
+     "detail_hinglish": "PM Modi ne Madurai ke Thirupparankundram mandir mein Bhagwan Murugan ki pooja ki, helicopter se Deepathoon par phool barsaye.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep207-s2",
+     "headline_hi": "Congress ne Ladakh hill council chunav jeeta",
+     "headline_hinglish": "Congress ne Ladakh hill council chunav jeeta",
+     "detail_hi": "Congress ne Leh hill council ki baees mein se unnis seatein jeet kar BJP ke do karyakal ka shasan khatm kiya.",
+     "detail_hinglish": "Congress ne Leh hill council ki baees mein se unnis seatein jeet kar BJP ke do karyakal ka shasan khatm kiya.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep207-s3",
+     "headline_hi": "Bharat-America vyapar samjhota pehla charan nazdeek",
+     "headline_hinglish": "Bharat-America vyapar samjhota pehla charan nazdeek",
+     "detail_hi": "Mantri Piyush Goyal ne kaha, Bharat aur America jald hi vyapar samjhote ka pehla charan poora kar lenge.",
+     "detail_hinglish": "Mantri Piyush Goyal ne kaha, Bharat aur America jald hi vyapar samjhote ka pehla charan poora kar lenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep207-s4",
+     "headline_hi": "Agle hafte saat IPO, chhah hazaar crore juttayenge",
+     "headline_hinglish": "Agle hafte saat IPO, chhah hazaar crore juttayenge",
+     "detail_hi": "Agle hafte saat companiyan IPO layengi, kul chhah hazaar crore rupaye jutaye jayenge.",
+     "detail_hinglish": "Agle hafte saat companiyan IPO layengi, kul chhah hazaar crore rupaye jutaye jayenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep207-s5",
+     "headline_hi": "Odisha hooch tragedy mein iktalees logon ki maut",
+     "headline_hinglish": "Odisha hooch tragedy mein iktalees logon ki maut",
+     "detail_hi": "Odisha mein zahreeli sharab se marne walon ki sankhya iktalees ho gayi, paanch sau log giraftar kiye gaye.",
+     "detail_hinglish": "Odisha mein zahreeli sharab se marne walon ki sankhya iktalees ho gayi, paanch sau log giraftar kiye gaye.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep207-mcq",
+    "q_hi": "LAHDC Leh ke chunav mein Congress ne kul kitni seatein jeeti hain?",
+    "q_hinglish": "LAHDC Leh ke chunav mein Congress ne kul kitni seatein jeeti hain?",
+    "options_hi": [
+     "Pandra",
+     "Sattrah",
+     "Unnis",
+     "Ikkees"
+    ],
+    "options_hinglish": [
+     "Pandra",
+     "Sattrah",
+     "Unnis",
+     "Ikkees"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
