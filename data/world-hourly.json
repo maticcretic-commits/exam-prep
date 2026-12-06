@@ -1,42 +1,93 @@
 {
- "updated_ist": "2026-12-06T10:26:41+05:30",
+ "updated_ist": "2026-12-06T11:26:24+05:30",
  "items": [
   {
-   "id": "world-20261206-1026-01",
-   "published_ist": "2026-12-04T19:00:00+05:30",
-   "headline": "America me November me 6,000 naukriyan gayin",
-   "detail": "America me November me 6,000 naukriyan khatm huin jabki anuman 90,000 badhne ka tha; berozgari 4% par aa gayi, lagbhag do saal me sabse kam.",
+   "id": "world-20261206-1122-01",
+   "published_ist": "2026-12-06T09:16:00+05:30",
+   "headline": "Sanaa par hamle, Houthi ne Riyadh ko dhamkaya",
+   "detail": "Saudi-led coalition ne Sanaa ke fuel station par hamle kiye; Houthi daava karte hain 8 mare, 10 ghayal; Houthi ne Riyadh ke lakshyon par hamle aur airlines ko chetavni di.",
    "category": "World",
-   "exam_angle": "America; BLS jobs report; berozgari 4%; Fed ki December baithak",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+   "exam_angle": "Yemen; Houthi; Saudi-led coalition; Red Sea; Riyadh",
+   "source": "CGTN",
+   "source_url": "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html",
    "genuineness": "verified",
    "outlets": [
-    "The Wall Street Journal",
-    "Al Jazeera",
-    "CNN",
-    "USA Today",
-    "Reuters"
+    "CGTN",
+    "Xinhua",
+    "Khabarwire"
    ],
    "image": null,
    "image_credit": null
   },
   {
-   "id": "world-20261206-1026-02",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Russia parmanu kendra me dhamaka, 5 mare",
-   "detail": "Sarov ke parmanu hathiyaar kendra me barood fatne se aag lagi, 5 karmchari mare; adhikariyon ne kaha radiation samanya hai, koi khatra nahi.",
+   "id": "world-20261206-1122-02",
+   "published_ist": "2026-12-06T08:30:00+05:30",
+   "headline": "Gambia chunav ginti me Barrow aage",
+   "detail": "18.87% ginti ke baad rashtrapati Barrow 49.04% vote ke saath aage hain, Darboe 29.81% par; antim nateeja aaj raat aane ki ummeed hai.",
    "category": "World",
-   "exam_angle": "Russia; Sarov; Rosatom; IAEA; parmanu kendra",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+   "exam_angle": "Gambia; paschim Africa; rashtrapati chunav; marble voting",
+   "source": "The Lonestar Post",
+   "source_url": "https://thelonestarpost.com/posts/2026-12-06-gambia-count-barrow-stretches-lead.html",
+   "genuineness": "corroborated",
+   "outlets": [
+    "The Lonestar Post",
+    "Seneweb",
+    "The Alkamba Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1122-03",
+   "published_ist": "2026-12-06T06:39:00+05:30",
+   "headline": "Iran: America se baatchit abhi sambhav",
+   "detail": "Iran ke videsh mantri Araghchi ne Doha Forum me kaha America gambhirta dikhaye to baatchit ke raste khule hain; Hormuz kholne ka prastav abhi bhi mez par hai.",
+   "category": "World",
+   "exam_angle": "Iran; America; Doha Forum; Hormuz; Araghchi",
+   "source": "CGTN",
+   "source_url": "https://news.cgtn.com/news/2026-12-06/Iran-signals-openness-to-talks-with-US-amid-Strait-of-Hormuz-tensions-1SE3MAxy8cU/share_amp.html",
+   "genuineness": "corroborated",
+   "outlets": [
+    "CGTN",
+    "IRNA"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1122-04",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "MI6 pramukh: China se AI hotline bane",
+   "detail": "Britain ki MI6 pramukh Blaise Metreweli ne Doha me kaha AI ke khatron par Paschim aur China ke beech crisis hotline aur incident reporting honi chahiye.",
+   "category": "World",
+   "exam_angle": "MI6; Blaise Metreweli; AI suraksha; Doha Forum; China",
+   "source": "Business Standard",
+   "source_url": "https://www.business-standard.com/world-news/uk-mi6-chief-urges-crisis-hotlines-to-address-unprecedented-ai-danger-126120500428_1.html",
    "genuineness": "verified",
    "outlets": [
-    "Associated Press",
-    "Al Jazeera",
-    "CNN",
-    "Arab News",
-    "The Wall Street Journal"
+    "Reuters",
+    "Business Standard",
+    "WION",
+    "Gizmodo"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1122-05",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "America me H-1B, PERM ki jaanch shuru",
+   "detail": "America ke Shram Vibhag ne H-1B aur PERM karyakramon ki deshvyapi jaanch shuru ki; dekha jayega ki Ameriki workers ko naukriyon me barabar mauka milta hai ya nahi.",
+   "category": "World",
+   "exam_angle": "America; H-1B; PERM; visa; DOL",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/us-launches-audit-of-h-1b-visa-perm-programmes-to-weed-out-fraud/article71783018.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "DOL OIG",
+    "The Hindu",
+    "WION",
+    "The Times of India"
    ],
    "image": null,
    "image_credit": null
@@ -393,61 +444,6 @@
     "Agence France-Presse",
     "Anadolu Agency",
     "Interfax-Ukraine"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1822-03",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "Wall Street par 23 ghante trading shuru",
-   "detail": "Nasdaq aur NYSE Arca Ravivar raat se hafte me paanch din 23 ghante share trading shuru karenge; raat 9 baje se subah 4 baje tak naya session hoga.",
-   "category": "World",
-   "exam_angle": "America; Nasdaq; NYSE; share market; 23/5 trading",
-   "source": "MarketWatch",
-   "source_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239",
-   "genuineness": "verified",
-   "outlets": [
-    "The Wall Street Journal",
-    "MarketWatch",
-    "Fast Company",
-    "Investor's Business Daily"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1622-01",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "China surang aag me 26 mare",
-   "detail": "Fujian ki Jikeng surang me truck me aag lagne se 26 log mare, zyadatar peeche wali bus ke yatri the; truck driver giraftar, jaanch jaari hai.",
-   "category": "World",
-   "exam_angle": "China; Fujian; Jikeng Tunnel; sadak suraksha; aapda",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "Channel News Asia",
-    "South China Morning Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1622-02",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "Bitcoin $42,000 se neeche gira",
-   "detail": "Bitcoin lagbhag teen saal me pehli baar $42,000 se neeche gira; do din me crypto bazaar se $400 billion se zyada saaf hue aur $2 billion se zyada ke leveraged positions liquidate hue.",
-   "category": "World",
-   "exam_angle": "Bitcoin; cryptocurrency; quantum computing; ETF; arthvyavastha",
-   "source": "Business Standard",
-   "source_url": "https://www.business-standard.com/markets/cryptocurrency/bitcoin-tumbles-below-42-000-for-first-time-in-nearly-three-years-126120500228_1.html",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Bloomberg",
-    "TradingView"
    ],
    "image": null,
    "image_credit": null
