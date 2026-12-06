@@ -987,6 +987,100 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261206-2022-01",
+      "published_ist": "2026-12-06T14:23:00+05:30",
+      "headline": "Pakistan khaan hamle me 8 bandhak mare",
+      "detail": "Balochistan ki Reko Diq taamba-sona khaan par hamle me ek Australian aur do South African samet 8 bandhak mare gaye; Barrick ne saara kaam rok diya.",
+      "category": "World",
+      "exam_angle": "Reko Diq; Balochistan; khanij suraksha",
+      "source": "Associated Press",
+      "source_url": "https://www.wamc.org/2026-12-06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Al Jazeera",
+        "Dawn",
+        "The Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261206-2022-02",
+      "published_ist": "2026-12-06T12:00:00+05:30",
+      "headline": "CIA: Iran ki tel aay saal-ant tak khatm",
+      "detail": "CIA pramukh Ratcliffe ne kaha, America ki nausena naakaabandi se December ant tak Iran ki tel aay 47 saalon me pehli baar khatm ho jayegi.",
+      "category": "World",
+      "exam_angle": "Iran; tel naakaabandi; America-Iran tanav",
+      "source": "Ynet News",
+      "source_url": "https://www.ynetnews.com/article/rkutekge7l",
+      "genuineness": "verified",
+      "outlets": [
+        "Ynet News",
+        "Bloomberg",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261206-2022-03",
+      "published_ist": "2026-12-06T12:00:00+05:30",
+      "headline": "Hormuz ke paas F-16 gira, pilot bacha",
+      "detail": "Hormuz jaladmarumadhya ke paas 4 December ko America ka F-16 gir gaya; pilot ne ejection kiya aur bina chaalak wali drone naav ne use bacha liya, woh surakshit hai; America ab jaanch kar raha hai ki kya yeh friendly fire tha.",
+      "category": "World",
+      "exam_angle": "Hormuz jaladmarumadhya; tel vyapaar ka aham rasta",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "The Wall Street Journal",
+        "Arab News",
+        "Air & Space Forces Magazine"
+      ],
+      "image": "../images/world/world-20261206-2022-03.jpg",
+      "image_credit": "Staff Sgt. Cherie A. Thurlby / US Air Force — public domain (Wikimedia Commons)"
+    },
+    {
+      "id": "world-20261206-2022-04",
+      "published_ist": "2026-12-06T10:38:00+05:30",
+      "headline": "Iran ka daava: Hormuz me 5 tanker jale",
+      "detail": "Iran ke Revolutionary Guards ka daava hai ki Hormuz me 5 tel tanker dhamakon ke baad jal uthe; swatantra roop se iski pushti nahi hui hai.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Al Jazeera"
+      ],
+      "image": "../images/world/world-20261206-2022-04.jpg",
+      "image_credit": "ImagePerson — CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+      "id": "world-20261206-2022-05",
+      "published_ist": "2026-12-06T00:47:00+05:30",
+      "headline": "Fort Hood hamlaawar ko firing squad se saza",
+      "detail": "2009 me 13 logon ki hatya karne wale poorv Major Nidal Hasan ko shanivar ko Fort Hood me firing squad se saza-e-maut di gayi — 1961 ke baad sena ki pehli aisi saza.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/execution-nidal-hasan-reuters-eyewitness-account-2026-12-06/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "BBC",
+        "WION",
+        "News9 Live"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
