@@ -1,6 +1,63 @@
 {
- "updated_ist": "2026-12-06T08:24:26+05:30",
+ "updated_ist": "2026-12-06T09:24:49+05:30",
  "items": [
+  {
+   "id": "world-20261206-0922-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Putin Florida G20 me nahi aayenge",
+   "detail": "Trump ne kaha Putin 14-15 December ko Florida me G20 shikhar sammelan me nahi aayenge; Russia ki taraf se videsh mantri Lavrov delegation ka netritva karenge.",
+   "category": "World",
+   "exam_angle": "G20; Russia; America; Lavrov",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/world/putin-set-to-skip-trump-hosted-g20-summit-in-florida-3015248",
+   "genuineness": "verified",
+   "outlets": [
+    "Agence France-Presse",
+    "NHK",
+    "Associated Press",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-0922-02",
+   "published_ist": "2026-12-05T00:18:00+05:30",
+   "headline": "Bolton ko chhah mahine ki jail",
+   "detail": "Trump ke pehle karyakal ke rashtriya suraksha salahkar John Bolton ko classified jaankari galat tareeke se rakhne par chhah mahine ki jail aur $2.25 million jurmana mila.",
+   "category": "World",
+   "exam_angle": "America; John Bolton; classified documents; Trump prashasan",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "CNN",
+    "The Wall Street Journal",
+    "USA Today",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-0922-03",
+   "published_ist": "2026-12-04T09:41:00+05:30",
+   "headline": "Uttar Korea ki parmanu pandubbi antim charan me",
+   "detail": "Seoul ki sainya khufiya agency ne kaha Uttar Korea ki pehli parmanu-chalit pandubbi ka bahari hissa antim nirman charan me hai; reactor laga ya nahi, abhi pushti nahi hui.",
+   "category": "World",
+   "exam_angle": "Uttar Korea; parmanu pandubbi; Seoul; Kim Jong Un",
+   "source": "Nikkei Asia",
+   "source_url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-s-first-nuclear-submarine-in-final-stage-seoul-says",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Nikkei Asia",
+    "Maeil Business Newspaper"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261206-0622-01",
    "published_ist": "2026-12-06T03:52:00+05:30",
@@ -389,60 +446,6 @@
    "outlets": [
     "Reuters",
     "CELAC"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1524-01",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "China ke hacker, AI se CIA-FBI me ghuse",
-   "detail": "China se jude hackers ne AI tool Artex se CIA, FBI aur America ke Krishi Vibhag ke system me ghuspaith ki; kitni jaankari chori hui, abhi pusht nahi hua, China ne aarop nakare.",
-   "category": "World",
-   "exam_angle": "China; cyber hamla; Artex; CIA; FBI; America; AI",
-   "source": "News18",
-   "source_url": "https://www.news18.com/world/china-hackers-ai-breach-cia-fbi-networks-artex-ws-l-10453657.html",
-   "genuineness": "verified",
-   "outlets": [
-    "The New York Times",
-    "Associated Press",
-    "Interesting Engineering"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1524-03",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "Russian helicopter par Japan ne jet bheje",
-   "detail": "Japan ne Senkaku dweepon ke paas Russian yuddhpot se ude helicopter ke baad ladaku jet bheje; 10 saal se zyada me pehli aisi ghatna hai.",
-   "category": "World",
-   "exam_angle": "Japan; Senkaku; Russia; East China Sea; ASDF",
-   "source": "The Japan Times",
-   "source_url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "The Japan Times",
-    "Kyodo News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-0824-04",
-   "published_ist": "2026-12-05T12:00:00+05:30",
-   "headline": "Zaporizhzhia plant ko bijli wapas mili",
-   "detail": "IAEA ki madhyasthata se hue yuddhviram ke baad Zaporizhzhia parmanu plant ki Ferrosplavna-1 line 5 December ko phir jod di gayi; plant 25 November se diesel par chal raha tha.",
-   "category": "World",
-   "exam_angle": "Zaporizhzhia; IAEA; parmanu suraksha; Russia-Ukraine yuddh",
-   "source": "Ukrinform",
-   "source_url": "https://www.ukrinform.net/amp/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Ukrinform",
-    "Kyiv Post",
-    "Xinhua",
-    "Interfax-Ukraine"
    ],
    "image": null,
    "image_credit": null
