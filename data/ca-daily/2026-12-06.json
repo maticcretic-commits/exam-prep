@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 205,
+   "video_hi": "50fw3I5k0C4",
+   "video_hinglish": "50fw3I5k0C4",
+   "capsules": [
+    {
+     "id": "ca-ep205-s1",
+     "headline_hi": "Delimitation aur mahila arakshan bill Parliament se pass",
+     "headline_hinglish": "Delimitation aur mahila arakshan bill Parliament se pass",
+     "detail_hi": "Lok Sabha aath sau pachaas seaton tak badhegi, teentees pratishat seatein mahilaon ke liye arakshit hongi.",
+     "detail_hinglish": "Lok Sabha aath sau pachaas seaton tak badhegi, teentees pratishat seatein mahilaon ke liye arakshit hongi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep205-s2",
+     "headline_hi": "Kuno mein chaar cheetah cubs ka janm hua",
+     "headline_hinglish": "Kuno mein chaar cheetah cubs ka janm hua",
+     "detail_hi": "Bharat mein cheetahon ki kul sankhya chhiyaasath ho gayi, jinmein se saintalis ka janm desh mein hua.",
+     "detail_hinglish": "Bharat mein cheetahon ki kul sankhya chhiyaasath ho gayi, jinmein se saintalis ka janm desh mein hua.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep205-s3",
+     "headline_hi": "RBI ne model risk par nirdesh jaari kiye",
+     "headline_hinglish": "RBI ne model risk par nirdesh jaari kiye",
+     "detail_hi": "Naye nirdesh AI aur third-party model se hone wale jokhim par nazar rakhenge.",
+     "detail_hinglish": "Naye nirdesh AI aur third-party model se hone wale jokhim par nazar rakhenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep205-s4",
+     "headline_hi": "Desh bhar mein quantum teaching lab chhiyalis hue",
+     "headline_hinglish": "Desh bhar mein quantum teaching lab chhiyalis hue",
+     "detail_hi": "Teis nayi quantum teaching labs khuli hain, satrah rajyon aur do kendra shasit pradeshon mein phaili hain.",
+     "detail_hinglish": "Teis nayi quantum teaching labs khuli hain, satrah rajyon aur do kendra shasit pradeshon mein phaili hain.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep205-s5",
+     "headline_hi": "Railway freight loading November mein teen pratishat badha",
+     "headline_hinglish": "Railway freight loading November mein teen pratishat badha",
+     "detail_hi": "November mein ek sau chaalis dashamlav trepan million tonne maal dhulayi hui.",
+     "detail_hinglish": "November mein ek sau chaalis dashamlav trepan million tonne maal dhulayi hui.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep205-mcq",
+    "q_hi": "Kuno mein chaar naye cheetah cubs ke janm ke baad Bharat mein kul kitne cheetah ho gaye hain?",
+    "q_hinglish": "Kuno mein chaar naye cheetah cubs ke janm ke baad Bharat mein kul kitne cheetah ho gaye hain?",
+    "options_hi": [
+     "Atthawan",
+     "Basaath",
+     "Chhiyaasath",
+     "Ikahattar"
+    ],
+    "options_hinglish": [
+     "Atthawan",
+     "Basaath",
+     "Chhiyaasath",
+     "Ikahattar"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
