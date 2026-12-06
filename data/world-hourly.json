@@ -1,6 +1,62 @@
 {
- "updated_ist": "2026-12-06T17:23:58+05:30",
+ "updated_ist": "2026-12-06T18:24:46+05:30",
  "items": [
+  {
+   "id": "world-20261206-1824-01",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "CIA: Putin vasant se pehle shanti nahi",
+   "detail": "CIA pramukh John Ratcliffe ne kaha Putin agle vasant se pehle Ukraine yuddh khatm karne par vichar nahi karenge; Kremlin sardi bhar ladne ko taiyar hai.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh; CIA; John Ratcliffe; Reagan National Defense Forum",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Times of India",
+    "RNZ",
+    "WION",
+    "Kyiv Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1824-02",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Lula ki surgery, somvar se kaam par",
+   "detail": "Brazil ke rashtrapati Lula da Silva ki baanh se cancer wali twacha lesion hatane ki surgery hui; hospital ne kaha dono prakriya bina pareshani ke hui, somvar se kaam par lautenge.",
+   "category": "World",
+   "exam_angle": "Brazil; Lula da Silva; basal cell lesion; chauthe karyakal",
+   "source": "Gulf News",
+   "source_url": "https://gulfnews.com/world/americas/brazils-lula-has-surgery-bolsonaro-back-to-house-arrest-1.500772760",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AFP",
+    "Sírio-Libanês Hospital"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-1824-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "AI ne internet encryption me kami khoji",
+   "detail": "OpenAI aur Anthropic ne kaha unke AI model ne internet encryption ki ganit me kamzori khoji; turant khatra nahi, dono 2027 ke pehle chhamaah tak post-quantum encryption par jayenge.",
+   "category": "World",
+   "exam_angle": "AI; internet encryption; post-quantum cryptography; NIST",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Wall Street Journal",
+    "TechReport",
+    "ANI"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261206-1723-01",
    "published_ist": "2026-12-05T20:32:00+05:30",
@@ -387,65 +443,6 @@
     "The Jerusalem Post",
     "The Brief Brief",
     "JBizNews"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-0723-01",
-   "published_ist": "2026-12-06T00:47:00+05:30",
-   "headline": "Fort Hood hamlaawar ko firing squad se maut",
-   "detail": "2009 me Fort Hood par 13 logon ki hatya karne wale Nidal Hasan ko firing squad se maut di gayi; 1945 ke baad pehli baar sena ne is tareeke se saza di.",
-   "category": "World",
-   "exam_angle": "America; sainya mrityudand; 1961 ke baad pehli sainya execution",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "The Wall Street Journal",
-    "CNN",
-    "Dawn"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-0622-02",
-   "published_ist": "2026-12-05T23:53:00+05:30",
-   "headline": "Reko Diq operation khatm, 8 mare",
-   "detail": "Pakistan ne Reko Diq khaan par bandhak operation khatm kiya; 3 videshi aur 5 Pakistani mare gaye, 1,000 se zyada karmchari bachaye gaye aur Barrick ne kaam roka.",
-   "category": "World",
-   "exam_angle": "Balochistan; duniya ki sabse badi copper-gold khaanon me se ek; Pakistan me videshi nivesh par asar",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Arab News",
-    "Dawn",
-    "The News",
-    "Pakistan Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1224-01",
-   "published_ist": "2026-12-05T21:20:00+05:30",
-   "headline": "China surang aag me 26 mare",
-   "detail": "Fujian ki Jikeng surang me truck me aag lagne se 26 log mare, zyadatar peeche wali bus ke yatri the; truck driver hirasat me hai.",
-   "category": "World",
-   "exam_angle": "China; Fujian; Jikeng surang; sadak suraksha",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Dawn",
-    "South China Morning Post",
-    "NHK",
-    "Channel News Asia"
    ],
    "image": null,
    "image_credit": null
