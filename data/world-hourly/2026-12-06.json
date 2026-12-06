@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "updated_ist": "2026-12-06T21:24:27+05:30",
   "items": [
     {
       "id": "world-20261206-0622-01",
@@ -1003,6 +1003,60 @@
         "Bloomberg",
         "Reuters",
         "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261206-2122-01",
+      "published_ist": "2026-12-06T20:44:00+05:30",
+      "headline": "Iran me mahilaon ko bike licence milega",
+      "detail": "Iran ne mahilaon ko motorcycle licence dene ki prakriya shuru ki; pehle licence 22 December se jari honge, hijab aur suraksha niyam lagu rahenge.",
+      "category": "World",
+      "exam_angle": "Iran; mahila adhikar; hijab; motorcycle licence",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iran-launches-long-delayed-motorcycle-licensing-scheme-women-2026-12-06/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261206-2122-02",
+      "published_ist": "2026-12-06T20:30:00+05:30",
+      "headline": "Reko Diq hamla: 9 mare, Barrick ne kaam roka",
+      "detail": "Balochistan ki Reko Diq khaan par hamle me 9 log mare gaye — 1 Australian, 2 Dakshin African aur 6 Pakistani; 23 bandhak me se 19 azaad hue, Barrick ne kaam rok diya.",
+      "category": "World",
+      "exam_angle": "Reko Diq; Balochistan; Pakistan; copper-gold mine; BLF",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "The Hindu",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261206-2122-03",
+      "published_ist": "2026-12-06T18:02:00+05:30",
+      "headline": "Channel paar: ek din me 823, saal ka record",
+      "detail": "Shanivaar ko 823 pravasi chhoti naavon se Channel paar karke UK pahunche — 2026 ka sabse bada ek-dini aankda; saal bhar me kul 25,109.",
+      "category": "World",
+      "exam_angle": "UK; English Channel; migration; Home Office",
+      "source": "CGTN",
+      "source_url": "https://news.cgtn.com/news/2026-12-06/news-1SEUhefVjcA/p.html",
+      "genuineness": "verified",
+      "outlets": [
+        "CGTN",
+        "Sky News",
+        "AFP"
       ],
       "image": null,
       "image_credit": null
