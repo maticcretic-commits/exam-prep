@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-06T06:24:33+05:30",
+ "updated_ist": "2026-12-06T07:23:56+05:30",
  "items": [
   {
    "id": "world-20261206-0622-01",
@@ -14,6 +14,25 @@
    "outlets": [
     "Times Now",
     "Kyiv Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-0723-01",
+   "published_ist": "2026-12-06T00:47:00+05:30",
+   "headline": "Fort Hood hamlaawar ko firing squad se maut",
+   "detail": "2009 me Fort Hood par 13 logon ki hatya karne wale Nidal Hasan ko firing squad se maut di gayi; 1945 ke baad pehli baar sena ne is tareeke se saza di.",
+   "category": "World",
+   "exam_angle": "America; sainya mrityudand; 1961 ke baad pehli sainya execution",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "The Wall Street Journal",
+    "CNN",
+    "Dawn"
    ],
    "image": null,
    "image_credit": null
@@ -34,6 +53,119 @@
     "Dawn",
     "The News",
     "Pakistan Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-2222-02",
+   "published_ist": "2026-12-05T16:48:00+05:30",
+   "headline": "Beirut me Hezbollah ke pradarshan, sadkein band",
+   "detail": "Hezbollah pramukh Qassem ne 'astitva bachane ki ladai' ka elan kiya; paanchve din pradarshan jaari, 13 giraftar aur kai sainik ghayal.",
+   "category": "World",
+   "exam_angle": "Lebanon; Hezbollah; Paschim Asia me tanav",
+   "source": "Haaretz",
+   "source_url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-05/ty-article/.premium/hezbollah-chief-announces-move-to-defend-our-existence-amid-beirut-protests/000001a2-466b-deb1-adee-fe7f0d310000",
+   "genuineness": "verified",
+   "outlets": [
+    "Haaretz",
+    "Dawn",
+    "The Times of Israel",
+    "L'Orient-Le Jour",
+    "Assam Tribune"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1722-01",
+   "published_ist": "2026-12-05T16:41:00+05:30",
+   "headline": "Houthi missile se Farasan bandargah par hamla",
+   "detail": "Saudi-led coalition ne kaha Houthi ballistic missile Farasan Port ke floating pier par gira; halka nuksan hua, koi ghayal nahi.",
+   "category": "World",
+   "exam_angle": "Red Sea me shipping suraksha aur Houthi hamle.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Xinhua",
+    "Deccan Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261205-1722-02",
+   "published_ist": "2026-12-05T15:49:00+05:30",
+   "headline": "Fujairah ke paas Bharatiya tanker par hamla",
+   "detail": "MT DESH VIRAAT par Fujairah Anchorage ke paas projectile hamla hua; 33 Bharatiya navik surakshit hain.",
+   "category": "World",
+   "exam_angle": "Khadi me vyaparik jahazon par hamle aur freedom of navigation.",
+   "source": "Assam Tribune",
+   "source_url": "https://assamtribune.com/national/indian-tanker-with-33-seafarers-targeted-in-projectile-attack-off-uae-all-safe-1623634",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Assam Tribune",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-0723-02",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Hormuz me paanch tanker par dhamake",
+   "detail": "Iran ke Revolutionary Guards ne daava kiya ki Hormuz jaladmarumadhya me paanch tanker dhamakon ke baad jal uthe; swatantra pushti abhi baaki hai.",
+   "category": "World",
+   "exam_angle": "Hormuz; America-Iran yuddh; tel vyapar par asar",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Al Jazeera",
+    "Arab News",
+    "Geo TV",
+    "The Times of Israel",
+    "Times Now"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-0723-03",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "Waltz banenge Trump ke press secretary",
+   "detail": "Trump ne UN rajdoot Mike Waltz ko White House press secretary chuna; woh 1 January 2027 se pad sambhalenge.",
+   "category": "World",
+   "exam_angle": "America; White House press secretary; Trump prashasan",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/04/politics/mike-waltz-press-secretary-trump?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "The Wall Street Journal",
+    "Al Jazeera",
+    "USA Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261206-0723-04",
+   "published_ist": "2026-12-05T12:00:00+05:30",
+   "headline": "China ne antariksh se hathiyaar test kiya",
+   "detail": "America ke admiral ne kaha China ne October me upgrah se missile rokne ka pehla test kiya; safalta par abhi sawaal hai.",
+   "category": "World",
+   "exam_angle": "China; antariksh hathiyaar; America-China tanav",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The War Zone",
+    "Lianhe Zaobao",
+    "The Straits Times"
    ],
    "image": null,
    "image_credit": null
@@ -78,26 +210,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261205-2222-02",
-   "published_ist": "2026-12-05T16:48:00+05:30",
-   "headline": "Beirut me Hezbollah ke pradarshan, sadkein band",
-   "detail": "Hezbollah pramukh Qassem ne 'astitva bachane ki ladai' ka elan kiya; paanchve din pradarshan jaari, 13 giraftar aur kai sainik ghayal.",
-   "category": "World",
-   "exam_angle": "Lebanon; Hezbollah; Paschim Asia me tanav",
-   "source": "Haaretz",
-   "source_url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-05/ty-article/.premium/hezbollah-chief-announces-move-to-defend-our-existence-amid-beirut-protests/000001a2-466b-deb1-adee-fe7f0d310000",
-   "genuineness": "verified",
-   "outlets": [
-    "Haaretz",
-    "Dawn",
-    "The Times of Israel",
-    "L'Orient-Le Jour",
-    "Assam Tribune"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261205-2126-01",
    "published_ist": "2026-12-05T12:00:00+05:30",
    "headline": "Gambia me chunav, Barrow teesri baar daavedaar",
@@ -116,24 +228,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261205-2126-02",
-   "published_ist": "2026-12-03T12:00:00+05:30",
-   "headline": "El Nino: 1950 ke baad sabse takatvar",
-   "detail": "WMO ne kaha 2026-27 ka El Nino 1950 ke baad sabse takatvar hai aur 2027 tak bana rahega.",
-   "category": "World",
-   "exam_angle": "El Nino; WMO; jalvayu; 1950 ke baad sabse takatvar",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "UN News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261205-2126-03",
    "published_ist": "2026-12-05T12:00:00+05:30",
    "headline": "Gaza me baadh, meningitis ke 570 case",
@@ -147,43 +241,6 @@
     "Al Jazeera",
     "UN News",
     "Anadolu Agency"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-2030-01",
-   "published_ist": "2026-12-05T00:40:00+05:30",
-   "headline": "San Antonio me ICE officer ne goli maari",
-   "detail": "Texas ke San Antonio me ICE officer ne ek vyakti ko goli maar di; vyakti gambhir haalat me aspatal me hai aur ICE aur sthaniya police dono jaanch kar rahe hain.",
-   "category": "World",
-   "exam_angle": "ICE; US immigration enforcement",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas?cid=external-feeds_iluminar_meta",
-   "genuineness": "verified",
-   "outlets": [
-    "CNN",
-    "Associated Press",
-    "Al Jazeera",
-    "The Wall Street Journal"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-2030-02",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Houthi hamle me Nepali mazdoor ki maut",
-   "detail": "Saudi Arabia ki Jazan refinery par 26 November ko hue Houthi drone hamle me Nepali mazdoor Ashok Thapa Magar ki maut ho gayi; Nepal ke vanijya dutavas ne 4 December ko iski pushti ki, teesre Nepali hain jo Houthi hamlo me mare hain.",
-   "category": "World",
-   "exam_angle": "Houthi attacks; Saudi Arabia; Nepal",
-   "source": "The Kathmandu Post",
-   "source_url": "https://kathmandupost.com/national/2026/12/04/one-nepali-killed-three-injured-in-attacks-in-saudi-arabia",
-   "genuineness": "verified",
-   "outlets": [
-    "The Kathmandu Post",
-    "Al Jazeera",
-    "Nepal Ministry of Foreign Affairs"
    ],
    "image": null,
    "image_credit": null
@@ -208,61 +265,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261205-1922-04",
-   "published_ist": "2026-12-03T12:00:00+05:30",
-   "headline": "Abiy Ahmed baneinge Ethiopia ke rashtrapati",
-   "detail": "Ethiopia ki sansad ne samvidhan sanshodhan manzoor kiya; pradhan mantri Abiy Ahmed 9 April 2027 ko karyakari rashtrapati banenge aur chhah saal ka karyakal hoga.",
-   "category": "World",
-   "exam_angle": "Ethiopia; Abiy Ahmed; constitutional amendment; Article 39",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "Anadolu Agency",
-    "Modern Ghana"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1822-01",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Billie Holiday ko maranoparant maafi",
-   "detail": "Trump ne jazz gayika Billie Holiday ko 1947 ke nashili dawa mamle me maranoparant maafi di; ye is hafte ki 63 maafi aur saja-kami me se ek hai.",
-   "category": "World",
-   "exam_angle": "America; Billie Holiday; Trump; maranoparant maafi",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/media-telecom/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction-2026-12-04/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Associated Press",
-    "Moneycontrol"
-   ],
-   "image": "../images/world/world-20261205-1822-01.jpg",
-   "image_credit": "William P. Gottlieb, public domain (Wikimedia Commons)"
-  },
-  {
-   "id": "world-20261205-1822-02",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Havana ke upar parcha giraane wala viman",
-   "detail": "Canada ke pilot ne chhote viman se Havana ke upar swatantrata ke parcha giraye; Cuba ne ise hawai seema ka ullanghan bataya, pilot Florida me bina aarop riha hua.",
-   "category": "World",
-   "exam_angle": "Cuba; Havana; America; hawai seema",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam?cid=external-feeds_iluminar_meta",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "CNN",
-    "Associated Press"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261205-1822-03",
    "published_ist": "2026-12-05T12:00:00+05:30",
    "headline": "Wall Street par 23 ghante trading shuru",
@@ -277,59 +279,6 @@
     "MarketWatch",
     "Fast Company",
     "Investor's Business Daily"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1722-01",
-   "published_ist": "2026-12-05T16:41:00+05:30",
-   "headline": "Houthi missile se Farasan bandargah par hamla",
-   "detail": "Saudi-led coalition ne kaha Houthi ballistic missile Farasan Port ke floating pier par gira; halka nuksan hua, koi ghayal nahi.",
-   "category": "World",
-   "exam_angle": "Red Sea me shipping suraksha aur Houthi hamle.",
-   "source": "Arab News",
-   "source_url": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302",
-   "genuineness": "verified",
-   "outlets": [
-    "Arab News",
-    "Xinhua",
-    "Deccan Herald"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1722-02",
-   "published_ist": "2026-12-05T15:49:00+05:30",
-   "headline": "Fujairah ke paas Bharatiya tanker par hamla",
-   "detail": "MT DESH VIRAAT par Fujairah Anchorage ke paas projectile hamla hua; 33 Bharatiya navik surakshit hain.",
-   "category": "World",
-   "exam_angle": "Khadi me vyaparik jahazon par hamle aur freedom of navigation.",
-   "source": "Assam Tribune",
-   "source_url": "https://assamtribune.com/national/indian-tanker-with-33-seafarers-targeted-in-projectile-attack-off-uae-all-safe-1623634",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Assam Tribune",
-    "WION"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1722-03",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Nvidia ki quarterly filing tali, jaanch jaari",
-   "detail": "Nvidia ne SEC ko quarterly report dene me deri ki; board jaanch ke baad internal controls me material weaknesses mili.",
-   "category": "World",
-   "exam_angle": "AI chips par export control aur corporate governance.",
-   "source": "The Wall Street Journal",
-   "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "genuineness": "verified",
-   "outlets": [
-    "The Wall Street Journal",
-    "Reuters",
-    "Gizmodo"
    ],
    "image": null,
    "image_credit": null
@@ -401,24 +350,6 @@
     "The New York Times",
     "Associated Press",
     "Interesting Engineering"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261205-1524-02",
-   "published_ist": "2026-12-04T12:00:00+05:30",
-   "headline": "Huang 10 December ko House Intel ke saamne",
-   "detail": "Nvidia CEO Jensen Huang 10 December ko America ki House Intelligence Committee ke saamne band kamre me gawahi denge; China ko chip aur jasusi ke aaropon par sawal honge.",
-   "category": "World",
-   "exam_angle": "America; Nvidia; Jensen Huang; House Intelligence Committee; China; export controls",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "House Intelligence Committee",
-    "TRT World"
    ],
    "image": null,
    "image_credit": null
