@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 206,
+   "video_hi": "JnEmYkjfwbo",
+   "video_hinglish": "JnEmYkjfwbo",
+   "capsules": [
+    {
+     "id": "ca-ep206-s1",
+     "headline_hi": "Mehendi UNESCO list mein, Bharat ki satrahvi entry",
+     "headline_hinglish": "Mehendi UNESCO list mein, Bharat ki satrahvi entry",
+     "detail_hi": "UNESCO ne mehendi ko Intangible Heritage list mein shaamil kiya, Bharat ki kul satrah entries ho gayin.",
+     "detail_hinglish": "UNESCO ne mehendi ko Intangible Heritage list mein shaamil kiya, Bharat ki kul satrah entries ho gayin.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep206-s2",
+     "headline_hi": "RBI ne repo rate badhakar chhah pratishat kiya",
+     "headline_hinglish": "RBI ne repo rate badhakar chhah pratishat kiya",
+     "detail_hi": "MPC ne pachas basis point badhaye, retail mahangai chhah dashamlav shunya nau pratishat hai.",
+     "detail_hinglish": "MPC ne pachas basis point badhaye, retail mahangai chhah dashamlav shunya nau pratishat hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep206-s3",
+     "headline_hi": "IIAS Governance Index mein Bharat bavanvein sthan par",
+     "headline_hinglish": "IIAS Governance Index mein Bharat bavanvein sthan par",
+     "detail_hi": "Bharat ek sau chaunsath deshon mein bavanvein number par raha, Denmark pehle sthan par hai.",
+     "detail_hinglish": "Bharat ek sau chaunsath deshon mein bavanvein number par raha, Denmark pehle sthan par hai.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep206-s4",
+     "headline_hi": "PM Modi ki Canada yatra, vyapar samjhota hoga",
+     "headline_hinglish": "PM Modi ki Canada yatra, vyapar samjhota hoga",
+     "detail_hi": "PM Modi gyarah aur barah December ko Canada jayenge, sattar billion dollar vyapar ka lakshya hai.",
+     "detail_hinglish": "PM Modi gyarah aur barah December ko Canada jayenge, sattar billion dollar vyapar ka lakshya hai.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep206-s5",
+     "headline_hi": "SpiceJet ne chhah din ke liye udanein roki",
+     "headline_hinglish": "SpiceJet ne chhah din ke liye udanein roki",
+     "detail_hi": "Paanch se das December tak sabhi scheduled udanein band rahengi, gyarah December se dobara shuru hongi.",
+     "detail_hinglish": "Paanch se das December tak sabhi scheduled udanein band rahengi, gyarah December se dobara shuru hongi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep206-mcq",
+    "q_hi": "UNESCO ki Intangible Cultural Heritage list mein Bharat ki kul kitni entries ho gayi hain?",
+    "q_hinglish": "UNESCO ki Intangible Cultural Heritage list mein Bharat ki kul kitni entries ho gayi hain?",
+    "options_hi": [
+     "Solah",
+     "Sattrah",
+     "Attharah",
+     "Unnees"
+    ],
+    "options_hinglish": [
+     "Solah",
+     "Sattrah",
+     "Attharah",
+     "Unnees"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
