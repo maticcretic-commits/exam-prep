@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 211,
+   "video_hi": "4_VFyKefXn4",
+   "video_hinglish": "4_VFyKefXn4",
+   "capsules": [
+    {
+     "id": "ca-ep211-s1",
+     "headline_hi": "Paanch rajyon ne delimitation bill pass kiya",
+     "headline_hinglish": "Paanch rajyon ne delimitation bill pass kiya",
+     "detail_hi": "Mahila aarakshan se juda sanshodhan ab chaudha rajyon ki sahamati ka intezar kar raha hai.",
+     "detail_hinglish": "Mahila aarakshan se juda sanshodhan ab chaudha rajyon ki sahamati ka intezar kar raha hai.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep211-s2",
+     "headline_hi": "Is hafte saat IPO se chhah hazaar crore",
+     "headline_hinglish": "Is hafte saat IPO se chhah hazaar crore",
+     "detail_hi": "InCred aur Veritas Finance samet saat companiyan 7 se 10 December ke beech list hongi.",
+     "detail_hinglish": "InCred aur Veritas Finance samet saat companiyan 7 se 10 December ke beech list hongi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep211-s3",
+     "headline_hi": "Baroda ne teesri baar Syed Mushtaq Ali jeeta",
+     "headline_hinglish": "Baroda ne teesri baar Syed Mushtaq Ali jeeta",
+     "detail_hi": "Rasikh Salam ki 67 run ki pari se Andhra ko saat wicket se haraya.",
+     "detail_hinglish": "Rasikh Salam ki 67 run ki pari se Andhra ko saat wicket se haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep211-s4",
+     "headline_hi": "Semiconductor sector mein 45 hazaar naukriyan",
+     "headline_hinglish": "Semiconductor sector mein 45 hazaar naukriyan",
+     "detail_hi": "2026 mein chip industry mein lagbhag paintalis hazaar pad khule.",
+     "detail_hinglish": "2026 mein chip industry mein lagbhag paintalis hazaar pad khule.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep211-s5",
+     "headline_hi": "Ek mahine baad Delhi ki hawa saaf hui",
+     "headline_hinglish": "Ek mahine baad Delhi ki hawa saaf hui",
+     "detail_hi": "Tez hawaon se AQI 185 par aaya, aasman phir neela dikha.",
+     "detail_hinglish": "Tez hawaon se AQI 185 par aaya, aasman phir neela dikha.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep211-mcq",
+    "q_hi": "132nd Amendment Bill ko kanoon banne ke liye kam se kam kitne rajyon ki sahamati chahiye?",
+    "q_hinglish": "132nd Amendment Bill ko kanoon banne ke liye kam se kam kitne rajyon ki sahamati chahiye?",
+    "options_hi": [
+     "10",
+     "12",
+     "16",
+     "14"
+    ],
+    "options_hinglish": [
+     "10",
+     "12",
+     "16",
+     "14"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
