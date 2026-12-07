@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-07T16:25:23+05:30",
+ "updated_ist": "2026-12-07T17:23:34+05:30",
  "items": [
   {
    "id": "world-20261207-1622-01",
@@ -54,6 +54,25 @@
     "Izvestia",
     "vietnam.vn",
     "Reuters"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-1722-01",
+   "published_ist": "2026-12-07T08:20:00+05:30",
+   "headline": "Farasan Island ke power plant par Houthi hamla",
+   "detail": "Saudi-led coalition ne kaha, Ravivaar ko Houthi hamle me Farasan Island ke power plant ko nishana banaya gaya; koi ghayal nahi hua, jaanch aur marammat shuru hui.",
+   "category": "World",
+   "exam_angle": "Houthi; Farasan Island; Saudi Arabia; Red Sea",
+   "source": "Saudi Press Agency",
+   "source_url": "https://www.spa.gov.sa/en/N2744920",
+   "genuineness": "verified",
+   "outlets": [
+    "Saudi Press Agency",
+    "Gulf News",
+    "Le Temps",
+    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
@@ -202,6 +221,25 @@
     "Al Jazeera",
     "Al Arabiya",
     "Times of Israel"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-1722-02",
+   "published_ist": "2026-12-07T00:08:00+05:30",
+   "headline": "Schumer 2028 me phir chunav nahi ladenge",
+   "detail": "America ke Senate Democratic leader Chuck Schumer ne kaha, ve 2028 me phir chunav nahi ladenge; unka karyakal January 2029 me khatm hoga, lagbhag 50 saal ke sansadiya jeevan ke baad.",
+   "category": "World",
+   "exam_angle": "USA; Senate; Chuck Schumer; 2028",
+   "source": "AP",
+   "source_url": "https://www.wvlt.tv/2026/12/06/sen-chuck-schumer-will-not-seek-reelection-2028/",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "The Wall Street Journal",
+    "USA Today",
+    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
@@ -374,6 +412,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261207-1722-03",
+   "published_ist": "2026-12-06T18:19:00+05:30",
+   "headline": "Congo me Ebola driveron par hamla, 2 mare",
+   "detail": "WHO ne kaha, purvi Congo me Ebola saaman le ja rahe 2 driver sashastr hamle me mare gaye; WHO pramukh ne kaha, hinsa ke kaaran Ebola ko rokna lagbhag namumkin hota ja raha hai.",
+   "category": "World",
+   "exam_angle": "DR Congo; Ebola; WHO; M23",
+   "source": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1168941",
+   "genuineness": "verified",
+   "outlets": [
+    "UN News",
+    "Al Jazeera",
+    "STAT",
+    "TRT World"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261206-2122-03",
    "published_ist": "2026-12-06T18:02:00+05:30",
    "headline": "Channel paar: ek din me 823, saal ka record",
@@ -387,44 +444,6 @@
     "CGTN",
     "Sky News",
     "AFP"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-0722-04",
-   "published_ist": "2026-12-06T18:00:00+05:30",
-   "headline": "Meloni se mili Le Pen, Europe par charcha",
-   "detail": "France ki neta Marine Le Pen ne Rome me Italy ki PM Giorgia Meloni se mulaqat ki — saalon ke tanav ke baad dono ne aane wale chunavon se pehle Europe me sahyog par charcha ki; Ukraine par matbhed abhi bhi hain.",
-   "category": "World",
-   "exam_angle": "Italy; France; Europe; far-right; Meloni; Le Pen",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "Arab News",
-    "The Jerusalem Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-0622-03",
-   "published_ist": "2026-12-06T18:00:00+05:30",
-   "headline": "Riyadh ki Faisaliah Tower par Houthi drone hamla",
-   "detail": "Houthi drone ne Riyadh ki mashhoor Faisaliah Tower ko nishana banaya; halka nuksan hua, koi ghayal nahi — Saudi nagrik suraksha ne pushti ki, Houthi ne zimmedari li.",
-   "category": "World",
-   "exam_angle": "Houthi; Saudi Arabia; West Asia tanav",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "Channel News Asia",
-    "Arab News"
    ],
    "image": null,
    "image_credit": null
