@@ -1,6 +1,23 @@
 {
- "updated_ist": "2026-12-07T08:23:34+05:30",
+ "updated_ist": "2026-12-07T09:23:52+05:30",
  "items": [
+  {
+   "id": "world-20261207-0923-01",
+   "published_ist": "2026-12-07T06:00:00+05:30",
+   "headline": "Gaza me Somvaar subah hamla, 2 ki maut",
+   "detail": "Gaza City ke Sheikh Radwan me Somvaar subah ek ghar par hawai hamle me kam se kam 2 log mare gaye, kai ghayal hue; Al-Shifa Hospital ke doctors ne pushti ki.",
+   "category": "World",
+   "exam_angle": "Gaza; ceasefire ullanghan; Sheikh Radwan",
+   "source": "Anadolu",
+   "source_url": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-on-gaza-city-home-kills-2-palestinians-injures-several-others/4149968",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Anadolu"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261206-1122-02",
    "published_ist": "2026-12-07T01:30:00+05:30",
@@ -15,6 +32,26 @@
     "Reuters",
     "Al Jazeera",
     "TRT World"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-0923-02",
+   "published_ist": "2026-12-07T01:00:00+05:30",
+   "headline": "America ne Iran naakaabandi todta tanker roka",
+   "detail": "CENTCOM ne kaha, Angola jhande wala M/T Fogas Iran naakaabandi todne ki koshish kar raha tha; chetavni ke baad sateek hamle se use nishkriya kar diya gaya, koi ghayal nahi.",
+   "category": "World",
+   "exam_angle": "Iran tel naakaabandi; CENTCOM; Gulf of Oman; M/T Fogas",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Al Jazeera",
+    "Fox News",
+    "Gulf News",
+    "Times of Israel"
    ],
    "image": null,
    "image_credit": null
@@ -125,6 +162,25 @@
     "CNN",
     "The Hindu",
     "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-0923-03",
+   "published_ist": "2026-12-06T20:00:00+05:30",
+   "headline": "Poland ne phir roka Russia ka Il-20 jahaaz",
+   "detail": "Poland ke ladaku vimanon ne Baltic Sagar par Russia ke Il-20 tohi viman ko roka — ek hafte me chauthi baar; viman Poland ki seema me nahi ghusa, mantri ne bataya.",
+   "category": "World",
+   "exam_angle": "Poland; NATO; Baltic Sagar; Russia; Il-20",
+   "source": "Ukrainska Pravda",
+   "source_url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066316/",
+   "genuineness": "verified",
+   "outlets": [
+    "TRT World",
+    "Ukrainska Pravda",
+    "Euronews",
+    "RMF24"
    ],
    "image": null,
    "image_credit": null
@@ -260,6 +316,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261207-0923-04",
+   "published_ist": "2026-12-06T15:18:00+05:30",
+   "headline": "Zaporizhzhia par hamlo me 5 mare, 40 ghayal",
+   "detail": "Russia ke hamlo me Zaporizhzhia sheher aur jile me 5 log mare gaye aur 40 ghayal hue, jinme 6 bachche bhi hain; ek din me 724 hamle hue, adhikariyon ne bataya.",
+   "category": "World",
+   "exam_angle": "Ukraine yuddh; Zaporizhzhia; Russia hamle",
+   "source": "Ukrinform",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4192216-five-killed-40-injured-in-russian-attacks-on-zaporizhzhia-over-past-day.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Ukrinform",
+    "Kyiv Independent",
+    "Ukrainska Pravda",
+    "The Moscow Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261206-1623-04",
    "published_ist": "2026-12-06T15:01:00+05:30",
    "headline": "Spain me online bikte 98 haathi-daant jabt",
@@ -369,84 +444,6 @@
     "Bloomberg",
     "Reuters",
     "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1623-02",
-   "published_ist": "2026-12-06T12:00:00+05:30",
-   "headline": "Australia me shark hamle me surfer ki maut",
-   "detail": "Narooma ke Handkerchief Beach par shark hamle me 22 saal ke surfer Phillip Davies ki maut ho gayi; aas-paas ke beach band kar diye gaye.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/surfer-killed-shark-attack-australias-new-south-wales-2026-12-06/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AFP",
-    "AAP",
-    "The Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1322-01",
-   "published_ist": "2026-12-06T12:00:00+05:30",
-   "headline": "Gaza me Hamas sainya pramukh par hamla",
-   "detail": "Israel ne Gaza City me Hamas ke sainya pramukh Nafez Sabih ko hawai hamle me maara; Israel aur Hamas dono ne unki maut ki pushti ki, hamle me kul 6 log mare gaye. (Corrected: pehle Israel ki pushti nahi thi; ab dono pakshon ne maut ki pushti ki hai.)",
-   "category": "World",
-   "exam_angle": "Gaza; Hamas; Israel; Nafez Sabih",
-   "source": "The Jerusalem Post",
-   "source_url": "https://www.jpost.com/israel-news/defense-news/article-917222",
-   "genuineness": "verified",
-   "outlets": [
-    "The Jerusalem Post",
-    "Al Jazeera",
-    "Times of Israel",
-    "Ynet",
-    "The Hindu",
-    "Arab News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1322-02",
-   "published_ist": "2026-12-06T12:00:00+05:30",
-   "headline": "Eisenkot ko sarkar banane ki deadline aaj",
-   "detail": "Israel me Gadi Eisenkot ko aaj raat tak rashtrapati Herzog ko sarkar banane ki khabar deni hai; unke gathbandhan ke paas bahumat nahi hai, par ve bina bahumat ke bhi sarkar pesh karne ki baat kar rahe hain.",
-   "category": "World",
-   "exam_angle": "Israel; Eisenkot; Knesset; sarkar gathan",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "WION",
-    "The Straits Times",
-    "The Economic Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1322-03",
-   "published_ist": "2026-12-06T12:00:00+05:30",
-   "headline": "Kim ki China yatra: sabse bada saal",
-   "detail": "Uttar Korea ke sarkari akhbaar ne kaha Kim Jong Un ki China yatra ne dono deshon ke sambandhon ka sabse mahatvapurna saal pura kiya; yatra 44 saal me pehli rajkiya yatra thi.",
-   "category": "World",
-   "exam_angle": "Uttar Korea; China; Kim Jong Un; Xi Jinping",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/north-korea-says-china-summit-concludes-most-significant-year-bilateral-ties-2026-12-06/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Korea Herald",
-    "Al Jazeera",
-    "Telegraph India"
    ],
    "image": null,
    "image_credit": null
