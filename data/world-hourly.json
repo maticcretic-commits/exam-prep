@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-07T09:23:52+05:30",
+ "updated_ist": "2026-12-07T10:25:09+05:30",
  "items": [
   {
    "id": "world-20261207-0923-01",
@@ -108,6 +108,24 @@
     "Al Jazeera",
     "TRT World",
     "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-1025-01",
+   "published_ist": "2026-12-06T21:30:00+05:30",
+   "headline": "Oman ke paas LPG tanker par hamla",
+   "detail": "UKMTO ne bataya, Ravivaar shaam Oman ke Sohar ke paas ek LPG tanker aur sainya balon ke beech samudri ghatna hui; koi ghayal nahi, nuksan ka aaklan abhi baaki hai.",
+   "category": "World",
+   "exam_angle": "UKMTO; Oman; Sohar; LPG tanker; Hormuz",
+   "source": "Republic World",
+   "source_url": "https://www.republicworld.com/amp/world-news/ukmto-reports-maritime-incident-involving-lpg-tanker-off-oman-coast-2026-12-07-142690",
+   "genuineness": "corroborated",
+   "outlets": [
+    "UKMTO",
+    "ANI",
+    "The National"
    ],
    "image": null,
    "image_credit": null
@@ -425,25 +443,6 @@
     "Business Standard",
     "Geo TV",
     "WION"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-2022-02",
-   "published_ist": "2026-12-06T12:00:00+05:30",
-   "headline": "CIA: Iran ki tel aay saal-ant tak khatm",
-   "detail": "CIA pramukh Ratcliffe ne kaha, America ki nausena naakaabandi se December ant tak Iran ki tel aay 47 saalon me pehli baar khatm ho jayegi.",
-   "category": "World",
-   "exam_angle": "Iran; tel naakaabandi; America-Iran tanav",
-   "source": "Ynet News",
-   "source_url": "https://www.ynetnews.com/article/rkutekge7l",
-   "genuineness": "verified",
-   "outlets": [
-    "Ynet News",
-    "Bloomberg",
-    "Reuters",
-    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
