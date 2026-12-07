@@ -1,6 +1,76 @@
 {
- "updated_ist": "2026-12-07T18:22:00+05:30",
+ "updated_ist": "2026-12-07T19:24:20+05:30",
  "items": [
+  {
+   "id": "world-20261207-1922-01",
+   "published_ist": "2026-12-07T09:00:00+05:30",
+   "headline": "Colombia me drone hamlo ki baadh",
+   "detail": "Sashastr guton ne January se September tak 323 drone hamle kiye, pichhle saal se 95% zyada; FARC asantusht gut sabse aage, sena ke paas jawab kamzor hai.",
+   "category": "World",
+   "exam_angle": "Colombia; drone warfare; FARC; ELN",
+   "source": "AP",
+   "source_url": "https://www.bastillepost.com/global/article/6431740-colombia-races-to-counter-a-surge-in-drone-bomb-attacks-by-armed-groups",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AP",
+    "The Sudan Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-1922-02",
+   "published_ist": "2026-12-07T12:58:00+05:30",
+   "headline": "Aakhri Navajo Code Talker Thomas Begay ka nidhan",
+   "detail": "WWII me Navajo bhasha se gupt sandesh bhejne wale Thomas Begay, lagbhag 101 saal ke, Ravivaar subah Albuquerque me shanti se nidhan; 400 Code Talker me se ab sirf ek bache.",
+   "category": "World",
+   "exam_angle": "WWII; Navajo Code Talkers; US Marines; Iwo Jima",
+   "source": "AP",
+   "source_url": "https://www.khsu.org/2026-12-06/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-wwii-has-died",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AP",
+    "Parade"
+   ],
+   "image": "../images/world/world-20261207-1922-02.jpg",
+   "image_credit": "US Department of Veterans Affairs (Public domain)"
+  },
+  {
+   "id": "world-20261207-1922-03",
+   "published_ist": "2026-12-07T14:00:00+05:30",
+   "headline": "Cyberattack se South Africa ke 5 bandargah band",
+   "detail": "Transnet ne malware milne ke baad 5 container terminal band kiye aur force majeure ghoshit kiya; Durban Pier 1 Somvaar ko phir chalu hua, baaki terminal aaj shaam tak khulne ki ummeed hai.",
+   "category": "World",
+   "exam_angle": "South Africa; Transnet; cyberattack; force majeure",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/south-africas-transnet-expects-full-port-terminal-operations-resume-after-2026-12-07/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Business Day",
+    "TimesLIVE"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-1922-04",
+   "published_ist": "2026-12-07T09:00:00+05:30",
+   "headline": "Thailand: PM Anutin par avishwas prastaav",
+   "detail": "Sansad me PM Anutin aur 17 mantriyon par chaar din ki avishwas bahas shuru; aarop bhrashtachar aur satta ke durupyog ke hain, vote 11 December ko hoga — sarkar ke paas bahumat hai.",
+   "category": "World",
+   "exam_angle": "Thailand; Anutin Charnvirakul; no-confidence motion",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "The Hindu",
+    "AP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261207-1622-01",
    "published_ist": "2026-12-07T11:16:00+05:30",
@@ -377,78 +447,6 @@
     "Anadolu",
     "Vanguard",
     "Punch"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1025-01",
-   "published_ist": "2026-12-06T21:30:00+05:30",
-   "headline": "Oman ke paas LPG tanker par hamla",
-   "detail": "UKMTO ne bataya, Ravivaar shaam Oman ke Sohar ke paas ek LPG tanker aur sainya balon ke beech samudri ghatna hui; koi ghayal nahi, nuksan ka aaklan abhi baaki hai.",
-   "category": "World",
-   "exam_angle": "UKMTO; Oman; Sohar; LPG tanker; Hormuz",
-   "source": "Republic World",
-   "source_url": "https://www.republicworld.com/amp/world-news/ukmto-reports-maritime-incident-involving-lpg-tanker-off-oman-coast-2026-12-07-142690",
-   "genuineness": "corroborated",
-   "outlets": [
-    "UKMTO",
-    "ANI",
-    "The National"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-0722-02",
-   "published_ist": "2026-12-06T21:00:00+05:30",
-   "headline": "Channel me 11 saal ki ladki ki maut",
-   "detail": "Shukravar ko chhoti naav se Channel paar karte hue 11 saal ki Turkish ladki ki maut ho gayi; Kent Police ne Sierra Leone ke 2 logon (23 aur 26 saal) ko hatya ke sandeh me giraftar kiya — do din me kul 3 mautein.",
-   "category": "World",
-   "exam_angle": "UK; English Channel; migration; Kent Police",
-   "source": "AP",
-   "source_url": "https://www.arabnews.com/world/2-men-arrested-after-11-year-old-girl-dies-crossing-english-channel-3015471",
-   "genuineness": "verified",
-   "outlets": [
-    "AP",
-    "The Times",
-    "Sky News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-2122-01",
-   "published_ist": "2026-12-06T20:44:00+05:30",
-   "headline": "Iran me mahilaon ko bike licence milega",
-   "detail": "Iran ne mahilaon ko motorcycle licence dene ki prakriya shuru ki; pehle licence 22 December se jari honge, hijab aur suraksha niyam lagu rahenge.",
-   "category": "World",
-   "exam_angle": "Iran; mahila adhikar; hijab; motorcycle licence",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/iran-launches-long-delayed-motorcycle-licensing-scheme-women-2026-12-06/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AFP",
-    "The Straits Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-2122-02",
-   "published_ist": "2026-12-06T20:30:00+05:30",
-   "headline": "Reko Diq hamla: 9 mare, Barrick ne kaam roka",
-   "detail": "Balochistan ki Reko Diq khaan par hamle me 9 log mare gaye — 1 Australian, 2 Dakshin African aur 6 Pakistani; 23 bandhak me se 19 azaad hue, Barrick ne kaam rok diya. (Update: hamle ki shuruaat me 2,000 kg visfotak se bhari car bomb phodi gayi thi, Balochistan ke mukhyamantri ne bataya.)",
-   "category": "World",
-   "exam_angle": "Reko Diq; Balochistan; Pakistan; copper-gold mine; BLF",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl?cid=external-feeds_iluminar_meta",
-   "genuineness": "verified",
-   "outlets": [
-    "CNN",
-    "The Hindu",
-    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
