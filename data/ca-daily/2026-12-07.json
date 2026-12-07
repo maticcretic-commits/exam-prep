@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 210,
+   "video_hi": "V37vE5U210A",
+   "video_hinglish": "V37vE5U210A",
+   "capsules": [
+    {
+     "id": "ca-ep210-s1",
+     "headline_hi": "Kushti mein Bharat ne tees swarn jeete",
+     "headline_hinglish": "Kushti mein Bharat ne tees swarn jeete",
+     "detail_hi": "Commonwealth championship mein Bharat ko kul unhattar padak mile.",
+     "detail_hinglish": "Commonwealth championship mein Bharat ko kul unhattar padak mile.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep210-s2",
+     "headline_hi": "Guwahati bana chautha hub-spoke airport",
+     "headline_hinglish": "Guwahati bana chautha hub-spoke airport",
+     "detail_hi": "Chaudah antarrashtriya gantavyon ke liye udanein shuru hui.",
+     "detail_hinglish": "Chaudah antarrashtriya gantavyon ke liye udanein shuru hui.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep210-s3",
+     "headline_hi": "UGC NET score ab atharah mahine valid",
+     "headline_hinglish": "UGC NET score ab atharah mahine valid",
+     "detail_hi": "June 2025 ke score ki validity baarah se atharah mahine hui.",
+     "detail_hinglish": "June 2025 ke score ki validity baarah se atharah mahine hui.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep210-s4",
+     "headline_hi": "CEC kanoon par Mamata Supreme Court pahunchi",
+     "headline_hinglish": "CEC kanoon par Mamata Supreme Court pahunchi",
+     "detail_hi": "Chunav Ayog ki niyukti kanoon ko chunauti wali yachika mein hastakshep manga.",
+     "detail_hinglish": "Chunav Ayog ki niyukti kanoon ko chunauti wali yachika mein hastakshep manga.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep210-s5",
+     "headline_hi": "Aaj shaam India Biennale ka udghatan hoga",
+     "headline_hinglish": "Aaj shaam India Biennale ka udghatan hoga",
+     "detail_hi": "Purana Qila mein ek sau aath din ka kala mahotsav shuru hoga.",
+     "detail_hinglish": "Purana Qila mein ek sau aath din ka kala mahotsav shuru hoga.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep210-mcq",
+    "q_hi": "Guwahati hub-and-spoke antarrashtriya udanein shuru karne wala desh ka kaunsa airport bana?",
+    "q_hinglish": "Guwahati hub-and-spoke antarrashtriya udanein shuru karne wala desh ka kaunsa airport bana?",
+    "options_hi": [
+     "Doosra",
+     "Teesra",
+     "Chautha",
+     "Paanchva"
+    ],
+    "options_hinglish": [
+     "Doosra",
+     "Teesra",
+     "Chautha",
+     "Paanchva"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
