@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-07T06:22:00+05:30",
+ "updated_ist": "2026-12-07T07:29:12+05:30",
  "items": [
   {
    "id": "world-20261206-1122-02",
@@ -20,6 +20,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261207-0722-01",
+   "published_ist": "2026-12-06T22:00:00+05:30",
+   "headline": "America ka sarkari plane Moscow me ruka",
+   "detail": "America ke Justice Department ka Boeing 757 Ravivaar shaam Moscow ke Vnukovo airport par utra aur ek ghante baad Riga laut gaya; koi aadhikarik yatra ghoshit nahi thi, sawaar kaun the pata nahi.",
+   "category": "World",
+   "exam_angle": "America-Russia; Justice Department; Vnukovo; flight tracking",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/aerospace-defense/us-registered-government-plane-lands-moscow-without-announced-visit-flight-data-2026-12-06/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Kyiv Independent",
+    "Al Arabiya",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261207-0622-02",
    "published_ist": "2026-12-06T21:57:00+05:30",
    "headline": "Nigeria hamlo me marne walon ki sankhya 80",
@@ -34,6 +53,24 @@
     "Al Jazeera",
     "TRT World",
     "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-0722-02",
+   "published_ist": "2026-12-06T21:00:00+05:30",
+   "headline": "Channel me 11 saal ki ladki ki maut",
+   "detail": "Shukravar ko chhoti naav se Channel paar karte hue 11 saal ki Turkish ladki ki maut ho gayi; Kent Police ne Sierra Leone ke 2 logon (23 aur 26 saal) ko hatya ke sandeh me giraftar kiya — do din me kul 3 mautein.",
+   "category": "World",
+   "exam_angle": "UK; English Channel; migration; Kent Police",
+   "source": "AP",
+   "source_url": "https://www.arabnews.com/world/2-men-arrested-after-11-year-old-girl-dies-crossing-english-channel-3015471",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "The Times",
+    "Sky News"
    ],
    "image": null,
    "image_credit": null
@@ -60,7 +97,7 @@
    "id": "world-20261206-2122-02",
    "published_ist": "2026-12-06T20:30:00+05:30",
    "headline": "Reko Diq hamla: 9 mare, Barrick ne kaam roka",
-   "detail": "Balochistan ki Reko Diq khaan par hamle me 9 log mare gaye — 1 Australian, 2 Dakshin African aur 6 Pakistani; 23 bandhak me se 19 azaad hue, Barrick ne kaam rok diya.",
+   "detail": "Balochistan ki Reko Diq khaan par hamle me 9 log mare gaye — 1 Australian, 2 Dakshin African aur 6 Pakistani; 23 bandhak me se 19 azaad hue, Barrick ne kaam rok diya. (Update: hamle ki shuruaat me 2,000 kg visfotak se bhari car bomb phodi gayi thi, Balochistan ke mukhyamantri ne bataya.)",
    "category": "World",
    "exam_angle": "Reko Diq; Balochistan; Pakistan; copper-gold mine; BLF",
    "source": "CNN",
@@ -70,6 +107,25 @@
     "CNN",
     "The Hindu",
     "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-0722-03",
+   "published_ist": "2026-12-06T20:00:00+05:30",
+   "headline": "Zelenskyy: America Russia par ranniti badle",
+   "detail": "Newsmax ko interview me Ukraine ke rashtrapati Zelenskyy ne America se Russia par 'naram kadam' chhodkar sakht pratibandh aur zyada air defence dene ki maang ki; unhone kaha Trump ne unhe G20 me nahi bulaya, Putin ko bulaya.",
+   "category": "World",
+   "exam_angle": "Ukraine yuddh; G20; America-Russia; Zelenskyy",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Hindu",
+    "Al Arabiya",
+    "Times Now"
    ],
    "image": null,
    "image_credit": null
@@ -88,6 +144,25 @@
     "CGTN",
     "Sky News",
     "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-0722-04",
+   "published_ist": "2026-12-06T18:00:00+05:30",
+   "headline": "Meloni se mili Le Pen, Europe par charcha",
+   "detail": "France ki neta Marine Le Pen ne Rome me Italy ki PM Giorgia Meloni se mulaqat ki — saalon ke tanav ke baad dono ne aane wale chunavon se pehle Europe me sahyog par charcha ki; Ukraine par matbhed abhi bhi hain.",
+   "category": "World",
+   "exam_angle": "Italy; France; Europe; far-right; Meloni; Le Pen",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "Arab News",
+    "The Jerusalem Post"
    ],
    "image": null,
    "image_credit": null
@@ -372,44 +447,6 @@
     "CGTN",
     "Xinhua",
     "Khabarwire"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1623-03",
-   "published_ist": "2026-12-06T08:15:00+05:30",
-   "headline": "Saudi maut-saza se bache Sri Lankan laute",
-   "detail": "Facebook post par maut ki saza paane wale 27 saal ke Anojan Sivarasa Saudi Supreme Court se rahat ke baad aaj Colombo laute.",
-   "category": "World",
-   "exam_angle": "Saudi Arabia; mrityudand; Sri Lanka",
-   "source": "Daily Mirror",
-   "source_url": "https://www.dailymirror.lk/breaking-news/Anojan-Sivarasa-freed-from-Saudi-death-row-returns-home/108-356554",
-   "genuineness": "verified",
-   "outlets": [
-    "AFP",
-    "Daily Mirror",
-    "Ada Derana",
-    "News 1st"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-0622-01",
-   "published_ist": "2026-12-06T00:47:00+05:30",
-   "headline": "Fort Hood hamlaawar ko firing squad se saza",
-   "detail": "2009 me Fort Hood par 13 logon ki hatya karne wale Nidal Hasan ko Shanivaar ko firing squad se saza-e-maut di gayi — 65 saal me America ki pehli sainya execution, aur WWII ke baad pehli firing-squad execution.",
-   "category": "World",
-   "exam_angle": "US military justice; firing squad; Fort Hood 2009",
-   "source": "CNN",
-   "source_url": "https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling?cid=external-feeds_iluminar_meta",
-   "genuineness": "verified",
-   "outlets": [
-    "CNN",
-    "The Wall Street Journal",
-    "USA Today",
-    "Reuters"
    ],
    "image": null,
    "image_credit": null
