@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-08",
+ "date_hi": "8 December 2026",
+ "date_en": "8 December 2026",
+ "episodes": [
+  {
+   "episode": 212,
+   "video_hi": "wXpmDcS9wlk",
+   "video_hinglish": "wXpmDcS9wlk",
+   "capsules": [
+    {
+     "id": "ca-ep212-s1",
+     "headline_hi": "Guwahati bana chautha hub airport",
+     "headline_hinglish": "Guwahati bana chautha hub airport",
+     "detail_hi": "Chhah December se antarrashtriya yatri Guwahati mein immigration aur customs poora kar sakenge.",
+     "detail_hinglish": "Chhah December se antarrashtriya yatri Guwahati mein immigration aur customs poora kar sakenge.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep212-s2",
+     "headline_hi": "Modi 10 December se chaar deshon ke daure par",
+     "headline_hinglish": "Modi 10 December se chaar deshon ke daure par",
+     "detail_hi": "Czech, Canada, America aur Belgium ka aath din ka daura, G20 shikhar sammelan bhi shamil.",
+     "detail_hinglish": "Czech, Canada, America aur Belgium ka aath din ka daura, G20 shikhar sammelan bhi shamil.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep212-s3",
+     "headline_hi": "Kuno mein cheetah ne anath shavak apnaya",
+     "headline_hinglish": "Kuno mein cheetah ne anath shavak apnaya",
+     "detail_hi": "Botswana ki mada cheetah ne doosre shavak ko apna liya, jiski maa gayab thi.",
+     "detail_hinglish": "Botswana ki mada cheetah ne doosre shavak ko apna liya, jiski maa gayab thi.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep212-s4",
+     "headline_hi": "ED ne TMC saansad Nadimul Haque giraftar kiya",
+     "headline_hinglish": "ED ne TMC saansad Nadimul Haque giraftar kiya",
+     "detail_hi": "Money laundering ke aarop mein Rajya Sabha saansad ki giraftari hui.",
+     "detail_hinglish": "Money laundering ke aarop mein Rajya Sabha saansad ki giraftari hui.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep212-s5",
+     "headline_hi": "Bharat-America vyapar samjhota antim charan mein",
+     "headline_hinglish": "Bharat-America vyapar samjhota antim charan mein",
+     "detail_hi": "Samjhota hua to 25 percent tariff 17 percent ho sakta hai, aapke kharche par seedha asar padega.",
+     "detail_hinglish": "Samjhota hua to 25 percent tariff 17 percent ho sakta hai, aapke kharche par seedha asar padega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep212-mcq",
+    "q_hi": "Hub-and-spoke international operations shuru karne wala Bharat ka chautha airport kaunsa hai?",
+    "q_hinglish": "Hub-and-spoke international operations shuru karne wala Bharat ka chautha airport kaunsa hai?",
+    "options_hi": [
+     "Jaipur",
+     "Lucknow",
+     "Guwahati",
+     "Bhubaneswar"
+    ],
+    "options_hinglish": [
+     "Jaipur",
+     "Lucknow",
+     "Guwahati",
+     "Bhubaneswar"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
