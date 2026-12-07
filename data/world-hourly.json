@@ -1,6 +1,43 @@
 {
- "updated_ist": "2026-12-07T10:25:09+05:30",
+ "updated_ist": "2026-12-07T12:23:54+05:30",
  "items": [
+  {
+   "id": "world-20261207-1223-01",
+   "published_ist": "2026-12-07T08:04:00+05:30",
+   "headline": "Hormuz me 2 tanker mine se takraye",
+   "detail": "Iran ne kaha, Ravivaar ko Hormuz jaladmarumadhya me 2 tel tanker nausainik surang se takrakar aag ki lapet me aaye; tanker ke naam aur hatahat ki jaankari nahi di gayi.",
+   "category": "World",
+   "exam_angle": "Hormuz Strait; Iran; tel suraksha; nausainik surang",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz-3015451",
+   "genuineness": "corroborated",
+   "outlets": [
+    "IRGC",
+    "Iranian Army",
+    "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261207-1223-02",
+   "published_ist": "2026-12-06T11:55:00+05:30",
+   "headline": "Arkansas me EF-3 tornado, 36 ghayal",
+   "detail": "Ravivaar subah Siloam Springs me EF-3 tornado ne 200 se zyada imaaratein tabah ki, 36 log aspatal me bharti hue; koi maut nahi, governor ne aapaat sthiti ghoshit ki.",
+   "category": "World",
+   "exam_angle": "America; tornado; EF-3; Siloam Springs; aapda",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/06/weather/arkansas-tornado-storm-threat?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "AP",
+    "USA Today",
+    "Fox Weather"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261207-0923-01",
    "published_ist": "2026-12-07T06:00:00+05:30",
@@ -402,47 +439,6 @@
     "AFP",
     "Times of Israel",
     "Indian Witness"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-1723-02",
-   "published_ist": "2026-12-06T12:08:00+05:30",
-   "headline": "Australia me 15 lakh kishore account band",
-   "detail": "Meta ne Australia me 16 saal se kam umr ke 15 lakh se zyada Facebook aur Instagram account band kiye; desh me pichhle saal se lagu pratibandh duniya ka pehla hai.",
-   "category": "World",
-   "exam_angle": "Australia; social media pratibandh; Meta; under-16",
-   "source": "Nikkei Asia",
-   "source_url": "https://asia.nikkei.com/business/technology/meta-removes-1.5m-teen-accounts-under-australia-s-social-media-ban",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia",
-    "ThePrint",
-    "Geo News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261206-2222-03",
-   "published_ist": "2026-12-06T12:00:00+05:30",
-   "headline": "Araghchi: Iran-America tanav kabhi bhi bigad sakta hai",
-   "detail": "Doha Forum me Iran ke videsh mantri Abbas Araghchi ne kaha, America se tanav 'kisi bhi pal behak sakta hai'; unhone kaha baatchit abhi bhi sambhav hai, lekin bharosa tuta hua hai.",
-   "category": "World",
-   "exam_angle": "West Asia tanav; Hormuz Strait; tel suraksha",
-   "source": "Gulf News",
-   "source_url": "https://gulfnews.com/world/mena/all-negotiations-with-the-us-have-ended-up-with-war-iran-warns-of-fresh-conflict-1.500772748",
-   "genuineness": "verified",
-   "outlets": [
-    "Gulf News",
-    "The Week",
-    "Moneycontrol",
-    "Gulf Times",
-    "Business Standard",
-    "Geo TV",
-    "WION"
    ],
    "image": null,
    "image_credit": null
