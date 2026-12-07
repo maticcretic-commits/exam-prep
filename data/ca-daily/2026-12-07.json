@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 209,
+   "video_hi": "8sLya8Rm8YI",
+   "video_hinglish": "8sLya8Rm8YI",
+   "capsules": [
+    {
+     "id": "ca-ep209-s1",
+     "headline_hi": "Congress ne Ladakh mein 50 seatein jeeti",
+     "headline_hinglish": "Congress ne Ladakh mein 50 seatein jeeti",
+     "detail_hi": "Leh mein unnees seatein mili, BJP sirf ek par simti.",
+     "detail_hinglish": "Leh mein unnees seatein mili, BJP sirf ek par simti.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep209-s2",
+     "headline_hi": "Vande Bharat ki 39 trains mein khana anivarya",
+     "headline_hinglish": "Vande Bharat ki 39 trains mein khana anivarya",
+     "detail_hi": "Khaayein ya na khaayein, kiraya ke saath khane ke paise dene honge.",
+     "detail_hinglish": "Khaayein ya na khaayein, kiraya ke saath khane ke paise dene honge.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep209-s3",
+     "headline_hi": "SpiceJet ko 1838 crore ka nuksan hua",
+     "headline_hinglish": "SpiceJet ko 1838 crore ka nuksan hua",
+     "detail_hi": "Auditor ne kaha, company ke chalte rehne par sandeh hai.",
+     "detail_hinglish": "Auditor ne kaha, company ke chalte rehne par sandeh hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep209-s4",
+     "headline_hi": "Delhi mein 400 naye Anganwadi kendra banenge",
+     "headline_hinglish": "Delhi mein 400 naye Anganwadi kendra banenge",
+     "detail_hi": "Saat sau karod ki yojana, chaar hazaar kendron ka sudhaar hoga.",
+     "detail_hinglish": "Saat sau karod ki yojana, chaar hazaar kendron ka sudhaar hoga.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep209-s5",
+     "headline_hi": "Modi ki chaar deshon ki badi yatra shuru",
+     "headline_hinglish": "Modi ki chaar deshon ki badi yatra shuru",
+     "detail_hi": "Das December se Prague, Canada, America aur Brussels ka daura hoga.",
+     "detail_hinglish": "Das December se Prague, Canada, America aur Brussels ka daura hoga.",
+     "category_hi": "International",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep209-mcq",
+    "q_hi": "Ladakh ke aath hill council chunav mein Congress ne kul kitni seatein jeeti?",
+    "q_hinglish": "Ladakh ke aath hill council chunav mein Congress ne kul kitni seatein jeeti?",
+    "options_hi": [
+     "Bees",
+     "Pachaas",
+     "Sattaanve",
+     "Unnees"
+    ],
+    "options_hinglish": [
+     "Bees",
+     "Pachaas",
+     "Sattaanve",
+     "Unnees"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
