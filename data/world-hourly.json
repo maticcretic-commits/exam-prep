@@ -1,6 +1,62 @@
 {
- "updated_ist": "2026-12-08T16:23:23+05:30",
+ "updated_ist": "2026-12-08T17:23:39+05:30",
  "items": [
+  {
+   "id": "world-20261208-1722-01",
+   "published_ist": "2026-12-08T13:12:00+05:30",
+   "headline": "Kenya court ne US health deal radd kiya",
+   "detail": "Kenya High Court ne $2.5 arab ka Kenya-America swasthya samjhauta asanvaidhanik batakar radd kar diya — nyayadhish Patricia Nyaundi ne kaha samjhaute se pehle jan-sunwai nahi hui; America paanch saal me $1.6 arab dega tha.",
+   "category": "World",
+   "exam_angle": "Kenya High Court; Samvidhan Article 10; jan-sunwai aur data-sharing — videsh sahayata samjhauton par nyayik samiksha.",
+   "source": "Reuters",
+   "source_url": "https://cnbc.africa/2026/kenyan-court-says-us-health-funding-deal-inconsistent-with-the-constitution",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AP",
+    "Daily Nation",
+    "The Standard"
+   ],
+   "image": "../images/world/world-20261208-1722-01.jpg",
+   "image_credit": "CNBC Africa"
+  },
+  {
+   "id": "world-20261208-1722-02",
+   "published_ist": "2026-12-03T12:00:00+05:30",
+   "headline": "Nepal baadh: 3,915 lapata mrut ghoshit",
+   "detail": "Nepal ne 26 August ki baadh me lapata 3,915 logon ko mrut ghoshit kiya — inme 69 American sahit 19 deshon ke 623 videshi nagrik; 6 December ko pehle DNA se pehchane gaye shav parivaron ko saunpe gaye.",
+   "category": "World",
+   "exam_angle": "Nepal NDRRMA; Himalaya baadh; mrut ghoshna ke liye kanooni avadhi 12 saal se 45 din ki gayi.",
+   "source": "AP",
+   "source_url": "https://www.watchpreviously.com/news/nepal-declares-3915-missing-flood-victims-dead/",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "AFP",
+    "Washington Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1722-03",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Zimbabwe: Britain se 12 purvajon ke avashesh wapas",
+   "detail": "Zimbabwe ko Britain se 12 purvajon ke avashesh wapas mile — 1 November ko laute avasheshon ki pehchan abhi nahi hui; sarkar paramparik netaon se salah karke mool samuday pata lagayegi.",
+   "category": "World",
+   "exam_angle": "Aupaniveshik kal ke avasheshon ki wapsi; First Chimurenga; sanskritik dharohar aur pratyaropan.",
+   "source": "Xinhua",
+   "source_url": "https://www.zimbabwenews.net/news/279489296/zimbabwe-repatriates-ancestral-human-remains-from-britain",
+   "genuineness": "verified",
+   "outlets": [
+    "Xinhua",
+    "BBC",
+    "TRT Afrika",
+    "The Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261208-1623-01",
    "published_ist": "2026-12-08T12:00:00+05:30",
@@ -386,61 +442,6 @@
    ],
    "image": "../images/world/world-20261208-1123-02.jpg",
    "image_credit": "NASA"
-  },
-  {
-   "id": "world-20261208-1123-03",
-   "published_ist": "2026-12-07T17:12:00+05:30",
-   "headline": "Gaza me baarish se 1 lakh tent kharab",
-   "detail": "Gaza me pichle hafte ki musladhaar baarish aur tez hawa se 1,03,600 tent baadh me doobe ya kharab ho gaye, 2,20,000 se zyada log prabhavit hue; 1,000 se zyada visthapit sthalon ko aapda kshetra ghoshit kiya gaya.",
-   "category": "World",
-   "exam_angle": "Sardiyon me Gaza ke visthapiton par manaviya sankat gehra hua — UN relief aur shelter ke liye ahem.",
-   "source": "RNZ",
-   "source_url": "https://www.rnz.co.nz/news/world/3076876/rain-turns-1000-gaza-displacement-camps-into-disaster-areas",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "RNZ"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1022-01",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Shutdown par Trump ki dhamki, Ukraine madad band",
-   "detail": "Trump ne kaha shutdown hua to sainik Europe, Asia aur Africa se hatenge aur Ukraine ko madad band hogi; Pentagon ne draft memo bhi taiyar kiya.",
-   "category": "World",
-   "exam_angle": "US budget deadlock aur Ukraine sahayata par asar.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "CNN",
-    "The Wall Street Journal",
-    "USA Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1022-02",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Iran se jude 8 tanker par pratibandh hata",
-   "detail": "US Treasury ne Iran se jude 8 purane tanker ko sanctions list se hataya, ab ye jahaz recycling ke liye beche ja sakenge.",
-   "category": "World",
-   "exam_angle": "Iran sanctions aur shadow fleet par US neeti.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Moneycontrol",
-    "News18",
-    "The Jerusalem Post"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ]
 }
