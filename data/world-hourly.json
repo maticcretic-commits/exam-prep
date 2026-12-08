@@ -1,6 +1,61 @@
 {
- "updated_ist": "2026-12-08T10:23:36+05:30",
+ "updated_ist": "2026-12-08T11:23:58+05:30",
  "items": [
+  {
+   "id": "world-20261208-1123-01",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Nigeria Ebola-mukt ghoshit, 42 din case nahi",
+   "detail": "Nigeria sarkar ne 7 December ko desh ko Ebola-mukt ghoshit kiya — 42 din tak koi naya case nahi mila; ekmatra case October me Uganda se aayi 42 saal ki Swiss mahila ka tha, 62 contacts me koi sankraman nahi mila.",
+   "category": "World",
+   "exam_angle": "WHO niyam: aakhri case ke baad 42 din bina sankraman ke outbreak khatm mana jata hai — public health ke liye ahem.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Arab News",
+    "Premium Times",
+    "Punch"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1123-02",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "NASA Roman telescope ki pehli tasveerein jaari",
+   "detail": "NASA ne 7 December ko Nancy Grace Roman Space Telescope ki pehli 7 tasveerein jaari ki — sabse badi tasveer me Milky Way ke kendra ke 10 arab pixel aur 30 crore taare dikhe.",
+   "category": "World",
+   "exam_angle": "Roman ka field of view Hubble se 100 guna bada hai — dark energy, dark matter aur exoplanet khoj ke liye ahem.",
+   "source": "NASA",
+   "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "genuineness": "verified",
+   "outlets": [
+    "NASA",
+    "Spaceflight Now",
+    "Al Jazeera",
+    "National Geographic"
+   ],
+   "image": "../images/world/world-20261208-1123-02.jpg",
+   "image_credit": "NASA"
+  },
+  {
+   "id": "world-20261208-1123-03",
+   "published_ist": "2026-12-07T17:12:00+05:30",
+   "headline": "Gaza me baarish se 1 lakh tent kharab",
+   "detail": "Gaza me pichle hafte ki musladhaar baarish aur tez hawa se 1,03,600 tent baadh me doobe ya kharab ho gaye, 2,20,000 se zyada log prabhavit hue; 1,000 se zyada visthapit sthalon ko aapda kshetra ghoshit kiya gaya.",
+   "category": "World",
+   "exam_angle": "Sardiyon me Gaza ke visthapiton par manaviya sankat gehra hua — UN relief aur shelter ke liye ahem.",
+   "source": "RNZ",
+   "source_url": "https://www.rnz.co.nz/news/world/3076876/rain-turns-1000-gaza-displacement-camps-into-disaster-areas",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "RNZ"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261208-1022-01",
    "published_ist": "2026-12-07T12:00:00+05:30",
@@ -386,62 +441,6 @@
     "The Times of Israel",
     "Xinhua",
     "The Jerusalem Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-0622-03",
-   "published_ist": "2026-12-07T17:33:00+05:30",
-   "headline": "Zelenskyy: Russia yuddh me saalon me sabse kamzor",
-   "detail": "London me Zelenskyy ne Somvaar ko kaha, Russia yuddh ke maidan me saalon me sabse kamzor sthiti me hai aur Ukraine pehal le raha hai; unhone America se Moscow par dabav banane ki appeal ki, saath hi Russia ki ballistic missile ko badi samasya bataya.",
-   "category": "World",
-   "exam_angle": "Ukraine; Zelenskyy; Crimea Platform; London",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/world/zelenskyy-russia-ukraine-uk-visit-burnham-weakest-6618186",
-   "genuineness": "verified",
-   "outlets": [
-    "AFP",
-    "Kyiv Post",
-    "Interfax-Ukraine",
-    "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-0622-04",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Saal-ant tak Russia-Ukraine-America baatchit nahi",
-   "detail": "Kremlin ke pravakta Peskov ne Somvaar ko kaha, saal ke ant se pehle America-Ukraine-Russia ki teesre daur ki baatchit ki koi tayyari nahi hai; aakhri daur Abu Dhabi me 10-11 November ko hua tha, aur baatchit ruki hui kehna abhi jaldi hoga.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; trilateral talks; Abu Dhabi; Peskov",
-   "source": "Xinhua",
-   "source_url": "https://english.news.cn/20261207/4fd4bd56dbac430c913fd78f09d6984f/c.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Xinhua",
-    "The New Voice of Ukraine",
-    "Ukrainska Pravda",
-    "Kyiv Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-0622-05",
-   "published_ist": "2026-12-07T07:13:00+05:30",
-   "headline": "Woolworths ka data online, 1.4 crore grahak prabhavit",
-   "detail": "Australia ki Woolworths ne Somvaar ko kaha, cyber hamle ke baad uske grahakon ke data ka ek namuna online prakashit hua hai; company ne 4 December ko khulasa kiya tha ki lagbhag 1.4 crore grahakon ka data churaya gaya tha, card aur bank vivran prabhavit nahi hue.",
-   "category": "World",
-   "exam_angle": "Australia; Woolworths; data breach; cyberattack",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/business/australia-woolworths-customer-data-published-online-cyber-attack-6608581",
-   "genuineness": "verified",
-   "outlets": [
-    "Channel News Asia",
-    "AAP",
-    "ABC"
    ],
    "image": null,
    "image_credit": null
