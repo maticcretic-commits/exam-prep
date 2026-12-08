@@ -1,6 +1,60 @@
 {
-  "updated_ist": "2026-12-08T21:24:12+05:30",
+  "updated_ist": "2026-12-08T22:24:00+05:30",
   "items": [
+    {
+      "id": "world-20261208-2222-01",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "UN ne UNRWA ka mandate 2029 tak badhaya",
+      "detail": "UN Mahasabha ne 148-11 vote se UNRWA ka mandate 30 June 2029 tak badhaya — 60 lakh se zyada Palestine sharanarthiyon ke liye shiksha, swasthya aur rahat sevaein jaari rahengi.",
+      "category": "World",
+      "exam_angle": "UNRWA; UN Mahasabha prastav; 148-11-20 matdan; mandate 30 June 2029 tak.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/world/un-general-assembly-adopts-resolution-reaffirming-support-for-unrwa/4150910",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "WAFA",
+        "Al-Quds"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-2222-02",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "China-Russia: UN me sahyog aur gehra hoga",
+      "detail": "Beijing me Wang Yi aur Sergei Shoigu ki baatchit ke baad China aur Russia ne UN aur anya manchon par videsh neeti sahyog aur suraksha sahyog gehra karne par sahmati jatai.",
+      "category": "World",
+      "exam_angle": "China-Russia ranneetik suraksha paramarsh (21st round); Wang Yi; Sergei Shoigu; SCO, BRICS.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": "../images/world/world-20261208-2222-02.jpg",
+      "image_credit": "Channel News Asia"
+    },
+    {
+      "id": "world-20261208-2222-03",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Gaza sardi-baarish: ek mahine me 13 mare",
+      "detail": "Gaza Swasthya Mantralaya ne Mangalvaar ko bataya — pichle mahine me sardi aur baarish se 13 log mare, jinme 10 ki maut thand se hui; 1,03,600 se zyada tent pehle hi kharab ho chuke hain.",
+      "category": "World",
+      "exam_angle": "Gaza manaviya sankat; sardi me visthapit; UN shelter sahayata.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/middle-east/severe-weather-kills-13-palestinians-in-gaza-in-a-month-health-ministry-says/4151594",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "Haaretz",
+        "The Guardian",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261208-2124-01",
       "published_ist": "2026-12-08T15:47:00+05:30",
@@ -390,59 +444,6 @@
         "Reuters",
         "Al Jazeera",
         "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1422-02",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Ecuador baarish: 46 mare, 1.79 lakh prabhavit",
-      "detail": "El Nino se judi baarish, baadh aur bhuskhalan se 29 August se Ecuador me 46 log mare gaye; rashtriya jokhim vibhag ke mutabik lagbhag 1,79,000 log prabhavit hue.",
-      "category": "World",
-      "exam_angle": "El Nino — Prashant mahasagar ke garam hone ki ghatna; baadh aur sukha par asar.",
-      "source": "Xinhua",
-      "source_url": "http://chinaview.cn/20261208/00b5e7a9ffd341f98a114e832ef3ef21/c.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Xinhua",
-        "El Telégrafo"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1322-01",
-      "published_ist": "2026-12-07T12:00:00+05:30",
-      "headline": "US videsh vibhag ka payment system hack",
-      "detail": "NBC ki report ke mutabik do hafte pehle hue cyber hamle ke baad US State Department ne SHIFTS payment system band kar diya; videsh me tainat karmiyon ke kiraye, school fees aur vetan ka bhugtan ruk gaya.",
-      "category": "World",
-      "exam_angle": "US federal agencies par cyber hamle; SHIFTS — videsh me tainat US karmiyon ke bhugtan ki pranali.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "NBC News",
-        "Reuters",
-        "The Hindu"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1322-02",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Dusre cyber hamle par Woolworths online band",
-      "detail": "Australia ki sabse badi supermarket chain Woolworths ne dusre cyber hamle ke baad Australia aur New Zealand me online shopping aur loyalty seva band kar di; pichhle hafte 1.4 crore grahakon ka data leak hua tha, dukaanen khuli hain.",
-      "category": "World",
-      "exam_angle": "Australia; cyber suraksha; data breach aur retail par asar.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-shuts-online-services-after-additional-unauthorised-access-2026-12-08/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Morningstar",
-        "Channel News Asia"
       ],
       "image": null,
       "image_credit": null
