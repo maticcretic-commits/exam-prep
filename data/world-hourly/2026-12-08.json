@@ -960,6 +960,62 @@
       ],
       "image": "../images/world/world-20261208-1822-03.jpg",
       "image_credit": "TRT World"
+    },
+    {
+      "id": "world-20261208-1922-01",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Eisenkot ne Knesset ko sarkar ki suchna di",
+      "detail": "Gadi Eisenkot ne Knesset Speaker Matan Kahana ko suchit kiya ki unhone sarkar bana li hai; saat din ke andar vishwas mat hoga, aur jeet mili to Netanyahu ka pradhan mantri kaal khatm hoga.",
+      "category": "World",
+      "exam_angle": "Israel ki 38th sarkar; Knesset vishwas mat; Netanyahu ke baad satta badlav.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "The Jerusalem Post",
+        "Le Monde",
+        "New York Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1922-02",
+      "published_ist": "2026-12-08T07:01:00+05:30",
+      "headline": "UN: yuddh me aspatal hamlo par prastav pass",
+      "detail": "Suraksha Parishad ne 13-2 se prastav pass kiya — America aur Russia ne matdan se parhez kiya; 2016 ke baad swasthya suvidhaon par 17,000 se zyada hamle darj hue.",
+      "category": "World",
+      "exam_angle": "UNSC prastav; Denmark ki pahal; yuddh me chikitsa suraksha aur IHL.",
+      "source": "The Hindu BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/news/world/un-condemns-attacks-on-hospitals-during-conflicts-demands-halt-us-russia-abstain/article71789833.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AP",
+        "The Hindu BusinessLine",
+        "Dhaka Tribune",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1922-03",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "Britain: Ukraine ko Storm Shadow missile, January se",
+      "detail": "Pradhan Mantri Andy Burnham ne Zelenskyy ki London yatra ke dauran ghoshna ki — January 2027 se Ukraine ko Storm Shadow missile ka bada package milega; sankhya nahi batayi gayi.",
+      "category": "World",
+      "exam_angle": "Storm Shadow cruise missile; Britain-Ukraine raksha sahyog; Crimea Platform.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "Moneycontrol",
+        "3News"
+      ],
+      "image": "../images/world/world-20261208-1922-03.jpg",
+      "image_credit": "Kyiv Independent"
     }
   ]
 }
