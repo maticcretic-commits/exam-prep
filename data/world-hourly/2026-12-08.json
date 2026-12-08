@@ -1,99 +1,191 @@
 {
-  "date": "2026-12-08",
-  "items": [
-    {
-      "id": "world-20261208-0622-01",
-      "published_ist": "2026-12-07T19:21:00+05:30",
-      "headline": "Malaysia ne 1,450 Myanmar nagrik wapas bheje",
-      "detail": "Malaysia ne Somvaar ko 1,450 Myanmar nagrikon ko teen nausainik jahazon se wapas bheja, jinme 33 bacche bhi the; adhikar samoohon ne yuddh-grast desh me wapas bhejne par chinta jatai, jabki sarkar ne kaha ye sharanarthi nahi, hirasat me liye gaye pravasi hain.",
-      "category": "World",
-      "exam_angle": "Malaysia; Myanmar; deportation; Rohingya; ICJ",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/asia/malaysia-second-round-repatriations-myanmar-6608536",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "Channel News Asia",
-        "The Straits Times",
-        "SCMP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-0622-02",
-      "published_ist": "2026-12-07T18:00:00+05:30",
-      "headline": "Eisenkot sarkar par vote 14 December tak",
-      "detail": "Knesset ke speaker ne Somvaar ko ghoshna ki, Eisenkot ki sarkar par vishwas-mat 14 December tak hoga; 47 seat wali alpasankhyak sarkar ko sadharan bahumat chahiye, vote Guruvaar se pehle hone ki ummeed nahi hai.",
-      "category": "World",
-      "exam_angle": "Israel; Knesset; Eisenkot; Yashar; confidence vote",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/israels-netanyahu-closer-losing-power-rival-eisenkot-still-faces-hurdles-2026-12-07/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Times of Israel",
-        "Xinhua",
-        "The Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-0622-03",
-      "published_ist": "2026-12-07T17:33:00+05:30",
-      "headline": "Zelenskyy: Russia yuddh me saalon me sabse kamzor",
-      "detail": "London me Zelenskyy ne Somvaar ko kaha, Russia yuddh ke maidan me saalon me sabse kamzor sthiti me hai aur Ukraine pehal le raha hai; unhone America se Moscow par dabav banane ki appeal ki, saath hi Russia ki ballistic missile ko badi samasya bataya.",
-      "category": "World",
-      "exam_angle": "Ukraine; Zelenskyy; Crimea Platform; London",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/world/zelenskyy-russia-ukraine-uk-visit-burnham-weakest-6618186",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Kyiv Post",
-        "Interfax-Ukraine",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-0622-04",
-      "published_ist": "2026-12-07T12:00:00+05:30",
-      "headline": "Saal-ant tak Russia-Ukraine-America baatchit nahi",
-      "detail": "Kremlin ke pravakta Peskov ne Somvaar ko kaha, saal ke ant se pehle America-Ukraine-Russia ki teesre daur ki baatchit ki koi tayyari nahi hai; aakhri daur Abu Dhabi me 10-11 November ko hua tha, aur baatchit ruki hui kehna abhi jaldi hoga.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; trilateral talks; Abu Dhabi; Peskov",
-      "source": "Xinhua",
-      "source_url": "https://english.news.cn/20261207/4fd4bd56dbac430c913fd78f09d6984f/c.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Xinhua",
-        "The New Voice of Ukraine",
-        "Ukrainska Pravda",
-        "Kyiv Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-0622-05",
-      "published_ist": "2026-12-07T07:13:00+05:30",
-      "headline": "Woolworths ka data online, 1.4 crore grahak prabhavit",
-      "detail": "Australia ki Woolworths ne Somvaar ko kaha, cyber hamle ke baad uske grahakon ke data ka ek namuna online prakashit hua hai; company ne 4 December ko khulasa kiya tha ki lagbhag 1.4 crore grahakon ka data churaya gaya tha, card aur bank vivran prabhavit nahi hue.",
-      "category": "World",
-      "exam_angle": "Australia; Woolworths; data breach; cyberattack",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/business/australia-woolworths-customer-data-published-online-cyber-attack-6608581",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel News Asia",
-        "AAP",
-        "ABC"
-      ],
-      "image": null,
-      "image_credit": null
-    }
-  ]
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "world-20261208-0622-01",
+   "published_ist": "2026-12-07T19:21:00+05:30",
+   "headline": "Malaysia ne 1,450 Myanmar nagrik wapas bheje",
+   "detail": "Malaysia ne Somvaar ko 1,450 Myanmar nagrikon ko teen nausainik jahazon se wapas bheja, jinme 33 bacche bhi the; adhikar samoohon ne yuddh-grast desh me wapas bhejne par chinta jatai, jabki sarkar ne kaha ye sharanarthi nahi, hirasat me liye gaye pravasi hain.",
+   "category": "World",
+   "exam_angle": "Malaysia; Myanmar; deportation; Rohingya; ICJ",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/asia/malaysia-second-round-repatriations-myanmar-6608536",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "Channel News Asia",
+    "The Straits Times",
+    "SCMP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0622-02",
+   "published_ist": "2026-12-07T18:00:00+05:30",
+   "headline": "Eisenkot sarkar par vote 14 December tak",
+   "detail": "Knesset ke speaker ne Somvaar ko ghoshna ki, Eisenkot ki sarkar par vishwas-mat 14 December tak hoga; 47 seat wali alpasankhyak sarkar ko sadharan bahumat chahiye, vote Guruvaar se pehle hone ki ummeed nahi hai.",
+   "category": "World",
+   "exam_angle": "Israel; Knesset; Eisenkot; Yashar; confidence vote",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/israels-netanyahu-closer-losing-power-rival-eisenkot-still-faces-hurdles-2026-12-07/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Times of Israel",
+    "Xinhua",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0622-03",
+   "published_ist": "2026-12-07T17:33:00+05:30",
+   "headline": "Zelenskyy: Russia yuddh me saalon me sabse kamzor",
+   "detail": "London me Zelenskyy ne Somvaar ko kaha, Russia yuddh ke maidan me saalon me sabse kamzor sthiti me hai aur Ukraine pehal le raha hai; unhone America se Moscow par dabav banane ki appeal ki, saath hi Russia ki ballistic missile ko badi samasya bataya.",
+   "category": "World",
+   "exam_angle": "Ukraine; Zelenskyy; Crimea Platform; London",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/zelenskyy-russia-ukraine-uk-visit-burnham-weakest-6618186",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
+    "Kyiv Post",
+    "Interfax-Ukraine",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0622-04",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Saal-ant tak Russia-Ukraine-America baatchit nahi",
+   "detail": "Kremlin ke pravakta Peskov ne Somvaar ko kaha, saal ke ant se pehle America-Ukraine-Russia ki teesre daur ki baatchit ki koi tayyari nahi hai; aakhri daur Abu Dhabi me 10-11 November ko hua tha, aur baatchit ruki hui kehna abhi jaldi hoga.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh; trilateral talks; Abu Dhabi; Peskov",
+   "source": "Xinhua",
+   "source_url": "https://english.news.cn/20261207/4fd4bd56dbac430c913fd78f09d6984f/c.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Xinhua",
+    "The New Voice of Ukraine",
+    "Ukrainska Pravda",
+    "Kyiv Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0622-05",
+   "published_ist": "2026-12-07T07:13:00+05:30",
+   "headline": "Woolworths ka data online, 1.4 crore grahak prabhavit",
+   "detail": "Australia ki Woolworths ne Somvaar ko kaha, cyber hamle ke baad uske grahakon ke data ka ek namuna online prakashit hua hai; company ne 4 December ko khulasa kiya tha ki lagbhag 1.4 crore grahakon ka data churaya gaya tha, card aur bank vivran prabhavit nahi hue.",
+   "category": "World",
+   "exam_angle": "Australia; Woolworths; data breach; cyberattack",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/business/australia-woolworths-customer-data-published-online-cyber-attack-6608581",
+   "genuineness": "verified",
+   "outlets": [
+    "Channel News Asia",
+    "AAP",
+    "ABC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0722-01",
+   "published_ist": "2026-12-07T22:02:00+05:30",
+   "headline": "Hormuz me phir 2 tanker par hamla",
+   "detail": "7 December ko UKMTO ne bataya — 2 tanker par agyaat projectile se hamla hua, ek LNG tanker me aag lagi; dono ke crew surakshit hain, paryavaran ko nuksan nahi hua.",
+   "category": "World",
+   "exam_angle": "Strait of Hormuz; UKMTO; energy trade; Iran",
+   "source": "ProKerala",
+   "source_url": "https://www.prokerala.com/news/articles/a1846023.html",
+   "genuineness": "verified",
+   "outlets": [
+    "UKMTO",
+    "Xinhua",
+    "AP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0722-02",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "China 2027: gharelu maang aur rozgar pehle",
+   "detail": "7 December ko Xi Jinping ki adhyakshata me Politburo ne 2027 ke liye gharelu maang aur rozgar ko pehle rakha; sakriya vittiya neeti aur naram maudrik neeti jaari rahegi.",
+   "category": "World",
+   "exam_angle": "China; Politburo; 2027 economic policy; 15th Five-Year Plan",
+   "source": "Anadolu Agency",
+   "source_url": "https://www.aa.com.tr/en/economy/china-pledges-policy-support-to-boost-demand-stem-investment-decline-in-2027/4150224",
+   "genuineness": "verified",
+   "outlets": [
+    "Xinhua",
+    "Anadolu Agency",
+    "Caixin"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0722-03",
+   "published_ist": "2026-12-06T12:00:00+05:30",
+   "headline": "Hormuz ke paas US F-16 gira, pilot surakshit",
+   "detail": "4 December ko Hormuz ke paas US F-16 gira; CENTCOM ne 6 December ko bataya ki doosre American aircraft ki galat targeting wajah thi, pilot ko drone boat ne samundar se bachaya.",
+   "category": "World",
+   "exam_angle": "US; CENTCOM; F-16; Strait of Hormuz; incorrect targeting",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/american-f16-jet-brought-down-strait-hormuz-6608216",
+   "genuineness": "verified",
+   "outlets": [
+    "US CENTCOM",
+    "Reuters",
+    "CNN",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0722-04",
+   "published_ist": "2026-12-06T12:00:00+05:30",
+   "headline": "Riyadh me Houthi drone hamla, tower ko nuksan",
+   "detail": "6 December ko Houthi drone se Riyadh ki Al Faisaliah Tower par hamla hua, seemit nuksan hua aur koi ghayal nahi; Houthi ne ise Sanaa par Saudi hamle ka badla bataya.",
+   "category": "World",
+   "exam_angle": "Saudi Arabia; Yemen; Houthi; Riyadh; Faisaliah Tower",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
+    "AP",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0722-05",
+   "published_ist": "2026-12-06T12:00:00+05:30",
+   "headline": "Iran me mahilaon ko bike licence milega",
+   "detail": "6 December se Iran me mahilayein pehli baar motorcycle licence ke liye apply kar sakengi, hijab pehnna aur 70cc ki seema zaroori hogi; licence 22 December se milenge.",
+   "category": "World",
+   "exam_angle": "Iran; women rights; motorcycle licence; hijab",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "AFP",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  }
+ ]
 }
