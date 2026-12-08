@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-09",
+ "date_hi": "9 December 2026",
+ "date_en": "9 December 2026",
+ "episodes": [
+  {
+   "episode": 216,
+   "video_hi": "UkyG-U77Nkk",
+   "video_hinglish": "UkyG-U77Nkk",
+   "capsules": [
+    {
+     "id": "ca-ep216-s1",
+     "headline_hi": "AMCA: Bharat ka pehla 5th-gen stealth fighter",
+     "headline_hinglish": "AMCA: Bharat ka pehla 5th-gen stealth fighter",
+     "detail_hi": "Bharat Forge ki aguvai wala consortium 15,000 crore rupaye ki pariyojana mein paanch prototype banayega.",
+     "detail_hinglish": "Bharat Forge ki aguvai wala consortium 15,000 crore rupaye ki pariyojana mein paanch prototype banayega.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep216-s2",
+     "headline_hi": "Rare earth magnet: Bharat ki pehli factory",
+     "headline_hinglish": "Rare earth magnet: Bharat ki pehli factory",
+     "detail_hi": "Hyderabad mein 14 December ko Bharat ki pehli rare earth magnet factory khulegi, pehle charan mein 500 tonne ki kshamata.",
+     "detail_hinglish": "Hyderabad mein 14 December ko Bharat ki pehli rare earth magnet factory khulegi, pehle charan mein 500 tonne ki kshamata.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep216-s3",
+     "headline_hi": "Delhi mein sharab 25% tak mahangi hogi",
+     "headline_hinglish": "Delhi mein sharab 25% tak mahangi hogi",
+     "detail_hi": "1 April 2027 se Delhi mein sharab 20-25 pratishat mahangi hogi — aapke kharche par seedha asar padega.",
+     "detail_hinglish": "1 April 2027 se Delhi mein sharab 20-25 pratishat mahangi hogi — aapke kharche par seedha asar padega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep216-s4",
+     "headline_hi": "Bharat-America vyapar samjhota antim charan mein",
+     "headline_hinglish": "Bharat-America vyapar samjhota antim charan mein",
+     "detail_hi": "Mantri Piyush Goyal ne kaha Bharat-America vyapar samjhota aane wale dinon mein pura ho jayega.",
+     "detail_hinglish": "Mantri Piyush Goyal ne kaha Bharat-America vyapar samjhota aane wale dinon mein pura ho jayega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep216-s5",
+     "headline_hi": "Gukesh ne jeeti World Chess ki 11th baazi",
+     "headline_hinglish": "Gukesh ne jeeti World Chess ki 11th baazi",
+     "detail_hi": "D Gukesh ne Sindarov ko harakar World Chess Championship mein score 6-5 kar diya.",
+     "detail_hinglish": "D Gukesh ne Sindarov ko harakar World Chess Championship mein score 6-5 kar diya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep216-mcq",
+    "q_hi": "AMCA pariyojana ke tahat kul kitne prototype banaye jayenge?",
+    "q_hinglish": "AMCA pariyojana ke tahat kul kitne prototype banaye jayenge?",
+    "options_hi": [
+     "3 prototype",
+     "7 prototype",
+     "5 prototype",
+     "10 prototype"
+    ],
+    "options_hinglish": [
+     "3 prototype",
+     "7 prototype",
+     "5 prototype",
+     "10 prototype"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
