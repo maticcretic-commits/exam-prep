@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 215,
+   "video_hi": "8Yov2ixmTH4",
+   "video_hinglish": "8Yov2ixmTH4",
+   "capsules": [
+    {
+     "id": "ca-ep215-s1",
+     "headline_hi": "Parisiman Bill: Maharashtra Vidhan Sabha ki manjuri",
+     "headline_hinglish": "Parisiman Bill: Maharashtra Vidhan Sabha ki manjuri",
+     "detail_hi": "Maharashtra Vidhan Sabha ne dhvani mat se Constitution (132nd Amendment) Bill, 2026 ko manjuri de di, jo parisiman se juda hai.",
+     "detail_hinglish": "Maharashtra Vidhan Sabha ne dhvani mat se Constitution (132nd Amendment) Bill, 2026 ko manjuri de di, jo parisiman se juda hai.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep215-s2",
+     "headline_hi": "CEC niyukti par Supreme Court mein sunwai",
+     "headline_hinglish": "CEC niyukti par Supreme Court mein sunwai",
+     "detail_hi": "Supreme Court 19 January ko CEC Gyanesh Kumar ki niyukti ko chunauti dene wali yachikaon par sunwai karega.",
+     "detail_hinglish": "Supreme Court 19 January ko CEC Gyanesh Kumar ki niyukti ko chunauti dene wali yachikaon par sunwai karega.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep215-s3",
+     "headline_hi": "FDI mein 20% uchhal, 42.33 billion dollar",
+     "headline_hinglish": "FDI mein 20% uchhal, 42.33 billion dollar",
+     "detail_hi": "April-September 2026 mein Bharat mein FDI equity 20% badhkar 42.33 billion dollar ho gaya.",
+     "detail_hinglish": "April-September 2026 mein Bharat mein FDI equity 20% badhkar 42.33 billion dollar ho gaya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep215-s4",
+     "headline_hi": "Delhi mein 1,500 crore ki MDMA jabt",
+     "headline_hinglish": "Delhi mein 1,500 crore ki MDMA jabt",
+     "detail_hi": "Delhi Police ne Nangloi mein 499 kilo MDMA pakda — keemat 1,500 crore rupaye, 4 giraftar.",
+     "detail_hinglish": "Delhi Police ne Nangloi mein 499 kilo MDMA pakda — keemat 1,500 crore rupaye, 4 giraftar.",
+     "category_hi": "Security",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep215-s5",
+     "headline_hi": "IAF ki pehli mahila flying unit commander",
+     "headline_hinglish": "IAF ki pehli mahila flying unit commander",
+     "detail_hi": "Wing Commander Khushboo Gupta IAF ki pehli mahila adhikari bani jinhone ek operational flying unit ki kaman sambhali.",
+     "detail_hinglish": "Wing Commander Khushboo Gupta IAF ki pehli mahila adhikari bani jinhone ek operational flying unit ki kaman sambhali.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep215-mcq",
+    "q_hi": "Constitution (132nd Amendment) Bill, 2026 kis se sambandhit hai?",
+    "q_hinglish": "Constitution (132nd Amendment) Bill, 2026 kis se sambandhit hai?",
+    "options_hi": [
+     "One Nation One Election",
+     "Mahila arakshan",
+     "Parisiman (Delimitation)",
+     "GST sudhaar"
+    ],
+    "options_hinglish": [
+     "One Nation One Election",
+     "Mahila arakshan",
+     "Parisiman (Delimitation)",
+     "GST sudhaar"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
