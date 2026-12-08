@@ -1,6 +1,84 @@
 {
- "updated_ist": "2026-12-08T15:24:39+05:30",
+ "updated_ist": "2026-12-08T16:23:23+05:30",
  "items": [
+  {
+   "id": "world-20261208-1623-01",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "China ka trade surplus $1.16 lakh crore",
+   "detail": "November me China ka niryat 30.2% badha — pehle 11 mahine ka trade surplus $1.16 trillion hua, pichle saal ke $1.19 trillion ke record ko paar karne ki ore.",
+   "category": "World",
+   "exam_angle": "China ka trade surplus; niryat-ayat; vaishvik vyapar asantulan aur tariff vivad.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Nikkei",
+    "CNN",
+    "Wall Street Journal",
+    "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1623-02",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Britain: under-16 social media ban, May 2027 se",
+   "detail": "Britain sarkar ne ghoshna ki — 26 May 2027 se 16 saal se kam umar ke bachche YouTube, Instagram, TikTok, Snapchat aur X par account nahi rakh sakenge; Ofcom list jaari karega aur niyam todne par £18 million ya 10% revenue tak jurmana hoga.",
+   "category": "World",
+   "exam_angle": "UK Online Safety Act; Ofcom; bachchon ki online suraksha — Australia ke baad Britain bhi.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "The Times",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1623-03",
+   "published_ist": "2026-12-04T21:20:00+05:30",
+   "headline": "China tunnel aag: 26 mare, 10 ghayal",
+   "detail": "Fujian ke Jikeng tunnel me truck ke tyre me aag lagne se 26 log mare gaye — sabhi ek hi bus ke yatri the; 10 ghayal hue aur truck aur bus ke driver samet 5 log giraftar kiye gaye.",
+   "category": "World",
+   "exam_angle": "China; road safety; tunnel fire — duniya ki sabse ghatak tunnel aag me se ek.",
+   "source": "Dawn",
+   "source_url": "https://www.dawn.com/news/2049333",
+   "genuineness": "verified",
+   "outlets": [
+    "Dawn",
+    "Manila Times",
+    "NHK",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1623-04",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Nvidia, Microsoft, OpenAI: AI agent consortium",
+   "detail": "Nvidia, Microsoft, OpenAI aur Notion ne Interoperable Context working group banaya — alag-alag AI agents ke beech data aur context share karne ke liye common standard banega, MCP jaise protocol par kaam hoga.",
+   "category": "World",
+   "exam_angle": "Interoperable Context working group; MCP; AI agents ke beech data sharing — AI governance ke liye ahem.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316",
+   "genuineness": "verified",
+   "outlets": [
+    "Channel News Asia",
+    "Reuters",
+    "Bloomberg",
+    "Moneycontrol",
+    "SiliconANGLE"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261208-1522-01",
    "published_ist": "2026-12-08T14:45:00+05:30",
@@ -360,79 +438,6 @@
     "Moneycontrol",
     "News18",
     "The Jerusalem Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1022-03",
-   "published_ist": "2026-12-08T08:33:00+05:30",
-   "headline": "China ke liye jasusi, Sydney accountant giraftar",
-   "detail": "Australia police ne 40 saal ke accountant ko giraftar kiya, aarop hai ki usne China ki MSS ke liye Hong Kong karyakarta aur adhikariyon ki jankari jutai.",
-   "category": "World",
-   "exam_angle": "China-Australia tanaav aur foreign interference kanoon.",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/asia/man-arrested-australia-accused-spying-china-6618846",
-   "genuineness": "verified",
-   "outlets": [
-    "Channel News Asia",
-    "Reuters",
-    "RNZ",
-    "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1022-04",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Thailand PM Anutin par avishwas prastav shuru",
-   "detail": "Thailand ki sansad me PM Anutin aur 17 mantriyon par bhrashtachar ke aarop me avishwas bahas shuru, vote 11 December ko hoga.",
-   "category": "World",
-   "exam_angle": "Thailand ki rajneeti aur sansadiya prakriya.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/thai-prime-minister-faces-no-confidence-vote/article71785744.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "The Times of India",
-    "Inquirer",
-    "Khaosod English"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1022-05",
-   "published_ist": "2026-12-07T23:27:00+05:30",
-   "headline": "Yemen me Saudi hamle, 9 mare: Houthi",
-   "detail": "Houthi ke mutabik Riyadh tower par drone hamle ke baad Saudi hawai hamlo me Sanaa, Taiz, Dhaleh aur Ibb me 9 log mare gaye; Saudi taraf se abhi koi bayan nahi.",
-   "category": "World",
-   "exam_angle": "West Asia tanaav aur Saudi-Houthi sangharsh.",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2049766",
-   "genuineness": "corroborated",
-   "outlets": [
-    "AFP",
-    "Houthi official media (Saba)"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-0922-01",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Tesla-SpaceX vilay khatm, share 10% gira",
-   "detail": "7 December ko Tesla aur SpaceX ne bataya — keemat par sahmati na banne se itihas ka sabse bada vilay khatm; Tesla ka share Somvaar ko lagbhag 10% gira.",
-   "category": "World",
-   "exam_angle": "Duniya ka sabse bada vilay hota; Musk ke AI saamrajya aur corporate valuation ke liye ahem.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "The Wall Street Journal",
-    "Morningstar"
    ],
    "image": null,
    "image_credit": null
