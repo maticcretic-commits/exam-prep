@@ -1,6 +1,99 @@
 {
- "updated_ist": "2026-12-08T07:24:12+05:30",
+ "updated_ist": "2026-12-08T08:24:17+05:30",
  "items": [
+  {
+   "id": "world-20261208-0824-01",
+   "published_ist": "2026-12-07T23:15:00+05:30",
+   "headline": "Hormuz me 4 tanker mine se takraye",
+   "detail": "Iran ke Revolutionary Guards ne bataya — 7 December ki raat Hormuz Strait me 3 tanker mine se takraye, sena ne ek aur tanker me aag ki khabar di; chaaron tanker me aag lagi.",
+   "category": "World",
+   "exam_angle": "Hormuz se duniya ke tel ka lagbhag paanchva hissa guzarta hai — energy security aur shipping ke liye ahem.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "The Hindu",
+    "Reuters",
+    "New York Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0824-02",
+   "published_ist": "2026-12-06T12:00:00+05:30",
+   "headline": "Pakistan khadan hamle me 8 bandhak mare gaye",
+   "detail": "Balochistan ki Reko Diq khadan par hamle ke baad sena ne 18 ghante ke operation me 1,000 se zyada karmchari bachaye; 8 bandhak — 5 Pakistani, 1 Australian, 2 Dakshin African — mare gaye, 7 hamlaawar bhi mare gaye.",
+   "category": "World",
+   "exam_angle": "Reko Diq duniya ki sabse badi avikasit taamba-sona khadanon me se ek hai.",
+   "source": "TRT World",
+   "source_url": "https://www.trtworld.com/article/1ff8f1be7585",
+   "genuineness": "verified",
+   "outlets": [
+    "TRT World",
+    "Al Jazeera",
+    "Manila Times",
+    "The Shillong Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0824-03",
+   "published_ist": "2026-12-06T00:47:00+05:30",
+   "headline": "Fort Hood shooter ko firing squad se saza",
+   "detail": "2009 me Fort Hood par 13 logon ki hatya karne wale Nidal Hasan ko 5 December ko firing squad se saza di gayi — 1961 ke baad America ki sena ki pehli saza-e-maut.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "The Wall Street Journal",
+    "Al Jazeera",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0824-04",
+   "published_ist": "2026-12-06T23:30:00+05:30",
+   "headline": "Gambia: Barrow teesri baar rashtrapati chune gaye",
+   "detail": "Adama Barrow ko lagbhag 39% vote mile aur unhone mukhya virodhi Ousainou Darboe (lagbhag 34%) ko hara kar teesra karyakal jeeta; matdan lagbhag 69% raha.",
+   "category": "World",
+   "exam_angle": "Barrow ne 2016 me Yahya Jammeh ke 22 saal ke shasan ka ant kiya tha; teesra karyakal karyakal-seema par bahas phir chhedta hai.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "Arab News",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0824-05",
+   "published_ist": "2026-12-06T21:49:00+05:30",
+   "headline": "Gaza me Hamas sainya pramukh ki maut",
+   "detail": "6 December ko bhor se pehle Gaza City par Israeli hamle me Hamas ke sainya shakha ke pramukh Nafiz Sobaih aur teen aur varishth commander mare gaye; Israel aur Hamas dono ne maut ki pushti ki.",
+   "category": "World",
+   "exam_angle": "October 2025 se yuddh-viram ke bawjood Israel ke Gaza hamle jaari hain.",
+   "source": "AsiaOne",
+   "source_url": "https://www.asiaone.com/asia/israeli-strike-kills-hamas-military-chief-and-3-others-gaza",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "AFP",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261208-0722-01",
    "published_ist": "2026-12-07T22:02:00+05:30",
@@ -347,102 +440,6 @@
     "Reuters",
     "Business Day",
     "TimesLIVE"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1922-04",
-   "published_ist": "2026-12-07T09:00:00+05:30",
-   "headline": "Thailand: PM Anutin par avishwas prastaav",
-   "detail": "Sansad me PM Anutin aur 17 mantriyon par chaar din ki avishwas bahas shuru; aarop bhrashtachar aur satta ke durupyog ke hain, vote 11 December ko hoga — sarkar ke paas bahumat hai.",
-   "category": "World",
-   "exam_angle": "Thailand; Anutin Charnvirakul; no-confidence motion",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "The Hindu",
-    "AP"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1622-01",
-   "published_ist": "2026-12-07T11:16:00+05:30",
-   "headline": "Iran ka daava: America ke 2 drone giraye",
-   "detail": "IRGC aur Iranian Army ne kaha, Ravivaar ko Qeshm Island ke paas America ke MQM-170 drone electronic warfare se kabze me liye ya giraye; Iran kul 11 drone ka daava karta hai, swatantra pushti abhi nahi hui.",
-   "category": "World",
-   "exam_angle": "Iran; MQM-170; Qeshm Island; Hormuz",
-   "source": "IRNA",
-   "source_url": "https://en.irna.ir/news/86343002/Iran-downs-yet-another-US-MQM-170-drone-over-Qeshm-Island",
-   "genuineness": "verified",
-   "outlets": [
-    "IRNA",
-    "Anews",
-    "Dawn",
-    "Gulf News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1622-02",
-   "published_ist": "2026-12-07T09:03:00+05:30",
-   "headline": "Australia: Meta ne 15 lakh kishore account hataye",
-   "detail": "Meta ne kaha, 30 November tak Australia me 16 saal se kam umr ke 15.36 lakh Facebook aur Instagram account band kiye gaye; eSafety survey ke mutabik 80% se zyada kishore abhi bhi pratibandhit platform use kar rahe hain.",
-   "category": "World",
-   "exam_angle": "Australia; under-16 social media ban; Meta; eSafety",
-   "source": "Meta",
-   "source_url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/amp/",
-   "genuineness": "verified",
-   "outlets": [
-    "Meta",
-    "Nikkei",
-    "Anadolu",
-    "Firstpost"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1822-01",
-   "published_ist": "2026-12-07T09:00:00+05:30",
-   "headline": "Cyberattack ke baad LG ne plant band kiye",
-   "detail": "LG Energy Solution ne Ravivaar ko cyberattack ke baad duniya bhar ke saare plant band kar diye; Somvaar dopahar tak 15 me se 7 plant phir chalu hue, baaki ki jaanch jaari hai.",
-   "category": "World",
-   "exam_angle": "LG Energy Solution; cyberattack; South Korea; EV battery",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Yonhap",
-    "Nikkei",
-    "WSJ",
-    "Korea Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1822-02",
-   "published_ist": "2026-12-07T09:00:00+05:30",
-   "headline": "Duniya bhar me hathiyaar bikri record $766 billion",
-   "detail": "SIPRI ki report ke mutabik 2025 me duniya ki 100 sabse badi hathiyaar companiyon ki kamai 7.7% badhkar record $766 billion hui; Bharat ki 3 companiyan — HAL, BEL aur Mazagon Dock — top 100 me hain.",
-   "category": "World",
-   "exam_angle": "SIPRI; arms sales; $766 billion; HAL; BEL",
-   "source": "Defense News",
-   "source_url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
-   "genuineness": "verified",
-   "outlets": [
-    "Defense News",
-    "SCMP",
-    "TRT World",
-    "Times of India",
-    "Business Standard"
    ],
    "image": null,
    "image_credit": null
