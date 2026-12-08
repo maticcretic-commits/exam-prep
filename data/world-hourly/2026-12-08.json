@@ -1054,6 +1054,41 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261208-2124-01",
+      "published_ist": "2026-12-08T15:47:00+05:30",
+      "headline": "US sarkari viman doosri baar Moscow gaya",
+      "detail": "America ke Nyay Vibhag ka Boeing 757 teen din me doosri baar Moscow gaya — ek ghanta Vnukovo airport par, phir teen ghante St. Petersburg me ruka; Washington aur Moscow dono ne yatra par koi safai nahi di.",
+      "category": "World",
+      "exam_angle": "US-Russia kootneeti; N874TW — Nyay Vibhag ka Boeing 757; Vnukovo airport.",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/europe/us-government-plane-lands-in-moscow-for-second-time-in-three-days-data-shows",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Anadolu Agency"
+      ],
+      "image": "../images/world/world-20261208-2124-01.jpg",
+      "image_credit": "The Straits Times"
+    },
+    {
+      "id": "world-20261208-2124-02",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Russia hamla: Ukraine me 4 mare, Chernihiv andhera",
+      "detail": "Russia ne raat bhar Ukraine ke 11 kshetron me oorja suvidhaon par hamle kiye — Vinnytsia ke paas 3 aur Kherson me 1 vyakti mara gaya; Chernihiv shahar ki bijli poori tarah band ho gayi.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; oorja buniyadi dhanche par hamle; Chernihiv blackout.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/four-more-killed-ukraine-russia-steps-up-energy-strikes-2026-12-08/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Ukrinform"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
