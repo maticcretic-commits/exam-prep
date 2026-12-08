@@ -1,6 +1,99 @@
 {
- "updated_ist": "2026-12-08T09:23:16+05:30",
+ "updated_ist": "2026-12-08T10:23:36+05:30",
  "items": [
+  {
+   "id": "world-20261208-1022-01",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Shutdown par Trump ki dhamki, Ukraine madad band",
+   "detail": "Trump ne kaha shutdown hua to sainik Europe, Asia aur Africa se hatenge aur Ukraine ko madad band hogi; Pentagon ne draft memo bhi taiyar kiya.",
+   "category": "World",
+   "exam_angle": "US budget deadlock aur Ukraine sahayata par asar.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "CNN",
+    "The Wall Street Journal",
+    "USA Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1022-02",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Iran se jude 8 tanker par pratibandh hata",
+   "detail": "US Treasury ne Iran se jude 8 purane tanker ko sanctions list se hataya, ab ye jahaz recycling ke liye beche ja sakenge.",
+   "category": "World",
+   "exam_angle": "Iran sanctions aur shadow fleet par US neeti.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Moneycontrol",
+    "News18",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1022-03",
+   "published_ist": "2026-12-08T08:33:00+05:30",
+   "headline": "China ke liye jasusi, Sydney accountant giraftar",
+   "detail": "Australia police ne 40 saal ke accountant ko giraftar kiya, aarop hai ki usne China ki MSS ke liye Hong Kong karyakarta aur adhikariyon ki jankari jutai.",
+   "category": "World",
+   "exam_angle": "China-Australia tanaav aur foreign interference kanoon.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/asia/man-arrested-australia-accused-spying-china-6618846",
+   "genuineness": "verified",
+   "outlets": [
+    "Channel News Asia",
+    "Reuters",
+    "RNZ",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1022-04",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Thailand PM Anutin par avishwas prastav shuru",
+   "detail": "Thailand ki sansad me PM Anutin aur 17 mantriyon par bhrashtachar ke aarop me avishwas bahas shuru, vote 11 December ko hoga.",
+   "category": "World",
+   "exam_angle": "Thailand ki rajneeti aur sansadiya prakriya.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/thai-prime-minister-faces-no-confidence-vote/article71785744.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "The Hindu",
+    "The Times of India",
+    "Inquirer",
+    "Khaosod English"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-1022-05",
+   "published_ist": "2026-12-07T23:27:00+05:30",
+   "headline": "Yemen me Saudi hamle, 9 mare: Houthi",
+   "detail": "Houthi ke mutabik Riyadh tower par drone hamle ke baad Saudi hawai hamlo me Sanaa, Taiz, Dhaleh aur Ibb me 9 log mare gaye; Saudi taraf se abhi koi bayan nahi.",
+   "category": "World",
+   "exam_angle": "West Asia tanaav aur Saudi-Houthi sangharsh.",
+   "source": "Dawn",
+   "source_url": "https://www.dawn.com/news/2049766",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AFP",
+    "Houthi official media (Saba)"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261208-0922-01",
    "published_ist": "2026-12-07T12:00:00+05:30",
@@ -349,100 +442,6 @@
     "Channel News Asia",
     "AAP",
     "ABC"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-2222-01",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Nigeria Ebola-mukt ghoshit, 42 din bina case",
-   "detail": "Nigeria ne 42 din tak ek bhi naya Ebola case na milne ke baad khud ko Ebola-mukt ghoshit kiya; aakhri imported case 20 October ko aaya tha aur 62 contacts me koi sankraman nahi mila.",
-   "category": "World",
-   "exam_angle": "WHO niyam: outbreak khatm ghoshit karne ke liye 42 din bina case; Bundibugyo virus",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nigeria-declared-ebola-free-after-no-new-cases-found-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "TRT World",
-    "Channels TV"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-2222-02",
-   "published_ist": "2026-12-07T09:00:00+05:30",
-   "headline": "Russia ke hamle me Naftogaz karmchari ki maut",
-   "detail": "Russia ne Kharkiv me Naftogaz ke gas plant par hamla kiya; ek karmchari mara gaya aur 3 ghayal hue, jinme se ek ki haalat gambhir hai; Poltava aur Dnipropetrovsk ke plant bhi nishane par aaye.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh me energy infrastructure nishane par; Naftogaz",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/energy/russia-attacked-ukrainian-naftogaz-gas-facility-killing-one-person-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Ukrainska Pravda",
-    "Interfax-Ukraine"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-2222-03",
-   "published_ist": "2026-12-07T18:00:00+05:30",
-   "headline": "Gaza me baarish se 1 lakh se zyada tent doobe",
-   "detail": "Gaza me toofani baarish se 1,03,600 se zyada tent doob gaye ya kharab hue; 2,20,000 se zyada visthapit log prabhavit hue aur 1,000 se zyada camp aapda kshetra ghoshit kiye gaye.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/environment/rain-turns-1000-gaza-displacement-camps-into-disaster-areas-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Anadolu Agency",
-    "TRT World"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-2122-02",
-   "published_ist": "2026-12-07T18:12:00+05:30",
-   "headline": "Tesla-SpaceX vilay ki baat khatm, share gire",
-   "detail": "Tesla aur SpaceX ne keemat par sahmati na banne se vilay ki baatchit khatm ki; khabar par Tesla ke share lagbhag 12% gire.",
-   "category": "World",
-   "exam_angle": "Tesla; SpaceX; Elon Musk; merger; SEC",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "WSJ",
-    "CNN",
-    "Nikkei",
-    "MarketWatch"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-2122-03",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Britain Ukraine ko Storm Shadow missile dega",
-   "detail": "PM Andy Burnham ne ghoshna ki, January se Ukraine ko Storm Shadow missile ka bada package milega; Zelenskyy achanak London pahunche.",
-   "category": "World",
-   "exam_angle": "UK; Ukraine; Storm Shadow; Andy Burnham; Zelenskyy",
-   "source": "UK Government",
-   "source_url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership",
-   "genuineness": "verified",
-   "outlets": [
-    "UK Government",
-    "AP",
-    "Kyiv Independent",
-    "Ukrinform",
-    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
