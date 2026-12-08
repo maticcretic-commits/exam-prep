@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 213,
+   "video_hi": "qjwUatQipB4",
+   "video_hinglish": "qjwUatQipB4",
+   "capsules": [
+    {
+     "id": "ca-ep213-s1",
+     "headline_hi": "Ladakh chunav mein Congress ki badi jeet",
+     "headline_hinglish": "Ladakh chunav mein Congress ki badi jeet",
+     "detail_hi": "Aath jilon ki pahadi parishad mein Congress ko 50 seetein mili, BJP teesre number par rahi.",
+     "detail_hinglish": "Aath jilon ki pahadi parishad mein Congress ko 50 seetein mili, BJP teesre number par rahi.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep213-s2",
+     "headline_hi": "Odisha hooch trasdi: 42 mautein, jaanch aayog",
+     "headline_hinglish": "Odisha hooch trasdi: 42 mautein, jaanch aayog",
+     "detail_hi": "Balasore mein zehreeli sharab se 42 logon ki maut, retired High Court judge jaanch karenge.",
+     "detail_hinglish": "Balasore mein zehreeli sharab se 42 logon ki maut, retired High Court judge jaanch karenge.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep213-s3",
+     "headline_hi": "Telangana summit mein 1.35 lakh crore nivesh",
+     "headline_hinglish": "Telangana summit mein 1.35 lakh crore nivesh",
+     "detail_hi": "Bharat Future City mein pehle din ek lakh paintees hazaar crore rupaye ke nivesh prastav mile.",
+     "detail_hinglish": "Bharat Future City mein pehle din ek lakh paintees hazaar crore rupaye ke nivesh prastav mile.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep213-s4",
+     "headline_hi": "UGC equity niyam par sameeksha samiti",
+     "headline_hinglish": "UGC equity niyam par sameeksha samiti",
+     "detail_hi": "Kendra ne Supreme Court ko bataya, UGC 2026 equity regulations ki sameeksha ke liye samiti bani.",
+     "detail_hinglish": "Kendra ne Supreme Court ko bataya, UGC 2026 equity regulations ki sameeksha ke liye samiti bani.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep213-s5",
+     "headline_hi": "NIA ne AQIS mamle mein chargesheet dakhil ki",
+     "headline_hinglish": "NIA ne AQIS mamle mein chargesheet dakhil ki",
+     "detail_hi": "Madhya Pradesh mein online kattarpanth ke mamle mein chaar aaropiyon ke khilaf chargesheet dakhil hui.",
+     "detail_hinglish": "Madhya Pradesh mein online kattarpanth ke mamle mein chaar aaropiyon ke khilaf chargesheet dakhil hui.",
+     "category_hi": "Security",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep213-mcq",
+    "q_hi": "Ladakh ki pahadi parishad chunav mein sabse zyada seetein kis party ne jeeti?",
+    "q_hinglish": "Ladakh ki pahadi parishad chunav mein sabse zyada seetein kis party ne jeeti?",
+    "options_hi": [
+     "BJP",
+     "Congress",
+     "National Conference",
+     "Aam Aadmi Party"
+    ],
+    "options_hinglish": [
+     "BJP",
+     "Congress",
+     "National Conference",
+     "Aam Aadmi Party"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
