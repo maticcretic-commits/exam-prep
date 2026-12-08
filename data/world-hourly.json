@@ -1,6 +1,79 @@
 {
- "updated_ist": "2026-12-08T08:24:17+05:30",
+ "updated_ist": "2026-12-08T09:23:16+05:30",
  "items": [
+  {
+   "id": "world-20261208-0922-01",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Tesla-SpaceX vilay khatm, share 10% gira",
+   "detail": "7 December ko Tesla aur SpaceX ne bataya — keemat par sahmati na banne se itihas ka sabse bada vilay khatm; Tesla ka share Somvaar ko lagbhag 10% gira.",
+   "category": "World",
+   "exam_angle": "Duniya ka sabse bada vilay hota; Musk ke AI saamrajya aur corporate valuation ke liye ahem.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Wall Street Journal",
+    "Morningstar"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0922-02",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "MH370 ki khoj 12 saal baad phir shuru",
+   "detail": "Malaysia ne bataya — 6 December se Ocean Infinity ka jahaz Armada 86-05 dakshin Hind Mahasagar me MH370 ki khoj phir se kar raha hai; 60 din tak ruk-ruk kar khoj chalegi, 239 log sawaar the.",
+   "category": "World",
+   "exam_angle": "MH370 — 8 March 2014 ko gayab hua Boeing 777; aviation ka sabse bada rahasya.",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/07/asia/search-for-flight-mh370-resumes-intl-hnk?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "CNN",
+    "Al Jazeera",
+    "AFP",
+    "BBC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0922-03",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Britain Ukraine ko Storm Shadow missile dega",
+   "detail": "7 December ko Britain ke PM Andy Burnham ne kaha — agle mahine Ukraine ko Storm Shadow lambi doori wali missile ka bada package milega; Zelenskyy ne London me aur hawai raksha aur sakht pratibandh maange.",
+   "category": "World",
+   "exam_angle": "Storm Shadow; Britain ne 2023 me pehli baar Ukraine ko lambi doori ke hathiyaar diye the.",
+   "source": "Associated Press",
+   "source_url": "https://www.military.com/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "BBC"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261208-0922-04",
+   "published_ist": "2026-12-08T04:30:00+05:30",
+   "headline": "LG Energy: 13 plant phir chalu",
+   "detail": "8 December subah 8 baje tak LG Energy Solution ne duniya bhar ke 15 me se 13 plant phir chalu kar diye; Ravivaar subah cyber hamle ke baad saare plant band kiye gaye the, 2 plant abhi band hain.",
+   "category": "World",
+   "exam_angle": "LG Energy duniya ki sabse badi EV battery banane wali companiyon me se ek hai; Tesla aur GM ko supply karti hai.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/energy/lg-energy-solution-resumes-operations-13-its-15-plants-after-cyberattack-2026-12-07/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Yonhap",
+    "Korea Herald",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261208-0824-01",
    "published_ist": "2026-12-07T23:15:00+05:30",
@@ -370,76 +443,6 @@
     "Kyiv Independent",
     "Ukrinform",
     "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-2122-04",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Papua dango ke baad 806 log nikale gaye",
-   "detail": "Indonesia ki sena ne dango ke baad Wamena se 806 logon ko C-130 viman se nikala; pichhle hafte ke dango me 64 mare gaye aur 11,000 se zyada beghar hue.",
-   "category": "World",
-   "exam_angle": "Indonesia; Papua; Wamena; danga; TNI",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/asia/indonesia-evacuating-hundreds-riots-papua-6609531",
-   "genuineness": "verified",
-   "outlets": [
-    "Channel News Asia",
-    "The Straits Times",
-    "Moneycontrol"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1922-01",
-   "published_ist": "2026-12-07T09:00:00+05:30",
-   "headline": "Colombia me drone hamlo ki baadh",
-   "detail": "Sashastr guton ne January se September tak 323 drone hamle kiye, pichhle saal se 95% zyada; FARC asantusht gut sabse aage, sena ke paas jawab kamzor hai.",
-   "category": "World",
-   "exam_angle": "Colombia; drone warfare; FARC; ELN",
-   "source": "AP",
-   "source_url": "https://www.bastillepost.com/global/article/6431740-colombia-races-to-counter-a-surge-in-drone-bomb-attacks-by-armed-groups",
-   "genuineness": "corroborated",
-   "outlets": [
-    "AP",
-    "The Sudan Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261207-1922-02",
-   "published_ist": "2026-12-07T12:58:00+05:30",
-   "headline": "Aakhri Navajo Code Talker Thomas Begay ka nidhan",
-   "detail": "WWII me Navajo bhasha se gupt sandesh bhejne wale Thomas Begay, lagbhag 101 saal ke, Ravivaar subah Albuquerque me shanti se nidhan; 400 Code Talker me se ab sirf ek bache.",
-   "category": "World",
-   "exam_angle": "WWII; Navajo Code Talkers; US Marines; Iwo Jima",
-   "source": "AP",
-   "source_url": "https://www.khsu.org/2026-12-06/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-wwii-has-died",
-   "genuineness": "corroborated",
-   "outlets": [
-    "AP",
-    "Parade"
-   ],
-   "image": "../images/world/world-20261207-1922-02.jpg",
-   "image_credit": "US Department of Veterans Affairs (Public domain)"
-  },
-  {
-   "id": "world-20261207-1922-03",
-   "published_ist": "2026-12-07T14:00:00+05:30",
-   "headline": "Cyberattack se South Africa ke 5 bandargah band",
-   "detail": "Transnet ne malware milne ke baad 5 container terminal band kiye aur force majeure ghoshit kiya; Durban Pier 1 Somvaar ko phir chalu hua, baaki terminal aaj shaam tak khulne ki ummeed hai.",
-   "category": "World",
-   "exam_angle": "South Africa; Transnet; cyberattack; force majeure",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/africa/south-africas-transnet-expects-full-port-terminal-operations-resume-after-2026-12-07/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Business Day",
-    "TimesLIVE"
    ],
    "image": null,
    "image_credit": null
