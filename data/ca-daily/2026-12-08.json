@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 214,
+   "video_hi": "LVnnyjjAp2E",
+   "video_hinglish": "LVnnyjjAp2E",
+   "capsules": [
+    {
+     "id": "ca-ep214-s1",
+     "headline_hi": "Bharat-EU free trade deal par hastakshar",
+     "headline_hinglish": "Bharat-EU free trade deal par hastakshar",
+     "detail_hi": "Pradhan Mantri Modi ki 16-17 December ki Brussels yatra ke dauran Bharat aur EU free trade agreement par hastakshar karenge.",
+     "detail_hinglish": "Pradhan Mantri Modi ki 16-17 December ki Brussels yatra ke dauran Bharat aur EU free trade agreement par hastakshar karenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep214-s2",
+     "headline_hi": "Telangana mein Nipah ka khatra, 350 nigrani mein",
+     "headline_hinglish": "Telangana mein Nipah ka khatra, 350 nigrani mein",
+     "detail_hi": "Jagtial jile mein do sandigdh mauton ke baad 350 sampark wale logon par nazar rakhi ja rahi hai.",
+     "detail_hinglish": "Jagtial jile mein do sandigdh mauton ke baad 350 sampark wale logon par nazar rakhi ja rahi hai.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep214-s3",
+     "headline_hi": "Bankon mein AI agents par RBI ki sakhti",
+     "headline_hinglish": "Bankon mein AI agents par RBI ki sakhti",
+     "detail_hi": "RBI ne kaha, bankon ko grahakon ko AI agents par nazar rakhne aur rok lagane ki suvidha deni hogi.",
+     "detail_hinglish": "RBI ne kaha, bankon ko grahakon ko AI agents par nazar rakhne aur rok lagane ki suvidha deni hogi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep214-s4",
+     "headline_hi": "Raksha utpadan 3 lakh crore ka lakshya",
+     "headline_hinglish": "Raksha utpadan 3 lakh crore ka lakshya",
+     "detail_hi": "Raksha Mantri ne 2029 tak saalana 3 lakh crore rupaye ke raksha utpadan aur 50 hazaar crore ke niryaat ka lakshya rakha hai.",
+     "detail_hinglish": "Raksha Mantri ne 2029 tak saalana 3 lakh crore rupaye ke raksha utpadan aur 50 hazaar crore ke niryaat ka lakshya rakha hai.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep214-s5",
+     "headline_hi": "Kushti mein Bharat ne jeete saare 30 gold",
+     "headline_hinglish": "Kushti mein Bharat ne jeete saare 30 gold",
+     "detail_hi": "Commonwealth Kushti Championship mein Bharat ne senior varg ke saare 30 swarn padak apne naam kiye.",
+     "detail_hinglish": "Commonwealth Kushti Championship mein Bharat ne senior varg ke saare 30 swarn padak apne naam kiye.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep214-mcq",
+    "q_hi": "Bharat aur EU ke beech free trade agreement par hastakshar kab honge?",
+    "q_hinglish": "Bharat aur EU ke beech free trade agreement par hastakshar kab honge?",
+    "options_hi": [
+     "10-11 December",
+     "16-17 December",
+     "24-25 December",
+     "2-3 January"
+    ],
+    "options_hinglish": [
+     "10-11 December",
+     "16-17 December",
+     "24-25 December",
+     "2-3 January"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
