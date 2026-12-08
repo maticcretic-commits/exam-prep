@@ -1,6 +1,62 @@
 {
-  "updated_ist": "2026-12-08T18:24:33+05:30",
+  "updated_ist": "2026-12-08T19:23:33+05:30",
   "items": [
+    {
+      "id": "world-20261208-1922-01",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Eisenkot ne Knesset ko sarkar ki suchna di",
+      "detail": "Gadi Eisenkot ne Knesset Speaker Matan Kahana ko suchit kiya ki unhone sarkar bana li hai; saat din ke andar vishwas mat hoga, aur jeet mili to Netanyahu ka pradhan mantri kaal khatm hoga.",
+      "category": "World",
+      "exam_angle": "Israel ki 38th sarkar; Knesset vishwas mat; Netanyahu ke baad satta badlav.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "The Jerusalem Post",
+        "Le Monde",
+        "New York Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1922-02",
+      "published_ist": "2026-12-08T07:01:00+05:30",
+      "headline": "UN: yuddh me aspatal hamlo par prastav pass",
+      "detail": "Suraksha Parishad ne 13-2 se prastav pass kiya — America aur Russia ne matdan se parhez kiya; 2016 ke baad swasthya suvidhaon par 17,000 se zyada hamle darj hue.",
+      "category": "World",
+      "exam_angle": "UNSC prastav; Denmark ki pahal; yuddh me chikitsa suraksha aur IHL.",
+      "source": "The Hindu BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/news/world/un-condemns-attacks-on-hospitals-during-conflicts-demands-halt-us-russia-abstain/article71789833.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AP",
+        "The Hindu BusinessLine",
+        "Dhaka Tribune",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1922-03",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "Britain: Ukraine ko Storm Shadow missile, January se",
+      "detail": "Pradhan Mantri Andy Burnham ne Zelenskyy ki London yatra ke dauran ghoshna ki — January 2027 se Ukraine ko Storm Shadow missile ka bada package milega; sankhya nahi batayi gayi.",
+      "category": "World",
+      "exam_angle": "Storm Shadow cruise missile; Britain-Ukraine raksha sahyog; Crimea Platform.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "Moneycontrol",
+        "3News"
+      ],
+      "image": "../images/world/world-20261208-1922-03.jpg",
+      "image_credit": "Kyiv Independent"
+    },
     {
       "id": "world-20261208-1822-01",
       "published_ist": "2026-12-08T18:22:00+05:30",
@@ -387,59 +443,6 @@
         "CNN",
         "Associated Press",
         "The Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1222-01",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Papua dange: Wamena se 3,600 log nikale",
-      "detail": "Indonesia ne danga-grast Wamena se 3,664 nagrikon ko sainya viman se nikala; pichhle hafte ke dangon me 60 se zyada log mare gaye the.",
-      "category": "World",
-      "exam_angle": "Indonesia ke Papua kshetra me alagavwadi hinsa — antarrashtriya sangharsh aur nagrik suraksha ka mudda.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/indonesia-evacuates-more-than-3600-riot-hit-city-papua-military-says-2026-12-08/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Manila Times",
-        "Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1222-02",
-      "published_ist": "2026-12-07T12:00:00+05:30",
-      "headline": "UN mahasachiv ke liye 11th vote is hafte",
-      "detail": "Suraksha Parishad is hafte mahasachiv chunne ke liye 11th anopcharik vote karegi; Guterres ka karyakal 31 December ko khatm ho raha hai, ab tak kisi ummidwar par sahmati nahi bani.",
-      "category": "World",
-      "exam_angle": "UN mahasachiv chayan prakriya — Suraksha Parishad ki sifarish aur P5 veto ki bhoomika.",
-      "source": "Free Malaysia Today",
-      "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/08/security-council-plans-11th-poll-in-effort-to-agree-on-new-un-chief",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Free Malaysia Today",
-        "Nacionale"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1222-03",
-      "published_ist": "2026-12-07T12:00:00+05:30",
-      "headline": "UN ki 2027 madad appeal: $37 arab",
-      "detail": "UN ne 2027 ke liye $37 arab ki manavtavadi appeal jaari ki — 41 deshon me 14.8 crore logon tak madad pahunchegi; sabse bada hissa Gaza ke liye rakha gaya hai.",
-      "category": "World",
-      "exam_angle": "Global Humanitarian Overview — UN OCHA ki varshik appeal aur madad ki prathmikta.",
-      "source": "UN OCHA",
-      "source_url": "https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity",
-      "genuineness": "verified",
-      "outlets": [
-        "UN OCHA",
-        "UN News",
-        "Reuters"
       ],
       "image": null,
       "image_credit": null
