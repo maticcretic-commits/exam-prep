@@ -570,6 +570,78 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261208-1322-01",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "US videsh vibhag ka payment system hack",
+      "detail": "NBC ki report ke mutabik do hafte pehle hue cyber hamle ke baad US State Department ne SHIFTS payment system band kar diya; videsh me tainat karmiyon ke kiraye, school fees aur vetan ka bhugtan ruk gaya.",
+      "category": "World",
+      "exam_angle": "US federal agencies par cyber hamle; SHIFTS — videsh me tainat US karmiyon ke bhugtan ki pranali.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "NBC News",
+        "Reuters",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1322-02",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Dusre cyber hamle par Woolworths online band",
+      "detail": "Australia ki sabse badi supermarket chain Woolworths ne dusre cyber hamle ke baad Australia aur New Zealand me online shopping aur loyalty seva band kar di; pichhle hafte 1.4 crore grahakon ka data leak hua tha, dukaanen khuli hain.",
+      "category": "World",
+      "exam_angle": "Australia; cyber suraksha; data breach aur retail par asar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-shuts-online-services-after-additional-unauthorised-access-2026-12-08/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Morningstar",
+        "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1322-03",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "Yuddh ke niyam par 133 deshon ka ghoshna-patra",
+      "detail": "Jordan me hue sammelan me 133 deshon ne yuddh ke niyamon ko bachane ka ghoshna-patra par hastakshar kiye; hastaksharkarta duniya ki 80% se zyada aabadi ka pratinidhitva karte hain, Myanmar aur Israel shamil nahi.",
+      "category": "World",
+      "exam_angle": "International humanitarian law; Geneva Conventions; ICRC ki Global Initiative.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261208-1322-04",
+      "published_ist": "2026-12-05T12:00:00+05:30",
+      "headline": "MI6: Ukraine me 6 lakh Russian sainik mare",
+      "detail": "MI6 pramukh Blaise Metreweli ne Doha Forum me kaha — Ukraine yuddh me 6 lakh se zyada Russian sainik mare gaye, kul hatahat 16 lakh se zyada; har mahine lagbhag 50,000 sainik mare ya ghayal ho rahe hain.",
+      "category": "World",
+      "exam_angle": "MI6; Russia-Ukraine yuddh; hatahaton ka aankda — paschimi adhikariyon ka anuman.",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Associated Press",
+        "The Times"
+      ],
+      "image": null,
+      "image_credit": null
     }
   ]
 }
