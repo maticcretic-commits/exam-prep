@@ -1,6 +1,41 @@
 {
-  "updated_ist": "2026-12-08T20:23:27+05:30",
+  "updated_ist": "2026-12-08T21:24:12+05:30",
   "items": [
+    {
+      "id": "world-20261208-2124-01",
+      "published_ist": "2026-12-08T15:47:00+05:30",
+      "headline": "US sarkari viman doosri baar Moscow gaya",
+      "detail": "America ke Nyay Vibhag ka Boeing 757 teen din me doosri baar Moscow gaya — ek ghanta Vnukovo airport par, phir teen ghante St. Petersburg me ruka; Washington aur Moscow dono ne yatra par koi safai nahi di.",
+      "category": "World",
+      "exam_angle": "US-Russia kootneeti; N874TW — Nyay Vibhag ka Boeing 757; Vnukovo airport.",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/europe/us-government-plane-lands-in-moscow-for-second-time-in-three-days-data-shows",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Anadolu Agency"
+      ],
+      "image": "../images/world/world-20261208-2124-01.jpg",
+      "image_credit": "The Straits Times"
+    },
+    {
+      "id": "world-20261208-2124-02",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Russia hamla: Ukraine me 4 mare, Chernihiv andhera",
+      "detail": "Russia ne raat bhar Ukraine ke 11 kshetron me oorja suvidhaon par hamle kiye — Vinnytsia ke paas 3 aur Kherson me 1 vyakti mara gaya; Chernihiv shahar ki bijli poori tarah band ho gayi.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; oorja buniyadi dhanche par hamle; Chernihiv blackout.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/four-more-killed-ukraine-russia-steps-up-energy-strikes-2026-12-08/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Ukrinform"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261208-2023-01",
       "published_ist": "2026-12-08T12:00:00+05:30",
@@ -408,42 +443,6 @@
         "Reuters",
         "Morningstar",
         "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1322-03",
-      "published_ist": "2026-12-07T12:00:00+05:30",
-      "headline": "Yuddh ke niyam par 133 deshon ka ghoshna-patra",
-      "detail": "Jordan me hue sammelan me 133 deshon ne yuddh ke niyamon ko bachane ka ghoshna-patra par hastakshar kiye; hastaksharkarta duniya ki 80% se zyada aabadi ka pratinidhitva karte hain, Myanmar aur Israel shamil nahi.",
-      "category": "World",
-      "exam_angle": "International humanitarian law; Geneva Conventions; ICRC ki Global Initiative.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/more-than-100-states-sign-declaration-uphold-rules-war-amid-rising-global-2026-12-07/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1322-04",
-      "published_ist": "2026-12-05T12:00:00+05:30",
-      "headline": "MI6: Ukraine me 6 lakh Russian sainik mare",
-      "detail": "MI6 pramukh Blaise Metreweli ne Doha Forum me kaha — Ukraine yuddh me 6 lakh se zyada Russian sainik mare gaye, kul hatahat 16 lakh se zyada; har mahine lagbhag 50,000 sainik mare ya ghayal ho rahe hain.",
-      "category": "World",
-      "exam_angle": "MI6; Russia-Ukraine yuddh; hatahaton ka aankda — paschimi adhikariyon ka anuman.",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Associated Press",
-        "The Times"
       ],
       "image": null,
       "image_credit": null
