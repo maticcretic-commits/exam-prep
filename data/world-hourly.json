@@ -1,6 +1,64 @@
 {
- "updated_ist": "2026-12-09T15:22:00+05:30",
+ "updated_ist": "2026-12-09T16:24:00+05:30",
  "items": [
+  {
+   "id": "world-20261209-1622-01",
+   "published_ist": "2026-12-07T12:00:00+05:30",
+   "headline": "Hormuz me America ka F-16 gira",
+   "detail": "CENTCOM ne kaha 4 December ko Hormuz ke paas America ke hi ek aur viman ki galat nishanebaazi se F-16 gira; pilot surakshit bacha liya gaya, jaanch jaari hai.",
+   "category": "World",
+   "exam_angle": "Hormuz; CENTCOM; friendly fire; IRGC tanaav.",
+   "source": "The Japan Times",
+   "source_url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+   "genuineness": "verified",
+   "outlets": [
+    "The Japan Times",
+    "BBC",
+    "AP",
+    "Defence24"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1622-02",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "Pelosi ne Congress ko alvida kaha",
+   "detail": "America ki pehli mahila Speaker Nancy Pelosi ne Mangalvaar shaam lagbhag 40 saal baad Congress me vidaai bhashan diya; ve January me pada chhodengi, Hakeem Jeffries unke uttaradhikari honge.",
+   "category": "World",
+   "exam_angle": "America; Nancy Pelosi; pehli mahila Speaker; Hakeem Jeffries.",
+   "source": "AP",
+   "source_url": "https://www.wvlt.tv/2026/12/09/pelosis-farewell-address-caps-nearly-40-years-congress/",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "SCMP",
+    "Free Malaysia Today",
+    "Chosun Ilbo"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1622-03",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "Trump: Fed se sabse kam byaaj maango",
+   "detail": "Rashtrapati Trump ne Fed Board se seedha kaha America ko duniya ki sabse kam byaaj dar milni chahiye; Fed se Budhvaar ko 25 basis point badhotri ki ummeed hai.",
+   "category": "World",
+   "exam_angle": "America; Federal Reserve; byaaj dar; FOMC; Kevin Warsh.",
+   "source": "CNBC TV18",
+   "source_url": "https://www.cnbctv18.com/world/donald-trump-presses-us-fed-for-worlds-lowest-interest-rates-ahead-of-key-decision-today-20051036.htm",
+   "genuineness": "verified",
+   "outlets": [
+    "CNBC TV18",
+    "Moneycontrol",
+    "WSJ",
+    "TRT World",
+    "AP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-1522-01",
    "published_ist": "2026-12-08T12:00:00+05:30",
@@ -387,61 +445,6 @@
     "Al Jazeera",
     "Channel News Asia",
     "The Straits Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-1022-04",
-   "published_ist": "2026-12-07T22:02:00+05:30",
-   "headline": "Hormuz me do tanker par hamla, aag lagi",
-   "detail": "Hormuz Jal-damru me Somvaar ko do tanker par agyaat projectile se hamla hua — ek LNG tanker me aag lag gayi, saare chaalak-dal surakshit hain, paryavaran ko nuksan ki khabar nahi.",
-   "category": "World",
-   "exam_angle": "Strait of Hormuz; LNG tanker; UKMTO; Khasab, Oman; samudri suraksha.",
-   "source": "Anadolu Agency",
-   "source_url": "https://www.aa.com.tr/en/middle-east/lng-tanker-catches-fire-after-projectile-strike-in-strait-of-hormuz-off-oman/4151162",
-   "genuineness": "verified",
-   "outlets": [
-    "Anadolu Agency",
-    "Xinhua",
-    "Times of Israel"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0922-01",
-   "published_ist": "2026-12-09T06:00:00+05:30",
-   "headline": "Senate ne shutdown rokne ka bill laaya",
-   "detail": "US Senate ne Mangalvaar raat asthaayi kharch bill ka text jaari kiya, taaki 12 December ko funding khatm hone se pehle sarkari shutdown roka ja sake; House ne alag chhota stopgap bill pesh kiya hai, jo March 19 tak funding dega.",
-   "category": "World",
-   "exam_angle": "US government shutdown; continuing resolution; 12 December funding deadline.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/us/senate-releases-text-temporary-spending-bill-avert-december-12-us-government-2026-12-09/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "NY Post",
-    "CNN"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0922-02",
-   "published_ist": "2026-12-08T09:00:00+05:30",
-   "headline": "Brazil: badi tech companies par 5% tax",
-   "detail": "Brazil sarkar ne badi digital platforms ki Brazil me kamai par 5% levy ka bill pesh kiya; 2030 tak 29.6 billion reais (lagbhag $5.14 billion) ki aay ka anumaan hai, aur America se tanav badhne ki aashanka hai.",
-   "category": "World",
-   "exam_angle": "Digital tax; CIDE; Brazil fiscal package; Lula sarkar.",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "The Hindu",
-    "Channel News Asia"
    ],
    "image": null,
    "image_credit": null
