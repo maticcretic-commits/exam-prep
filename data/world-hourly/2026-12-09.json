@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "world-20261209-0624-01",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "NASA Roman telescope ki pehli tasveerein",
+      "detail": "NASA ne Somvaar ko Nancy Grace Roman Space Telescope ki pehli saat tasveerein jaari ki — Carina Nebula aur Akashganga ke kendra samet, sabse badi tasveer 10 arab pixel ki hai aur iska nazariya Hubble se 100 guna bada hai.",
+      "category": "World",
+      "exam_angle": "Nancy Grace Roman Space Telescope; dark energy/dark matter; Hubble se 100 guna bada field of view; 10 arab pixel mosaic.",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "genuineness": "verified",
+      "outlets": [
+        "NASA",
+        "Al Jazeera",
+        "National Geographic",
+        "Spaceflight Now"
+      ],
+      "image": "../images/world/world-20261209-0624-01.jpg",
+      "image_credit": "NASA"
+    },
+    {
+      "id": "world-20261209-0624-02",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "Nigeria Ebola-mukt ghoshit, 42 din bina case",
+      "detail": "Nigeria ke Swasthya Mantri ne Somvaar ko ghoshna ki — iklaute imported case ke 42 din baad koi naya sankraman nahi, WHO ke niyam ke mutabik desh Ebola-mukt hai; 62 sampark me aaye logon me koi sankraman nahi mila.",
+      "category": "World",
+      "exam_angle": "Ebola; WHO 42-din niyam; Bundibugyo virus; NCDC; 62 contacts, koi secondary transmission nahi.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/nigeria-declared-ebola-free-after-no-new-cases-3015590",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "WHO",
+        "Arab News",
+        "Reuters",
+        "UN News"
+      ],
+      "image": "../images/world/world-20261209-0624-02.jpg",
+      "image_credit": "CDC/Cynthia Goldsmith (public domain)"
+    },
+    {
+      "id": "world-20261209-0624-03",
+      "published_ist": "2026-12-06T12:00:00+05:30",
+      "headline": "MH370 ki khoj 12 saal baad phir shuru",
+      "detail": "Malaysia Airlines ki flight MH370 ki khoj Ravivaar 6 December se dakshini Hind Mahasagar me phir shuru hui — Ocean Infinity ka jahaaz Armada 86-05 15,000 varg km me khoj karega, 239 log 2014 se lapata hain.",
+      "category": "World",
+      "exam_angle": "MH370; Ocean Infinity; Armada 86-05; no-find-no-fee $70 million; dakshini Hind Mahasagar.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Al Jazeera",
+        "The Hindu",
+        "Reuters"
+      ],
+      "image": "../images/world/world-20261209-0624-03.jpg",
+      "image_credit": "Aeroprints.com, CC BY-SA 3.0"
+    },
+    {
+      "id": "world-20261209-0624-04",
+      "published_ist": "2026-12-06T12:00:00+05:30",
+      "headline": "Houthi drone: Riyadh ke Faisaliah Tower par hamla",
+      "detail": "Yemen ke Houthi vidrohiyon ne Ravivaar ko Riyadh ke mashhoor Al Faisaliah Tower par drone hamla kiya — halka nuksaan hua, koi ghayal nahi; hamla Sanaa par Saudi hamle ke badle me tha.",
+      "category": "World",
+      "exam_angle": "Houthi; Saudi-led coalition; Al Faisaliah Tower; Riyadh; Yemen sangharsh.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Channel News Asia",
+        "Haaretz",
+        "Arab News",
+        "South China Morning Post"
+      ],
+      "image": "../images/world/world-20261209-0624-04.jpg",
+      "image_credit": "Stefwehn, CC BY-SA 4.0"
+    }
+  ]
+}
