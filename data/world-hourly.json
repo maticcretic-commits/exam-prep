@@ -1,6 +1,86 @@
 {
- "updated_ist": "2026-12-09T19:25:19+05:30",
+ "updated_ist": "2026-12-09T20:24:36+05:30",
  "items": [
+  {
+   "id": "world-20261209-2022-01",
+   "published_ist": "2026-12-09T03:50:00+05:30",
+   "headline": "Houthi hamle me Riyadh ki Kingdom Tower ghayal",
+   "detail": "Yemen ke Houthi vidrohiyon ke projectile ne Riyadh ki 99-manzila Kingdom Tower ko nuksan pahunchaya, 13 log ghayal hue — Saudi Civil Defense ne 7 Saudi aur 6 videshi nagrikon ke ghayal hone ki pushti ki.",
+   "category": "World",
+   "exam_angle": "Houthi-Saudi sangharsh; Riyadh par hamle; West Asia tanav.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "CNN",
+    "Arab News",
+    "Reuters",
+    "Wall Street Journal"
+   ],
+   "image": "../images/world/world-20261209-2022-01.jpg",
+   "image_credit": "Wajahat Mahmood, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "id": "world-20261209-2022-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Germany me pehli baar far-right rajya sarkar",
+   "detail": "AfD ke Ulrich Siegmund 44 vote se Saxony-Anhalt ke premier bane — Dusre Vishwa Yuddh ke baad pehli baar koi far-right party Germany ke kisi rajya ki sarkar chalayegi.",
+   "category": "World",
+   "exam_angle": "Germany; AfD; far-right; WWII ke baad pehli baar.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/germanys-merz-afd-state-win-rupture-democracy-strong-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Al Jazeera",
+    "Le Monde",
+    "Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-2022-03",
+   "published_ist": "2026-12-08T23:30:00+05:30",
+   "headline": "Afghanistan ne Pakistan par jawabi hawai hamla kiya",
+   "detail": "Afghanistan ke raksha mantralaya ne daava kiya ki uski sena ne Nimroz par Pakistan ke hamle ke jawab me Balochistan ke Nushki me ISI se judi suvidha par hawai hamle kiye; nuksan ke daave abhi pusht nahi hue.",
+   "category": "World",
+   "exam_angle": "Afghanistan-Pakistan tanav; Nimroz; Balochistan.",
+   "source": "WION",
+   "source_url": "https://www.wionews.com/world/afghanistan-claims-airstrikes-on-pakistan-says-24-military-intelligence-personnel-killed-or-injured-1796789493494/amp",
+   "genuineness": "verified",
+   "outlets": [
+    "WION",
+    "Times of India",
+    "Business Standard",
+    "Le Temps",
+    "Greater Kashmir"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-2022-04",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "UK: 16 se chhote par social media ban",
+   "detail": "Britain ne ghoshna ki ki 26 May 2027 se 16 saal se kam umr ke bachche social media account nahi rakh sakenge; YouTube, Instagram, TikTok aur X jaise platform aane ki ummeed hai, Ofcom lagu karega.",
+   "category": "World",
+   "exam_angle": "UK; social media ban; Online Safety; Ofcom.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Arab News",
+    "Channel News Asia",
+    "Engadget",
+    "The Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-1925-01",
    "published_ist": "2026-12-09T12:00:00+05:30",
@@ -380,76 +460,6 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "category": "World",
-   "detail": "America ke doot Kushner ne kaha, America, Ukraine, Europe aur NATO ke sainya pratinidhi aane wale dinon me Brussels me yuddh ke baad ki suraksha par baat karenge; Christmas se pehle badi kaidi-adla-badli ki ummeed hai.",
-   "exam_angle": "Ukraine yuddh; kaidi-adla-badli; NATO; Brussels; Kushner-Witkoff.",
-   "genuineness": "verified",
-   "headline": "Brussels me Ukraine par sainya baithak",
-   "id": "world-20261209-1222-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "AFP",
-    "LIGA.net",
-    "TRT World"
-   ],
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "source": "Arab News",
-   "source_url": "https://www.arabnews.com/world/us-envoy-kushner-announces-us-europe-military-talks-on-ukraine-in-coming-days-3015732"
-  },
-  {
-   "category": "World",
-   "detail": "Naye adhyayan ke mutabik USAID katauti ke ek saal baad Zambia ke USAID wale ilaakon me HIV ilaaj par logon ki maut 26% badhi, lagbhag 625 zyada mautein; adhyayan abhi peer review se nahi guzra hai.",
-   "exam_angle": "USAID/PEPFAR katauti ka swasthya par asar; Zambia; HIV.",
-   "genuineness": "corroborated",
-   "headline": "Zambia me HIV maut 26% badhi",
-   "id": "world-20261209-1222-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "NPR",
-    "The Globe and Mail"
-   ],
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "source": "NPR",
-   "source_url": "https://www.whro.org/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts"
-  },
-  {
-   "category": "World",
-   "detail": "Poland ke abhiyojakon ne do Turkish nagrikon par Starlink station me aag lagane ka aarop lagaya; unka kehna hai ki ye Russian khufia seva ke ishare par todfod thi, doshiyon ko umr-kaid ho sakti hai.",
-   "exam_angle": "Hybrid warfare; todfod; Starlink; Poland; Russia.",
-   "genuineness": "corroborated",
-   "headline": "Poland: Starlink aag me do par aarop",
-   "id": "world-20261209-1222-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "RMF24",
-    "Polish National Prosecutor's Office"
-   ],
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "source": "Ukrainska Pravda",
-   "source_url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066733/"
-  },
-  {
-   "category": "World",
-   "detail": "Israel me Gadi Eisenkot ki nayi sarkar guruvaar dopahar 2 baje Knesset me vishwas-mat ke baad shapath lene ki taiyaari me hai; Netanyahu ne Budhvaar ko Knesset ke bahar virodh ka aahwan kiya hai, isse unka karyakal khatm hoga.",
-   "exam_angle": "Israel ki rajneeti; netritva parivartan; Knesset.",
-   "genuineness": "verified",
-   "headline": "Israel: Eisenkot sarkar guruvaar shapath legi",
-   "id": "world-20261209-1222-04",
-   "image": "../images/world/world-20261209-1222-04.jpg",
-   "image_credit": "Clema12, CC BY-SA 4.0 (Wikimedia Commons)",
-   "outlets": [
-    "The Times of Israel",
-    "The Jerusalem Post",
-    "Le Temps"
-   ],
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "source": "The Times of Israel",
-   "source_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
   }
  ]
 }
