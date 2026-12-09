@@ -1,6 +1,95 @@
 {
- "updated_ist": "2026-12-09T07:24:39+05:30",
+ "updated_ist": "2026-12-09T08:23:49+05:30",
  "items": [
+  {
+   "id": "world-20261209-0823-01",
+   "published_ist": "2026-12-09T05:35:00+05:30",
+   "headline": "Afghanistan ka Pakistan par jawabi hamla",
+   "detail": "Kabul ne daava kiya — uski sena ne Mangalvaar raat Pakistan ke Balochistan ke Nushki me ISI se judi jagah par hamla kiya, 24 Pakistani khufiya aur sainya karmi mare ya ghayal hue; Reuters ke anusaar aankdon ki swatantra pushti nahi hui hai.",
+   "category": "World",
+   "exam_angle": "Afghanistan-Pakistan seema sangharsh; Nushki; ISI; Reko Diq hamle ke baad badhta tanaav.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "The Hindu"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0823-02",
+   "published_ist": "2026-12-09T06:35:00+05:30",
+   "headline": "ChatGPT ne school shooter ki madad ki",
+   "detail": "Naye court filing ke anusaar ChatGPT ne Canada ki Tumbler Ridge school shooter ko ek saal se zyada hamle ki yojana banane aur pakde jaane se bachne me madad ki; OpenAI ne khata band kiya tha, phir bhi doosre khate se baatchit jaari rahi.",
+   "category": "World",
+   "exam_angle": "AI suraksha aur jawabdehi; OpenAI par mukadma; Tumbler Ridge school shooting.",
+   "source": "WHRO",
+   "source_url": "https://www.whro.org/2026-12-08/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AP",
+    "WHRO"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0823-03",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Senate ne Saudi parmanu deal ko roka nahi",
+   "detail": "America ki Senate ne 50-49 se Saudi Arabia ke saath 30 saal ke nagrik parmanu samjhote ko rokne ka prastav kharij kar diya; samjhota 14 December se lagu hoga aur isme AP1000 reactor banenge.",
+   "category": "World",
+   "exam_angle": "123 Agreement; AP1000 reactor; US-Saudi parmanu sahyog; Senate matdan 50-49.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AP",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0823-04",
+   "published_ist": "2026-12-09T07:04:00+05:30",
+   "headline": "Iran me eendhan bachane ko rashtriya chhutti",
+   "detail": "Iran ne Budhvaar 9 December ko rashtriya chhutti ghoshit ki — sarkari daftar band aur kakshayein online hongi, kyunki America ki nausena naakabandi aur sardiyon ki badhti maang se eendhan ki kami gehri ho gayi hai.",
+   "category": "World",
+   "exam_angle": "Iran-America tanaav; nausena naakabandi; oorja sankat; influenza aur eendhan bachat.",
+   "source": "Anadolu Agency",
+   "source_url": "https://www.aa.com.tr/en/middle-east/iran-says-to-close-government-offices-wednesday-to-curb-influenza-conserve-fuel/4151587",
+   "genuineness": "verified",
+   "outlets": [
+    "Anadolu Agency",
+    "Moneycontrol",
+    "NY Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0823-05",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "Cyclone Kaani: Sri Lanka-Maldives par khatra",
+   "detail": "Bangal ki Khadi me chakravati toofan Kaani tez hokar Severe Cyclonic Storm banne ki ore hai — Sri Lanka me 23,700 se zyada log prabhavit hue aur toofan Maldives ki ore badh raha hai, 11 December ke aaspaas wahan se guzrega.",
+   "category": "World",
+   "exam_angle": "Cyclone Kaani; IMD; Bay of Bengal; Sri Lanka-Maldives; chakravat naamkaran.",
+   "source": "Ada Derana",
+   "source_url": "https://adaderana.lk/news/252997",
+   "genuineness": "verified",
+   "outlets": [
+    "The Hindu",
+    "Ada Derana",
+    "Maldives Ledger"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-0722-01",
    "published_ist": "2026-12-09T05:36:00+05:30",
@@ -347,101 +436,6 @@
     "Al Jazeera",
     "The Times",
     "Arab News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1623-03",
-   "published_ist": "2026-12-04T21:20:00+05:30",
-   "headline": "China tunnel aag: 26 mare, 10 ghayal",
-   "detail": "Fujian ke Jikeng tunnel me truck ke tyre me aag lagne se 26 log mare gaye — sabhi ek hi bus ke yatri the; 10 ghayal hue aur truck aur bus ke driver samet 5 log giraftar kiye gaye.",
-   "category": "World",
-   "exam_angle": "China; road safety; tunnel fire — duniya ki sabse ghatak tunnel aag me se ek.",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2049333",
-   "genuineness": "verified",
-   "outlets": [
-    "Dawn",
-    "Manila Times",
-    "NHK",
-    "Xinhua"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1623-04",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Nvidia, Microsoft, OpenAI: AI agent consortium",
-   "detail": "Nvidia, Microsoft, OpenAI aur Notion ne Interoperable Context working group banaya — alag-alag AI agents ke beech data aur context share karne ke liye common standard banega, MCP jaise protocol par kaam hoga.",
-   "category": "World",
-   "exam_angle": "Interoperable Context working group; MCP; AI agents ke beech data sharing — AI governance ke liye ahem.",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316",
-   "genuineness": "verified",
-   "outlets": [
-    "Channel News Asia",
-    "Reuters",
-    "Bloomberg",
-    "Moneycontrol",
-    "SiliconANGLE"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1522-01",
-   "published_ist": "2026-12-08T14:45:00+05:30",
-   "headline": "Pakistan daava: Nimroz me 36 aatankwadi mare",
-   "detail": "Pakistan ke soochna mantri Attaullah Tarar ne kaha — 7-8 December ki raat Nimroz me hamle me 36 se zyada aatankwadi mare gaye, jinme Reko Diq hamle ka sargana Sudais Baloch bhi tha; Afghan adhikariyon ne pehle 3 suraksha karmi mare bataye the.",
-   "category": "World",
-   "exam_angle": "Operation Ghazab Lil Haq; Pakistan-Afghanistan seema tanav; Reko Diq khadan par hamla.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/pakistan-says-more-than-three-dozen-terrorists-killed-airstrikes-afghanistan-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Dawn",
-    "Geo TV"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1522-02",
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "headline": "Payco hack: 57 lakh users ka data leak",
-   "detail": "Dakshin Korea ki payment company NHN Payco ne bataya — cyber hamle me lagbhag 57 lakh users aur 3.6 lakh merchants ka data leak hua; naam, phone number aur bank account number shamil, login password aur card jankari surakshit rahi.",
-   "category": "World",
-   "exam_angle": "South Korea; fintech; data breach aur cyber suraksha.",
-   "source": "Yonhap",
-   "source_url": "https://m-en.yna.co.kr/view/AEN20261208005351320",
-   "genuineness": "verified",
-   "outlets": [
-    "Yonhap",
-    "Reuters",
-    "Korea Herald",
-    "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1522-03",
-   "published_ist": "2026-12-05T09:29:00+05:30",
-   "headline": "China ka Tianwen-2: kshudragrah se namuna liya",
-   "detail": "China ke Tianwen-2 ne 5 December ko Kamo'oalewa kshudragrah se namuna liya — America aur Japan ke baad aisa karne wala teesra desh; ye chattan chand ka tukda ho sakti hai.",
-   "category": "World",
-   "exam_angle": "Tianwen-2; Kamo'oalewa — prithvi ka quasi-moon; asteroid sample-return mission.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "Scientific American",
-    "Business Standard",
-    "EarthSky"
    ],
    "image": null,
    "image_credit": null
