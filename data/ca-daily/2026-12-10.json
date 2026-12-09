@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-10",
+ "date_hi": "10 December 2026",
+ "date_en": "10 December 2026",
+ "episodes": [
+  {
+   "episode": 220,
+   "video_hi": null,
+   "video_hinglish": null,
+   "capsules": [
+    {
+     "id": "ca-ep220-s1",
+     "headline_hi": "Sagarmala 2.0: ₹8,873 crore, bandargaah badlenge",
+     "headline_hinglish": "Sagarmala 2.0: ₹8,873 crore, bandargaah badlenge",
+     "detail_hi": "Cabinet ne Sagarmala 2.0 manzoor kiya, dus saal mein bandargaah aur samudri arthvyavastha mazboot hogi.",
+     "detail_hinglish": "Cabinet ne Sagarmala 2.0 manzoor kiya, dus saal mein bandargaah aur samudri arthvyavastha mazboot hogi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep220-s2",
+     "headline_hi": "Cyclone Kaani: teevr toofan ki chetavni",
+     "headline_hinglish": "Cyclone Kaani: teevr toofan ki chetavni",
+     "detail_hi": "IMD ne kaha Cyclone Kaani teevr toofan ban sakta hai, tatiya rajyon mein bhaari baarish ki chetavni hai.",
+     "detail_hinglish": "IMD ne kaha Cyclone Kaani teevr toofan ban sakta hai, tatiya rajyon mein bhaari baarish ki chetavni hai.",
+     "category_hi": "Disaster",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep220-s3",
+     "headline_hi": "AMCA: Bharat ka paanchvi peedhi fighter",
+     "headline_hinglish": "AMCA: Bharat ka paanchvi peedhi fighter",
+     "detail_hi": "Bharat Forge sangh ko swadeshi paanchvi peedhi ke ladaku viman ke prototype ka bada project mila.",
+     "detail_hinglish": "Bharat Forge sangh ko swadeshi paanchvi peedhi ke ladaku viman ke prototype ka bada project mila.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep220-s4",
+     "headline_hi": "Copra MSP: naariyal kisano ko rahat",
+     "headline_hinglish": "Copra MSP: naariyal kisano ko rahat",
+     "detail_hi": "Copra ka MSP badha — naariyal kisano ki jeb par seedha asar padega, 2027 season mein behtar daam milega.",
+     "detail_hinglish": "Copra ka MSP badha — naariyal kisano ki jeb par seedha asar padega, 2027 season mein behtar daam milega.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    },
+    {
+     "id": "ca-ep220-s5",
+     "headline_hi": "ADB: Bharat ki growth 7.1% hogi",
+     "headline_hinglish": "ADB: Bharat ki growth 7.1% hogi",
+     "detail_hi": "Asian Development Bank ne agle vitt varsh ke liye Bharat ki GDP growth ka anumaan 7 se badhakar 7.1% kiya.",
+     "detail_hinglish": "Asian Development Bank ne agle vitt varsh ke liye Bharat ki GDP growth ka anumaan 7 se badhakar 7.1% kiya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep220-mcq",
+    "q_hi": "Sagarmala 2.0 ke liye Cabinet ne kitni rashi manzoor ki?",
+    "q_hinglish": "Sagarmala 2.0 ke liye Cabinet ne kitni rashi manzoor ki?",
+    "options_hi": [
+     "₹30,000 crore",
+     "₹5,451 crore",
+     "₹8,873 crore",
+     "₹7,000 crore"
+    ],
+    "options_hinglish": [
+     "₹30,000 crore",
+     "₹5,451 crore",
+     "₹8,873 crore",
+     "₹7,000 crore"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
