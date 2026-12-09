@@ -1,6 +1,78 @@
 {
- "updated_ist": "2026-12-09T09:23:55+05:30",
+ "updated_ist": "2026-12-09T10:23:30+05:30",
  "items": [
+  {
+   "id": "world-20261209-1022-01",
+   "published_ist": "2026-12-09T10:01:00+05:30",
+   "headline": "South Korea: Chief Justice par mahaabhiyog",
+   "detail": "Dakshin Korea ki satta-dhari Democratic Party ne Supreme Court ke Chief Justice Cho Hee-dae ke khilaf mahaabhiyog prastav pesh kiya — desh ke itihaas me doosri baar; matdan Guruvaar ya Shukravaar ko hoga.",
+   "category": "World",
+   "exam_angle": "South Korea; Chief Justice Cho Hee-dae; mahaabhiyog; 2024 martial law; Lee Jae Myung.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/south-koreas-ruling-party-moves-impeach-top-judge-over-martial-law-fallout-2026-12-09/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Yonhap",
+    "Korea Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1022-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Germany: AfD ko pehli rajya sarkar",
+   "detail": "Germany ke Saxony-Anhalt me AfD ke Ulrich Siegmund 44 vote se rajya ke mukhyamantri bane — 1945 ke baad pehli baar koi dakshinpanthi party kisi German rajya ki sarkar chalayegi.",
+   "category": "World",
+   "exam_angle": "Germany; AfD; Saxony-Anhalt; Ulrich Siegmund; firewall; 1945 ke baad pehli baar.",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1022-03",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Britain: 16 se kam par social media ban",
+   "detail": "Britain ne ghoshna ki 26 May 2027 se 16 saal se kam umr ke bachche YouTube, Instagram, TikTok jaise lagbhag 200 social media platform par khata nahi rakh sakenge; Ofcom lagu karega.",
+   "category": "World",
+   "exam_angle": "UK; under-16 social media ban; Ofcom; Online Safety Act; 26 May 2027.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Channel News Asia",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1022-04",
+   "published_ist": "2026-12-07T22:02:00+05:30",
+   "headline": "Hormuz me do tanker par hamla, aag lagi",
+   "detail": "Hormuz Jal-damru me Somvaar ko do tanker par agyaat projectile se hamla hua — ek LNG tanker me aag lag gayi, saare chaalak-dal surakshit hain, paryavaran ko nuksan ki khabar nahi.",
+   "category": "World",
+   "exam_angle": "Strait of Hormuz; LNG tanker; UKMTO; Khasab, Oman; samudri suraksha.",
+   "source": "Anadolu Agency",
+   "source_url": "https://www.aa.com.tr/en/middle-east/lng-tanker-catches-fire-after-projectile-strike-in-strait-of-hormuz-off-oman/4151162",
+   "genuineness": "verified",
+   "outlets": [
+    "Anadolu Agency",
+    "Xinhua",
+    "Times of Israel"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-0922-01",
    "published_ist": "2026-12-09T06:00:00+05:30",
@@ -359,80 +431,6 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261208-1922-03",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "Britain: Ukraine ko Storm Shadow missile, January se",
-   "detail": "Pradhan Mantri Andy Burnham ne Zelenskyy ki London yatra ke dauran ghoshna ki — January 2027 se Ukraine ko Storm Shadow missile ka bada package milega; sankhya nahi batayi gayi.",
-   "category": "World",
-   "exam_angle": "Storm Shadow cruise missile; Britain-Ukraine raksha sahyog; Crimea Platform.",
-   "source": "Kyiv Independent",
-   "source_url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-   "genuineness": "verified",
-   "outlets": [
-    "Kyiv Independent",
-    "Moneycontrol",
-    "3News"
-   ],
-   "image": "../images/world/world-20261208-1922-03.jpg",
-   "image_credit": "Kyiv Independent"
-  },
-  {
-   "id": "world-20261208-1822-01",
-   "published_ist": "2026-12-08T18:22:00+05:30",
-   "headline": "Pentagon draft: shutdown par Ukraine madad band",
-   "detail": "Trump ki dhamki ke baad Pentagon ne draft memo taiyaar kiya — shutdown hua to Ukraine ko madad, khufiya jaankari aur hathiyar band honge, Europe se sainik wapas bulaye jayenge; memo abhi hastaksharit nahi hai.",
-   "category": "World",
-   "exam_angle": "US shutdown: Ukraine madad aur Europe sainik tainati par asar.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Wall Street Journal",
-    "CNN",
-    "Al Jazeera"
-   ],
-   "image": "../images/world/world-20261208-1822-01.jpg",
-   "image_credit": "Al Jazeera"
-  },
-  {
-   "id": "world-20261208-1822-02",
-   "published_ist": "2026-12-08T17:48:00+05:30",
-   "headline": "Houthi drone: Saudi gas station hamla, 4 ghayal",
-   "detail": "Yemen ke Houthi drone ne Khamis Mushait ke gas station ko nishana banaya, 4 log ghayal hue; Saudi hawani raksha ne paschimi hisse ki taraf aaya doosra drone giraya.",
-   "category": "World",
-   "exam_angle": "Houthi-Yemen sangharsh; Saudi suraksha aur Hormuz kshetra me tanaav.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Arab News",
-    "Al Jazeera",
-    "Gulf News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-1822-03",
-   "published_ist": "2026-12-08T18:22:00+05:30",
-   "headline": "Iran ne America se seedha sampark roka",
-   "detail": "Videsh mantri Abbas Araghchi ne kaha America se seedha sampark band, ab sirf madhyasthon se baat hogi; Up-rashtrapati Vance aur unki team se kootneeti ke liye taiyaar hain.",
-   "category": "World",
-   "exam_angle": "Iran-America kootneeti; Hormuz aur parmanu vaarta par asar.",
-   "source": "TRT World",
-   "source_url": "https://www.trtworld.com/article/faecf2006ce3",
-   "genuineness": "verified",
-   "outlets": [
-    "TRT World",
-    "Anadolu Agency",
-    "Al-Ahram"
-   ],
-   "image": "../images/world/world-20261208-1822-03.jpg",
-   "image_credit": "TRT World"
   }
  ]
 }
