@@ -1,6 +1,64 @@
 {
- "updated_ist": "2026-12-09T12:24:00+05:30",
+ "updated_ist": "2026-12-09T13:23:00+05:30",
  "items": [
+  {
+   "id": "world-20261209-1323-01",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Shutdown hua to Ukraine madad band",
+   "detail": "Pentagon ke draft memo ke mutabik shutdown par Ukraine ko har madad band hogi aur Europe se sainik hataye jayenge; Trump ne Somvaar ko dhamki di thi, Zelenskyy ne Helsinki me Russia par dabav badhane ki appeal ki.",
+   "category": "World",
+   "exam_angle": "America sarkar shutdown (12 Dec deadline); Pentagon draft memo; Ukraine madad; Europe me 76,000 sainik ki kanuni seema.",
+   "source": "AP",
+   "source_url": "https://www.theweek.in/wire-updates/international/2026/12/08/zelenskyy-urges-us-to-put-more-pressure-on-russia-after-trump-threatens-to-cut-aid-to-ukraine.html",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "Wall Street Journal",
+    "CNN",
+    "USA Today",
+    "Reuters"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1323-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "NYT ne Grok par mukadma kiya",
+   "detail": "New York Times ne Somvaar ko San Francisco court me SpaceXSI par mukadma kiya — Grok ko train karne ke liye bina anumati lakhon lekh istemal karne ka aarop; arabon dollar harjane aur model khatm karne ki mang.",
+   "category": "World",
+   "exam_angle": "AI copyright; NYT vs SpaceXSI/Grok; OpenAI-Microsoft par pehle se mukadma chal raha hai.",
+   "source": "Reuters",
+   "source_url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917464",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Engadget",
+    "TechCrunch",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1323-03",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "South Korea me pehli garbhpaat goli manzoor",
+   "detail": "South Korea ke drug regulator ne Budhvaar ko Mifegymiso ko manzoori di — 9 hafte tak ki garbhavastha ke liye; 2019 me court ne garbhpaat par pratibandh ko asanvaidhanik bataya tha.",
+   "category": "World",
+   "exam_angle": "Mifegymiso (mifepristone + misoprostol); 63 din ki seema; 2019 Constitutional Court faisla.",
+   "source": "Yonhap",
+   "source_url": "https://en.yna.co.kr/view/AEN20261209005152320",
+   "genuineness": "verified",
+   "outlets": [
+    "Yonhap",
+    "Channel News Asia",
+    "Korea Times",
+    "Chosun"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "category": "World",
    "detail": "America ke doot Kushner ne kaha, America, Ukraine, Europe aur NATO ke sainya pratinidhi aane wale dinon me Brussels me yuddh ke baad ki suraksha par baat karenge; Christmas se pehle badi kaidi-adla-badli ki ummeed hai.",
@@ -375,60 +433,6 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261209-0823-04",
-   "published_ist": "2026-12-09T07:04:00+05:30",
-   "headline": "Iran me eendhan bachane ko rashtriya chhutti",
-   "detail": "Iran ne Budhvaar 9 December ko rashtriya chhutti ghoshit ki — sarkari daftar band aur kakshayein online hongi, kyunki America ki nausena naakabandi aur sardiyon ki badhti maang se eendhan ki kami gehri ho gayi hai.",
-   "category": "World",
-   "exam_angle": "Iran-America tanaav; nausena naakabandi; oorja sankat; influenza aur eendhan bachat.",
-   "source": "Anadolu Agency",
-   "source_url": "https://www.aa.com.tr/en/middle-east/iran-says-to-close-government-offices-wednesday-to-curb-influenza-conserve-fuel/4151587",
-   "genuineness": "verified",
-   "outlets": [
-    "Anadolu Agency",
-    "Moneycontrol",
-    "NY Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0823-05",
-   "published_ist": "2026-12-09T12:00:00+05:30",
-   "headline": "Cyclone Kaani: Sri Lanka-Maldives par khatra",
-   "detail": "Bangal ki Khadi me chakravati toofan Kaani tez hokar Severe Cyclonic Storm banne ki ore hai — Sri Lanka me 23,700 se zyada log prabhavit hue aur toofan Maldives ki ore badh raha hai, 11 December ke aaspaas wahan se guzrega.",
-   "category": "World",
-   "exam_angle": "Cyclone Kaani; IMD; Bay of Bengal; Sri Lanka-Maldives; chakravat naamkaran.",
-   "source": "Ada Derana",
-   "source_url": "https://adaderana.lk/news/252997",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "Ada Derana",
-    "Maldives Ledger"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0722-01",
-   "published_ist": "2026-12-09T05:36:00+05:30",
-   "headline": "Houthi missile: Riyadh ke Kingdom Tower par hamla",
-   "detail": "Budhvaar subah Houthi missile ne Riyadh ke mashhoor Kingdom Tower ko nuksan pahunchaya; Saudi ne kaha uski havaai raksha ne 2 ballistic missile, 2 cruise missile aur 2 drone roke. Update: Saudi ne hamle me 13 logon ke ghayal hone ki pushti ki.",
-   "category": "World",
-   "exam_angle": "Houthi-Saudi sangharsh; Riyadh par tower hamle; Kingdom Centre.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "CNN",
-    "The Straits Times"
-   ],
-   "image": "../images/world/world-20261209-0722-01.jpg",
-   "image_credit": "CNN"
   }
  ]
 }
