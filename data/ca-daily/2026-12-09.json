@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 217,
+   "video_hi": "zhDSTkqfxBs",
+   "video_hinglish": "zhDSTkqfxBs",
+   "capsules": [
+    {
+     "id": "ca-ep217-s1",
+     "headline_hi": "26/11: Hafiz Saeed, Lakhvi bhagode ghoshit",
+     "headline_hinglish": "26/11: Hafiz Saeed, Lakhvi bhagode ghoshit",
+     "detail_hi": "NIA court ne 26/11 Mumbai hamle ke mamle mein saat aaropiyon ko bhagoda ghoshit kiya.",
+     "detail_hinglish": "NIA court ne 26/11 Mumbai hamle ke mamle mein saat aaropiyon ko bhagoda ghoshit kiya.",
+     "category_hi": "Security",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep217-s2",
+     "headline_hi": "Keralam mein private university bill pass",
+     "headline_hinglish": "Keralam mein private university bill pass",
+     "detail_hi": "Keralam Assembly ne vipaksh ke bahishkar ke beech Private Universities Bill pass kar diya.",
+     "detail_hinglish": "Keralam Assembly ne vipaksh ke bahishkar ke beech Private Universities Bill pass kar diya.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep217-s3",
+     "headline_hi": "Sindarov ne haraya Gukesh, khitab ke kareeb",
+     "headline_hinglish": "Sindarov ne haraya Gukesh, khitab ke kareeb",
+     "detail_hi": "Sindarov ne 12th baazi jeetkar World Chess Championship mein khitab ke kareeb pahunch gaye.",
+     "detail_hinglish": "Sindarov ne 12th baazi jeetkar World Chess Championship mein khitab ke kareeb pahunch gaye.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep217-s4",
+     "headline_hi": "Navi Mumbai Airport ko LEED Gold",
+     "headline_hinglish": "Navi Mumbai Airport ko LEED Gold",
+     "detail_hi": "Navi Mumbai Airport ko sustainable design ke liye LEED Gold certification mila.",
+     "detail_hinglish": "Navi Mumbai Airport ko sustainable design ke liye LEED Gold certification mila.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep217-s5",
+     "headline_hi": "SpiceJet ko mili saans, cash crunch jaari",
+     "headline_hinglish": "SpiceJet ko mili saans, cash crunch jaari",
+     "detail_hi": "Mantri Naidu ne kaha SpiceJet ko cash crunch se nikalne ke liye kuch samay diya gaya hai.",
+     "detail_hinglish": "Mantri Naidu ne kaha SpiceJet ko cash crunch se nikalne ke liye kuch samay diya gaya hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep217-mcq",
+    "q_hi": "Keralam Private Universities Bill kisne pass kiya?",
+    "q_hinglish": "Keralam Private Universities Bill kisne pass kiya?",
+    "options_hi": [
+     "Lok Sabha",
+     "Rajya Sabha",
+     "Keralam Assembly",
+     "Bharatiya Sansad"
+    ],
+    "options_hinglish": [
+     "Lok Sabha",
+     "Rajya Sabha",
+     "Keralam Assembly",
+     "Bharatiya Sansad"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
