@@ -812,6 +812,43 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261209-1722-01",
+   "published_ist": "2026-12-09T15:49:00+05:30",
+   "headline": "UK: July cyber hamle ke peeche Iran",
+   "detail": "Britain ke suraksha mantri Dan Jarvis ne kaha — July me duniya bhar ke industrial device par hue cyber hamle ke peeche 'highly likely' Iran ke sarkari actor the, ek British company bhi prabhavit hui; UK ne cyber raksha ke liye £2.5 billion ka plan bhi ghoshit kiya.",
+   "category": "World",
+   "exam_angle": "UK Cyber Action Plan; Iran; NCSC.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/uk-security-minister-says-iran-highly-likely-behind-cyberattack-july-2026-12-09/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AP",
+    "TRT World",
+    "The Times of India"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1722-02",
+   "published_ist": "2026-12-09T06:07:00+05:30",
+   "headline": "Apple, Cloudflare seva me gadbad",
+   "detail": "Budhvaar subah Apple ki App Store, Apple Music, Apple TV aur iTunes me gadbad aayi — Apple ne samasya mani, Downdetector par 2,000 se zyada shikayatein aayi; Cloudflare ne bade paimane par gadbad se inkaar kiya, dono ke judne ki pushti nahi hui.",
+   "category": "World",
+   "exam_angle": "Cloudflare; Apple; internet infrastructure.",
+   "source": "CNBC TV18",
+   "source_url": "https://www.cnbctv18.com/technology/apple-app-store-music-and-tv-hit-by-outage-as-downdetector-reports-surge-in-complaints-20051055.htm",
+   "genuineness": "verified",
+   "outlets": [
+    "CNBC TV18",
+    "WION",
+    "ET Now"
+   ],
+   "image": null,
+   "image_credit": null
   }
  ]
 }
