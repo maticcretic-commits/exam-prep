@@ -1,6 +1,78 @@
 {
- "updated_ist": "2026-12-09T17:23:06+05:30",
+ "updated_ist": "2026-12-09T18:24:04+05:30",
  "items": [
+  {
+   "id": "world-20261209-1822-01",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "Putin: Donetsk kabza ab pehli priority",
+   "detail": "Budhvaar ko General Staff pramukh Gerasimov se mulaqat me Putin ne kaha — Donetsk par poora kabza Moscow ki pehli priority hai, aur unhe yakeen hai Russia samay ke saath poora Zaporizhzhia bhi le lega; Ukraine ke paas Donetsk ka lagbhag 8% hissa hai.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine war; Donetsk; Zaporizhzhia.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Times Now"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1822-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Zelensky: saathi desh missile girayein",
+   "detail": "Zelensky ne saathi deshon se kaha — apne vimanon se paschimi Ukraine ke upar se guzarne wale Russian missile aur drone girayein, ye sirf raksha hai, hamla nahi; Ukraine ke purane F-16 lagbhag 80% cruise missile rok lete hain, par viman aur missile kam hain.",
+   "category": "World",
+   "exam_angle": "Ukraine air defence; NATO; F-16.",
+   "source": "Kyiv Independent",
+   "source_url": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
+   "genuineness": "verified",
+   "outlets": [
+    "Kyiv Independent",
+    "LIGA.net",
+    "LB.ua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1822-03",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Ocasio-Cortez 2028 me Senate ladengi",
+   "detail": "America ki Congress sadasya Alexandria Ocasio-Cortez ne ghoshna ki — ve 2028 me US Senate ka chunav ladengi, Chuck Schumer ki jagah, jinhone dobara na ladne ka faisla kiya hai; isse unke rashtrapati pad ki daud ki atkalen khatm ho gayin.",
+   "category": "World",
+   "exam_angle": "US Senate 2028; Schumer; Democrats.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/ocasio-cortez-says-she-will-run-us-senate-2028-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Wall Street Journal",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1822-04",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "CIA: China AI jaankari US tech ko",
+   "detail": "Washington Post ki report ke mutabik CIA ne China ki AI kshamataon par top-secret jaankari OpenAI, Anthropic, Google, Meta aur xAI jaisi badi American AI companies se share karni shuru ki hai — China ne is par gambhir chinta jatai hai.",
+   "category": "World",
+   "exam_angle": "CIA; US-China AI race; economic espionage.",
+   "source": "South China Morning Post",
+   "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Washington Post",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-1722-01",
    "published_ist": "2026-12-09T15:49:00+05:30",
@@ -372,80 +444,6 @@
     "Reuters",
     "The Straits Times",
     "Demócrata"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-1122-02",
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "headline": "NASA ka Mars Odyssey 25 saal baad band",
-   "detail": "NASA ne 7 December ko 2001 Mars Odyssey orbiter ko antim nirdesh bhejkar uska mission samapt kar diya — 25 saal se zyada chala yeh Mangal ke chaaron ore sabse lambe samay tak sakriya raha yaan hai; Perseverance rover ne 1 December se vigyaan kaam phir shuru kar diya.",
-   "category": "World",
-   "exam_angle": "Mars Odyssey; NASA; 2001 launch; reaction wheel; Perseverance rover.",
-   "source": "NASA",
-   "source_url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
-   "genuineness": "verified",
-   "outlets": [
-    "NASA",
-    "CNBC TV18",
-    "ScopeTrader"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-1122-03",
-   "published_ist": "2026-12-09T08:00:00+05:30",
-   "headline": "Claude se encryption todna ab mana",
-   "detail": "Anthropic ne Mangalvaar ko Claude ke istemal par rok lagayi — ab Claude se vyaapak roop se istemal hone wali cryptography todne ke naye tareeke vikasit nahi kiye ja sakenge; naye suraksha upaay Opus 5.5, Fable 5.2 aur Mythos 5.2 par lagu hain.",
-   "category": "World",
-   "exam_angle": "AI suraksha; Anthropic; Claude; cryptography; post-quantum cryptography; NSA.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "TechCrunch",
-    "Engadget",
-    "The Register"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-1122-04",
-   "published_ist": "2026-12-09T08:07:00+05:30",
-   "headline": "America ne Iran par naye pratibandh lagaye",
-   "detail": "America ke Vitt Mantri Scott Bessent ne Mangalvaar ko Iran ke tel vyapar se jude ek vaishvik shipping network par naye pratibandh lagaye — 11 vyakti aur 21 company nishane par, aur agle 100 din me dabaav aur badhane ki chetavni di.",
-   "category": "World",
-   "exam_angle": "Iran-America tanaav; Operation Economic Outcast; OFAC sanctions; Scott Bessent; tel pratibandh.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "The Statesman",
-    "The Thursday Times",
-    "Republic World"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-1022-01",
-   "published_ist": "2026-12-09T10:01:00+05:30",
-   "headline": "South Korea: Chief Justice par mahaabhiyog",
-   "detail": "Dakshin Korea ki satta-dhari Democratic Party ne Supreme Court ke Chief Justice Cho Hee-dae ke khilaf mahaabhiyog prastav pesh kiya — desh ke itihaas me doosri baar; matdan Guruvaar ya Shukravaar ko hoga.",
-   "category": "World",
-   "exam_angle": "South Korea; Chief Justice Cho Hee-dae; mahaabhiyog; 2024 martial law; Lee Jae Myung.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/south-koreas-ruling-party-moves-impeach-top-judge-over-martial-law-fallout-2026-12-09/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Yonhap",
-    "Korea Times"
    ],
    "image": null,
    "image_credit": null
