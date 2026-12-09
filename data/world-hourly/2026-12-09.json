@@ -382,6 +382,98 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261209-1122-01",
+   "published_ist": "2026-12-09T10:38:00+05:30",
+   "headline": "Court ne Venezuela TPS khatm karna galat bataya",
+   "detail": "America ki 9th Circuit appeals court ne Mangalvaar ko faisla diya — Trump prashasan ne 6 lakh Venezuela ke logon ka Temporary Protected Status galat tareeke se khatm kiya tha; faisla 7 din baad lagu hoga aur Supreme Court me appeal ki sambhavna hai.",
+   "category": "World",
+   "exam_angle": "US immigration; TPS; Venezuela; 9th Circuit; 6 lakh log; Kristi Noem.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "Demócrata"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1122-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "NASA ka Mars Odyssey 25 saal baad band",
+   "detail": "NASA ne 7 December ko 2001 Mars Odyssey orbiter ko antim nirdesh bhejkar uska mission samapt kar diya — 25 saal se zyada chala yeh Mangal ke chaaron ore sabse lambe samay tak sakriya raha yaan hai; Perseverance rover ne 1 December se vigyaan kaam phir shuru kar diya.",
+   "category": "World",
+   "exam_angle": "Mars Odyssey; NASA; 2001 launch; reaction wheel; Perseverance rover.",
+   "source": "NASA",
+   "source_url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+   "genuineness": "verified",
+   "outlets": [
+    "NASA",
+    "CNBC TV18",
+    "ScopeTrader"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1122-03",
+   "published_ist": "2026-12-09T08:00:00+05:30",
+   "headline": "Claude se encryption todna ab mana",
+   "detail": "Anthropic ne Mangalvaar ko Claude ke istemal par rok lagayi — ab Claude se vyaapak roop se istemal hone wali cryptography todne ke naye tareeke vikasit nahi kiye ja sakenge; naye suraksha upaay Opus 5.5, Fable 5.2 aur Mythos 5.2 par lagu hain.",
+   "category": "World",
+   "exam_angle": "AI suraksha; Anthropic; Claude; cryptography; post-quantum cryptography; NSA.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "TechCrunch",
+    "Engadget",
+    "The Register"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1122-04",
+   "published_ist": "2026-12-09T08:07:00+05:30",
+   "headline": "America ne Iran par naye pratibandh lagaye",
+   "detail": "America ke Vitt Mantri Scott Bessent ne Mangalvaar ko Iran ke tel vyapar se jude ek vaishvik shipping network par naye pratibandh lagaye — 11 vyakti aur 21 company nishane par, aur agle 100 din me dabaav aur badhane ki chetavni di.",
+   "category": "World",
+   "exam_angle": "Iran-America tanaav; Operation Economic Outcast; OFAC sanctions; Scott Bessent; tel pratibandh.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "The Statesman",
+    "The Thursday Times",
+    "Republic World"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0722-01",
+   "published_ist": "2026-12-09T05:36:00+05:30",
+   "headline": "Houthi missile: Riyadh ke Kingdom Tower par hamla",
+   "detail": "Budhvaar subah Houthi missile ne Riyadh ke mashhoor Kingdom Tower ko nuksan pahunchaya; Saudi ne kaha uski havaai raksha ne 2 ballistic missile, 2 cruise missile aur 2 drone roke. Update: Saudi ne hamle me 13 logon ke ghayal hone ki pushti ki.",
+   "category": "World",
+   "exam_angle": "Houthi-Saudi sangharsh; Riyadh par tower hamle; Kingdom Centre.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "The Straits Times"
+   ],
+   "image": "../images/world/world-20261209-0722-01.jpg",
+   "image_credit": "CNN"
   }
  ]
 }
