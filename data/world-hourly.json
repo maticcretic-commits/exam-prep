@@ -1,6 +1,93 @@
 {
- "updated_ist": "2026-12-09T11:22:00+05:30",
+ "updated_ist": "2026-12-09T12:24:00+05:30",
  "items": [
+  {
+   "category": "World",
+   "detail": "America ke doot Kushner ne kaha, America, Ukraine, Europe aur NATO ke sainya pratinidhi aane wale dinon me Brussels me yuddh ke baad ki suraksha par baat karenge; Christmas se pehle badi kaidi-adla-badli ki ummeed hai.",
+   "exam_angle": "Ukraine yuddh; kaidi-adla-badli; NATO; Brussels; Kushner-Witkoff.",
+   "genuineness": "verified",
+   "headline": "Brussels me Ukraine par sainya baithak",
+   "id": "world-20261209-1222-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "AFP",
+    "LIGA.net",
+    "TRT World"
+   ],
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/world/us-envoy-kushner-announces-us-europe-military-talks-on-ukraine-in-coming-days-3015732"
+  },
+  {
+   "category": "World",
+   "detail": "Naye adhyayan ke mutabik USAID katauti ke ek saal baad Zambia ke USAID wale ilaakon me HIV ilaaj par logon ki maut 26% badhi, lagbhag 625 zyada mautein; adhyayan abhi peer review se nahi guzra hai.",
+   "exam_angle": "USAID/PEPFAR katauti ka swasthya par asar; Zambia; HIV.",
+   "genuineness": "corroborated",
+   "headline": "Zambia me HIV maut 26% badhi",
+   "id": "world-20261209-1222-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "NPR",
+    "The Globe and Mail"
+   ],
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "source": "NPR",
+   "source_url": "https://www.whro.org/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts"
+  },
+  {
+   "category": "World",
+   "detail": "Poland ke abhiyojakon ne do Turkish nagrikon par Starlink station me aag lagane ka aarop lagaya; unka kehna hai ki ye Russian khufia seva ke ishare par todfod thi, doshiyon ko umr-kaid ho sakti hai.",
+   "exam_angle": "Hybrid warfare; todfod; Starlink; Poland; Russia.",
+   "genuineness": "corroborated",
+   "headline": "Poland: Starlink aag me do par aarop",
+   "id": "world-20261209-1222-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "RMF24",
+    "Polish National Prosecutor's Office"
+   ],
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "source": "Ukrainska Pravda",
+   "source_url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066733/"
+  },
+  {
+   "category": "World",
+   "detail": "Israel me Gadi Eisenkot ki nayi sarkar guruvaar dopahar Knesset me vishwas-mat ke baad shapath lene ki taiyaari me hai; isse Netanyahu ka karyakal khatm hoga.",
+   "exam_angle": "Israel ki rajneeti; netritva parivartan; Knesset.",
+   "genuineness": "verified",
+   "headline": "Israel: Eisenkot sarkar guruvaar shapath legi",
+   "id": "world-20261209-1222-04",
+   "image": "../images/world/world-20261209-1222-04.jpg",
+   "image_credit": "Clema12, CC BY-SA 4.0 (Wikimedia Commons)",
+   "outlets": [
+    "The Times of Israel",
+    "The Jerusalem Post",
+    "Le Temps"
+   ],
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "source": "The Times of Israel",
+   "source_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
+  },
+  {
+   "category": "World",
+   "detail": "America ke Nyay Vibhag ka Boeing 757 mangalvaar ko teen din me doosri baar Moscow aur St Petersburg gaya; uddeshya aur yaatriyon ke baare me koi jaankari nahi hai.",
+   "exam_angle": null,
+   "genuineness": "corroborated",
+   "headline": "America ka sarkari viman doosri baar Moscow",
+   "id": "world-20261209-1222-05",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Associated Press",
+    "Reuters"
+   ],
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "source": "Associated Press",
+   "source_url": "https://www.etvbharat.com/en/international/us-government-plane-reported-in-russia-for-the-second-time-in-3-days-enn26120900752"
+  },
   {
    "id": "world-20261209-1122-01",
    "published_ist": "2026-12-09T10:38:00+05:30",
@@ -342,96 +429,6 @@
    ],
    "image": "../images/world/world-20261209-0722-01.jpg",
    "image_credit": "CNN"
-  },
-  {
-   "id": "world-20261209-0722-02",
-   "published_ist": "2026-12-08T22:29:00+05:30",
-   "headline": "Nigeria: rajyon ko apni police ka adhikar",
-   "detail": "Rashtrapati Bola Tinubu ne 8 December ko samvidhan sanshodhan par hastakshar kiye — ab Nigeria ke 36 rajya apni police bana sakenge, jabki kendriya police bhi jaari rahegi.",
-   "category": "World",
-   "exam_angle": "Nigeria; rajya police; samvidhan sanshodhan; 36 me se 28 rajya vidhansabhaon ki manzoori.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/africa/nigerias-tinubu-signs-state-police-amendment-bill-into-law-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Punch",
-    "TheCable"
-   ],
-   "image": "../images/world/world-20261209-0722-02.jpg",
-   "image_credit": "Nosa Asem, CC BY-SA 4.0"
-  },
-  {
-   "id": "world-20261209-0722-03",
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "headline": "America: Nvidia chip China bhejne ka aarop",
-   "detail": "America ke Nyay Vibhag ne Chinese vyapari Shuwei Shao par aarop lagaya — unhone Megaspeed ke liye Nvidia AI chip wale server China bhejne ki sajish rachi; mamle me $2.5 arab ke server shamil bataye gaye.",
-   "category": "World",
-   "exam_angle": "America-China chip tanaav; niryat niyantran; Megaspeed; Super Micro.",
-   "source": "USA Today",
-   "source_url": "https://www.usatoday.com/story/news/politics/2026/12/08/nvidia-megaspeed-china-doj-indictment/93146317007/",
-   "genuineness": "verified",
-   "outlets": [
-    "USA Today",
-    "Reuters",
-    "AP"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-2222-01",
-   "published_ist": "2026-12-07T12:00:00+05:30",
-   "headline": "UN ne UNRWA ka mandate 2029 tak badhaya",
-   "detail": "UN Mahasabha ne 148-11 vote se UNRWA ka mandate 30 June 2029 tak badhaya — 60 lakh se zyada Palestine sharanarthiyon ke liye shiksha, swasthya aur rahat sevaein jaari rahengi.",
-   "category": "World",
-   "exam_angle": "UNRWA; UN Mahasabha prastav; 148-11-20 matdan; mandate 30 June 2029 tak.",
-   "source": "Anadolu Agency",
-   "source_url": "https://www.aa.com.tr/en/world/un-general-assembly-adopts-resolution-reaffirming-support-for-unrwa/4150910",
-   "genuineness": "verified",
-   "outlets": [
-    "Anadolu Agency",
-    "WAFA",
-    "Al-Quds"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261208-2222-02",
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "headline": "China-Russia: UN me sahyog aur gehra hoga",
-   "detail": "Beijing me Wang Yi aur Sergei Shoigu ki baatchit ke baad China aur Russia ne UN aur anya manchon par videsh neeti sahyog aur suraksha sahyog gehra karne par sahmati jatai.",
-   "category": "World",
-   "exam_angle": "China-Russia ranneetik suraksha paramarsh (21st round); Wang Yi; Sergei Shoigu; SCO, BRICS.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Xinhua"
-   ],
-   "image": "../images/world/world-20261208-2222-02.jpg",
-   "image_credit": "Channel News Asia"
-  },
-  {
-   "id": "world-20261208-2222-03",
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "headline": "Gaza sardi-baarish: ek mahine me 13 mare",
-   "detail": "Gaza Swasthya Mantralaya ne Mangalvaar ko bataya — pichle mahine me sardi aur baarish se 13 log mare, jinme 10 ki maut thand se hui; 1,03,600 se zyada tent pehle hi kharab ho chuke hain.",
-   "category": "World",
-   "exam_angle": "Gaza manaviya sankat; sardi me visthapit; UN shelter sahayata.",
-   "source": "Anadolu Agency",
-   "source_url": "https://www.aa.com.tr/en/middle-east/severe-weather-kills-13-palestinians-in-gaza-in-a-month-health-ministry-says/4151594",
-   "genuineness": "verified",
-   "outlets": [
-    "Anadolu Agency",
-    "Haaretz",
-    "The Guardian",
-    "Reuters"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ]
 }
