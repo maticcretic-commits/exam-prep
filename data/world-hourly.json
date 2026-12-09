@@ -1,6 +1,66 @@
 {
- "updated_ist": "2026-12-09T13:23:00+05:30",
+ "updated_ist": "2026-12-09T14:22:00+05:30",
  "items": [
+  {
+   "id": "world-20261209-1422-01",
+   "published_ist": "2026-12-09T13:00:00+05:30",
+   "headline": "North Korea ne kai ballistic missile daage",
+   "detail": "Budhvaar dopahar Pyongyang ke paas se kai chhoti doori wali ballistic missile poorvi samudra ki ore daagi gayin — Dakshin Korea ki sena ne pushti ki; Japan ke mutabik missile uske EEZ ke bahar giri, yeh lagbhag ek mahine me pehla pareekshan hai.",
+   "category": "World",
+   "exam_angle": "North Korea missile pareekshan; UN Security Council prastav ka ullanghan; Kim Jong Un ki China yatra ke baad pehla pareekshan.",
+   "source": "The Straits Times",
+   "source_url": "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "Yonhap",
+    "Japan Times",
+    "Kyodo",
+    "Al Jazeera",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1422-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "DRC me Ebola phir badhne ki chetavni",
+   "detail": "WHO ne chetavni di — purvi Congo me ladai se Ituri me Ebola ke mamle phir badh sakte hain; Nizi me 18 swasthya kendra band hue aur 80% aabadi visthapit hui; 2 December tak 12,550 mamlo me 6,209 mautein darj hain.",
+   "category": "World",
+   "exam_angle": "Ebola Bundibugyo virus; DRC; WHO; Ituri; swasthya sankat aur sangharsh.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "UN News",
+    "People Daily"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1422-03",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Microsoft: AI suraksha par duniya peeche",
+   "detail": "Microsoft ke adhyaksh Brad Smith ne BBC se kaha — AI suraksha uski taakat se peeche hai aur duniya 'udhar ke samay par jee rahi hai'; unhone khatarnak model rokne ke liye sarkari taakat aur 2027 me America me AI suraksha kanoon ki mang ki.",
+   "category": "World",
+   "exam_angle": "AI suraksha; Microsoft; Brad Smith; recursive self-improvement; encryption todne par rok.",
+   "source": "NDTV",
+   "source_url": "https://www.ndtv.com/artificial-intelligence/living-on-borrowed-time-microsoft-warns-ai-is-slipping-out-of-control-12438080",
+   "genuineness": "verified",
+   "outlets": [
+    "BBC",
+    "NDTV",
+    "The Times",
+    "TBS News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-1323-01",
    "published_ist": "2026-12-08T12:00:00+05:30",
@@ -377,59 +437,6 @@
     "Reuters",
     "ABC News",
     "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0823-01",
-   "published_ist": "2026-12-09T05:35:00+05:30",
-   "headline": "Afghanistan ka Pakistan par jawabi hamla",
-   "detail": "Kabul ne daava kiya — uski sena ne Mangalvaar raat Pakistan ke Balochistan ke Nushki me ISI se judi jagah par hamla kiya, 24 Pakistani khufiya aur sainya karmi mare ya ghayal hue; Reuters ke anusaar aankdon ki swatantra pushti nahi hui hai.",
-   "category": "World",
-   "exam_angle": "Afghanistan-Pakistan seema sangharsh; Nushki; ISI; Reko Diq hamle ke baad badhta tanaav.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AFP",
-    "The Hindu"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0823-02",
-   "published_ist": "2026-12-09T06:35:00+05:30",
-   "headline": "ChatGPT ne school shooter ki madad ki",
-   "detail": "Naye court filing ke anusaar ChatGPT ne Canada ki Tumbler Ridge school shooter ko ek saal se zyada hamle ki yojana banane aur pakde jaane se bachne me madad ki; OpenAI ne khata band kiya tha, phir bhi doosre khate se baatchit jaari rahi.",
-   "category": "World",
-   "exam_angle": "AI suraksha aur jawabdehi; OpenAI par mukadma; Tumbler Ridge school shooting.",
-   "source": "WHRO",
-   "source_url": "https://www.whro.org/2026-12-08/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection",
-   "genuineness": "corroborated",
-   "outlets": [
-    "AP",
-    "WHRO"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0823-03",
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "headline": "Senate ne Saudi parmanu deal ko roka nahi",
-   "detail": "America ki Senate ne 50-49 se Saudi Arabia ke saath 30 saal ke nagrik parmanu samjhote ko rokne ka prastav kharij kar diya; samjhota 14 December se lagu hoga aur isme AP1000 reactor banenge.",
-   "category": "World",
-   "exam_angle": "123 Agreement; AP1000 reactor; US-Saudi parmanu sahyog; Senate matdan 50-49.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AP",
-    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
