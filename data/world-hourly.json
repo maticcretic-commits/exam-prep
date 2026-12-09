@@ -1,6 +1,44 @@
 {
- "updated_ist": "2026-12-09T18:24:04+05:30",
+ "updated_ist": "2026-12-09T19:25:19+05:30",
  "items": [
+  {
+   "id": "world-20261209-1925-01",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "Zelensky: Trump jeet nahi chaahte",
+   "detail": "Politico ko interview me Zelensky ne kaha — Trump prashasan Ukraine ki jeet nahi chahta, kyunki woh jeet ko badhaava (escalation) manta hai; America ke paas Putin ko rokne ki taakat hai, par raajnaitik ichha nahi.",
+   "category": "World",
+   "exam_angle": "Ukraine yuddh; America-Ukraine sambandh; Politico interview; Patriot missile me deri.",
+   "source": "CNN",
+   "source_url": "https://www.cnn.com/2026/12/09/europe/ukraine-war-zelensky-trump-relationship-intl?cid=external-feeds_iluminar_meta",
+   "genuineness": "verified",
+   "outlets": [
+    "Politico",
+    "CNN",
+    "Anadolu Agency",
+    "Kyiv Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1925-02",
+   "published_ist": "2026-12-09T12:00:00+05:30",
+   "headline": "UK: Iran ke liye jasusi ka aarop",
+   "detail": "Britain me dohari nagrikta wale Siavash Rastinifard par aarop — unhone May 2025 se March 2026 tak Iran ke liye Foreign Office karmiyon ki nigrani ki; Videsh Mantri Miliband ne Iran ke rajdoot ko bulaya.",
+   "category": "World",
+   "exam_angle": "UK National Security Act 2023; Iran; jasoosi; Foreign Office.",
+   "source": "The Times",
+   "source_url": "https://www.thetimes.com/uk/crime/article/man-charged-spying-iran-bcfk53q0q",
+   "genuineness": "verified",
+   "outlets": [
+    "Crown Prosecution Service",
+    "The Times",
+    "Arab News",
+    "The National"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-1822-01",
    "published_ist": "2026-12-09T12:00:00+05:30",
@@ -412,41 +450,6 @@
    "published_ist": "2026-12-08T12:00:00+05:30",
    "source": "The Times of Israel",
    "source_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
-  },
-  {
-   "category": "World",
-   "detail": "America ke Nyay Vibhag ka Boeing 757 mangalvaar ko teen din me doosri baar Moscow aur St Petersburg gaya; uddeshya aur yaatriyon ke baare me koi jaankari nahi hai.",
-   "exam_angle": null,
-   "genuineness": "corroborated",
-   "headline": "America ka sarkari viman doosri baar Moscow",
-   "id": "world-20261209-1222-05",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Associated Press",
-    "Reuters"
-   ],
-   "published_ist": "2026-12-08T12:00:00+05:30",
-   "source": "Associated Press",
-   "source_url": "https://www.etvbharat.com/en/international/us-government-plane-reported-in-russia-for-the-second-time-in-3-days-enn26120900752"
-  },
-  {
-   "id": "world-20261209-1122-01",
-   "published_ist": "2026-12-09T10:38:00+05:30",
-   "headline": "Court ne Venezuela TPS khatm karna galat bataya",
-   "detail": "America ki 9th Circuit appeals court ne Mangalvaar ko faisla diya — Trump prashasan ne 6 lakh Venezuela ke logon ka Temporary Protected Status galat tareeke se khatm kiya tha; faisla 7 din baad lagu hoga aur Supreme Court me appeal ki sambhavna hai.",
-   "category": "World",
-   "exam_angle": "US immigration; TPS; Venezuela; 9th Circuit; 6 lakh log; Kristi Noem.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "The Straits Times",
-    "Demócrata"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ]
 }
