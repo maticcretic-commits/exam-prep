@@ -1,6 +1,84 @@
 {
-  "updated_ist": "2026-12-08T22:24:00+05:30",
+  "updated_ist": "2026-12-09T06:24:00+05:30",
   "items": [
+    {
+      "id": "world-20261209-0624-01",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "NASA Roman telescope ki pehli tasveerein",
+      "detail": "NASA ne Somvaar ko Nancy Grace Roman Space Telescope ki pehli saat tasveerein jaari ki — Carina Nebula aur Akashganga ke kendra samet, sabse badi tasveer 10 arab pixel ki hai aur iska nazariya Hubble se 100 guna bada hai.",
+      "category": "World",
+      "exam_angle": "Nancy Grace Roman Space Telescope; dark energy/dark matter; Hubble se 100 guna bada field of view; 10 arab pixel mosaic.",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "genuineness": "verified",
+      "outlets": [
+        "NASA",
+        "Al Jazeera",
+        "National Geographic",
+        "Spaceflight Now"
+      ],
+      "image": "../images/world/world-20261209-0624-01.jpg",
+      "image_credit": "NASA"
+    },
+    {
+      "id": "world-20261209-0624-02",
+      "published_ist": "2026-12-07T12:00:00+05:30",
+      "headline": "Nigeria Ebola-mukt ghoshit, 42 din bina case",
+      "detail": "Nigeria ke Swasthya Mantri ne Somvaar ko ghoshna ki — iklaute imported case ke 42 din baad koi naya sankraman nahi, WHO ke niyam ke mutabik desh Ebola-mukt hai; 62 sampark me aaye logon me koi sankraman nahi mila.",
+      "category": "World",
+      "exam_angle": "Ebola; WHO 42-din niyam; Bundibugyo virus; NCDC; 62 contacts, koi secondary transmission nahi.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/nigeria-declared-ebola-free-after-no-new-cases-3015590",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "WHO",
+        "Arab News",
+        "Reuters",
+        "UN News"
+      ],
+      "image": "../images/world/world-20261209-0624-02.jpg",
+      "image_credit": "CDC/Cynthia Goldsmith (public domain)"
+    },
+    {
+      "id": "world-20261209-0624-03",
+      "published_ist": "2026-12-06T12:00:00+05:30",
+      "headline": "MH370 ki khoj 12 saal baad phir shuru",
+      "detail": "Malaysia Airlines ki flight MH370 ki khoj Ravivaar 6 December se dakshini Hind Mahasagar me phir shuru hui — Ocean Infinity ka jahaaz Armada 86-05 15,000 varg km me khoj karega, 239 log 2014 se lapata hain.",
+      "category": "World",
+      "exam_angle": "MH370; Ocean Infinity; Armada 86-05; no-find-no-fee $70 million; dakshini Hind Mahasagar.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Al Jazeera",
+        "The Hindu",
+        "Reuters"
+      ],
+      "image": "../images/world/world-20261209-0624-03.jpg",
+      "image_credit": "Aeroprints.com, CC BY-SA 3.0"
+    },
+    {
+      "id": "world-20261209-0624-04",
+      "published_ist": "2026-12-06T12:00:00+05:30",
+      "headline": "Houthi drone: Riyadh ke Faisaliah Tower par hamla",
+      "detail": "Yemen ke Houthi vidrohiyon ne Ravivaar ko Riyadh ke mashhoor Al Faisaliah Tower par drone hamla kiya — halka nuksaan hua, koi ghayal nahi; hamla Sanaa par Saudi hamle ke badle me tha.",
+      "category": "World",
+      "exam_angle": "Houthi; Saudi-led coalition; Al Faisaliah Tower; Riyadh; Yemen sangharsh.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Channel News Asia",
+        "Haaretz",
+        "Arab News",
+        "South China Morning Post"
+      ],
+      "image": "../images/world/world-20261209-0624-04.jpg",
+      "image_credit": "Stefwehn, CC BY-SA 4.0"
+    },
     {
       "id": "world-20261208-2222-01",
       "published_ist": "2026-12-07T12:00:00+05:30",
@@ -369,81 +447,6 @@
         "Reuters",
         "Korea Herald",
         "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1522-03",
-      "published_ist": "2026-12-05T09:29:00+05:30",
-      "headline": "China ka Tianwen-2: kshudragrah se namuna liya",
-      "detail": "China ke Tianwen-2 ne 5 December ko Kamo'oalewa kshudragrah se namuna liya — America aur Japan ke baad aisa karne wala teesra desh; ye chattan chand ka tukda ho sakti hai.",
-      "category": "World",
-      "exam_angle": "Tianwen-2; Kamo'oalewa — prithvi ka quasi-moon; asteroid sample-return mission.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "The Hindu",
-        "Scientific American",
-        "Business Standard",
-        "EarthSky"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1522-04",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "World Bank: Myanmar ki growth sirf 1%",
-      "detail": "World Bank ne Myanmar ki 2026-27 growth ka anuman 2% se ghata kar 1% kiya — tel ki keemat 57% badhi, gareeb parivaron ki khareed shakti par sabse zyada asar.",
-      "category": "World",
-      "exam_angle": "World Bank Myanmar Economic Monitor; grih yuddh aur El Nino se arthvyavastha par asar.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/fuel-costs-conflict-weigh-myanmar-world-bank-cuts-growth-forecast-2026-12-08/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Channel News Asia",
-        "DVB",
-        "The Business Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1522-05",
-      "published_ist": "2026-12-08T17:52:00+05:30",
-      "headline": "AfD: Siegmund Saxony-Anhalt ke premier bane",
-      "detail": "Germany ke Saxony-Anhalt me AfD ke Ulrich Siegmund dusre daur me 44 vote lekar premier ban gaye aur shapath li — WWII ke baad pehli baar kattar-dakshinpanthi party kisi German rajya ki sarkar chalayegi; pehle daur me unhe 41 vote mile the. Corrected: pehle daur ke baad dusra daur usi din hua aur Siegmund jeet gaye.",
-      "category": "World",
-      "exam_angle": "AfD; Germany ki rajneeti; WWII ke baad pehli baar kattar-dakshinpanthi rajya sarkar.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "BBC",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261208-1422-01",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Pakistan hawai hamla: Nimroz me 3 jawan mare",
-      "detail": "Afghan adhikariyon ke mutabik Pakistani ladaku vimanon ne somvaar raat Nimroz prant ki suraksha chauki par hamla kiya; 3 suraksha karmi mare aur 4 ghayal hue. Pakistan ne hamle ki pushti nahi ki hai.",
-      "category": "World",
-      "exam_angle": "Pakistan-Afghanistan seema tanav; Reko Diq khadan par hamle ke baad badlaav.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "South China Morning Post"
       ],
       "image": null,
       "image_credit": null
