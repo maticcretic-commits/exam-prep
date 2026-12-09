@@ -1,6 +1,63 @@
 {
- "updated_ist": "2026-12-09T14:22:00+05:30",
+ "updated_ist": "2026-12-09T15:22:00+05:30",
  "items": [
+  {
+   "id": "world-20261209-1522-01",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Cuba: America hawai ghuspaith roke",
+   "detail": "Cuba ne Mangalvaar ko America se kaha — Havana par 4 December ko halke viman se parche giraye jaane ke baad woh aur ghuspaith bardasht nahi karega; America ne jaanch ki baat kahi hai.",
+   "category": "World",
+   "exam_angle": "Cuba-America tanaav; Chicago Convention 1944; hawai kshetra ullanghan.",
+   "source": "The Week",
+   "source_url": "https://www.theweek.in/wire-updates/international/2026/12/08/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace.html",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "Anadolu Agency",
+    "The Hindu",
+    "The Print"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1522-02",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Pakistan: KP me Governor's Rule do mahine badha",
+   "detail": "Pakistan ki sansad ne Mangalvaar ko Khyber Pakhtunkhwa me Governor's Rule do mahine aur badhane ka prastav pass kiya — ab yeh 11 February 2027 tak chalega; vipaksh ne virodh kiya.",
+   "category": "World",
+   "exam_angle": "Pakistan; Khyber Pakhtunkhwa; Governor's Rule; Article 234; 11 October 2026 se lagu.",
+   "source": "Dawn",
+   "source_url": "https://www.dawn.com/news/2049855/joint-parliament-session-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
+   "genuineness": "verified",
+   "outlets": [
+    "Dawn",
+    "Express Tribune",
+    "Geo News",
+    "Dunya News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-1522-03",
+   "published_ist": "2026-12-08T12:00:00+05:30",
+   "headline": "Ukraine hamle me kam se kam 5 mare",
+   "detail": "Mangalvaar ko Russia ke hamle me Ukraine me kam se kam 5 log mare gaye — Vinnytsia ke paas 3 ki maut hui aur Poltava me ek unchi imarat par drone hamle me 8 log ghayal hue, jinme ek bachcha bhi hai.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh; Vinnytsia; Poltava; nagrik nuksan.",
+   "source": "AP",
+   "source_url": "https://www.theweek.in/wire-updates/international/2026/12/08/zelenskyy-urges-us-to-put-more-pressure-on-russia-after-trump-threatens-to-cut-aid-to-ukraine.html",
+   "genuineness": "verified",
+   "outlets": [
+    "AP",
+    "Ukrinform",
+    "dpa",
+    "Korea Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261209-1422-01",
    "published_ist": "2026-12-09T13:00:00+05:30",
@@ -173,7 +230,7 @@
   },
   {
    "category": "World",
-   "detail": "Israel me Gadi Eisenkot ki nayi sarkar guruvaar dopahar Knesset me vishwas-mat ke baad shapath lene ki taiyaari me hai; isse Netanyahu ka karyakal khatm hoga.",
+   "detail": "Israel me Gadi Eisenkot ki nayi sarkar guruvaar dopahar 2 baje Knesset me vishwas-mat ke baad shapath lene ki taiyaari me hai; Netanyahu ne Budhvaar ko Knesset ke bahar virodh ka aahwan kiya hai, isse unka karyakal khatm hoga.",
    "exam_angle": "Israel ki rajneeti; netritva parivartan; Knesset.",
    "genuineness": "verified",
    "headline": "Israel: Eisenkot sarkar guruvaar shapath legi",
@@ -384,58 +441,6 @@
     "Reuters",
     "Al Jazeera",
     "The Hindu",
-    "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0922-03",
-   "published_ist": "2026-12-09T06:30:00+05:30",
-   "headline": "US House: China ko AI chip par sakht rok",
-   "detail": "US House ne 4,000 se zyada page ke saalana raksha bill ka text jaari kiya; isme Blackwell-class AI chip ki China ko bikri par 18 mahine ki rok, chipon ki location tracking aur Chinese gaadiyon par 2042 tak pratibandh shamil hai.",
-   "category": "World",
-   "exam_angle": "NDAA FY2027; AI Overwatch Act; chip export control; MATCH Act; China-US tech sangharsh.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Bloomberg"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0922-04",
-   "published_ist": "2026-12-09T07:00:00+05:30",
-   "headline": "Zaporizhzhia hamle me 7 ghayal",
-   "detail": "Budhvaar subah Russia ke hamle me Ukraine ke Zaporizhzhia sheher ke Zavodskyi jile me 7 log ghayal hue aur gharon ko nuksan pahuncha; sthaniya governor ke mutabik aankde hain, Reuters ne swatantra pushti nahi ki hai.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia; nagrik nuksan.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/russian-strikes-injure-seven-people-ukraines-zaporizhzhia-official-says-2026-12-09/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Kyiv Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261209-0922-05",
-   "published_ist": "2026-12-09T07:30:00+05:30",
-   "headline": "Australia: AI-hack lehar me 50 lakh data leak",
-   "detail": "Australia Post ke hack me 50 lakh grahakon ka data leak hua, jabki Woolworths par ek hafte me do hamle hue jinse 1.4 crore grahak prabhavit hue; attorney-general ne kaha AI se chalne wali hack-lehar ek global samasya hai.",
-   "category": "World",
-   "exam_angle": "Cybersecurity; AI-driven cyberattacks; data breach; Australia Post.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/legal/government/australia-becomes-latest-victim-global-wave-ai-cyberattacks-2026-12-09/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "ABC News",
     "Channel News Asia"
    ],
    "image": null,
