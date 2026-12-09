@@ -1130,5 +1130,80 @@
     ],
     "image": "../images/world/world-20261209-2122-04.jpg",
     "image_credit": "TRT World"
+  },
+  {
+    "id": "world-20261209-2222-01",
+    "published_ist": "2026-12-09T12:00:00+05:30",
+    "headline": "Iran me ek din ka shutdown",
+    "detail": "Flu ke badhte mamle aur gas ki kami ke chalte Iran ne Budhvaar ko sarkari daftar band kiye aur school-college online kar diye, jabki bank aur suraksha sevaayein jaari rahi.",
+    "category": "World",
+    "exam_angle": "Iran ke paas duniya ka doosra sabse bada gas bhandar hai, phir bhi yuddh aur pratibandh se kami — urja sankat ka mamla.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "CNN",
+      "Moneycontrol"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261209-2222-02",
+    "published_ist": "2026-12-09T12:00:00+05:30",
+    "headline": "Toofan Kaani: Maldives ki taraf badh raha",
+    "detail": "Chakravat Kaani shaam tak gambhir toofan ban sakta hai aur 11 December ki shaam ko 110-120 kmph ki hawa ke saath Maldives ko paar karega — Maldives ne White Alert jaari kiya hai.",
+    "category": "World",
+    "exam_angle": "IMD; toofano ke naam WMO/ESCAP panel deta hai — Kaani naam Maldives ne sujhaya tha.",
+    "source": "Deccan Herald",
+    "source_url": "https://www.deccanherald.com/india/cyclone-kaani-live-updates-likely-to-intensify-into-severe-storm-by-today-evening-4247565",
+    "genuineness": "verified",
+    "outlets": [
+      "Deccan Herald",
+      "The Hindu",
+      "Outlook",
+      "The New Indian Express"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261209-2222-03",
+    "published_ist": "2026-12-08T12:00:00+05:30",
+    "headline": "Australia me China ke liye jasusi, giraftari",
+    "detail": "Sydney me 40 saal ke ek vyakti ko China ki khufiya agency ke liye Hong Kong samarthak aur bade adhikariyon par jaankari jama karne ke aarop me giraftar kiya gaya.",
+    "category": "World",
+    "exam_angle": "Foreign interference kanoon; Australia-China sambandh aur jasusi ka mamla.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Associated Press",
+      "The Wall Street Journal",
+      "The Straits Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261209-2222-04",
+    "published_ist": "2026-12-09T12:00:00+05:30",
+    "headline": "Israel: Eisenkot sarkar par kal vote",
+    "detail": "Gadi Eisenkot ne kattarpanthi UTJ party se samjhauta kar liya hai, aur Knesset Guruvaar ko unki sarkar par vishwas mat karegi — jeetne par Netanyahu ki jagah lenge.",
+    "category": "World",
+    "exam_angle": "Israel me gathbandhan sarkar aur Knesset me vishwas mat ki prakriya.",
+    "source": "The Times of Israel",
+    "source_url": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/",
+    "genuineness": "verified",
+    "outlets": [
+      "The Times of Israel",
+      "Reuters",
+      "Al Arabiya",
+      "Arab News"
+    ],
+    "image": "../images/world/world-20261209-2222-04.jpg",
+    "image_credit": "Ronen Horesh, CC BY-SA 4.0 (Wikimedia Commons)"
   }
 ]
