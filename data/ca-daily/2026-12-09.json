@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 218,
+   "video_hi": "SI4BCEUCPfA",
+   "video_hinglish": "SI4BCEUCPfA",
+   "capsules": [
+    {
+     "id": "ca-ep218-s1",
+     "headline_hi": "Telangana mein Nipah, 6 mautein",
+     "headline_hinglish": "Telangana mein Nipah, 6 mautein",
+     "detail_hi": "Telangana mein Nipah se 6 mautein, 427 sandigdh mamle saamne aaye.",
+     "detail_hinglish": "Telangana mein Nipah se 6 mautein, 427 sandigdh mamle saamne aaye.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep218-s2",
+     "headline_hi": "AMCA: Bharat Forge ko ₹15,000 crore deal",
+     "headline_hinglish": "AMCA: Bharat Forge ko ₹15,000 crore deal",
+     "detail_hi": "Paanchvi peedhi ke ladaku viman ke vikas ke liye Bharat Forge sangh ko theka mila.",
+     "detail_hinglish": "Paanchvi peedhi ke ladaku viman ke vikas ke liye Bharat Forge sangh ko theka mila.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep218-s3",
+     "headline_hi": "Bharat-Canada CEPA: $50 billion lakshya",
+     "headline_hinglish": "Bharat-Canada CEPA: $50 billion lakshya",
+     "detail_hi": "2030 tak dwipakshiya vyapar 50 billion dollar tak le jaane par sahmati bani.",
+     "detail_hinglish": "2030 tak dwipakshiya vyapar 50 billion dollar tak le jaane par sahmati bani.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep218-s4",
+     "headline_hi": "Bengal mein 12 saal baad panchayat bharti",
+     "headline_hinglish": "Bengal mein 12 saal baad panchayat bharti",
+     "detail_hi": "Rajya Lok Seva Aayog ke dwara panchayat padon par bharti phir se shuru hogi.",
+     "detail_hinglish": "Rajya Lok Seva Aayog ke dwara panchayat padon par bharti phir se shuru hogi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep218-s5",
+     "headline_hi": "Cyclone Kaani hoga aur tez, IMD alert",
+     "headline_hinglish": "Cyclone Kaani hoga aur tez, IMD alert",
+     "detail_hi": "Hind Mahasagar mein Kaani severe storm banega, samundar mein rough seas ki chetavni.",
+     "detail_hinglish": "Hind Mahasagar mein Kaani severe storm banega, samundar mein rough seas ki chetavni.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep218-mcq",
+    "q_hi": "Bharat-Canada CEPA ke tahat 2030 tak vyapar ka lakshya kitna hai?",
+    "q_hinglish": "Bharat-Canada CEPA ke tahat 2030 tak vyapar ka lakshya kitna hai?",
+    "options_hi": [
+     "$30 billion",
+     "$40 billion",
+     "$60 billion",
+     "$50 billion"
+    ],
+    "options_hinglish": [
+     "$30 billion",
+     "$40 billion",
+     "$60 billion",
+     "$50 billion"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
