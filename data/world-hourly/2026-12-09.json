@@ -221,6 +221,95 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261209-0922-01",
+   "published_ist": "2026-12-09T06:00:00+05:30",
+   "headline": "Senate ne shutdown rokne ka bill laaya",
+   "detail": "US Senate ne Mangalvaar raat asthaayi kharch bill ka text jaari kiya, taaki 12 December ko funding khatm hone se pehle sarkari shutdown roka ja sake; House ne alag chhota stopgap bill pesh kiya hai, jo March 19 tak funding dega.",
+   "category": "World",
+   "exam_angle": "US government shutdown; continuing resolution; 12 December funding deadline.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/senate-releases-text-temporary-spending-bill-avert-december-12-us-government-2026-12-09/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "NY Post",
+    "CNN"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0922-02",
+   "published_ist": "2026-12-08T09:00:00+05:30",
+   "headline": "Brazil: badi tech companies par 5% tax",
+   "detail": "Brazil sarkar ne badi digital platforms ki Brazil me kamai par 5% levy ka bill pesh kiya; 2030 tak 29.6 billion reais (lagbhag $5.14 billion) ki aay ka anumaan hai, aur America se tanav badhne ki aashanka hai.",
+   "category": "World",
+   "exam_angle": "Digital tax; CIDE; Brazil fiscal package; Lula sarkar.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "The Hindu",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0922-03",
+   "published_ist": "2026-12-09T06:30:00+05:30",
+   "headline": "US House: China ko AI chip par sakht rok",
+   "detail": "US House ne 4,000 se zyada page ke saalana raksha bill ka text jaari kiya; isme Blackwell-class AI chip ki China ko bikri par 18 mahine ki rok, chipon ki location tracking aur Chinese gaadiyon par 2042 tak pratibandh shamil hai.",
+   "category": "World",
+   "exam_angle": "NDAA FY2027; AI Overwatch Act; chip export control; MATCH Act; China-US tech sangharsh.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Bloomberg"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0922-04",
+   "published_ist": "2026-12-09T07:00:00+05:30",
+   "headline": "Zaporizhzhia hamle me 7 ghayal",
+   "detail": "Budhvaar subah Russia ke hamle me Ukraine ke Zaporizhzhia sheher ke Zavodskyi jile me 7 log ghayal hue aur gharon ko nuksan pahuncha; sthaniya governor ke mutabik aankde hain, Reuters ne swatantra pushti nahi ki hai.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia; nagrik nuksan.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/russian-strikes-injure-seven-people-ukraines-zaporizhzhia-official-says-2026-12-09/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Kyiv Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261209-0922-05",
+   "published_ist": "2026-12-09T07:30:00+05:30",
+   "headline": "Australia: AI-hack lehar me 50 lakh data leak",
+   "detail": "Australia Post ke hack me 50 lakh grahakon ka data leak hua, jabki Woolworths par ek hafte me do hamle hue jinse 1.4 crore grahak prabhavit hue; attorney-general ne kaha AI se chalne wali hack-lehar ek global samasya hai.",
+   "category": "World",
+   "exam_angle": "Cybersecurity; AI-driven cyberattacks; data breach; Australia Post.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/government/australia-becomes-latest-victim-global-wave-ai-cyberattacks-2026-12-09/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "ABC News",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
   }
  ]
 }
