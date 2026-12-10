@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 223,
+   "video_hi": "oePat6D0lxI",
+   "video_hinglish": "oePat6D0lxI",
+   "capsules": [
+    {
+     "id": "ca-ep223-s1",
+     "headline_hi": "America mein byaaj dar badha",
+     "headline_hinglish": "America mein byaaj dar badha",
+     "detail_hi": "Trump ke dabaav ke bawjood Federal Reserve ne mehangai rokne ke liye byaaj dar badhaya.",
+     "detail_hinglish": "Trump ke dabaav ke bawjood Federal Reserve ne mehangai rokne ke liye byaaj dar badhaya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep223-s2",
+     "headline_hi": "Sagarmala 2.0 ko manzoori mili",
+     "headline_hinglish": "Sagarmala 2.0 ko manzoori mili",
+     "detail_hi": "Bandargah-vikas ke liye 10 saal mein ₹8,872.85 crore kharch honge, rajyon aur bade bandargahon ko sahayata milegi.",
+     "detail_hinglish": "Bandargah-vikas ke liye 10 saal mein ₹8,872.85 crore kharch honge, rajyon aur bade bandargahon ko sahayata milegi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep223-s3",
+     "headline_hi": "Paschim Bengal banega Paschimbanga?",
+     "headline_hinglish": "Paschim Bengal banega Paschimbanga?",
+     "detail_hi": "Vidhan Sabha ne sarvasammati se prastav pass kiya, naam badalne ke liye ab kendra ki manzoori chahiye.",
+     "detail_hinglish": "Vidhan Sabha ne sarvasammati se prastav pass kiya, naam badalne ke liye ab kendra ki manzoori chahiye.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep223-s4",
+     "headline_hi": "EWS kota par bada faisla",
+     "headline_hinglish": "EWS kota par bada faisla",
+     "detail_hi": "Sarvochch Nyayalaya ne kaha 10% EWS kota 50% samanya shreni ki seeton se nikala jaye, SC/ST/OBC kota se nahi.",
+     "detail_hinglish": "Sarvochch Nyayalaya ne kaha 10% EWS kota 50% samanya shreni ki seeton se nikala jaye, SC/ST/OBC kota se nahi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep223-s5",
+     "headline_hi": "Vinesh Phogat par chhe mahine ki rok",
+     "headline_hinglish": "Vinesh Phogat par chhe mahine ki rok",
+     "detail_hi": "Kushti Mahasangh ne niyam todne par chhe mahine ka nilamban lagaya, rok High Court sunwai tak ruki hui hai.",
+     "detail_hinglish": "Kushti Mahasangh ne niyam todne par chhe mahine ka nilamban lagaya, rok High Court sunwai tak ruki hui hai.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep223-mcq",
+    "q_hi": "Sagarmala 2.0 ke liye kul kitni rashi manzoor ki gayi hai?",
+    "q_hinglish": "Sagarmala 2.0 ke liye kul kitni rashi manzoor ki gayi hai?",
+    "options_hi": [
+     "₹5,451 crore",
+     "₹11,000 crore",
+     "₹8,872.85 crore",
+     "₹30,000 crore"
+    ],
+    "options_hinglish": [
+     "₹5,451 crore",
+     "₹11,000 crore",
+     "₹8,872.85 crore",
+     "₹30,000 crore"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
