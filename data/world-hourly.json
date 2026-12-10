@@ -1,6 +1,26 @@
 {
-  "updated_ist": "2026-12-10T12:27:31+05:30",
+  "updated_ist": "2026-12-10T13:27:40+05:30",
   "items": [
+    {
+      "id": "world-20261210-1322-01",
+      "published_ist": "2026-12-09T22:10:00+05:30",
+      "headline": "Chernihiv mall par drone hamla, 1 ki maut",
+      "detail": "Russia ke Shahed drone ne 9 December ki shaam Chernihiv ke ek shopping mall par hamla kiya — ek mahila ki maut, 35 log ghayal hue, jinme saat bachche hain; ghar aur kindergarten bhi nishane par aaye.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; nagrik nishane; Shahed drone.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "Kyiv Post",
+        "Ukrainska Pravda",
+        "NV",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261210-1222-01",
       "published_ist": "2026-12-09T03:50:00+05:30",
@@ -430,25 +450,6 @@
         "Al Jazeera",
         "CNN",
         "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-2222-02",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "Toofan Kaani: Maldives ki taraf badh raha",
-      "detail": "Chakravat Kaani se Sri Lanka me 14 jilon me 23,713 log prabhavit — 2,412 log 42 suraksha kendron me, ek vyakti lapata; toofan 11 December ko 110-120 kmph ki hawa ke saath Maldives paar karega.",
-      "category": "World",
-      "exam_angle": "IMD; toofano ke naam WMO/ESCAP panel deta hai — Kaani naam Maldives ne sujhaya tha.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050263",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Dawn",
-        "News 1st",
-        "Daily Mirror"
       ],
       "image": null,
       "image_credit": null
