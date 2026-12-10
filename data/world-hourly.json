@@ -1,6 +1,99 @@
 {
-  "updated_ist": "2026-12-10T15:27:07+05:30",
+  "updated_ist": "2026-12-10T16:25:00+05:30",
   "items": [
+    {
+      "id": "world-20261210-1622-01",
+      "published_ist": "2026-12-10T15:44:00+05:30",
+      "headline": "Putin: Russia ka parmanu bhandar NATO se bada",
+      "detail": "Putin ne saal ke aakhir ki press conference me kaha Russia ka parmanu hathiyar bhandar NATO ke kul bhandar se kai guna bada hai; Oreshnik missile aur Kaliningrad me sainya mazbooti ka bhi zikr kiya.",
+      "category": "World",
+      "exam_angle": "Putin annual press conference; Oreshnik; Kaliningrad; Russia-NATO nuclear balance.",
+      "source": "WION",
+      "source_url": "https://www.wionews.com/world/russia-s-nuclear-arsenal-several-times-larger-than-nato-s-putin-flexes-military-might-says-no-country-matches-its-weapons-1796896796362/amp",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "WION",
+        "Espresso Italia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1622-02",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Nigeria me school par hamla, 25 chhatra agwa",
+      "detail": "Nigeria ke Kogi rajya me bandukdhariyon ne ek school par hamla karke ek shikshak ki hatya ki aur 25 chhatron ko agwa kar liya; police aur sena talaash abhiyan chala rahe hain.",
+      "category": "World",
+      "exam_angle": "Nigeria school kidnapping; Kogi; mass abduction.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police-3015854",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "AP",
+        "Reuters",
+        "Punch"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1622-03",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Ecuador me gang ke magarmachh, 4 giraftar",
+      "detail": "Ecuador ke raksha mantralaya ne kaha Milagro me Las Aguilas gang ke thikane par lagbhag ek darjan bade magarmachh mile, jinke baare me sandeh hai ki unse peediton ko gayab kiya jata tha; 4 sandehiyon ko giraftar kiya gaya — daave ka koi saboot nahi diya gaya.",
+      "category": "World",
+      "exam_angle": "Ecuador gang violence; Las Aguilas; Los Choneros.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/crocodiles-found-alleged-gang-property-ecuador-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "BBC"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1622-04",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Pakistan me TTP ne 10 bandhak riha kiye",
+      "detail": "Pakistan ke Khyber Pakhtunkhwa me TTP ne teen police chaukiyon par hamle ke baad agwa kiye gaye 9 policekarmi aur ek nagrik ko kabaili buzurgon se baatchit ke baad riha kar diya; hathiyar aur gaadiyan jabt rahengi.",
+      "category": "World",
+      "exam_angle": "TTP; Orakzai; Khyber Pakhtunkhwa.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.pk/pakistan/militants-free-9-police-after-abduction-in-northwest-pakistan-3009550",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "WION",
+        "PTI",
+        "Dawn"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1622-05",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Nvidia CEO ki tankhwah $1, jurmana khatra",
+      "detail": "Nvidia ne CEO Jensen Huang ki saalana tankhwah $1 kar di aur deri se timaahi report daakhil ki — Taiwan shipment me niryat niyam ullanghan par bada jurmana lag sakta hai; Megaspeed jaanch bhi jaari hai.",
+      "category": "World",
+      "exam_angle": "Nvidia; Jensen Huang; export control; Megaspeed.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "SCMP",
+        "Economic Times",
+        "CNBC TV18"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261210-1522-03",
       "published_ist": "2026-12-10T12:00:00+05:30",
@@ -351,101 +444,6 @@
         "The Straits Times",
         "Chosun Ilbo",
         "Korea Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-0923-02",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "FBI pramukh ki gupt Moscow yatra",
-      "detail": "FBI Director Kash Patel ne 6-8 December ko Moscow ki bina ghoshna yatra ki — 2013 ke baad pehli baar koi FBI pramukh Russia gaya; cyber suraksha aur aatankwad par charcha hui.",
-      "category": "World",
-      "exam_angle": "FBI; FSB; America-Russia sambandh.",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "Axios",
-        "Associated Press",
-        "CNN",
-        "Wall Street Journal",
-        "Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-0923-03",
-      "published_ist": "2026-12-10T07:34:00+05:30",
-      "headline": "Japan me system fail, 100+ udaan radd",
-      "detail": "Amadeus ke software me gadbadi se 9 December ko Japan me JAL ki 116 gharelu udaanen radd hui — 14,000 se zyada yatri prabhavit; Hong Kong me bhi check-in badhit hua.",
-      "category": "World",
-      "exam_angle": "Amadeus; Japan Airlines; aviation software.",
-      "source": "The Japan Times",
-      "source_url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Japan Times",
-        "Dawn",
-        "Korea Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-0923-04",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "Malaria se 2025 me 6.34 lakh maut",
-      "detail": "WHO ki report ke mutabik 2025 me duniya bhar me 28.7 crore malaria mamle aur 6,34,000 maut hui — funding sirf zaroorat ka 38% mili.",
-      "category": "World",
-      "exam_angle": "WHO World Malaria Report 2026; Africa; funding gap.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/malaria-deaths-climb-2025-funding-pressure-looms-who-says-2026-12-09/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "UN News",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-0822-02",
-      "published_ist": "2026-12-10T02:29:00+05:30",
-      "headline": "Colombia rashtrapati par drone hamla",
-      "detail": "Colombia ke rashtrapati Abelardo de la Espriella ne kaha 9 December ko Pasto me unke helicopter ko nishana bana kar drone hamla hua — ek mahila ki maut, ek gambhir roop se ghayal; shuruwaati shak FARC ke Jacobo Arenas group par.",
-      "category": "World",
-      "exam_angle": "Colombia; FARC 2016 shaanti samjhauta; drone yuddh.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "The Times",
-        "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-0822-03",
-      "published_ist": "2026-12-09T23:46:00+05:30",
-      "headline": "Rubio ne Zelensky ko 'ungrateful' kaha",
-      "detail": "America ke videsh mantri Marco Rubio ne 9 December ko Zelensky ke bayan ko 'ungrateful' kaha — Zelensky ne kaha tha Trump prashasan Ukraine ki jeet nahi chahta; Rubio ne kaha yuddh sulah ke kareeb nahi hai.",
-      "category": "World",
-      "exam_angle": "US-Ukraine sambandh; Russia-Ukraine yuddh; G20 shikhar sammelan.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "BBC",
-        "The Times",
-        "Anadolu Agency"
       ],
       "image": null,
       "image_credit": null
