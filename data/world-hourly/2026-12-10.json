@@ -1,958 +1,978 @@
 [
-  {
-    "id": "world-20261210-0722-02",
-    "published_ist": "2026-12-09T17:10:00+05:30",
-    "headline": "UK ne cyber suraksha yojana launch ki",
-    "detail": "UK sarkar ne 9 December ko 40 se zyada upaayon wala National Cyber Action Plan launch kiya — public sector par ransomware bhugtaan par pratibandh aur badi companies ke liye reporting anivarya.",
-    "category": "World",
-    "exam_angle": "UK National Cyber Action Plan; ransomware ban; Computer Misuse Act sudhaar.",
-    "source": "Computer Weekly",
-    "source_url": "https://www.computerweekly.com/news/366655650/UK-government-launches-National-Cyber-Action-Plan-at-time-of-reckoning",
-    "genuineness": "verified",
-    "outlets": [
-      "GOV.UK",
-      "Computer Weekly",
-      "The Daily Star",
-      "Infosecurity Magazine"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0722-04",
-    "published_ist": "2026-12-09T08:00:00+05:30",
-    "headline": "New Zealand ne byaaj dar 3% kiya",
-    "detail": "Reserve Bank of New Zealand ne 9 December ko Official Cash Rate 25 bps badhakar 3% kiya aur 2027 me aur badhotri ke sanket diye — mahangai 4.3% tak jaane ka anumaan.",
-    "category": "World",
-    "exam_angle": "RBNZ; Official Cash Rate; mahangai lakshya 1-3%.",
-    "source": "Reserve Bank of New Zealand",
-    "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
-    "genuineness": "verified",
-    "outlets": [
-      "Reserve Bank of New Zealand",
-      "RNZ",
-      "Morningstar",
-      "The Post"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0622-01",
-    "published_ist": "2026-12-10T00:30:00+05:30",
-    "headline": "Fed ne byaaj dar 25 bps badhaya",
-    "detail": "Fed ne 12-0 vote se byaaj dar 25 basis point badhakar 4-4.25% kiya aur 2027 me do aur badhotri ke sanket diye — Trump ki katauti ki maang ke bawjood.",
-    "category": "World",
-    "exam_angle": "US Federal Reserve; FOMC; byaaj dar; 2027 me aur badhotri ke sanket.",
-    "source": "Moneycontrol",
-    "source_url": "https://www.moneycontrol.com/news/business/markets/us-fed-hikes-interest-rates-by-25-bps-to-4-4-25-despite-trump-s-calls-for-cuts-signals-more-hikes-in-2027-14100215.html",
-    "genuineness": "verified",
-    "outlets": [
-      "Moneycontrol",
-      "Fox Business",
-      "Anadolu Agency",
-      "The National"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0622-02",
-    "published_ist": "2026-12-10T00:07:00+05:30",
-    "headline": "US House ne funding bill pass kiya",
-    "detail": "US House ne 344-74 vote se sarkar ki funding 19 March tak badhane wala bill pass kiya; ab Senate ki baari hai, warna 11 December ki raat ko shutdown hoga.",
-    "category": "World",
-    "exam_angle": "US shutdown; continuing resolution; House-Senate; 19 March 2027.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
-    "genuineness": "verified",
-    "outlets": [
-      "Associated Press",
-      "USA Today",
-      "Al Jazeera",
-      "Anadolu Agency"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0622-03",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Australia ne TikTok par pehla jurmana lagaya",
-    "detail": "Australia ke regulator ne TikTok par A$364,000 ka pehla jurmana lagaya — under-16 social media ban ke tahat dastavej na dene par; ban ko ek saal poora ho raha hai.",
-    "category": "World",
-    "exam_angle": "Australia under-16 social media ban; eSafety Commissioner; duniya ka pehla kanoon.",
-    "source": "Nikkei Asia",
-    "source_url": "https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Nikkei Asia",
-      "Anadolu Agency",
-      "The New Indian Express"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0622-04",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Lebanon me Hezbollah ne sadkein band ki",
-    "detail": "Hezbollah samarthakon ne Beirut samait poore Lebanon me sadkein ghanton band rakhi — airport wali sadak bhi; sena ne zyadatar khol di aur virodh shuru hone se ab tak 77 giraftariyan hui.",
-    "category": "World",
-    "exam_angle": "Lebanon; Hezbollah; visfotak mamla Judicial Council ko; sena.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
-    "genuineness": "verified",
-    "outlets": [
-      "The Jerusalem Post",
-      "The Hindu",
-      "The Times of Israel",
-      "L'Orient-Le Jour"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0822-02",
-    "published_ist": "2026-12-10T02:29:00+05:30",
-    "headline": "Colombia rashtrapati par drone hamla",
-    "detail": "Colombia ke rashtrapati Abelardo de la Espriella ne kaha 9 December ko Pasto me unke helicopter ko nishana bana kar drone hamla hua — ek mahila ki maut, ek gambhir roop se ghayal; shuruwaati shak FARC ke Jacobo Arenas group par.",
-    "category": "World",
-    "exam_angle": "Colombia; FARC 2016 shaanti samjhauta; drone yuddh.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "CNN",
-      "The Times",
-      "Times Now"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0822-03",
-    "published_ist": "2026-12-09T23:46:00+05:30",
-    "headline": "Rubio ne Zelensky ko 'ungrateful' kaha",
-    "detail": "America ke videsh mantri Marco Rubio ne 9 December ko Zelensky ke bayan ko 'ungrateful' kaha — Zelensky ne kaha tha Trump prashasan Ukraine ki jeet nahi chahta; Rubio ne kaha yuddh sulah ke kareeb nahi hai.",
-    "category": "World",
-    "exam_angle": "US-Ukraine sambandh; Russia-Ukraine yuddh; G20 shikhar sammelan.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Al Jazeera",
-      "BBC",
-      "The Times",
-      "Anadolu Agency"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0923-01",
-    "published_ist": "2026-12-09T13:13:00+05:30",
-    "headline": "North Korea ne phir missile daage",
-    "detail": "9 December ko Pyongyang ke paas se kai short-range ballistic missile East Sea ki taraf daage gaye — ek missile 800 km se zyada gaya; 39 din me pehla prakshepan, G20 se pehle.",
-    "category": "World",
-    "exam_angle": "UNSC prastav ka ullanghan; KN-23 missile; G20 Miami.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
-    "genuineness": "verified",
-    "outlets": [
-      "Yonhap",
-      "Al Jazeera",
-      "The Straits Times",
-      "Chosun Ilbo",
-      "Korea Herald"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0923-02",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "FBI pramukh ki gupt Moscow yatra",
-    "detail": "FBI Director Kash Patel ne 6-8 December ko Moscow ki bina ghoshna yatra ki — 2013 ke baad pehli baar koi FBI pramukh Russia gaya; cyber suraksha aur aatankwad par charcha hui.",
-    "category": "World",
-    "exam_angle": "FBI; FSB; America-Russia sambandh.",
-    "source": "CNN",
-    "source_url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit?cid=external-feeds_iluminar_meta",
-    "genuineness": "verified",
-    "outlets": [
-      "Axios",
-      "Associated Press",
-      "CNN",
-      "Wall Street Journal",
-      "Times of India"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0923-03",
-    "published_ist": "2026-12-10T07:34:00+05:30",
-    "headline": "Japan me system fail, 100+ udaan radd",
-    "detail": "Amadeus ke software me gadbadi se 9 December ko Japan me JAL ki 116 gharelu udaanen radd hui — 14,000 se zyada yatri prabhavit; Hong Kong me bhi check-in badhit hua.",
-    "category": "World",
-    "exam_angle": "Amadeus; Japan Airlines; aviation software.",
-    "source": "The Japan Times",
-    "source_url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
-    "genuineness": "verified",
-    "outlets": [
-      "The Japan Times",
-      "Dawn",
-      "Korea Times"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-0923-04",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Malaria se 2025 me 6.34 lakh maut",
-    "detail": "WHO ki report ke mutabik 2025 me duniya bhar me 28.7 crore malaria mamle aur 6,34,000 maut hui — funding sirf zaroorat ka 38% mili.",
-    "category": "World",
-    "exam_angle": "WHO World Malaria Report 2026; Africa; funding gap.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/malaria-deaths-climb-2025-funding-pressure-looms-who-says-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "UN News",
-      "Associated Press"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1022-01",
-    "published_ist": "2026-12-10T06:45:00+05:30",
-    "headline": "Senate ne funding bill roki, shutdown khatra",
-    "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya — House ka 344-74 se pass bill abhi bhi vicharadheen hai; 11 December ki raat funding khatm hogi.",
-    "category": "World",
-    "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Anadolu Agency",
-      "Al-Monitor"
-    ],
-    "image": "../images/world/world-20261210-1022-01.jpg",
-    "image_credit": "Noclip, Public domain (Wikimedia Commons)"
-  },
-  {
-    "id": "world-20261210-1022-02",
-    "published_ist": "2026-12-09T20:30:00+05:30",
-    "headline": "Canada ne byaaj dar 2.75% kiya",
-    "detail": "Bank of Canada ne 9 December ko policy rate 25 bps badhakar 2.75% kiya — lagatar doosri badhotri; mahangai abhi bhi lakshya se upar hai, agla faisla 27 January ko.",
-    "category": "World",
-    "exam_angle": "Bank of Canada; policy rate; neutral rate; mahangai.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Morningstar",
-      "Canadian Press"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1022-03",
-    "published_ist": "2026-12-09T20:20:00+05:30",
-    "headline": "Ukraine ne 2 Russian tel depot udaaye",
-    "detail": "Ukraine ki SBU ne 9 December ko Krasnodar ke Dinskaya aur Edelweiss-95 tel depot par hamla kiya — Dinskaya me badi aag lagi, 5 log ghayal hue.",
-    "category": "World",
-    "exam_angle": "Russia-Ukraine yuddh; urja buniyadi dhancha; SBU.",
-    "source": "Kyiv Independent",
-    "source_url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
-    "genuineness": "verified",
-    "outlets": [
-      "Kyiv Independent",
-      "Reuters",
-      "The Express Tribune",
-      "LB.ua",
-      "Babel"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1022-04",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "EU ka China par 'kill switch' prastav",
-    "detail": "European Commission ne 9 December ko DiversifyEU package pesh kiya — China par nirbharta kam karne ke liye tariff, quota aur tezi se pratibandh lagane ka 'kill switch' adhikar; ab sadasya deshon aur Parliament ki manzoori chahiye.",
-    "category": "World",
-    "exam_angle": "EU; DiversifyEU; China; vyapar suraksha; critical minerals.",
-    "source": "The Week",
-    "source_url": "https://www.theweek.in/wire-updates/international/2026/12/09/eu-rolls-out-economic-defences-aimed-at-china-in-all-but-name0.html",
-    "genuineness": "verified",
-    "outlets": [
-      "Associated Press",
-      "Bloomberg",
-      "Financial Times",
-      "TradingView"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1122-01",
-    "published_ist": "2026-12-10T10:14:00+05:30",
-    "headline": "Modi chaar desh daure par, G20 Miami",
-    "detail": "PM Modi aaj 10 se 17 December ke chaar-deshi daure par nikle — pehle Prague, phir Canada, phir Miami me G20 shikhar sammelan aur ant me Belgium; pehli baar koi Bharatiya PM Czech Republic ja raha hai.",
-    "category": "World",
-    "exam_angle": "G20 Miami; Bharat-Canada CEPA; Bharat-EU FTA; Czech Republic pehli yatra.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
-    "genuineness": "verified",
-    "outlets": [
-      "The Hindu",
-      "India TV",
-      "The Hindu Business Line"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1122-02",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "US raksha bill me China chip pratibandh",
-    "detail": "America ke FY2027 raksha bill (NDAA) ke masaude me China ko Nvidia ke Blackwell-star ke AI chip bechne par 18 mahine ka pratibandh hai — abhi House vote aur Senate ki manzoori baaki hai.",
-    "category": "World",
-    "exam_angle": "NDAA; AI Overwatch Act; MATCH Act; chip export control; Nvidia Blackwell.",
-    "source": "South China Morning Post",
-    "source_url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
-    "genuineness": "verified",
-    "outlets": [
-      "South China Morning Post",
-      "Chosun Ilbo",
-      "Reuters"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1122-03",
-    "published_ist": "2026-12-09T15:57:00+05:30",
-    "headline": "Bangladesh ko Ganga samjhaute me guarantee chahiye",
-    "detail": "Bangladesh ne 1996 ki Ganga sandhi (12 December ko khatm) ki jagah nayi sandhi ka prastav diya — 1977 jaisi guarantee clause ke saath; Delhi ne use 'avyavaharik' bataya.",
-    "category": "World",
-    "exam_angle": "Ganga Water Treaty 1996; Farakka barrage; guarantee clause 1977; Joint Rivers Commission.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
-    "genuineness": "verified",
-    "outlets": [
-      "The Daily Star",
-      "The Hindu",
-      "Telegraph India"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261209-2222-02",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Toofan Kaani: Maldives ki taraf badh raha",
-    "detail": "Chakravat Kaani se Sri Lanka me 14 jilon me 23,713 log prabhavit — 2,412 log 42 suraksha kendron me, ek vyakti lapata; toofan 11 December ko 110-120 kmph ki hawa ke saath Maldives paar karega.",
-    "category": "World",
-    "exam_angle": "IMD; toofano ke naam WMO/ESCAP panel deta hai — Kaani naam Maldives ne sujhaya tha.",
-    "source": "Dawn",
-    "source_url": "https://www.dawn.com/news/2050263",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Dawn",
-      "News 1st",
-      "Daily Mirror"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1222-01",
-    "published_ist": "2026-12-09T03:50:00+05:30",
-    "headline": "Houthi hamle me Riyadh Kingdom Tower kshatigrast",
-    "detail": "Yemen ke Houthi vidrohiyon ke projectile ne Riyadh ke mashhoor Kingdom Tower ko nuksan pahunchaya, 13 log ghayal hue — saat Saudi nagrik aur chhah videshi nivasi.",
-    "category": "World",
-    "exam_angle": "West Asia: Houthi-Saudi sangharsh; Riyadh suraksha.",
-    "source": "CNN",
-    "source_url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk?cid=external-feeds_iluminar_meta",
-    "genuineness": "verified",
-    "outlets": [
-      "CNN",
-      "Al Jazeera",
-      "Reuters",
-      "AFP"
-    ],
-    "image": "../images/world/world-20261210-1222-01.jpg",
-    "image_credit": "Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons"
-  },
-  {
-    "id": "world-20261210-1222-02",
-    "published_ist": "2026-12-10T11:18:00+05:30",
-    "headline": "EU me digital euro 2029 tak aayega",
-    "detail": "EU sansthanon ne digital euro ke kanooni dhanche par samjhauta kiya — ECB 2029 se ise jari karne ka lakshya rakhta hai, taaki Visa-Mastercard par nirbharta kam ho.",
-    "category": "World",
-    "exam_angle": "Digital euro; ECB; EU bhugtan samprabhuta.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Channel News Asia",
-      "European Parliament",
-      "Hürriyet Daily News"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1222-03",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Trump ne Iran hamle ka sanket diya",
-    "detail": "Rashtrapati Trump ne White House Hanukkah karyakram me kaha Iran ke Pickaxe Mountain parmanu sthal par 'ek aur' hamla ho sakta hai, lekin koi faisla ya samay-seema nahi batayi.",
-    "category": "World",
-    "exam_angle": "Iran parmanu karyakram; US-Iran tanav; Pickaxe Mountain.",
-    "source": "WION",
-    "source_url": "https://www.wionews.com/world/we-perhaps-have-another-one-to-do-trump-hints-iran-s-nuclear-nightmare-isn-t-over-1796876796075/amp",
-    "genuineness": "verified",
-    "outlets": [
-      "WION",
-      "The Jerusalem Post",
-      "The Times of Israel",
-      "Ynet"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1222-04",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "November pehli baar 2°C se upar raha",
-    "detail": "Copernicus ke anusar November 2026 pehla mahina raha jab vaishvik taapman audyogik-kal se pehle ke star se 2.05°C upar raha; 2026 sabse garam saal ke barabar ho sakta hai.",
-    "category": "World",
-    "exam_angle": "Paris Agreement; Copernicus; El Niño; jalvayu parivartan.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/sustainability/cop/this-year-could-be-hottest-yet-november-warming-exceeds-2-degrees-eu-climate-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "CNN",
-      "Scientific American",
-      "Al Jazeera"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1322-01",
-    "published_ist": "2026-12-09T22:10:00+05:30",
-    "headline": "Chernihiv mall par drone hamla, 1 ki maut",
-    "detail": "Russia ke Shahed drone ne 9 December ki shaam Chernihiv ke ek shopping mall par hamla kiya — ek mahila ki maut, 35 log ghayal hue, jinme saat bachche hain; ghar aur kindergarten bhi nishane par aaye.",
-    "category": "World",
-    "exam_angle": "Russia-Ukraine yuddh; nagrik nishane; Shahed drone.",
-    "source": "Kyiv Independent",
-    "source_url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
-    "genuineness": "verified",
-    "outlets": [
-      "Kyiv Independent",
-      "Kyiv Post",
-      "Ukrainska Pravda",
-      "NV",
-      "Times Now"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1422-01",
-    "published_ist": "2026-12-10T12:46:00+05:30",
-    "headline": "EU ne sainya gatishilta samjhauta kiya",
-    "detail": "EU ne sainikon aur sainya saaman ki seema-paar aavajahi tez karne par samjhauta kiya — anumati paanch din me milegi, sankat me sainya parivahan ko prathamikta milegi.",
-    "category": "World",
-    "exam_angle": "Military Schengen; EU raksha taiyari; Russia khatra.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Le Temps",
-      "WION"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1422-02",
-    "published_ist": "2026-12-10T12:30:00+05:30",
-    "headline": "North Korea ne dusre din bhi missile daage",
-    "detail": "Dakshin Korea ki sena ne kaha North Korea ne guruvaar dopahar Pyongyang se kai short-range missile purvi samudra ki taraf daage — lagatar dusre din parikshan; Japan ne inhe ballistic missile mana.",
-    "category": "World",
-    "exam_angle": "KN-23 missile; Korea praaydweep tanav; G20 se pehle sanket.",
-    "source": "Yonhap",
-    "source_url": "https://en.yna.co.kr/view/AEN20261210009951315",
-    "genuineness": "verified",
-    "outlets": [
-      "Yonhap",
-      "The Straits Times",
-      "AP",
-      "Kyodo News"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1422-03",
-    "published_ist": "2026-12-10T12:27:00+05:30",
-    "headline": "Maldives me 150 saal baad pehla toofan",
-    "detail": "Toofan Kaani ke karan Maldives ne school band kiye aur sarkari karmchariyon ko ghar se kaam karne ko kaha — lagbhag 150 saalon me pehli baar koi toofan seedha desh se takrayega, shukravaar subah tak landfall ki ummeed.",
-    "category": "World",
-    "exam_angle": "Toofan Kaani; Maldives; 150 saal me pehla toofan.",
-    "source": "Channel News Asia",
-    "source_url": "https://www.channelnewsasia.com/asia/maldives-readies-first-cyclone-nearly-150-years-6683796",
-    "genuineness": "verified",
-    "outlets": [
-      "Channel News Asia",
-      "WION",
-      "Moneycontrol"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1422-04",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "US House ne Chinese gaadiyon par pratibandh lagaya",
-    "detail": "US House ne 'Connected Vehicle Security Act' pass kiya — 2027 se China se judi gaadiyan aur connected takneek par pratibandh; China ne ise 'protectionist' bataya.",
-    "category": "World",
-    "exam_angle": "Connected Vehicle Security Act; US-China vyapar tanav.",
-    "source": "South China Morning Post",
-    "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
-    "genuineness": "verified",
-    "outlets": [
-      "South China Morning Post",
-      "The Daily Star",
-      "Global Times"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1522-03",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Indonesia me aag ne 35 lakh hectare jalaya",
-    "detail": "Nusantara Atlas ke anusar Indonesia me 2026 ke pehle 11 mahino me 35 lakh hectare se zyada jungle aag me jala — 2019 se 35% zyada; kshetriya dhundh ka sankat badha.",
-    "category": "World",
-    "exam_angle": "Indonesia wildfire; Nusantara Atlas; haze crisis; 2019 record.",
-    "source": "The Straits Times",
-    "source_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
-    "genuineness": "corroborated",
-    "outlets": [
-      "AFP",
-      "Nusantara Atlas"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1522-04",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Australia me 14 companies par cyber hamla",
-    "detail": "Australia me kam se kam 14 badi companies par cyber hamle hue — Woolworths ki online seva teesre din bhi band rahi aur Australia Post ke 50 lakh grahakon ka data prabhavit hua; bankon aur niyamakon ne aapat baithak ki.",
-    "category": "World",
-    "exam_angle": "Australia cyberattack; Woolworths; Australia Post; ASD.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand",
-    "genuineness": "verified",
-    "outlets": [
-      "Al Jazeera",
-      "WION",
-      "BBC",
-      "The Guardian"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1622-01",
-    "published_ist": "2026-12-10T15:44:00+05:30",
-    "headline": "Putin: Russia ka parmanu bhandar NATO se bada",
-    "detail": "Putin ne saal ke aakhir ki press conference me kaha Russia ka parmanu hathiyar bhandar NATO ke kul bhandar se kai guna bada hai; Oreshnik missile aur Kaliningrad me sainya mazbooti ka bhi zikr kiya.",
-    "category": "World",
-    "exam_angle": "Putin annual press conference; Oreshnik; Kaliningrad; Russia-NATO nuclear balance.",
-    "source": "WION",
-    "source_url": "https://www.wionews.com/world/russia-s-nuclear-arsenal-several-times-larger-than-nato-s-putin-flexes-military-might-says-no-country-matches-its-weapons-1796896796362/amp",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "WION",
-      "Espresso Italia"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1622-02",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Nigeria me school par hamla, 25 chhatra agwa",
-    "detail": "Nigeria ke Kogi rajya me bandukdhariyon ne ek school par hamla karke ek shikshak ki hatya ki aur 25 chhatron ko agwa kar liya; police aur sena talaash abhiyan chala rahe hain.",
-    "category": "World",
-    "exam_angle": "Nigeria school kidnapping; Kogi; mass abduction.",
-    "source": "Arab News",
-    "source_url": "https://www.arabnews.com/world/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police-3015854",
-    "genuineness": "verified",
-    "outlets": [
-      "AFP",
-      "AP",
-      "Reuters",
-      "Punch"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1622-03",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Ecuador me gang ke magarmachh, 4 giraftar",
-    "detail": "Ecuador ke raksha mantralaya ne kaha Milagro me Las Aguilas gang ke thikane par lagbhag ek darjan bade magarmachh mile, jinke baare me sandeh hai ki unse peediton ko gayab kiya jata tha; 4 sandehiyon ko giraftar kiya gaya — daave ka koi saboot nahi diya gaya.",
-    "category": "World",
-    "exam_angle": "Ecuador gang violence; Las Aguilas; Los Choneros.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/americas/crocodiles-found-alleged-gang-property-ecuador-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "AFP",
-      "BBC"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1622-04",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Pakistan me TTP ne 10 bandhak riha kiye",
-    "detail": "Pakistan ke Khyber Pakhtunkhwa me TTP ne teen police chaukiyon par hamle ke baad agwa kiye gaye 9 policekarmi aur ek nagrik ko kabaili buzurgon se baatchit ke baad riha kar diya; hathiyar aur gaadiyan jabt rahengi.",
-    "category": "World",
-    "exam_angle": "TTP; Orakzai; Khyber Pakhtunkhwa.",
-    "source": "Arab News",
-    "source_url": "https://www.arabnews.pk/pakistan/militants-free-9-police-after-abduction-in-northwest-pakistan-3009550",
-    "genuineness": "verified",
-    "outlets": [
-      "AFP",
-      "WION",
-      "PTI",
-      "Dawn"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1622-05",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Nvidia CEO ki tankhwah $1, jurmana khatra",
-    "detail": "Nvidia ne CEO Jensen Huang ki saalana tankhwah $1 kar di aur deri se timaahi report daakhil ki — Taiwan shipment me niryat niyam ullanghan par bada jurmana lag sakta hai; Megaspeed jaanch bhi jaari hai.",
-    "category": "World",
-    "exam_angle": "Nvidia; Jensen Huang; export control; Megaspeed.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "SCMP",
-      "Economic Times",
-      "CNBC TV18"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1722-01",
-    "published_ist": "2026-12-10T10:00:00+05:30",
-    "headline": "India-EU trade pact: 16 December ko hastakshar",
-    "detail": "EU Council ne India-EU free trade samjhaute par hastakshar ki manzoori di; 16 December ko Brussels me Modi aur von der Leyen hastakshar karenge, 90% se zyada saaman par tariff ghatega.",
-    "category": "World",
-    "exam_angle": "India-EU FTA; 180 billion euro trade; 16 Dec signing; 90% tariff cut.",
-    "source": "The Statesman",
-    "source_url": "https://www.thestatesman.com/business/india-eu-fta-eu-council-approves-trade-deal-signing-on-december-16-1503672730.html",
-    "genuineness": "verified",
-    "outlets": [
-      "The Statesman",
-      "Economic Times",
-      "The Week",
-      "Business Standard",
-      "Business Today"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1722-02",
-    "published_ist": "2026-12-09T20:00:00+05:30",
-    "headline": "Taganrog par hamla, 8 ki maut",
-    "detail": "Ukraine ke missile aur drone hamle me Russia ke Taganrog shahar me 8 log mare, 78 ghayal; chaar imaratein, ek college parisar aur factory ka hissa kshatigrast hua.",
-    "category": "World",
-    "exam_angle": "Russia-Ukraine war; Taganrog; Rostov region.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Dawn",
-      "The Straits Times",
-      "NDTV"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1722-04",
-    "published_ist": "2026-12-10T08:00:00+05:30",
-    "headline": "US House ne funding bill pass ki",
-    "detail": "America ki House ne 344-74 se sarkar ko 19 March tak chalane wala funding bill pass kiya; Senate me abhi rukawat hai, shukravar raat shutdown ki deadline hai.",
-    "category": "World",
-    "exam_angle": "US government funding; shutdown deadline; 344-74 vote.",
-    "source": "AP",
-    "source_url": "https://www.wvlt.tv/2026/12/09/house-passes-short-term-government-funding-bill-avoid-looming-shutdown/",
-    "genuineness": "verified",
-    "outlets": [
-      "AP",
-      "Wall Street Journal",
-      "New York Post",
-      "Reuters"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1722-05",
-    "published_ist": "2026-12-09T23:00:00+05:30",
-    "headline": "Colombia rashtrapati par drone hamla",
-    "detail": "Colombia ke rashtrapati de la Espriella ne kaha Pasto me unke helicopter ko nishana banakar drone hamla hua; ek mahila ki maut, ek gambhir ghayal, FARC ke asantusht gut par aarop.",
-    "category": "World",
-    "exam_angle": "Colombia; FARC dissidents; drone attack on president.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Al Jazeera",
-      "Channel News Asia",
-      "SCMP",
-      "CNN"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1822-01",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Knesset me aaj Eisenkot sarkar par vote",
-    "detail": "Israel ki Knesset aaj shaam Eisenkot ki nayi sarkar par vishwas mat karegi — jeet par woh 15th PM banenge aur Netanyahu ka kul 19 saal ka karyakal khatm hoga.",
-    "category": "World",
-    "exam_angle": "Israel 38th government; Knesset confidence vote; Netanyahu 19 saal PM.",
-    "source": "The Jerusalem Post",
-    "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701",
-    "genuineness": "verified",
-    "outlets": [
-      "The Jerusalem Post",
-      "The Times of Israel",
-      "Al Jazeera",
-      "Le Monde",
-      "Dawn"
-    ],
-    "image": "../images/world/world-20261210-1822-01.jpg",
-    "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
-  },
-  {
-    "id": "world-20261210-1822-02",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Airbus ke 13,651 jets par engine khatra",
-    "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
-    "category": "World",
-    "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
-    "source": "NDTV",
-    "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
-    "genuineness": "verified",
-    "outlets": [
-      "Associated Press",
-      "NDTV",
-      "The Post",
-      "Simple Flying"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1822-03",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Iran me ek din ki chhutti, tel sankat",
-    "detail": "Iran ne gas ki kami aur flu ke karan budhvar ko desh bhar me sarkari chhutti ghoshit ki — America ki nausena nakabandi aur pratibandhon se urja sankat badha.",
-    "category": "World",
-    "exam_angle": "Iran energy crisis; US naval blockade; Operation Economic Outcast.",
-    "source": "Dawn",
-    "source_url": "https://www.dawn.com/news/2050262",
-    "genuineness": "verified",
-    "outlets": [
-      "Dawn",
-      "CNN",
-      "CBS News"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1822-04",
-    "published_ist": "2026-12-09T12:00:00+05:30",
-    "headline": "Taliban ka Nushki hamle ka daava",
-    "detail": "Taliban ne daava kiya unhone Nushki me ISI se judi suvidha par drone hamla karke 24 Pakistani karmiyon ko nuksan pahunchaya; Balochistan sarkar ne daave ko kharij kar do drone rokne ki baat kahi.",
-    "category": "World",
-    "exam_angle": "Afghanistan-Pakistan tanav; Nimroz hawai hamle; Durand Line.",
-    "source": "News18",
-    "source_url": "https://www.news18.com/world/afghan-taliban-claims-retaliatory-strike-on-pakistani-military-intelligence-facility-in-nushki-exclusive-details-ws-lr-10458732.html",
-    "genuineness": "corroborated",
-    "outlets": [
-      "News18",
-      "ABP Live",
-      "Khaama",
-      "Tribune"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1022-01",
-    "published_ist": "2026-12-10T06:45:00+05:30",
-    "headline": "Senate ne funding bill roki, shutdown khatra",
-    "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya; Thune ne ab House ka 344-74 se pass bill par vote ki taiyari ki — 11 December ki raat funding khatm hogi.",
-    "category": "World",
-    "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Anadolu Agency",
-      "Al-Monitor",
-      "Firstpost"
-    ],
-    "image": "../images/world/world-20261210-1022-01.jpg",
-    "image_credit": "Noclip, Public domain (Wikimedia Commons)"
-  },
-  {
-    "id": "world-20261210-1925-01",
-    "published_ist": "2026-12-10T17:58:00+05:30",
-    "headline": "Gaza me toofan, 4 ki maut",
-    "detail": "Gaza me bhari baarish aur tez hawa se imaratein girin — ek bachche samet 4 log mare, 1.2 lakh se zyada tent jal-magn ya kshatigrast hue; 2,000 se zyada imaratein girne ke khatre me hain.",
-    "category": "World",
-    "exam_angle": "Gaza manaviya sankat; toofan se visthapit shivir; 1,000 se zyada shivir aapda kshetra.",
-    "source": "Daily Sabah",
-    "source_url": "https://www.dailysabah.com/world/mid-east/4-gazans-die-when-rainstorms-crush-tents-war-damaged-buildings",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "AP",
-      "Daily Sabah"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1925-02",
-    "published_ist": "2026-12-10T12:00:00+05:30",
-    "headline": "Nigeria ne South Africa se nyay manga",
-    "detail": "Nigeria ne aarop lagaya Dakshin Africa ki police ne Mthatha me uske nagrik Peter Nonso Nnodu ko 5 December ko goli markar mara; shav 8 December ko nadi me mila, police ne jaanch shuru ki hai aur post-mortem ka intezar hai.",
-    "category": "World",
-    "exam_angle": "Nigeria-South Africa; extra-judicial killing ka aarop; Mthatha; 120 nagrikon ki maut ka daava.",
-    "source": "IOL",
-    "source_url": "https://iol.co.za/news/crime-and-courts/1-nigeria-demands-probe-into-death-of-national-found-in-mthatha-river/",
-    "genuineness": "verified",
-    "outlets": [
-      "BBC",
-      "IOL",
-      "Vanguard",
-      "3News"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-1925-03",
-    "published_ist": "2026-12-10T10:14:00+05:30",
-    "headline": "Canada ne Pakistan ko chetavni di",
-    "detail": "Canada ne Pakistan se kaha uske nagrikon ke parivaron ko pareshan karna band kare — videshi hastakshep aur transnational repression ki koi jagah nahi; sansad ki yachika e-7622 par sarkari jawab me ye chetavni di gayi.",
-    "category": "World",
-    "exam_angle": "Canada-Pakistan; transnational repression; petition e-7622; CSIS.",
-    "source": "WION",
-    "source_url": "https://www.wionews.com/world/no-place-for-transnational-repression-canada-warns-pakistan-against-harassment-of-its-citizens-interference-1796906067247/amp",
-    "genuineness": "verified",
-    "outlets": [
-      "WION",
-      "News18",
-      "India Today"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-2022-01",
-    "published_ist": "2026-12-10T19:30:00+05:30",
-    "headline": "TIME Person of the Year: Dario Amodei",
-    "detail": "TIME ne Anthropic ke CEO Dario Amodei ko 2026 Person of the Year chuna — AI ke naye yug ke vaade aur khatron par unki awaz ke liye.",
-    "category": "World",
-    "exam_angle": "TIME Person of the Year 2026; AI netritva aur suraksha par bahas.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "TIME",
-      "USA Today"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-2022-02",
-    "published_ist": "2026-12-10T16:15:00+05:30",
-    "headline": "Korea ke chief justice impeached, pehli baar",
-    "detail": "Dakshin Korea ki sansad ne Supreme Court ke mukhya nyayadhish Jo Hee-de ko 169–4 maton se impeach kiya — desh ke aadhunik itihas me pehli baar; ab Constitutional Court 180 din me faisla karega.",
-    "category": "World",
-    "exam_angle": "Pehli baar mukhya nyayadhish par mahaabhiyog; 2024 martial law se juda vivaad.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
-    "genuineness": "verified",
-    "outlets": [
-      "Reuters",
-      "Al Jazeera",
-      "Korea Herald"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261210-2022-03",
-    "published_ist": "2026-12-10T15:00:00+05:30",
-    "headline": "FBI hack: 1 lakh se zyada log prabhavit",
-    "detail": "Hacking group ShinyHunters ne FBI ki bharti portal se 1 lakh se zyada logon ka data churaya — White House karmchari, nyayadhish aur Congress karmchari bhi shamil; antim sankhya aur bhi zyada ho sakti hai.",
-    "category": "World",
-    "exam_angle": "Cyber suraksha; FBI data breach; ShinyHunters group.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-    "genuineness": "corroborated",
-    "outlets": [
-      "Reuters",
-      "AP"
-    ],
-    "image": null,
-    "image_credit": null
-  }
+ {
+  "id": "world-20261210-0722-02",
+  "published_ist": "2026-12-09T17:10:00+05:30",
+  "headline": "UK ne cyber suraksha yojana launch ki",
+  "detail": "UK sarkar ne 9 December ko 40 se zyada upaayon wala National Cyber Action Plan launch kiya — public sector par ransomware bhugtaan par pratibandh aur badi companies ke liye reporting anivarya.",
+  "category": "World",
+  "exam_angle": "UK National Cyber Action Plan; ransomware ban; Computer Misuse Act sudhaar.",
+  "source": "Computer Weekly",
+  "source_url": "https://www.computerweekly.com/news/366655650/UK-government-launches-National-Cyber-Action-Plan-at-time-of-reckoning",
+  "genuineness": "verified",
+  "outlets": [
+   "GOV.UK",
+   "Computer Weekly",
+   "The Daily Star",
+   "Infosecurity Magazine"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0722-04",
+  "published_ist": "2026-12-09T08:00:00+05:30",
+  "headline": "New Zealand ne byaaj dar 3% kiya",
+  "detail": "Reserve Bank of New Zealand ne 9 December ko Official Cash Rate 25 bps badhakar 3% kiya aur 2027 me aur badhotri ke sanket diye — mahangai 4.3% tak jaane ka anumaan.",
+  "category": "World",
+  "exam_angle": "RBNZ; Official Cash Rate; mahangai lakshya 1-3%.",
+  "source": "Reserve Bank of New Zealand",
+  "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+  "genuineness": "verified",
+  "outlets": [
+   "Reserve Bank of New Zealand",
+   "RNZ",
+   "Morningstar",
+   "The Post"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0622-01",
+  "published_ist": "2026-12-10T00:30:00+05:30",
+  "headline": "Fed ne byaaj dar 25 bps badhaya",
+  "detail": "Fed ne 12-0 vote se byaaj dar 25 basis point badhakar 4-4.25% kiya aur 2027 me do aur badhotri ke sanket diye — Trump ki katauti ki maang ke bawjood.",
+  "category": "World",
+  "exam_angle": "US Federal Reserve; FOMC; byaaj dar; 2027 me aur badhotri ke sanket.",
+  "source": "Moneycontrol",
+  "source_url": "https://www.moneycontrol.com/news/business/markets/us-fed-hikes-interest-rates-by-25-bps-to-4-4-25-despite-trump-s-calls-for-cuts-signals-more-hikes-in-2027-14100215.html",
+  "genuineness": "verified",
+  "outlets": [
+   "Moneycontrol",
+   "Fox Business",
+   "Anadolu Agency",
+   "The National"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0622-02",
+  "published_ist": "2026-12-10T00:07:00+05:30",
+  "headline": "US House ne funding bill pass kiya",
+  "detail": "US House ne 344-74 vote se sarkar ki funding 19 March tak badhane wala bill pass kiya; ab Senate ki baari hai, warna 11 December ki raat ko shutdown hoga.",
+  "category": "World",
+  "exam_angle": "US shutdown; continuing resolution; House-Senate; 19 March 2027.",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+  "genuineness": "verified",
+  "outlets": [
+   "Associated Press",
+   "USA Today",
+   "Al Jazeera",
+   "Anadolu Agency"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0622-03",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Australia ne TikTok par pehla jurmana lagaya",
+  "detail": "Australia ke regulator ne TikTok par A$364,000 ka pehla jurmana lagaya — under-16 social media ban ke tahat dastavej na dene par; ban ko ek saal poora ho raha hai.",
+  "category": "World",
+  "exam_angle": "Australia under-16 social media ban; eSafety Commissioner; duniya ka pehla kanoon.",
+  "source": "Nikkei Asia",
+  "source_url": "https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Nikkei Asia",
+   "Anadolu Agency",
+   "The New Indian Express"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0622-04",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Lebanon me Hezbollah ne sadkein band ki",
+  "detail": "Hezbollah samarthakon ne Beirut samait poore Lebanon me sadkein ghanton band rakhi — airport wali sadak bhi; sena ne zyadatar khol di aur virodh shuru hone se ab tak 77 giraftariyan hui.",
+  "category": "World",
+  "exam_angle": "Lebanon; Hezbollah; visfotak mamla Judicial Council ko; sena.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
+  "genuineness": "verified",
+  "outlets": [
+   "The Jerusalem Post",
+   "The Hindu",
+   "The Times of Israel",
+   "L'Orient-Le Jour"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0822-02",
+  "published_ist": "2026-12-10T02:29:00+05:30",
+  "headline": "Colombia rashtrapati par drone hamla",
+  "detail": "Colombia ke rashtrapati Abelardo de la Espriella ne kaha 9 December ko Pasto me unke helicopter ko nishana bana kar drone hamla hua — ek mahila ki maut, ek gambhir roop se ghayal; shuruwaati shak FARC ke Jacobo Arenas group par.",
+  "category": "World",
+  "exam_angle": "Colombia; FARC 2016 shaanti samjhauta; drone yuddh.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "CNN",
+   "The Times",
+   "Times Now"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0822-03",
+  "published_ist": "2026-12-09T23:46:00+05:30",
+  "headline": "Rubio ne Zelensky ko 'ungrateful' kaha",
+  "detail": "America ke videsh mantri Marco Rubio ne 9 December ko Zelensky ke bayan ko 'ungrateful' kaha — Zelensky ne kaha tha Trump prashasan Ukraine ki jeet nahi chahta; Rubio ne kaha yuddh sulah ke kareeb nahi hai.",
+  "category": "World",
+  "exam_angle": "US-Ukraine sambandh; Russia-Ukraine yuddh; G20 shikhar sammelan.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera",
+   "BBC",
+   "The Times",
+   "Anadolu Agency"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0923-01",
+  "published_ist": "2026-12-09T13:13:00+05:30",
+  "headline": "North Korea ne phir missile daage",
+  "detail": "9 December ko Pyongyang ke paas se kai short-range ballistic missile East Sea ki taraf daage gaye — ek missile 800 km se zyada gaya; 39 din me pehla prakshepan, G20 se pehle.",
+  "category": "World",
+  "exam_angle": "UNSC prastav ka ullanghan; KN-23 missile; G20 Miami.",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+  "genuineness": "verified",
+  "outlets": [
+   "Yonhap",
+   "Al Jazeera",
+   "The Straits Times",
+   "Chosun Ilbo",
+   "Korea Herald"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0923-02",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "FBI pramukh ki gupt Moscow yatra",
+  "detail": "FBI Director Kash Patel ne 6-8 December ko Moscow ki bina ghoshna yatra ki — 2013 ke baad pehli baar koi FBI pramukh Russia gaya; cyber suraksha aur aatankwad par charcha hui.",
+  "category": "World",
+  "exam_angle": "FBI; FSB; America-Russia sambandh.",
+  "source": "CNN",
+  "source_url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit?cid=external-feeds_iluminar_meta",
+  "genuineness": "verified",
+  "outlets": [
+   "Axios",
+   "Associated Press",
+   "CNN",
+   "Wall Street Journal",
+   "Times of India"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0923-03",
+  "published_ist": "2026-12-10T07:34:00+05:30",
+  "headline": "Japan me system fail, 100+ udaan radd",
+  "detail": "Amadeus ke software me gadbadi se 9 December ko Japan me JAL ki 116 gharelu udaanen radd hui — 14,000 se zyada yatri prabhavit; Hong Kong me bhi check-in badhit hua.",
+  "category": "World",
+  "exam_angle": "Amadeus; Japan Airlines; aviation software.",
+  "source": "The Japan Times",
+  "source_url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
+  "genuineness": "verified",
+  "outlets": [
+   "The Japan Times",
+   "Dawn",
+   "Korea Times"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-0923-04",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Malaria se 2025 me 6.34 lakh maut",
+  "detail": "WHO ki report ke mutabik 2025 me duniya bhar me 28.7 crore malaria mamle aur 6,34,000 maut hui — funding sirf zaroorat ka 38% mili.",
+  "category": "World",
+  "exam_angle": "WHO World Malaria Report 2026; Africa; funding gap.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/malaria-deaths-climb-2025-funding-pressure-looms-who-says-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "UN News",
+   "Associated Press"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1022-01",
+  "published_ist": "2026-12-10T06:45:00+05:30",
+  "headline": "Senate ne funding bill roki, shutdown khatra",
+  "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya — House ka 344-74 se pass bill abhi bhi vicharadheen hai; 11 December ki raat funding khatm hogi.",
+  "category": "World",
+  "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Anadolu Agency",
+   "Al-Monitor"
+  ],
+  "image": "../images/world/world-20261210-1022-01.jpg",
+  "image_credit": "Noclip, Public domain (Wikimedia Commons)"
+ },
+ {
+  "id": "world-20261210-1022-02",
+  "published_ist": "2026-12-09T20:30:00+05:30",
+  "headline": "Canada ne byaaj dar 2.75% kiya",
+  "detail": "Bank of Canada ne 9 December ko policy rate 25 bps badhakar 2.75% kiya — lagatar doosri badhotri; mahangai abhi bhi lakshya se upar hai, agla faisla 27 January ko.",
+  "category": "World",
+  "exam_angle": "Bank of Canada; policy rate; neutral rate; mahangai.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Morningstar",
+   "Canadian Press"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1022-03",
+  "published_ist": "2026-12-09T20:20:00+05:30",
+  "headline": "Ukraine ne 2 Russian tel depot udaaye",
+  "detail": "Ukraine ki SBU ne 9 December ko Krasnodar ke Dinskaya aur Edelweiss-95 tel depot par hamla kiya — Dinskaya me badi aag lagi, 5 log ghayal hue.",
+  "category": "World",
+  "exam_angle": "Russia-Ukraine yuddh; urja buniyadi dhancha; SBU.",
+  "source": "Kyiv Independent",
+  "source_url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+  "genuineness": "verified",
+  "outlets": [
+   "Kyiv Independent",
+   "Reuters",
+   "The Express Tribune",
+   "LB.ua",
+   "Babel"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1022-04",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "EU ka China par 'kill switch' prastav",
+  "detail": "European Commission ne 9 December ko DiversifyEU package pesh kiya — China par nirbharta kam karne ke liye tariff, quota aur tezi se pratibandh lagane ka 'kill switch' adhikar; ab sadasya deshon aur Parliament ki manzoori chahiye.",
+  "category": "World",
+  "exam_angle": "EU; DiversifyEU; China; vyapar suraksha; critical minerals.",
+  "source": "The Week",
+  "source_url": "https://www.theweek.in/wire-updates/international/2026/12/09/eu-rolls-out-economic-defences-aimed-at-china-in-all-but-name0.html",
+  "genuineness": "verified",
+  "outlets": [
+   "Associated Press",
+   "Bloomberg",
+   "Financial Times",
+   "TradingView"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1122-01",
+  "published_ist": "2026-12-10T10:14:00+05:30",
+  "headline": "Modi chaar desh daure par, G20 Miami",
+  "detail": "PM Modi aaj 10 se 17 December ke chaar-deshi daure par nikle — pehle Prague, phir Canada, phir Miami me G20 shikhar sammelan aur ant me Belgium; pehli baar koi Bharatiya PM Czech Republic ja raha hai.",
+  "category": "World",
+  "exam_angle": "G20 Miami; Bharat-Canada CEPA; Bharat-EU FTA; Czech Republic pehli yatra.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
+  "genuineness": "verified",
+  "outlets": [
+   "The Hindu",
+   "India TV",
+   "The Hindu Business Line"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1122-02",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "US raksha bill me China chip pratibandh",
+  "detail": "America ke FY2027 raksha bill (NDAA) ke masaude me China ko Nvidia ke Blackwell-star ke AI chip bechne par 18 mahine ka pratibandh hai — abhi House vote aur Senate ki manzoori baaki hai.",
+  "category": "World",
+  "exam_angle": "NDAA; AI Overwatch Act; MATCH Act; chip export control; Nvidia Blackwell.",
+  "source": "South China Morning Post",
+  "source_url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+  "genuineness": "verified",
+  "outlets": [
+   "South China Morning Post",
+   "Chosun Ilbo",
+   "Reuters"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1122-03",
+  "published_ist": "2026-12-09T15:57:00+05:30",
+  "headline": "Bangladesh ko Ganga samjhaute me guarantee chahiye",
+  "detail": "Bangladesh ne 1996 ki Ganga sandhi (12 December ko khatm) ki jagah nayi sandhi ka prastav diya — 1977 jaisi guarantee clause ke saath; Delhi ne use 'avyavaharik' bataya.",
+  "category": "World",
+  "exam_angle": "Ganga Water Treaty 1996; Farakka barrage; guarantee clause 1977; Joint Rivers Commission.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
+  "genuineness": "verified",
+  "outlets": [
+   "The Daily Star",
+   "The Hindu",
+   "Telegraph India"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261209-2222-02",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Toofan Kaani: Maldives ki taraf badh raha",
+  "detail": "Chakravat Kaani se Sri Lanka me 14 jilon me 23,713 log prabhavit — 2,412 log 42 suraksha kendron me, ek vyakti lapata; toofan 11 December ko 110-120 kmph ki hawa ke saath Maldives paar karega.",
+  "category": "World",
+  "exam_angle": "IMD; toofano ke naam WMO/ESCAP panel deta hai — Kaani naam Maldives ne sujhaya tha.",
+  "source": "Dawn",
+  "source_url": "https://www.dawn.com/news/2050263",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Dawn",
+   "News 1st",
+   "Daily Mirror"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1222-01",
+  "published_ist": "2026-12-09T03:50:00+05:30",
+  "headline": "Houthi hamle me Riyadh Kingdom Tower kshatigrast",
+  "detail": "Yemen ke Houthi vidrohiyon ke projectile ne Riyadh ke mashhoor Kingdom Tower ko nuksan pahunchaya, 13 log ghayal hue — saat Saudi nagrik aur chhah videshi nivasi.",
+  "category": "World",
+  "exam_angle": "West Asia: Houthi-Saudi sangharsh; Riyadh suraksha.",
+  "source": "CNN",
+  "source_url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk?cid=external-feeds_iluminar_meta",
+  "genuineness": "verified",
+  "outlets": [
+   "CNN",
+   "Al Jazeera",
+   "Reuters",
+   "AFP"
+  ],
+  "image": "../images/world/world-20261210-1222-01.jpg",
+  "image_credit": "Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "id": "world-20261210-1222-02",
+  "published_ist": "2026-12-10T11:18:00+05:30",
+  "headline": "EU me digital euro 2029 tak aayega",
+  "detail": "EU sansthanon ne digital euro ke kanooni dhanche par samjhauta kiya — ECB 2029 se ise jari karne ka lakshya rakhta hai, taaki Visa-Mastercard par nirbharta kam ho.",
+  "category": "World",
+  "exam_angle": "Digital euro; ECB; EU bhugtan samprabhuta.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Channel News Asia",
+   "European Parliament",
+   "Hürriyet Daily News"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1222-03",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Trump ne Iran hamle ka sanket diya",
+  "detail": "Rashtrapati Trump ne White House Hanukkah karyakram me kaha Iran ke Pickaxe Mountain parmanu sthal par 'ek aur' hamla ho sakta hai, lekin koi faisla ya samay-seema nahi batayi.",
+  "category": "World",
+  "exam_angle": "Iran parmanu karyakram; US-Iran tanav; Pickaxe Mountain.",
+  "source": "WION",
+  "source_url": "https://www.wionews.com/world/we-perhaps-have-another-one-to-do-trump-hints-iran-s-nuclear-nightmare-isn-t-over-1796876796075/amp",
+  "genuineness": "verified",
+  "outlets": [
+   "WION",
+   "The Jerusalem Post",
+   "The Times of Israel",
+   "Ynet"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1222-04",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "November pehli baar 2°C se upar raha",
+  "detail": "Copernicus ke anusar November 2026 pehla mahina raha jab vaishvik taapman audyogik-kal se pehle ke star se 2.05°C upar raha; 2026 sabse garam saal ke barabar ho sakta hai.",
+  "category": "World",
+  "exam_angle": "Paris Agreement; Copernicus; El Niño; jalvayu parivartan.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/sustainability/cop/this-year-could-be-hottest-yet-november-warming-exceeds-2-degrees-eu-climate-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "CNN",
+   "Scientific American",
+   "Al Jazeera"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1322-01",
+  "published_ist": "2026-12-09T22:10:00+05:30",
+  "headline": "Chernihiv mall par drone hamla, 1 ki maut",
+  "detail": "Russia ke Shahed drone ne 9 December ki shaam Chernihiv ke ek shopping mall par hamla kiya — ek mahila ki maut, 35 log ghayal hue, jinme saat bachche hain; ghar aur kindergarten bhi nishane par aaye.",
+  "category": "World",
+  "exam_angle": "Russia-Ukraine yuddh; nagrik nishane; Shahed drone.",
+  "source": "Kyiv Independent",
+  "source_url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
+  "genuineness": "verified",
+  "outlets": [
+   "Kyiv Independent",
+   "Kyiv Post",
+   "Ukrainska Pravda",
+   "NV",
+   "Times Now"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1422-01",
+  "published_ist": "2026-12-10T12:46:00+05:30",
+  "headline": "EU ne sainya gatishilta samjhauta kiya",
+  "detail": "EU ne sainikon aur sainya saaman ki seema-paar aavajahi tez karne par samjhauta kiya — anumati paanch din me milegi, sankat me sainya parivahan ko prathamikta milegi.",
+  "category": "World",
+  "exam_angle": "Military Schengen; EU raksha taiyari; Russia khatra.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Le Temps",
+   "WION"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1422-02",
+  "published_ist": "2026-12-10T12:30:00+05:30",
+  "headline": "North Korea ne dusre din bhi missile daage",
+  "detail": "Dakshin Korea ki sena ne kaha North Korea ne guruvaar dopahar Pyongyang se kai short-range missile purvi samudra ki taraf daage — lagatar dusre din parikshan; Japan ne inhe ballistic missile mana.",
+  "category": "World",
+  "exam_angle": "KN-23 missile; Korea praaydweep tanav; G20 se pehle sanket.",
+  "source": "Yonhap",
+  "source_url": "https://en.yna.co.kr/view/AEN20261210009951315",
+  "genuineness": "verified",
+  "outlets": [
+   "Yonhap",
+   "The Straits Times",
+   "AP",
+   "Kyodo News"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1422-03",
+  "published_ist": "2026-12-10T12:27:00+05:30",
+  "headline": "Maldives me 150 saal baad pehla toofan",
+  "detail": "Toofan Kaani ke karan Maldives ne school band kiye aur sarkari karmchariyon ko ghar se kaam karne ko kaha — lagbhag 150 saalon me pehli baar koi toofan seedha desh se takrayega, shukravaar subah tak landfall ki ummeed.",
+  "category": "World",
+  "exam_angle": "Toofan Kaani; Maldives; 150 saal me pehla toofan.",
+  "source": "Channel News Asia",
+  "source_url": "https://www.channelnewsasia.com/asia/maldives-readies-first-cyclone-nearly-150-years-6683796",
+  "genuineness": "verified",
+  "outlets": [
+   "Channel News Asia",
+   "WION",
+   "Moneycontrol"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1422-04",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "US House ne Chinese gaadiyon par pratibandh lagaya",
+  "detail": "US House ne 'Connected Vehicle Security Act' pass kiya — 2027 se China se judi gaadiyan aur connected takneek par pratibandh; China ne ise 'protectionist' bataya.",
+  "category": "World",
+  "exam_angle": "Connected Vehicle Security Act; US-China vyapar tanav.",
+  "source": "South China Morning Post",
+  "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
+  "genuineness": "verified",
+  "outlets": [
+   "South China Morning Post",
+   "The Daily Star",
+   "Global Times"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1522-03",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Indonesia me aag ne 35 lakh hectare jalaya",
+  "detail": "Nusantara Atlas ke anusar Indonesia me 2026 ke pehle 11 mahino me 35 lakh hectare se zyada jungle aag me jala — 2019 se 35% zyada; kshetriya dhundh ka sankat badha.",
+  "category": "World",
+  "exam_angle": "Indonesia wildfire; Nusantara Atlas; haze crisis; 2019 record.",
+  "source": "The Straits Times",
+  "source_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
+  "genuineness": "corroborated",
+  "outlets": [
+   "AFP",
+   "Nusantara Atlas"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1522-04",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Australia me 14 companies par cyber hamla",
+  "detail": "Australia me kam se kam 14 badi companies par cyber hamle hue — Woolworths ki online seva teesre din bhi band rahi aur Australia Post ke 50 lakh grahakon ka data prabhavit hua; bankon aur niyamakon ne aapat baithak ki.",
+  "category": "World",
+  "exam_angle": "Australia cyberattack; Woolworths; Australia Post; ASD.",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand",
+  "genuineness": "verified",
+  "outlets": [
+   "Al Jazeera",
+   "WION",
+   "BBC",
+   "The Guardian"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1622-01",
+  "published_ist": "2026-12-10T15:44:00+05:30",
+  "headline": "Putin: Russia ka parmanu bhandar NATO se bada",
+  "detail": "Putin ne saal ke aakhir ki press conference me kaha Russia ka parmanu hathiyar bhandar NATO ke kul bhandar se kai guna bada hai; Oreshnik missile aur Kaliningrad me sainya mazbooti ka bhi zikr kiya.",
+  "category": "World",
+  "exam_angle": "Putin annual press conference; Oreshnik; Kaliningrad; Russia-NATO nuclear balance.",
+  "source": "WION",
+  "source_url": "https://www.wionews.com/world/russia-s-nuclear-arsenal-several-times-larger-than-nato-s-putin-flexes-military-might-says-no-country-matches-its-weapons-1796896796362/amp",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "WION",
+   "Espresso Italia"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1622-02",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Nigeria me school par hamla, 25 chhatra agwa",
+  "detail": "Nigeria ke Kogi rajya me bandukdhariyon ne ek school par hamla karke ek shikshak ki hatya ki aur 25 chhatron ko agwa kar liya; police aur sena talaash abhiyan chala rahe hain.",
+  "category": "World",
+  "exam_angle": "Nigeria school kidnapping; Kogi; mass abduction.",
+  "source": "Arab News",
+  "source_url": "https://www.arabnews.com/world/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police-3015854",
+  "genuineness": "verified",
+  "outlets": [
+   "AFP",
+   "AP",
+   "Reuters",
+   "Punch"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1622-03",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Ecuador me gang ke magarmachh, 4 giraftar",
+  "detail": "Ecuador ke raksha mantralaya ne kaha Milagro me Las Aguilas gang ke thikane par lagbhag ek darjan bade magarmachh mile, jinke baare me sandeh hai ki unse peediton ko gayab kiya jata tha; 4 sandehiyon ko giraftar kiya gaya — daave ka koi saboot nahi diya gaya.",
+  "category": "World",
+  "exam_angle": "Ecuador gang violence; Las Aguilas; Los Choneros.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/americas/crocodiles-found-alleged-gang-property-ecuador-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "AFP",
+   "BBC"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1622-04",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Pakistan me TTP ne 10 bandhak riha kiye",
+  "detail": "Pakistan ke Khyber Pakhtunkhwa me TTP ne teen police chaukiyon par hamle ke baad agwa kiye gaye 9 policekarmi aur ek nagrik ko kabaili buzurgon se baatchit ke baad riha kar diya; hathiyar aur gaadiyan jabt rahengi.",
+  "category": "World",
+  "exam_angle": "TTP; Orakzai; Khyber Pakhtunkhwa.",
+  "source": "Arab News",
+  "source_url": "https://www.arabnews.pk/pakistan/militants-free-9-police-after-abduction-in-northwest-pakistan-3009550",
+  "genuineness": "verified",
+  "outlets": [
+   "AFP",
+   "WION",
+   "PTI",
+   "Dawn"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1622-05",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Nvidia CEO ki tankhwah $1, jurmana khatra",
+  "detail": "Nvidia ne CEO Jensen Huang ki saalana tankhwah $1 kar di aur deri se timaahi report daakhil ki — Taiwan shipment me niryat niyam ullanghan par bada jurmana lag sakta hai; Megaspeed jaanch bhi jaari hai.",
+  "category": "World",
+  "exam_angle": "Nvidia; Jensen Huang; export control; Megaspeed.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "SCMP",
+   "Economic Times",
+   "CNBC TV18"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1722-01",
+  "published_ist": "2026-12-10T10:00:00+05:30",
+  "headline": "India-EU trade pact: 16 December ko hastakshar",
+  "detail": "EU Council ne India-EU free trade samjhaute par hastakshar ki manzoori di; 16 December ko Brussels me Modi aur von der Leyen hastakshar karenge, 90% se zyada saaman par tariff ghatega.",
+  "category": "World",
+  "exam_angle": "India-EU FTA; 180 billion euro trade; 16 Dec signing; 90% tariff cut.",
+  "source": "The Statesman",
+  "source_url": "https://www.thestatesman.com/business/india-eu-fta-eu-council-approves-trade-deal-signing-on-december-16-1503672730.html",
+  "genuineness": "verified",
+  "outlets": [
+   "The Statesman",
+   "Economic Times",
+   "The Week",
+   "Business Standard",
+   "Business Today"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1722-02",
+  "published_ist": "2026-12-09T20:00:00+05:30",
+  "headline": "Taganrog par hamla, 8 ki maut",
+  "detail": "Ukraine ke missile aur drone hamle me Russia ke Taganrog shahar me 8 log mare, 78 ghayal; chaar imaratein, ek college parisar aur factory ka hissa kshatigrast hua.",
+  "category": "World",
+  "exam_angle": "Russia-Ukraine war; Taganrog; Rostov region.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Dawn",
+   "The Straits Times",
+   "NDTV"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1722-04",
+  "published_ist": "2026-12-10T08:00:00+05:30",
+  "headline": "US House ne funding bill pass ki",
+  "detail": "America ki House ne 344-74 se sarkar ko 19 March tak chalane wala funding bill pass kiya; Senate me abhi rukawat hai, shukravar raat shutdown ki deadline hai.",
+  "category": "World",
+  "exam_angle": "US government funding; shutdown deadline; 344-74 vote.",
+  "source": "AP",
+  "source_url": "https://www.wvlt.tv/2026/12/09/house-passes-short-term-government-funding-bill-avoid-looming-shutdown/",
+  "genuineness": "verified",
+  "outlets": [
+   "AP",
+   "Wall Street Journal",
+   "New York Post",
+   "Reuters"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1722-05",
+  "published_ist": "2026-12-09T23:00:00+05:30",
+  "headline": "Colombia rashtrapati par drone hamla",
+  "detail": "Colombia ke rashtrapati de la Espriella ne kaha Pasto me unke helicopter ko nishana banakar drone hamla hua; ek mahila ki maut, ek gambhir ghayal, FARC ke asantusht gut par aarop.",
+  "category": "World",
+  "exam_angle": "Colombia; FARC dissidents; drone attack on president.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera",
+   "Channel News Asia",
+   "SCMP",
+   "CNN"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1822-01",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Knesset me aaj Eisenkot sarkar par vote",
+  "detail": "Israel ki Knesset aaj shaam Eisenkot ki nayi sarkar par vishwas mat karegi — jeet par woh 15th PM banenge aur Netanyahu ka kul 19 saal ka karyakal khatm hoga.",
+  "category": "World",
+  "exam_angle": "Israel 38th government; Knesset confidence vote; Netanyahu 19 saal PM.",
+  "source": "The Jerusalem Post",
+  "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701",
+  "genuineness": "verified",
+  "outlets": [
+   "The Jerusalem Post",
+   "The Times of Israel",
+   "Al Jazeera",
+   "Le Monde",
+   "Dawn"
+  ],
+  "image": "../images/world/world-20261210-1822-01.jpg",
+  "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ {
+  "id": "world-20261210-1822-02",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Airbus ke 13,651 jets par engine khatra",
+  "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
+  "category": "World",
+  "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
+  "genuineness": "verified",
+  "outlets": [
+   "Associated Press",
+   "NDTV",
+   "The Post",
+   "Simple Flying"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1822-03",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Iran me ek din ki chhutti, tel sankat",
+  "detail": "Iran ne gas ki kami aur flu ke karan budhvar ko desh bhar me sarkari chhutti ghoshit ki — America ki nausena nakabandi aur pratibandhon se urja sankat badha.",
+  "category": "World",
+  "exam_angle": "Iran energy crisis; US naval blockade; Operation Economic Outcast.",
+  "source": "Dawn",
+  "source_url": "https://www.dawn.com/news/2050262",
+  "genuineness": "verified",
+  "outlets": [
+   "Dawn",
+   "CNN",
+   "CBS News"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1822-04",
+  "published_ist": "2026-12-09T12:00:00+05:30",
+  "headline": "Taliban ka Nushki hamle ka daava",
+  "detail": "Taliban ne daava kiya unhone Nushki me ISI se judi suvidha par drone hamla karke 24 Pakistani karmiyon ko nuksan pahunchaya; Balochistan sarkar ne daave ko kharij kar do drone rokne ki baat kahi.",
+  "category": "World",
+  "exam_angle": "Afghanistan-Pakistan tanav; Nimroz hawai hamle; Durand Line.",
+  "source": "News18",
+  "source_url": "https://www.news18.com/world/afghan-taliban-claims-retaliatory-strike-on-pakistani-military-intelligence-facility-in-nushki-exclusive-details-ws-lr-10458732.html",
+  "genuineness": "corroborated",
+  "outlets": [
+   "News18",
+   "ABP Live",
+   "Khaama",
+   "Tribune"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1022-01",
+  "published_ist": "2026-12-10T06:45:00+05:30",
+  "headline": "Senate ne funding bill roki, shutdown khatra",
+  "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya; Thune ne ab House ka 344-74 se pass bill par vote ki taiyari ki — 11 December ki raat funding khatm hogi.",
+  "category": "World",
+  "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Anadolu Agency",
+   "Al-Monitor",
+   "Firstpost"
+  ],
+  "image": "../images/world/world-20261210-1022-01.jpg",
+  "image_credit": "Noclip, Public domain (Wikimedia Commons)"
+ },
+ {
+  "id": "world-20261210-1925-01",
+  "published_ist": "2026-12-10T17:58:00+05:30",
+  "headline": "Gaza me toofan, 4 ki maut",
+  "detail": "Gaza me bhari baarish aur tez hawa se imaratein girin — ek bachche samet 4 log mare, 1.2 lakh se zyada tent jal-magn ya kshatigrast hue; 2,000 se zyada imaratein girne ke khatre me hain.",
+  "category": "World",
+  "exam_angle": "Gaza manaviya sankat; toofan se visthapit shivir; 1,000 se zyada shivir aapda kshetra.",
+  "source": "Daily Sabah",
+  "source_url": "https://www.dailysabah.com/world/mid-east/4-gazans-die-when-rainstorms-crush-tents-war-damaged-buildings",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "AP",
+   "Daily Sabah"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1925-02",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Nigeria ne South Africa se nyay manga",
+  "detail": "Nigeria ne aarop lagaya Dakshin Africa ki police ne Mthatha me uske nagrik Peter Nonso Nnodu ko 5 December ko goli markar mara; shav 8 December ko nadi me mila, police ne jaanch shuru ki hai aur post-mortem ka intezar hai.",
+  "category": "World",
+  "exam_angle": "Nigeria-South Africa; extra-judicial killing ka aarop; Mthatha; 120 nagrikon ki maut ka daava.",
+  "source": "IOL",
+  "source_url": "https://iol.co.za/news/crime-and-courts/1-nigeria-demands-probe-into-death-of-national-found-in-mthatha-river/",
+  "genuineness": "verified",
+  "outlets": [
+   "BBC",
+   "IOL",
+   "Vanguard",
+   "3News"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-1925-03",
+  "published_ist": "2026-12-10T10:14:00+05:30",
+  "headline": "Canada ne Pakistan ko chetavni di",
+  "detail": "Canada ne Pakistan se kaha uske nagrikon ke parivaron ko pareshan karna band kare — videshi hastakshep aur transnational repression ki koi jagah nahi; sansad ki yachika e-7622 par sarkari jawab me ye chetavni di gayi.",
+  "category": "World",
+  "exam_angle": "Canada-Pakistan; transnational repression; petition e-7622; CSIS.",
+  "source": "WION",
+  "source_url": "https://www.wionews.com/world/no-place-for-transnational-repression-canada-warns-pakistan-against-harassment-of-its-citizens-interference-1796906067247/amp",
+  "genuineness": "verified",
+  "outlets": [
+   "WION",
+   "News18",
+   "India Today"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-2022-01",
+  "published_ist": "2026-12-10T19:30:00+05:30",
+  "headline": "TIME Person of the Year: Dario Amodei",
+  "detail": "TIME ne Anthropic ke CEO Dario Amodei ko 2026 Person of the Year chuna — AI ke naye yug ke vaade aur khatron par unki awaz ke liye.",
+  "category": "World",
+  "exam_angle": "TIME Person of the Year 2026; AI netritva aur suraksha par bahas.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "TIME",
+   "USA Today"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-2022-02",
+  "published_ist": "2026-12-10T16:15:00+05:30",
+  "headline": "Korea ke chief justice impeached, pehli baar",
+  "detail": "Dakshin Korea ki sansad ne Supreme Court ke mukhya nyayadhish Jo Hee-de ko 169–4 maton se impeach kiya — desh ke aadhunik itihas me pehli baar; ab Constitutional Court 180 din me faisla karega.",
+  "category": "World",
+  "exam_angle": "Pehli baar mukhya nyayadhish par mahaabhiyog; 2024 martial law se juda vivaad.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera",
+   "Korea Herald"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-2022-03",
+  "published_ist": "2026-12-10T15:00:00+05:30",
+  "headline": "FBI hack: 1 lakh se zyada log prabhavit",
+  "detail": "Hacking group ShinyHunters ne FBI ki bharti portal se 1 lakh se zyada logon ka data churaya — White House karmchari, nyayadhish aur Congress karmchari bhi shamil; antim sankhya aur bhi zyada ho sakti hai.",
+  "category": "World",
+  "exam_angle": "Cyber suraksha; FBI data breach; ShinyHunters group.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "AP"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261210-2126-01",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "2027 sabse garam saal hoga",
+  "detail": "UK Met Office ne kaha 2027 lagbhag tay hai ki ab tak ka sabse garam saal hoga — ausat tapman 1850-1900 ke muqable 1.7°C upar rehne ka anumaan; El Niño aur greenhouse gases iske peeche hain.",
+  "category": "World",
+  "exam_angle": "Jalwayu parivartan; El Niño; 1.5°C lakshya; Met Office forecast.",
+  "source": "Phys.org",
+  "source_url": "https://phys.org/news/2026-12-hottest-uk-weather-agency.html",
+  "genuineness": "verified",
+  "outlets": [
+   "Phys.org",
+   "Business Standard",
+   "CNN",
+   "The Tribune",
+   "The Statesman"
+  ],
+  "image": null,
+  "image_credit": null
+ }
 ]
