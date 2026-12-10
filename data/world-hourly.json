@@ -1,6 +1,81 @@
 {
-  "updated_ist": "2026-12-10T09:24:25+05:30",
+  "updated_ist": "2026-12-10T10:30:14+05:30",
   "items": [
+    {
+      "id": "world-20261210-1022-01",
+      "published_ist": "2026-12-10T06:45:00+05:30",
+      "headline": "Senate ne funding bill roki, shutdown khatra",
+      "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya — House ka 344-74 se pass bill abhi bhi vicharadheen hai; 11 December ki raat funding khatm hogi.",
+      "category": "World",
+      "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Anadolu Agency",
+        "Al-Monitor"
+      ],
+      "image": "../images/world/world-20261210-1022-01.jpg",
+      "image_credit": "Noclip, Public domain (Wikimedia Commons)"
+    },
+    {
+      "id": "world-20261210-1022-02",
+      "published_ist": "2026-12-09T20:30:00+05:30",
+      "headline": "Canada ne byaaj dar 2.75% kiya",
+      "detail": "Bank of Canada ne 9 December ko policy rate 25 bps badhakar 2.75% kiya — lagatar doosri badhotri; mahangai abhi bhi lakshya se upar hai, agla faisla 27 January ko.",
+      "category": "World",
+      "exam_angle": "Bank of Canada; policy rate; neutral rate; mahangai.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Morningstar",
+        "Canadian Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1022-03",
+      "published_ist": "2026-12-09T20:20:00+05:30",
+      "headline": "Ukraine ne 2 Russian tel depot udaaye",
+      "detail": "Ukraine ki SBU ne 9 December ko Krasnodar ke Dinskaya aur Edelweiss-95 tel depot par hamla kiya — Dinskaya me badi aag lagi, 5 log ghayal hue.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; urja buniyadi dhancha; SBU.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "Reuters",
+        "The Express Tribune",
+        "LB.ua",
+        "Babel"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1022-04",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "EU ka China par 'kill switch' prastav",
+      "detail": "European Commission ne 9 December ko DiversifyEU package pesh kiya — China par nirbharta kam karne ke liye tariff, quota aur tezi se pratibandh lagane ka 'kill switch' adhikar; ab sadasya deshon aur Parliament ki manzoori chahiye.",
+      "category": "World",
+      "exam_angle": "EU; DiversifyEU; China; vyapar suraksha; critical minerals.",
+      "source": "The Week",
+      "source_url": "https://www.theweek.in/wire-updates/international/2026/12/09/eu-rolls-out-economic-defences-aimed-at-china-in-all-but-name0.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Bloomberg",
+        "Financial Times",
+        "TradingView"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261210-0923-01",
       "published_ist": "2026-12-09T13:13:00+05:30",
@@ -136,25 +211,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261210-0722-04",
-      "published_ist": "2026-12-09T08:00:00+05:30",
-      "headline": "New Zealand ne byaaj dar 3% kiya",
-      "detail": "Reserve Bank of New Zealand ne 9 December ko Official Cash Rate 25 bps badhakar 3% kiya aur 2027 me aur badhotri ke sanket diye — mahangai 4.3% tak jaane ka anumaan.",
-      "category": "World",
-      "exam_angle": "RBNZ; Official Cash Rate; mahangai lakshya 1-3%.",
-      "source": "Reserve Bank of New Zealand",
-      "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
-      "genuineness": "verified",
-      "outlets": [
-        "Reserve Bank of New Zealand",
-        "RNZ",
-        "Morningstar",
-        "The Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261210-0622-01",
       "published_ist": "2026-12-10T00:30:00+05:30",
       "headline": "Fed ne byaaj dar 25 bps badhaya",
@@ -268,25 +324,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261209-2222-03",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Australia me China ke liye jasusi, giraftari",
-      "detail": "Sydney me 40 saal ke ek vyakti ko China ki khufiya agency ke liye Hong Kong samarthak aur bade adhikariyon par jaankari jama karne ke aarop me giraftar kiya gaya.",
-      "category": "World",
-      "exam_angle": "Foreign interference kanoon; Australia-China sambandh aur jasusi ka mamla.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "The Wall Street Journal",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261209-2222-04",
       "published_ist": "2026-12-09T12:00:00+05:30",
       "headline": "Israel: Eisenkot sarkar par kal vote",
@@ -304,45 +341,6 @@
       ],
       "image": "../images/world/world-20261209-2222-04.jpg",
       "image_credit": "Ronen Horesh, CC BY-SA 4.0 (Wikimedia Commons)"
-    },
-    {
-      "id": "world-20261209-2122-01",
-      "published_ist": "2026-12-09T05:45:00+05:30",
-      "headline": "Hiroshima clinic me goli, 2 ki maut",
-      "detail": "Subah ~9:15 baje Hiroshima ke Asaminami Ward ki ek dental clinic me goli chali — clinic ke 67-saal ke pramukh aur 85-saal ke mareez ki maut hui, aur police ko mauke par ek revolver mila.",
-      "category": "World",
-      "exam_angle": "Japan me sakht bandook kanoon; goli-hinsa durlabh.",
-      "source": "The Japan Times",
-      "source_url": "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Japan Times",
-        "Jiji Press",
-        "Channel News Asia",
-        "The Straits Times"
-      ],
-      "image": "../images/world/world-20261209-2122-01.jpg",
-      "image_credit": "The Japan Times"
-    },
-    {
-      "id": "world-20261209-2122-02",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Estonia: 2028 tak Russia-NATO yuddh ka khatra",
-      "detail": "Estonia ke Raksha Mantri Martin Herem ne chetavni di ki Russia 2028 se hi kisi NATO sadasya par hamla kar sakta hai, aur Europe ke desh Ukraine-jaisi drone-missile baarish ek hafte se zyada nahi jhel sakte.",
-      "category": "World",
-      "exam_angle": "NATO taiyari 2030 tak; Baltic suraksha.",
-      "source": "Kyiv Post",
-      "source_url": "https://www.kyivpost.com/post/92458",
-      "genuineness": "verified",
-      "outlets": [
-        "Financial Times",
-        "The Times",
-        "Kyiv Post",
-        "Interfax-Ukraine",
-        "LIGA.net"
-      ],
-      "image": "../images/world/world-20261209-2122-02.jpg",
-      "image_credit": "Kyiv Post"
     },
     {
       "id": "world-20261209-2122-03",
@@ -379,86 +377,6 @@
       ],
       "image": "../images/world/world-20261209-2122-04.jpg",
       "image_credit": "TRT World"
-    },
-    {
-      "id": "world-20261209-2022-01",
-      "published_ist": "2026-12-09T03:50:00+05:30",
-      "headline": "Houthi hamle me Riyadh ki Kingdom Tower ghayal",
-      "detail": "Yemen ke Houthi vidrohiyon ke projectile ne Riyadh ki 99-manzila Kingdom Tower ko nuksan pahunchaya, 13 log ghayal hue — Saudi Civil Defense ne 7 Saudi aur 6 videshi nagrikon ke ghayal hone ki pushti ki.",
-      "category": "World",
-      "exam_angle": "Houthi-Saudi sangharsh; Riyadh par hamle; West Asia tanav.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Arab News",
-        "Reuters",
-        "Wall Street Journal"
-      ],
-      "image": "../images/world/world-20261209-2022-01.jpg",
-      "image_credit": "Wajahat Mahmood, CC BY-SA 2.0, via Wikimedia Commons"
-    },
-    {
-      "id": "world-20261209-2022-02",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Germany me pehli baar far-right rajya sarkar",
-      "detail": "AfD ke Ulrich Siegmund 44 vote se Saxony-Anhalt ke premier bane — Dusre Vishwa Yuddh ke baad pehli baar koi far-right party Germany ke kisi rajya ki sarkar chalayegi.",
-      "category": "World",
-      "exam_angle": "Germany; AfD; far-right; WWII ke baad pehli baar.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/germanys-merz-afd-state-win-rupture-democracy-strong-2026-12-08/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Al Jazeera",
-        "Le Monde",
-        "Wall Street Journal"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-2022-03",
-      "published_ist": "2026-12-08T23:30:00+05:30",
-      "headline": "Afghanistan ne Pakistan par jawabi hawai hamla kiya",
-      "detail": "Afghanistan ke raksha mantralaya ne daava kiya ki uski sena ne Nimroz par Pakistan ke hamle ke jawab me Balochistan ke Nushki me ISI se judi suvidha par hawai hamle kiye; nuksan ke daave abhi pusht nahi hue.",
-      "category": "World",
-      "exam_angle": "Afghanistan-Pakistan tanav; Nimroz; Balochistan.",
-      "source": "WION",
-      "source_url": "https://www.wionews.com/world/afghanistan-claims-airstrikes-on-pakistan-says-24-military-intelligence-personnel-killed-or-injured-1796789493494/amp",
-      "genuineness": "verified",
-      "outlets": [
-        "WION",
-        "Times of India",
-        "Business Standard",
-        "Le Temps",
-        "Greater Kashmir"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-2022-04",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "UK: 16 se chhote par social media ban",
-      "detail": "Britain ne ghoshna ki ki 26 May 2027 se 16 saal se kam umr ke bachche social media account nahi rakh sakenge; YouTube, Instagram, TikTok aur X jaise platform aane ki ummeed hai, Ofcom lagu karega.",
-      "category": "World",
-      "exam_angle": "UK; social media ban; Online Safety; Ofcom.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Arab News",
-        "Channel News Asia",
-        "Engadget",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ]
 }
