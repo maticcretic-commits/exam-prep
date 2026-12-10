@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-11",
+ "date_hi": "11 December 2026",
+ "date_en": "11 December 2026",
+ "episodes": [
+  {
+   "episode": 224,
+   "video_hi": "V2u_tT85vN4",
+   "video_hinglish": "V2u_tT85vN4",
+   "capsules": [
+    {
+     "id": "ca-ep224-s1",
+     "headline_hi": "Ganga sandhi 12 December ko khatm",
+     "headline_hinglish": "Ganga sandhi 12 December ko khatm",
+     "detail_hi": "Tees saal purani Bharat-Bangladesh Ganga jal sandhi 12 December ko khatm ho rahi hai, nayi baatchit abhi baaki hai.",
+     "detail_hinglish": "Tees saal purani Bharat-Bangladesh Ganga jal sandhi 12 December ko khatm ho rahi hai, nayi baatchit abhi baaki hai.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep224-s2",
+     "headline_hi": "RBI ne GDP anumaan 7.5% kiya",
+     "headline_hinglish": "RBI ne GDP anumaan 7.5% kiya",
+     "detail_hi": "RBI ne vitt varsh 2027 ke liye vikas anumaan 7.1% se badha kar 7.5% kar diya hai.",
+     "detail_hinglish": "RBI ne vitt varsh 2027 ke liye vikas anumaan 7.1% se badha kar 7.5% kar diya hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep224-s3",
+     "headline_hi": "Bharat EU vyapar samjhauta 16 December ko",
+     "headline_hinglish": "Bharat EU vyapar samjhauta 16 December ko",
+     "detail_hi": "EU Parishad ne manzoori di, 16 December ko Brussels mein 180 arab euro ke samjhote par hastakshar honge.",
+     "detail_hinglish": "EU Parishad ne manzoori di, 16 December ko Brussels mein 180 arab euro ke samjhote par hastakshar honge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep224-s4",
+     "headline_hi": "Rupaya 92.75 par, aapki jeb par asar",
+     "headline_hinglish": "Rupaya 92.75 par, aapki jeb par asar",
+     "detail_hi": "Rupaya 92.75 par pahunch gaya hai, aapke kharche par seedha asar padega, petrol aur imported samaan mehenga hoga.",
+     "detail_hinglish": "Rupaya 92.75 par pahunch gaya hai, aapke kharche par seedha asar padega, petrol aur imported samaan mehenga hoga.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep224-s5",
+     "headline_hi": "Para tirandaazon ne jeete 5 swarn padak",
+     "headline_hinglish": "Para tirandaazon ne jeete 5 swarn padak",
+     "detail_hi": "Bharat ke para tirandaazon ne Dubai mein Fazza Para Archery World Series mein paanch swarn padak jeete.",
+     "detail_hinglish": "Bharat ke para tirandaazon ne Dubai mein Fazza Para Archery World Series mein paanch swarn padak jeete.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep224-mcq",
+    "q_hi": "RBI ne vitt varsh 2027 ke liye GDP vikas anumaan kitna rakha hai?",
+    "q_hinglish": "RBI ne vitt varsh 2027 ke liye GDP vikas anumaan kitna rakha hai?",
+    "options_hi": [
+     "7.1%",
+     "7.9%",
+     "7.3%",
+     "7.5%"
+    ],
+    "options_hinglish": [
+     "7.1%",
+     "7.9%",
+     "7.3%",
+     "7.5%"
+    ],
+    "answer_index": 3
+   }
+  }
+ ]
+}
