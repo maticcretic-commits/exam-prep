@@ -142,6 +142,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 222,
+   "video_hi": "rgGOy9NnD7s",
+   "video_hinglish": "rgGOy9NnD7s",
+   "capsules": [
+    {
+     "id": "ca-ep222-s1",
+     "headline_hi": "Modi ka chaar deshon ka daura shuru",
+     "headline_hinglish": "Modi ka chaar deshon ka daura shuru",
+     "detail_hi": "Aath din ke daure mein Chek ganrajya, Canada, America aur Belgium, Canada mein 11 saal baad pehli yatra.",
+     "detail_hinglish": "Aath din ke daure mein Chek ganrajya, Canada, America aur Belgium, Canada mein 11 saal baad pehli yatra.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep222-s2",
+     "headline_hi": "Pavan Kapoor bane naye Videsh Sachiv",
+     "headline_hinglish": "Pavan Kapoor bane naye Videsh Sachiv",
+     "detail_hi": "Deputy NSA Pavan Kapoor 30 December ko Videsh Sachiv ka pad sambhalenge, Vikram Misri ki jagah lenge.",
+     "detail_hinglish": "Deputy NSA Pavan Kapoor 30 December ko Videsh Sachiv ka pad sambhalenge, Vikram Misri ki jagah lenge.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep222-s3",
+     "headline_hi": "Gukesh ne Game 11 jeeta",
+     "headline_hinglish": "Gukesh ne Game 11 jeeta",
+     "detail_hi": "World Chess Championship mein Gukesh ne Sindarov ko harakar antar 6-5 kar diya, khitab ki race phir khuli.",
+     "detail_hinglish": "World Chess Championship mein Gukesh ne Sindarov ko harakar antar 6-5 kar diya, khitab ki race phir khuli.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep222-s4",
+     "headline_hi": "Surya Ghar: 72 lakh gharon mein solar",
+     "headline_hinglish": "Surya Ghar: 72 lakh gharon mein solar",
+     "detail_hi": "PM Surya Ghar ke tahat 72 lakh gharon mein rooftop solar laga, 21 lakh parivaron ka bijli bill shunya.",
+     "detail_hinglish": "PM Surya Ghar ke tahat 72 lakh gharon mein rooftop solar laga, 21 lakh parivaron ka bijli bill shunya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep222-s5",
+     "headline_hi": "Tejas ka Kaveri engine trial shuru",
+     "headline_hinglish": "Tejas ka Kaveri engine trial shuru",
+     "detail_hi": "IAF ne Tejas jet DRDO ko saunpa, swadeshi Kaveri engine ke 18 mahine ke zameeni aur taxi trial honge.",
+     "detail_hinglish": "IAF ne Tejas jet DRDO ko saunpa, swadeshi Kaveri engine ke 18 mahine ke zameeni aur taxi trial honge.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep222-mcq",
+    "q_hi": "PM Surya Ghar Yojana ke tahat ab tak kitne gharon mein rooftop solar lag chuka hai?",
+    "q_hinglish": "PM Surya Ghar Yojana ke tahat ab tak kitne gharon mein rooftop solar lag chuka hai?",
+    "options_hi": [
+     "21 lakh",
+     "72 lakh",
+     "50 lakh",
+     "90 lakh"
+    ],
+    "options_hinglish": [
+     "21 lakh",
+     "72 lakh",
+     "50 lakh",
+     "90 lakh"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
