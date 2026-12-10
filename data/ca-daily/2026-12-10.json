@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 221,
+   "video_hi": "Vo7Eeh6jOqk",
+   "video_hinglish": "Vo7Eeh6jOqk",
+   "capsules": [
+    {
+     "id": "ca-ep221-s1",
+     "headline_hi": "Northeast ko ₹30,000 crore ka package",
+     "headline_hinglish": "Northeast ko ₹30,000 crore ka package",
+     "detail_hi": "Cabinet ne paanch saal ke liye Northeast vikas yojanaon ko jaari rakha, aath rajyon mein sadak, bijli aur rozgar badhenge.",
+     "detail_hinglish": "Cabinet ne paanch saal ke liye Northeast vikas yojanaon ko jaari rakha, aath rajyon mein sadak, bijli aur rozgar badhenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep221-s2",
+     "headline_hi": "Heritage PPP: ₹10,000 crore, 80,000 naukriyan",
+     "headline_hinglish": "Heritage PPP: ₹10,000 crore, 80,000 naukriyan",
+     "detail_hi": "Sarkar ne virasat sthalon ke liye niji nivesh ki neeti manzoor ki, ticket wale smarak 144 se badhkar 500 honge.",
+     "detail_hinglish": "Sarkar ne virasat sthalon ke liye niji nivesh ki neeti manzoor ki, ticket wale smarak 144 se badhkar 500 honge.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep221-s3",
+     "headline_hi": "EWS quota: sirf general category ke liye",
+     "headline_hinglish": "EWS quota: sirf general category ke liye",
+     "detail_hi": "Supreme Court ne kaha 10% EWS arakshan 50% general category se milega, SC-ST-OBC ko dohra labh nahi.",
+     "detail_hinglish": "Supreme Court ne kaha 10% EWS arakshan 50% general category se milega, SC-ST-OBC ko dohra labh nahi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep221-s4",
+     "headline_hi": "US Fed ne byaaj dar badhaya",
+     "headline_hinglish": "US Fed ne byaaj dar badhaya",
+     "detail_hi": "America ke central bank ne byaaj dar 25 basis point badhakar 4 se 4.25% kiya, Trump ke dabav ke bawjood.",
+     "detail_hinglish": "America ke central bank ne byaaj dar 25 basis point badhakar 4 se 4.25% kiya, Trump ke dabav ke bawjood.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep221-s5",
+     "headline_hi": "Lakshya ne World No. 1 ko haraya",
+     "headline_hinglish": "Lakshya ne World No. 1 ko haraya",
+     "detail_hi": "Lakshya Sen ne World Tour Finals mein duniya ke number ek Kunlavut ko 21-10, 21-12 se haraya.",
+     "detail_hinglish": "Lakshya Sen ne World Tour Finals mein duniya ke number ek Kunlavut ko 21-10, 21-12 se haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep221-mcq",
+    "q_hi": "Heritage PPP policy se kitne crore ka nivesh aane ki ummeed hai?",
+    "q_hinglish": "Heritage PPP policy se kitne crore ka nivesh aane ki ummeed hai?",
+    "options_hi": [
+     "₹5,000 crore",
+     "₹15,000 crore",
+     "₹8,000 crore",
+     "₹10,000 crore"
+    ],
+    "options_hinglish": [
+     "₹5,000 crore",
+     "₹15,000 crore",
+     "₹8,000 crore",
+     "₹10,000 crore"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
