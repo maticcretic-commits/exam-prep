@@ -1,45 +1,6 @@
 {
-  "updated_ist": "2026-12-10T15:25:15+05:30",
+  "updated_ist": "2026-12-10T15:27:07+05:30",
   "items": [
-    {
-      "id": "world-20261210-1522-01",
-      "published_ist": "2026-12-10T12:00:00+05:30",
-      "headline": "Israel me aaj nayi sarkar par vote",
-      "detail": "Knesset aaj shaam Gadi Eisenkot ki sarkar par vishwas mat karegi — jeet par ve Israel ke 15ve PM banenge aur Netanyahu ka karyakal khatm hoga; mat ke liye sadharan bahumat hi kaafi hai.",
-      "category": "World",
-      "exam_angle": "Israel Knesset; Gadi Eisenkot; Netanyahu; vishwas mat.",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics",
-      "genuineness": "verified",
-      "outlets": [
-        "The Times of Israel",
-        "Haaretz",
-        "Arab News",
-        "The Week",
-        "Hürriyet Daily News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1522-02",
-      "published_ist": "2026-12-08T23:00:00+05:30",
-      "headline": "Afghanistan-Pakistan ne ek dusre par hamle kiye",
-      "detail": "Afghanistan ne dawa kiya uske hamlo me Nushki me ISI se judi suvidha nishane par aayi aur 24 Pakistani karmchari mare ya ghayal hue; Pakistan ne dawe ko niradhar bataya aur kaha drone gira diya gaya, koi nuksan nahi hua.",
-      "category": "World",
-      "exam_angle": "Afghanistan-Pakistan tanav; Reko Diq khadan; Balochistan.",
-      "source": "AsiaOne",
-      "source_url": "https://www.asiaone.com/asia/afghanistan-and-pakistan-say-they-launched-strikes-each-other-after-barrick-mine-attack",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Fox News",
-        "China Daily",
-        "PTI"
-      ],
-      "image": null,
-      "image_credit": null
-    },
     {
       "id": "world-20261210-1522-03",
       "published_ist": "2026-12-10T12:00:00+05:30",
@@ -446,6 +407,45 @@
         "Reuters",
         "UN News",
         "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0822-02",
+      "published_ist": "2026-12-10T02:29:00+05:30",
+      "headline": "Colombia rashtrapati par drone hamla",
+      "detail": "Colombia ke rashtrapati Abelardo de la Espriella ne kaha 9 December ko Pasto me unke helicopter ko nishana bana kar drone hamla hua — ek mahila ki maut, ek gambhir roop se ghayal; shuruwaati shak FARC ke Jacobo Arenas group par.",
+      "category": "World",
+      "exam_angle": "Colombia; FARC 2016 shaanti samjhauta; drone yuddh.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "The Times",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0822-03",
+      "published_ist": "2026-12-09T23:46:00+05:30",
+      "headline": "Rubio ne Zelensky ko 'ungrateful' kaha",
+      "detail": "America ke videsh mantri Marco Rubio ne 9 December ko Zelensky ke bayan ko 'ungrateful' kaha — Zelensky ne kaha tha Trump prashasan Ukraine ki jeet nahi chahta; Rubio ne kaha yuddh sulah ke kareeb nahi hai.",
+      "category": "World",
+      "exam_angle": "US-Ukraine sambandh; Russia-Ukraine yuddh; G20 shikhar sammelan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "BBC",
+        "The Times",
+        "Anadolu Agency"
       ],
       "image": null,
       "image_credit": null
