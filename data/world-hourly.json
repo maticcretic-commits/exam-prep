@@ -1,6 +1,82 @@
 {
-  "updated_ist": "2026-12-10T17:23:47+05:30",
+  "updated_ist": "2026-12-10T18:27:00+05:30",
   "items": [
+    {
+      "id": "world-20261210-1822-01",
+      "published_ist": "2026-12-10T12:00:00+05:30",
+      "headline": "Knesset me aaj Eisenkot sarkar par vote",
+      "detail": "Israel ki Knesset aaj shaam Eisenkot ki nayi sarkar par vishwas mat karegi — jeet par woh 15th PM banenge aur Netanyahu ka kul 19 saal ka karyakal khatm hoga.",
+      "category": "World",
+      "exam_angle": "Israel 38th government; Knesset confidence vote; Netanyahu 19 saal PM.",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701",
+      "genuineness": "verified",
+      "outlets": [
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "Al Jazeera",
+        "Le Monde",
+        "Dawn"
+      ],
+      "image": "../images/world/world-20261210-1822-01.jpg",
+      "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "world-20261210-1822-02",
+      "published_ist": "2026-12-10T12:00:00+05:30",
+      "headline": "Airbus ke 13,651 jets par engine khatra",
+      "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
+      "category": "World",
+      "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
+      "source": "NDTV",
+      "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "NDTV",
+        "The Post",
+        "Simple Flying"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1822-03",
+      "published_ist": "2026-12-10T12:00:00+05:30",
+      "headline": "Iran me ek din ki chhutti, tel sankat",
+      "detail": "Iran ne gas ki kami aur flu ke karan budhvar ko desh bhar me sarkari chhutti ghoshit ki — America ki nausena nakabandi aur pratibandhon se urja sankat badha.",
+      "category": "World",
+      "exam_angle": "Iran energy crisis; US naval blockade; Operation Economic Outcast.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2050262",
+      "genuineness": "verified",
+      "outlets": [
+        "Dawn",
+        "CNN",
+        "CBS News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-1822-04",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Taliban ka Nushki hamle ka daava",
+      "detail": "Taliban ne daava kiya unhone Nushki me ISI se judi suvidha par drone hamla karke 24 Pakistani karmiyon ko nuksan pahunchaya; Balochistan sarkar ne daave ko kharij kar do drone rokne ki baat kahi.",
+      "category": "World",
+      "exam_angle": "Afghanistan-Pakistan tanav; Nimroz hawai hamle; Durand Line.",
+      "source": "News18",
+      "source_url": "https://www.news18.com/world/afghan-taliban-claims-retaliatory-strike-on-pakistani-military-intelligence-facility-in-nushki-exclusive-details-ws-lr-10458732.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "News18",
+        "ABP Live",
+        "Khaama",
+        "Tribune"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261210-1722-01",
       "published_ist": "2026-12-10T10:00:00+05:30",
@@ -154,25 +230,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261210-1622-05",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "Nvidia CEO ki tankhwah $1, jurmana khatra",
-      "detail": "Nvidia ne CEO Jensen Huang ki saalana tankhwah $1 kar di aur deri se timaahi report daakhil ki — Taiwan shipment me niryat niyam ullanghan par bada jurmana lag sakta hai; Megaspeed jaanch bhi jaari hai.",
-      "category": "World",
-      "exam_angle": "Nvidia; Jensen Huang; export control; Megaspeed.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "SCMP",
-        "Economic Times",
-        "CNBC TV18"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261210-1522-03",
       "published_ist": "2026-12-10T12:00:00+05:30",
       "headline": "Indonesia me aag ne 35 lakh hectare jalaya",
@@ -264,24 +321,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261210-1422-04",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "US House ne Chinese gaadiyon par pratibandh lagaya",
-      "detail": "US House ne 'Connected Vehicle Security Act' pass kiya — 2027 se China se judi gaadiyan aur connected takneek par pratibandh; China ne ise 'protectionist' bataya.",
-      "category": "World",
-      "exam_angle": "Connected Vehicle Security Act; US-China vyapar tanav.",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
-      "genuineness": "verified",
-      "outlets": [
-        "South China Morning Post",
-        "The Daily Star",
-        "Global Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261210-1322-01",
       "published_ist": "2026-12-09T22:10:00+05:30",
       "headline": "Chernihiv mall par drone hamla, 1 ki maut",
@@ -300,25 +339,6 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261210-1222-01",
-      "published_ist": "2026-12-09T03:50:00+05:30",
-      "headline": "Houthi hamle me Riyadh Kingdom Tower kshatigrast",
-      "detail": "Yemen ke Houthi vidrohiyon ke projectile ne Riyadh ke mashhoor Kingdom Tower ko nuksan pahunchaya, 13 log ghayal hue — saat Saudi nagrik aur chhah videshi nivasi.",
-      "category": "World",
-      "exam_angle": "West Asia: Houthi-Saudi sangharsh; Riyadh suraksha.",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Al Jazeera",
-        "Reuters",
-        "AFP"
-      ],
-      "image": "../images/world/world-20261210-1222-01.jpg",
-      "image_credit": "Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons"
     },
     {
       "id": "world-20261210-1222-02",
@@ -396,24 +416,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261210-1122-02",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "US raksha bill me China chip pratibandh",
-      "detail": "America ke FY2027 raksha bill (NDAA) ke masaude me China ko Nvidia ke Blackwell-star ke AI chip bechne par 18 mahine ka pratibandh hai — abhi House vote aur Senate ki manzoori baaki hai.",
-      "category": "World",
-      "exam_angle": "NDAA; AI Overwatch Act; MATCH Act; chip export control; Nvidia Blackwell.",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
-      "genuineness": "verified",
-      "outlets": [
-        "South China Morning Post",
-        "Chosun Ilbo",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261210-1122-03",
       "published_ist": "2026-12-09T15:57:00+05:30",
       "headline": "Bangladesh ko Ganga samjhaute me guarantee chahiye",
@@ -435,7 +437,7 @@
       "id": "world-20261210-1022-01",
       "published_ist": "2026-12-10T06:45:00+05:30",
       "headline": "Senate ne funding bill roki, shutdown khatra",
-      "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya — House ka 344-74 se pass bill abhi bhi vicharadheen hai; 11 December ki raat funding khatm hogi.",
+      "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya; Thune ne ab House ka 344-74 se pass bill par vote ki taiyari ki — 11 December ki raat funding khatm hogi.",
       "category": "World",
       "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
       "source": "Reuters",
@@ -444,7 +446,8 @@
       "outlets": [
         "Reuters",
         "Anadolu Agency",
-        "Al-Monitor"
+        "Al-Monitor",
+        "Firstpost"
       ],
       "image": "../images/world/world-20261210-1022-01.jpg",
       "image_credit": "Noclip, Public domain (Wikimedia Commons)"
