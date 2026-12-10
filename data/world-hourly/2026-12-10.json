@@ -751,5 +751,100 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261210-1822-01",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Knesset me aaj Eisenkot sarkar par vote",
+    "detail": "Israel ki Knesset aaj shaam Eisenkot ki nayi sarkar par vishwas mat karegi — jeet par woh 15th PM banenge aur Netanyahu ka kul 19 saal ka karyakal khatm hoga.",
+    "category": "World",
+    "exam_angle": "Israel 38th government; Knesset confidence vote; Netanyahu 19 saal PM.",
+    "source": "The Jerusalem Post",
+    "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701",
+    "genuineness": "verified",
+    "outlets": [
+      "The Jerusalem Post",
+      "The Times of Israel",
+      "Al Jazeera",
+      "Le Monde",
+      "Dawn"
+    ],
+    "image": "../images/world/world-20261210-1822-01.jpg",
+    "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": "world-20261210-1822-02",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Airbus ke 13,651 jets par engine khatra",
+    "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
+    "category": "World",
+    "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
+    "source": "NDTV",
+    "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "NDTV",
+      "The Post",
+      "Simple Flying"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1822-03",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Iran me ek din ki chhutti, tel sankat",
+    "detail": "Iran ne gas ki kami aur flu ke karan budhvar ko desh bhar me sarkari chhutti ghoshit ki — America ki nausena nakabandi aur pratibandhon se urja sankat badha.",
+    "category": "World",
+    "exam_angle": "Iran energy crisis; US naval blockade; Operation Economic Outcast.",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/2050262",
+    "genuineness": "verified",
+    "outlets": [
+      "Dawn",
+      "CNN",
+      "CBS News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1822-04",
+    "published_ist": "2026-12-09T12:00:00+05:30",
+    "headline": "Taliban ka Nushki hamle ka daava",
+    "detail": "Taliban ne daava kiya unhone Nushki me ISI se judi suvidha par drone hamla karke 24 Pakistani karmiyon ko nuksan pahunchaya; Balochistan sarkar ne daave ko kharij kar do drone rokne ki baat kahi.",
+    "category": "World",
+    "exam_angle": "Afghanistan-Pakistan tanav; Nimroz hawai hamle; Durand Line.",
+    "source": "News18",
+    "source_url": "https://www.news18.com/world/afghan-taliban-claims-retaliatory-strike-on-pakistani-military-intelligence-facility-in-nushki-exclusive-details-ws-lr-10458732.html",
+    "genuineness": "corroborated",
+    "outlets": [
+      "News18",
+      "ABP Live",
+      "Khaama",
+      "Tribune"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1022-01",
+    "published_ist": "2026-12-10T06:45:00+05:30",
+    "headline": "Senate ne funding bill roki, shutdown khatra",
+    "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya; Thune ne ab House ka 344-74 se pass bill par vote ki taiyari ki — 11 December ki raat funding khatm hogi.",
+    "category": "World",
+    "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Anadolu Agency",
+      "Al-Monitor",
+      "Firstpost"
+    ],
+    "image": "../images/world/world-20261210-1022-01.jpg",
+    "image_credit": "Noclip, Public domain (Wikimedia Commons)"
   }
 ]
