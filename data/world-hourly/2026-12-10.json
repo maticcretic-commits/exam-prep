@@ -227,5 +227,80 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261210-1022-01",
+    "published_ist": "2026-12-10T06:45:00+05:30",
+    "headline": "Senate ne funding bill roki, shutdown khatra",
+    "detail": "US Senate ne 45-50 vote se saal ke ant wale funding package ko aage badhane se mana kar diya — House ka 344-74 se pass bill abhi bhi vicharadheen hai; 11 December ki raat funding khatm hogi.",
+    "category": "World",
+    "exam_angle": "US shutdown; Senate; continuing resolution; 19 March 2027.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Anadolu Agency",
+      "Al-Monitor"
+    ],
+    "image": "../images/world/world-20261210-1022-01.jpg",
+    "image_credit": "Noclip, Public domain (Wikimedia Commons)"
+  },
+  {
+    "id": "world-20261210-1022-02",
+    "published_ist": "2026-12-09T20:30:00+05:30",
+    "headline": "Canada ne byaaj dar 2.75% kiya",
+    "detail": "Bank of Canada ne 9 December ko policy rate 25 bps badhakar 2.75% kiya — lagatar doosri badhotri; mahangai abhi bhi lakshya se upar hai, agla faisla 27 January ko.",
+    "category": "World",
+    "exam_angle": "Bank of Canada; policy rate; neutral rate; mahangai.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Morningstar",
+      "Canadian Press"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1022-03",
+    "published_ist": "2026-12-09T20:20:00+05:30",
+    "headline": "Ukraine ne 2 Russian tel depot udaaye",
+    "detail": "Ukraine ki SBU ne 9 December ko Krasnodar ke Dinskaya aur Edelweiss-95 tel depot par hamla kiya — Dinskaya me badi aag lagi, 5 log ghayal hue.",
+    "category": "World",
+    "exam_angle": "Russia-Ukraine yuddh; urja buniyadi dhancha; SBU.",
+    "source": "Kyiv Independent",
+    "source_url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+    "genuineness": "verified",
+    "outlets": [
+      "Kyiv Independent",
+      "Reuters",
+      "The Express Tribune",
+      "LB.ua",
+      "Babel"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1022-04",
+    "published_ist": "2026-12-09T12:00:00+05:30",
+    "headline": "EU ka China par 'kill switch' prastav",
+    "detail": "European Commission ne 9 December ko DiversifyEU package pesh kiya — China par nirbharta kam karne ke liye tariff, quota aur tezi se pratibandh lagane ka 'kill switch' adhikar; ab sadasya deshon aur Parliament ki manzoori chahiye.",
+    "category": "World",
+    "exam_angle": "EU; DiversifyEU; China; vyapar suraksha; critical minerals.",
+    "source": "The Week",
+    "source_url": "https://www.theweek.in/wire-updates/international/2026/12/09/eu-rolls-out-economic-defences-aimed-at-china-in-all-but-name0.html",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "Bloomberg",
+      "Financial Times",
+      "TradingView"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
