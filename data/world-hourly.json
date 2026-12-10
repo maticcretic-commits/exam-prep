@@ -41,25 +41,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261210-0822-01",
-      "published_ist": "2026-12-09T13:00:00+05:30",
-      "headline": "Uttar Korea ne phir missile daage",
-      "detail": "Uttar Korea ne 9 December ko Pyongyang se kai short-range ballistic missile poorv samundra ki taraf daage — 800 km se zyada ude; 39 din me pehla prakshepan, Kim Jong Un ki China yatra ke kuch din baad.",
-      "category": "World",
-      "exam_angle": "Uttar Korea KN-23 missile; UNSC prastav; Poorv Sagar / Japan Sagar.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
-      "genuineness": "verified",
-      "outlets": [
-        "Yonhap",
-        "Al Jazeera",
-        "Chosun Ilbo",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261210-0722-02",
       "published_ist": "2026-12-09T17:10:00+05:30",
       "headline": "UK ne cyber suraksha yojana launch ki",
@@ -455,6 +436,24 @@
         "Reuters",
         "Al Jazeera",
         "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261209-1822-02",
+      "published_ist": "2026-12-08T12:00:00+05:30",
+      "headline": "Zelensky: saathi desh missile girayein",
+      "detail": "Zelensky ne saathi deshon se kaha — apne vimanon se paschimi Ukraine ke upar se guzarne wale Russian missile aur drone girayein, ye sirf raksha hai, hamla nahi; Ukraine ke purane F-16 lagbhag 80% cruise missile rok lete hain, par viman aur missile kam hain.",
+      "category": "World",
+      "exam_angle": "Ukraine air defence; NATO; F-16.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "LIGA.net",
+        "LB.ua"
       ],
       "image": null,
       "image_credit": null
