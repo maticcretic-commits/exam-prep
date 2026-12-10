@@ -1,6 +1,64 @@
 {
-  "updated_ist": "2026-12-10T07:25:16+05:30",
+  "updated_ist": "2026-12-10T08:23:56+05:30",
   "items": [
+    {
+      "id": "world-20261210-0822-02",
+      "published_ist": "2026-12-10T02:29:00+05:30",
+      "headline": "Colombia rashtrapati par drone hamla",
+      "detail": "Colombia ke rashtrapati Abelardo de la Espriella ne kaha 9 December ko Pasto me unke helicopter ko nishana bana kar drone hamla hua — ek mahila ki maut, ek gambhir roop se ghayal; shuruwaati shak FARC ke Jacobo Arenas group par.",
+      "category": "World",
+      "exam_angle": "Colombia; FARC 2016 shaanti samjhauta; drone yuddh.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "The Times",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0822-03",
+      "published_ist": "2026-12-09T23:46:00+05:30",
+      "headline": "Rubio ne Zelensky ko 'ungrateful' kaha",
+      "detail": "America ke videsh mantri Marco Rubio ne 9 December ko Zelensky ke bayan ko 'ungrateful' kaha — Zelensky ne kaha tha Trump prashasan Ukraine ki jeet nahi chahta; Rubio ne kaha yuddh sulah ke kareeb nahi hai.",
+      "category": "World",
+      "exam_angle": "US-Ukraine sambandh; Russia-Ukraine yuddh; G20 shikhar sammelan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "BBC",
+        "The Times",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0822-01",
+      "published_ist": "2026-12-09T13:00:00+05:30",
+      "headline": "Uttar Korea ne phir missile daage",
+      "detail": "Uttar Korea ne 9 December ko Pyongyang se kai short-range ballistic missile poorv samundra ki taraf daage — 800 km se zyada ude; 39 din me pehla prakshepan, Kim Jong Un ki China yatra ke kuch din baad.",
+      "category": "World",
+      "exam_angle": "Uttar Korea KN-23 missile; UNSC prastav; Poorv Sagar / Japan Sagar.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+      "genuineness": "verified",
+      "outlets": [
+        "Yonhap",
+        "Al Jazeera",
+        "Chosun Ilbo",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261210-0722-02",
       "published_ist": "2026-12-09T17:10:00+05:30",
@@ -397,60 +455,6 @@
         "Reuters",
         "Al Jazeera",
         "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1822-02",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Zelensky: saathi desh missile girayein",
-      "detail": "Zelensky ne saathi deshon se kaha — apne vimanon se paschimi Ukraine ke upar se guzarne wale Russian missile aur drone girayein, ye sirf raksha hai, hamla nahi; Ukraine ke purane F-16 lagbhag 80% cruise missile rok lete hain, par viman aur missile kam hain.",
-      "category": "World",
-      "exam_angle": "Ukraine air defence; NATO; F-16.",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
-      "genuineness": "verified",
-      "outlets": [
-        "Kyiv Independent",
-        "LIGA.net",
-        "LB.ua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1822-03",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Ocasio-Cortez 2028 me Senate ladengi",
-      "detail": "America ki Congress sadasya Alexandria Ocasio-Cortez ne ghoshna ki — ve 2028 me US Senate ka chunav ladengi, Chuck Schumer ki jagah, jinhone dobara na ladne ka faisla kiya hai; isse unke rashtrapati pad ki daud ki atkalen khatm ho gayin.",
-      "category": "World",
-      "exam_angle": "US Senate 2028; Schumer; Democrats.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/ocasio-cortez-says-she-will-run-us-senate-2028-2026-12-08/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Wall Street Journal",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1822-04",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "CIA: China AI jaankari US tech ko",
-      "detail": "Washington Post ki report ke mutabik CIA ne China ki AI kshamataon par top-secret jaankari OpenAI, Anthropic, Google, Meta aur xAI jaisi badi American AI companies se share karni shuru ki hai — China ne is par gambhir chinta jatai hai.",
-      "category": "World",
-      "exam_angle": "CIA; US-China AI race; economic espionage.",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Washington Post",
-        "South China Morning Post"
       ],
       "image": null,
       "image_credit": null
