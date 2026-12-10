@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-10T19:25:22+05:30",
+  "updated_ist": "2026-12-10T20:25:08+05:30",
   "items": [
+    {
+      "id": "world-20261210-2022-01",
+      "published_ist": "2026-12-10T19:30:00+05:30",
+      "headline": "TIME Person of the Year: Dario Amodei",
+      "detail": "TIME ne Anthropic ke CEO Dario Amodei ko 2026 Person of the Year chuna — AI ke naye yug ke vaade aur khatron par unki awaz ke liye.",
+      "category": "World",
+      "exam_angle": "TIME Person of the Year 2026; AI netritva aur suraksha par bahas.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "TIME",
+        "USA Today"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-2022-02",
+      "published_ist": "2026-12-10T16:15:00+05:30",
+      "headline": "Korea ke chief justice impeached, pehli baar",
+      "detail": "Dakshin Korea ki sansad ne Supreme Court ke mukhya nyayadhish Jo Hee-de ko 169–4 maton se impeach kiya — desh ke aadhunik itihas me pehli baar; ab Constitutional Court 180 din me faisla karega.",
+      "category": "World",
+      "exam_angle": "Pehli baar mukhya nyayadhish par mahaabhiyog; 2024 martial law se juda vivaad.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Korea Herald"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-2022-03",
+      "published_ist": "2026-12-10T15:00:00+05:30",
+      "headline": "FBI hack: 1 lakh se zyada log prabhavit",
+      "detail": "Hacking group ShinyHunters ne FBI ki bharti portal se 1 lakh se zyada logon ka data churaya — White House karmchari, nyayadhish aur Congress karmchari bhi shamil; antim sankhya aur bhi zyada ho sakti hai.",
+      "category": "World",
+      "exam_angle": "Cyber suraksha; FBI data breach; ShinyHunters group.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "AP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261210-1925-01",
       "published_ist": "2026-12-10T17:58:00+05:30",
@@ -391,25 +444,6 @@
         "Ukrainska Pravda",
         "NV",
         "Times Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1722-02",
-      "published_ist": "2026-12-09T20:00:00+05:30",
-      "headline": "Taganrog par hamla, 8 ki maut",
-      "detail": "Ukraine ke missile aur drone hamle me Russia ke Taganrog shahar me 8 log mare, 78 ghayal; chaar imaratein, ek college parisar aur factory ka hissa kshatigrast hua.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine war; Taganrog; Rostov region.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Dawn",
-        "The Straits Times",
-        "NDTV"
       ],
       "image": null,
       "image_credit": null
