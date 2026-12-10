@@ -1,6 +1,82 @@
 {
-  "updated_ist": "2026-12-09T22:26:11+05:30",
+  "updated_ist": "2026-12-10T06:26:49+05:30",
   "items": [
+    {
+      "id": "world-20261210-0622-01",
+      "published_ist": "2026-12-10T00:30:00+05:30",
+      "headline": "Fed ne byaaj dar 25 bps badhaya",
+      "detail": "Fed ne 12-0 vote se byaaj dar 25 basis point badhakar 4-4.25% kiya aur 2027 me do aur badhotri ke sanket diye — Trump ki katauti ki maang ke bawjood.",
+      "category": "World",
+      "exam_angle": "US Federal Reserve; FOMC; byaaj dar; 2027 me aur badhotri ke sanket.",
+      "source": "Moneycontrol",
+      "source_url": "https://www.moneycontrol.com/news/business/markets/us-fed-hikes-interest-rates-by-25-bps-to-4-4-25-despite-trump-s-calls-for-cuts-signals-more-hikes-in-2027-14100215.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Moneycontrol",
+        "Fox Business",
+        "Anadolu Agency",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0622-02",
+      "published_ist": "2026-12-10T00:07:00+05:30",
+      "headline": "US House ne funding bill pass kiya",
+      "detail": "US House ne 344-74 vote se sarkar ki funding 19 March tak badhane wala bill pass kiya; ab Senate ki baari hai, warna 11 December ki raat ko shutdown hoga.",
+      "category": "World",
+      "exam_angle": "US shutdown; continuing resolution; House-Senate; 19 March 2027.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "USA Today",
+        "Al Jazeera",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0622-03",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Australia ne TikTok par pehla jurmana lagaya",
+      "detail": "Australia ke regulator ne TikTok par A$364,000 ka pehla jurmana lagaya — under-16 social media ban ke tahat dastavej na dene par; ban ko ek saal poora ho raha hai.",
+      "category": "World",
+      "exam_angle": "Australia under-16 social media ban; eSafety Commissioner; duniya ka pehla kanoon.",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Nikkei Asia",
+        "Anadolu Agency",
+        "The New Indian Express"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261210-0622-04",
+      "published_ist": "2026-12-09T12:00:00+05:30",
+      "headline": "Lebanon me Hezbollah ne sadkein band ki",
+      "detail": "Hezbollah samarthakon ne Beirut samait poore Lebanon me sadkein ghanton band rakhi — airport wali sadak bhi; sena ne zyadatar khol di aur virodh shuru hone se ab tak 77 giraftariyan hui.",
+      "category": "World",
+      "exam_angle": "Lebanon; Hezbollah; visfotak mamla Judicial Council ko; sena.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Jerusalem Post",
+        "The Hindu",
+        "The Times of Israel",
+        "L'Orient-Le Jour"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261209-2222-01",
       "published_ist": "2026-12-09T12:00:00+05:30",
@@ -374,83 +450,6 @@
         "CNBC TV18",
         "WION",
         "ET Now"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1622-01",
-      "published_ist": "2026-12-07T12:00:00+05:30",
-      "headline": "Hormuz me America ka F-16 gira",
-      "detail": "CENTCOM ne kaha 4 December ko Hormuz ke paas America ke hi ek aur viman ki galat nishanebaazi se F-16 gira; pilot surakshit bacha liya gaya, jaanch jaari hai.",
-      "category": "World",
-      "exam_angle": "Hormuz; CENTCOM; friendly fire; IRGC tanaav.",
-      "source": "The Japan Times",
-      "source_url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Japan Times",
-        "BBC",
-        "AP",
-        "Defence24"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1622-02",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "Pelosi ne Congress ko alvida kaha",
-      "detail": "America ki pehli mahila Speaker Nancy Pelosi ne Mangalvaar shaam lagbhag 40 saal baad Congress me vidaai bhashan diya; ve January me pada chhodengi, Hakeem Jeffries unke uttaradhikari honge.",
-      "category": "World",
-      "exam_angle": "America; Nancy Pelosi; pehli mahila Speaker; Hakeem Jeffries.",
-      "source": "AP",
-      "source_url": "https://www.wvlt.tv/2026/12/09/pelosis-farewell-address-caps-nearly-40-years-congress/",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "SCMP",
-        "Free Malaysia Today",
-        "Chosun Ilbo"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1622-03",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "Trump: Fed se sabse kam byaaj maango",
-      "detail": "Rashtrapati Trump ne Fed Board se seedha kaha America ko duniya ki sabse kam byaaj dar milni chahiye; Fed se Budhvaar ko 25 basis point badhotri ki ummeed hai.",
-      "category": "World",
-      "exam_angle": "America; Federal Reserve; byaaj dar; FOMC; Kevin Warsh.",
-      "source": "CNBC TV18",
-      "source_url": "https://www.cnbctv18.com/world/donald-trump-presses-us-fed-for-worlds-lowest-interest-rates-ahead-of-key-decision-today-20051036.htm",
-      "genuineness": "verified",
-      "outlets": [
-        "CNBC TV18",
-        "Moneycontrol",
-        "WSJ",
-        "TRT World",
-        "AP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261209-1522-01",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Cuba: America hawai ghuspaith roke",
-      "detail": "Cuba ne Mangalvaar ko America se kaha — Havana par 4 December ko halke viman se parche giraye jaane ke baad woh aur ghuspaith bardasht nahi karega; America ne jaanch ki baat kahi hai.",
-      "category": "World",
-      "exam_angle": "Cuba-America tanaav; Chicago Convention 1944; hawai kshetra ullanghan.",
-      "source": "The Week",
-      "source_url": "https://www.theweek.in/wire-updates/international/2026/12/08/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace.html",
-      "genuineness": "verified",
-      "outlets": [
-        "AP",
-        "Anadolu Agency",
-        "The Hindu",
-        "The Print"
       ],
       "image": null,
       "image_credit": null
