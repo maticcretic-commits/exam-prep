@@ -1,6 +1,80 @@
 {
-  "updated_ist": "2026-12-11T15:24:35+05:30",
+  "updated_ist": "2026-12-11T16:27:51+05:30",
   "items": [
+    {
+      "id": "world-20261211-1627-01",
+      "published_ist": "2026-12-11T13:58:00+05:30",
+      "headline": "Netanyahu ne samarthakon ko sadak par bulaya",
+      "detail": "Satta se hatne ke kuch ghante baad Netanyahu ne X par samarthakon se shanivar raat Tel Aviv ke Kaplan Junction par 'desh bachao' pradarshan me shamil hone ko kaha.",
+      "category": "World",
+      "exam_angle": "Israel; Netanyahu; Eisenkot sarkar; Knesset.",
+      "source": "Inquirer",
+      "source_url": "https://globalnation.inquirer.net/352350/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government/amp",
+      "genuineness": "verified",
+      "outlets": [
+        "Times of Israel",
+        "AFP",
+        "Jerusalem Post",
+        "The Times",
+        "Le Temps"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1627-02",
+      "published_ist": "2026-12-11T09:03:00+05:30",
+      "headline": "Saudi ne 2 Houthi drone giraye",
+      "detail": "Saudi ke netritva wale gathbandhan ne shukravar subah Riyadh aur dakshini Saudi ki taraf aaye do Houthi drone ko rok kar gira diya.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Houthi; Yemen; Riyadh.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3016074",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Gulf News",
+        "Kuwait Times",
+        "Shafaq"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1627-03",
+      "published_ist": "2026-12-10T17:49:00+05:30",
+      "headline": "IMF: Iran ke samudri tel niryat shunya hue",
+      "detail": "IMF ne kaha jung aur nausena nakabandi se Iran ke samudri tel niryat lagbhag shunya ho gaye; saat mahine se mehngai 80% se upar, mudra 60% giri.",
+      "category": "World",
+      "exam_angle": "IMF; Iran; tel niryat; mehngai; nausena nakabandi.",
+      "source": "New Indian Express",
+      "source_url": "https://www.newindianexpress.com/world/2026/Dec/10/imf-says-war-taking-heavy-toll-on-iran-economy-seaborne-oil-exports-at-zero",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Rudaw"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1627-04",
+      "published_ist": "2026-12-10T12:00:00+05:30",
+      "headline": "Zameen kharabi se saalana $878 arab ka nuksan",
+      "detail": "UNCCD ki Global Land Outlook 3 ke anusar zameen ki kharabi, marusthalikaran aur sukhe se har saal $878 arab ka nuksan hota hai; 1.7 arab log fasal nuksan wale kshetron me rehte hain.",
+      "category": "World",
+      "exam_angle": "UNCCD; Global Land Outlook 3; zameen kharabi; sukha.",
+      "source": "UNCCD",
+      "source_url": "https://www.unccd.int/news-stories/press-releases/global-food-supplies-risk-land-degradation-and-water-crises-converge-un",
+      "genuineness": "verified",
+      "outlets": [
+        "UNCCD",
+        "Carbon Brief",
+        "phys.org"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261211-1522-03",
       "published_ist": "2026-12-11T14:44:00+05:30",
@@ -372,42 +446,6 @@
         "Reuters",
         "AP",
         "Daily Sabah"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-2022-02",
-      "published_ist": "2026-12-10T16:15:00+05:30",
-      "headline": "Korea ke chief justice impeached, pehli baar",
-      "detail": "Dakshin Korea ki sansad ne Supreme Court ke mukhya nyayadhish Jo Hee-de ko 169–4 maton se impeach kiya — desh ke aadhunik itihas me pehli baar; ab Constitutional Court 180 din me faisla karega.",
-      "category": "World",
-      "exam_angle": "Pehli baar mukhya nyayadhish par mahaabhiyog; 2024 martial law se juda vivaad.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Korea Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1622-01",
-      "published_ist": "2026-12-10T15:44:00+05:30",
-      "headline": "Putin: Russia ka parmanu bhandar NATO se bada",
-      "detail": "Putin ne saal ke aakhir ki press conference me kaha Russia ka parmanu hathiyar bhandar NATO ke kul bhandar se kai guna bada hai; Oreshnik missile aur Kaliningrad me sainya mazbooti ka bhi zikr kiya.",
-      "category": "World",
-      "exam_angle": "Putin annual press conference; Oreshnik; Kaliningrad; Russia-NATO nuclear balance.",
-      "source": "WION",
-      "source_url": "https://www.wionews.com/world/russia-s-nuclear-arsenal-several-times-larger-than-nato-s-putin-flexes-military-might-says-no-country-matches-its-weapons-1796896796362/amp",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "WION",
-        "Espresso Italia"
       ],
       "image": null,
       "image_credit": null
