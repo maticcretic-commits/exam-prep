@@ -1,13 +1,33 @@
 {
-  "updated_ist": "2026-12-11T17:23:47+05:30",
+  "updated_ist": "2026-12-11T18:24:29+05:30",
   "items": [
+    {
+      "id": "world-20261211-1822-02",
+      "published_ist": "2026-12-11T16:46:00+05:30",
+      "headline": "France PM Lecornu avishwas mat jeete",
+      "detail": "France ke PM Sébastien Lecornu do avishwas prastav jeet gaye — 125 aur 172 vote mile, jabki sarkar girane ke liye 288 chahiye the; National Rally ne pension par chhoot ke badle prastav ka samarthan nahi kiya.",
+      "category": "World",
+      "exam_angle": "France; Lecornu; avishwas prastav; Article 49.3; National Rally.",
+      "source": "Reuters",
+      "source_url": "https://theprint.in/world/frances-government-survives-first-no-confidence-vote-in-budget-standoff-with-far-right/3123949/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "SCMP",
+        "Xinhua",
+        "Le Temps"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261211-1722-01",
       "published_ist": "2026-12-11T15:30:00+05:30",
       "headline": "America me shutdown ka khatra, Senate vote karegi",
-      "detail": "America ki Senate shukravar ko funding bill par vote karegi — House ne 344-74 se 19 March tak funding badhane wala bill pass kiya; nahi to saal ka teesra shutdown hoga.",
+      "detail": "America ki Senate shukravar ko House ke funding bill par vote karegi — House ne 344-74 se 19 March tak funding badhane wala bill pass kiya; Senate ka bada package budhvar ko 45-50 se fail ho gaya; nahi to shanivar se saal ka teesra shutdown hoga.",
       "category": "World",
-      "exam_angle": "US shutdown; Senate; funding bill 19 March; House vote 344-74.",
+      "exam_angle": "US shutdown; Senate; funding bill 19 March; House vote 344-74; Senate package 45-50 fail.",
       "source": "NPR",
       "source_url": "https://www.nprillinois.org/2026-12-11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
       "genuineness": "corroborated",
@@ -19,58 +39,20 @@
       "image_credit": null
     },
     {
-      "id": "world-20261211-1722-02",
-      "published_ist": "2026-12-11T12:00:00+05:30",
-      "headline": "Iran me shanivar ko rashtriya chhutti",
-      "detail": "Iran ne shanivar ko rashtriya chhutti ghoshit ki — indhan bachane aur flu rokne ke liye; aadhe se zyada pranton me school-university 10 din se zyada band rahenge.",
+      "id": "world-20261211-1822-01",
+      "published_ist": "2026-12-11T15:27:00+05:30",
+      "headline": "Kyiv me car dhamaka, 4 ki maut",
+      "detail": "Kyiv ke beech Velyka Zhytomyrska sadak par car me dhamaka hua — 4 log mare, ek mahila ghayal; police ne ise aatankwadi hamla maan kar jaanch shuru ki, mayor ne kaha yeh raat ke Russian hamle se juda nahi hai.",
       "category": "World",
-      "exam_angle": "Iran; urja sankat; flu; US nausena nakabandi.",
-      "source": "Anadolu Agency",
-      "source_url": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
+      "exam_angle": "Kyiv car blast; Ukraine; aatankwadi hamla jaanch; Velyka Zhytomyrska.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/four-killed-kyiv-car-blast-police-say-2026-12-11/",
       "genuineness": "verified",
       "outlets": [
+        "Reuters",
+        "Kyiv Independent",
         "Anadolu Agency",
-        "AFP",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1627-01",
-      "published_ist": "2026-12-11T13:58:00+05:30",
-      "headline": "Netanyahu ne samarthakon ko sadak par bulaya",
-      "detail": "Satta se hatne ke kuch ghante baad Netanyahu ne X par samarthakon se shanivar raat Tel Aviv ke Kaplan Junction par 'desh bachao' pradarshan me shamil hone ko kaha.",
-      "category": "World",
-      "exam_angle": "Israel; Netanyahu; Eisenkot sarkar; Knesset.",
-      "source": "Inquirer",
-      "source_url": "https://globalnation.inquirer.net/352350/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government/amp",
-      "genuineness": "verified",
-      "outlets": [
-        "Times of Israel",
-        "AFP",
-        "Jerusalem Post",
-        "The Times",
-        "Le Temps"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1627-02",
-      "published_ist": "2026-12-11T09:03:00+05:30",
-      "headline": "Saudi ne 2 Houthi drone giraye",
-      "detail": "Saudi ke netritva wale gathbandhan ne shukravar subah Riyadh aur dakshini Saudi ki taraf aaye do Houthi drone ko rok kar gira diya.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Houthi; Yemen; Riyadh.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3016074",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Gulf News",
-        "Kuwait Times",
-        "Shafaq"
+        "Interfax-Ukraine"
       ],
       "image": null,
       "image_credit": null
@@ -91,6 +73,26 @@
         "The Times",
         "Business Times",
         "FXStreet"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1627-01",
+      "published_ist": "2026-12-11T13:58:00+05:30",
+      "headline": "Netanyahu ne samarthakon ko sadak par bulaya",
+      "detail": "Satta se hatne ke kuch ghante baad Netanyahu ne X par samarthakon se shanivar raat Tel Aviv ke Kaplan Junction par 'desh bachao' pradarshan me shamil hone ko kaha.",
+      "category": "World",
+      "exam_angle": "Israel; Netanyahu; Eisenkot sarkar; Knesset.",
+      "source": "Inquirer",
+      "source_url": "https://globalnation.inquirer.net/352350/israeli-ex-pm-netanyahu-urges-demonstrations-against-new-government/amp",
+      "genuineness": "verified",
+      "outlets": [
+        "Times of Israel",
+        "AFP",
+        "Jerusalem Post",
+        "The Times",
+        "Le Temps"
       ],
       "image": null,
       "image_credit": null
@@ -131,6 +133,24 @@
         "Al Jazeera",
         "The Hindu",
         "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1722-02",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Iran me shanivar ko rashtriya chhutti",
+      "detail": "Iran ne shanivar ko rashtriya chhutti ghoshit ki — indhan bachane aur flu rokne ke liye; aadhe se zyada pranton me school-university 10 din se zyada band rahenge.",
+      "category": "World",
+      "exam_angle": "Iran; urja sankat; flu; US nausena nakabandi.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "AFP",
+        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
@@ -207,6 +227,45 @@
         "LIGA.net",
         "RBC-Ukraine",
         "intnews"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1627-02",
+      "published_ist": "2026-12-11T09:03:00+05:30",
+      "headline": "Saudi ne 2 Houthi drone giraye",
+      "detail": "Saudi ke netritva wale gathbandhan ne shukravar subah Riyadh aur dakshini Saudi ki taraf aaye do Houthi drone ko rok kar gira diya.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Houthi; Yemen; Riyadh.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3016074",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Gulf News",
+        "Kuwait Times",
+        "Shafaq"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1822-03",
+      "published_ist": "2026-12-11T08:11:00+05:30",
+      "headline": "Canada ki pehli videshi jasusi seva",
+      "detail": "Canada ne apni pehli videshi jasusi seva banane ka elan kiya — PM Mark Carney ne kaha yeh vyapar, kootniti aur vaishvik rajniti par videsh me khufiya jaankari jutayegi; pehle CSIS ke andar chalegi, 2027 me kanoon aayega.",
+      "category": "World",
+      "exam_angle": "Canada; videshi jasusi seva; CSIS; Mark Carney; Five Eyes.",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/10/americas/canada-foreign-spy-service-intl-hnk?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Channel News Asia",
+        "SCMP",
+        "Dawn",
+        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
@@ -391,61 +450,6 @@
         "United Nations",
         "Reuters",
         "Aletihad"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1822-01",
-      "published_ist": "2026-12-10T21:00:00+05:30",
-      "headline": "Eisenkot PM bane, Netanyahu out",
-      "detail": "Knesset ne 58-50 se Eisenkot sarkar ko manzoori di — woh Israel ke 15th PM bane aur Netanyahu ka kul 19 saal ka karyakal khatm hua; Eisenkot ne turant shapat li.",
-      "category": "World",
-      "exam_angle": "Israel 38th government; Knesset confidence vote 58-50; Netanyahu 19 saal PM.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Haaretz",
-        "The Times",
-        "CNN"
-      ],
-      "image": "../images/world/world-20261210-1822-01.jpg",
-      "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
-    },
-    {
-      "id": "world-20261210-2022-01",
-      "published_ist": "2026-12-10T19:30:00+05:30",
-      "headline": "TIME Person of the Year: Dario Amodei",
-      "detail": "TIME ne Anthropic ke CEO Dario Amodei ko 2026 Person of the Year chuna — AI ke naye yug ke vaade aur khatron par unki awaz ke liye.",
-      "category": "World",
-      "exam_angle": "TIME Person of the Year 2026; AI netritva aur suraksha par bahas.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "TIME",
-        "USA Today"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1925-01",
-      "published_ist": "2026-12-10T17:58:00+05:30",
-      "headline": "Gaza me toofan, 4 ki maut",
-      "detail": "Gaza me bhari baarish aur tez hawa se imaratein girin — ek bachche samet 4 log mare, 1.2 lakh se zyada tent jal-magn ya kshatigrast hue; 2,000 se zyada imaratein girne ke khatre me hain.",
-      "category": "World",
-      "exam_angle": "Gaza manaviya sankat; toofan se visthapit shivir; 1,000 se zyada shivir aapda kshetra.",
-      "source": "Daily Sabah",
-      "source_url": "https://www.dailysabah.com/world/mid-east/4-gazans-die-when-rainstorms-crush-tents-war-damaged-buildings",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AP",
-        "Daily Sabah"
       ],
       "image": null,
       "image_credit": null
