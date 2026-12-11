@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-11T20:25:13+05:30",
+  "updated_ist": "2026-12-11T21:26:19+05:30",
   "items": [
     {
       "id": "world-20261211-2022-01",
@@ -14,6 +14,26 @@
       "outlets": [
         "Reuters",
         "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-2122-01",
+      "published_ist": "2026-12-11T16:57:00+05:30",
+      "headline": "Kherson heat plant par hamla, sardiyon me band",
+      "detail": "10 December ki shaam Kherson ke heat-power plant par saat glide bomb gire — aag lagi, bada nuksan; governor ne kaha is sardiyon me plant chal nahi payega; koi karmchari ghayal nahi hua.",
+      "category": "World",
+      "exam_angle": "Kherson CHP; Naftogaz; glide bomb; Russia-Ukraine yuddh; urja dhancha.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "The New Voice of Ukraine",
+        "Hromadske",
+        "Naftogaz",
+        "Interfax-Ukraine"
       ],
       "image": null,
       "image_credit": null
@@ -210,6 +230,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261211-2122-03",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Tel mang 2025 se neeche rahegi, IEA",
+      "detail": "IEA ne kaha vaishvik tel mang is saal 2.7 million barrel rozana giregi aur 2027 me bhi 2025 ke star se neeche rahegi — Iran yuddh se aapoorti baadhit, Brent lagbhag 5% gira.",
+      "category": "World",
+      "exam_angle": "IEA; tel mang; Brent crude; Iran yuddh; Oil Market Report.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2050570",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "CNBC TV18"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261211-1122-03",
       "published_ist": "2026-12-11T11:14:00+05:30",
       "headline": "Colombia hawai hamle me 20 vidrohi mare",
@@ -262,6 +299,25 @@
         "LIGA.net",
         "RBC-Ukraine",
         "intnews"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-2122-02",
+      "published_ist": "2026-12-11T09:51:00+05:30",
+      "headline": "Myanmar me afeem kheti 21 saal me sabse zyada",
+      "detail": "UNODC ki report ke mutabik Myanmar me afeem ki kheti 9% badh kar 58,100 hectare ho gayi — 21 saal ka record; grih yuddh aur visthapan ke karan zyada parivar kheti ki taraf mude.",
+      "category": "World",
+      "exam_angle": "Myanmar; UNODC; afeem kheti; 58,100 hectare; Shan State.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/myanmars-opium-poppy-cultivation-hits-21-year-high-2026-12-11/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "UNODC",
+        "Associated Press",
+        "The Straits Times"
       ],
       "image": null,
       "image_credit": null
@@ -392,62 +448,6 @@
         "The Jerusalem Post",
         "RTHK",
         "Korea Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-0722-03",
-      "published_ist": "2026-12-11T03:30:00+05:30",
-      "headline": "'American Pie' gayak Don McLean nahi rahe",
-      "detail": "'American Pie' (1971) ke gayak Don McLean ka 81 saal ki umar me nidhan — Palm Springs me hriday gati rukne se maut hui, unke prabandhak ne pushti ki.",
-      "category": "World",
-      "exam_angle": "'American Pie'; Don McLean; 1971; Buddy Holly ko shraddhanjali.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/don-mclean-american-pie-singer-dies-81-2026-12-10/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "People"
-      ],
-      "image": "../images/world/world-20261211-0722-03.jpg",
-      "image_credit": "RCraig09, CC BY-SA 4.0, via Wikimedia Commons"
-    },
-    {
-      "id": "world-20261211-0822-03",
-      "published_ist": "2026-12-11T02:51:00+05:30",
-      "headline": "Venezuela me bhookamp, Caracas me dahshat",
-      "detail": "Venezuela me 4.6 teevrata ka uthla bhookamp aaya — Caracas me log imaraton se bahar nikle; karyavahak Rashtrapati Rodriguez ne kaha koi bada nuksan nahi hua.",
-      "category": "World",
-      "exam_angle": "Venezuela bhookamp; USGS 4.6; La Guaira; June 2026 bhookamp.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/quake-felt-venezuelas-capital-caracas-reuters-witnesses-2026-12-10/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AP",
-        "Lianhe Zaobao"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-0626-01",
-      "published_ist": "2026-12-11T02:30:00+05:30",
-      "headline": "Fed ne byaaj badhaya, Dow 1,586 gira",
-      "detail": "America ke Federal Reserve ne byaaj 25 basis point badha kar 4-4.25% kiya aur 2027 me do aur badhotri ka sanket diya — agle din Dow 1,586 ank (3.13%) gira, S&P 2.91% aur Nasdaq 3.03% toote; November me mehngai 3.7% rahi.",
-      "category": "World",
-      "exam_angle": "US Federal Reserve; FOMC; byaaj dar; Dow Jones; CPI 3.7%.",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com/news/u-s-stocks-plunge-on-concerns-about-the-ai-trade-and-rising-interest-rates",
-      "genuineness": "verified",
-      "outlets": [
-        "TipRanks",
-        "Channel News Asia",
-        "J.P. Morgan",
-        "FXStreet",
-        "Zacks"
       ],
       "image": null,
       "image_credit": null
