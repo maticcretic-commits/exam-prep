@@ -1,413 +1,451 @@
 [
- {
-  "id": "world-20261211-0626-01",
-  "published_ist": "2026-12-11T02:30:00+05:30",
-  "headline": "Fed ne byaaj badhaya, Dow 1,586 gira",
-  "detail": "America ke Federal Reserve ne byaaj 25 basis point badha kar 4-4.25% kiya aur 2027 me do aur badhotri ka sanket diya — agle din Dow 1,586 ank (3.13%) gira, S&P 2.91% aur Nasdaq 3.03% toote; November me mehngai 3.7% rahi.",
-  "category": "World",
-  "exam_angle": "US Federal Reserve; FOMC; byaaj dar; Dow Jones; CPI 3.7%.",
-  "source": "TipRanks",
-  "source_url": "https://www.tipranks.com/news/u-s-stocks-plunge-on-concerns-about-the-ai-trade-and-rising-interest-rates",
-  "genuineness": "verified",
-  "outlets": [
-   "TipRanks",
-   "Channel News Asia",
-   "J.P. Morgan",
-   "FXStreet",
-   "Zacks"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261210-1422-03",
-  "published_ist": "2026-12-11T02:05:00+05:30",
-  "headline": "Toofan Kaani Maldives se takraya",
-  "detail": "Toofan Kaani Maldives se takra gaya — lagbhag 150 saalon me pehli baar koi toofan seedha desh se guzra; Maldives ne rashtriya aapda ghoshit ki, 110-120 kmph ki hawa aur 1.5-2.5 meter unchi lehar ki chetavni hai.",
-  "category": "World",
-  "exam_angle": "Toofan Kaani; Maldives; 150 saal me pehla toofan; IMD; rashtriya aapda.",
-  "source": "MV+",
-  "source_url": "https://www.plus.mv/english/cyclone-kaani-island-nation-under-storm/",
-  "genuineness": "verified",
-  "outlets": [
-   "MV+",
-   "PSM News",
-   "IMD",
-   "The Times of India"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261210-1822-01",
-  "published_ist": "2026-12-10T21:00:00+05:30",
-  "headline": "Eisenkot PM bane, Netanyahu out",
-  "detail": "Knesset ne 58-50 se Eisenkot sarkar ko manzoori di — woh Israel ke 15th PM bane aur Netanyahu ka kul 19 saal ka karyakal khatm hua; Eisenkot ne turant shapat li.",
-  "category": "World",
-  "exam_angle": "Israel 38th government; Knesset confidence vote 58-50; Netanyahu 19 saal PM.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government",
-  "genuineness": "verified",
-  "outlets": [
-   "Al Jazeera",
-   "Haaretz",
-   "The Times",
-   "CNN"
-  ],
-  "image": "../images/world/world-20261210-1822-01.jpg",
-  "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
- },
- {
-  "id": "world-20261211-0626-03",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Anthropic ka data center ruka, funding atki",
-  "detail": "Nvidia-samarthit Nscale ne West Virginia me Anthropic ke liye ban raha Monarch data center ka kaam roka — funding abhi band nahi hui; Anthropic ne $45 billion tak kharch ka wada kiya tha, kaam 2027 ki pehli timahi me phir shuru hone ki ummeed.",
-  "category": "World",
-  "exam_angle": "AI infrastructure; Nscale; Anthropic; Monarch Compute Campus; IPO 2027.",
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-  "genuineness": "verified",
-  "outlets": [
-   "The Wall Street Journal",
-   "TechCrunch",
-   "Morningstar",
-   "Motley Fool"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0626-02",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Saudi hamle: Sanaa, Hodeidah par bambari",
-  "detail": "Saudi-netritva wale gathbandhan ne Yemen ke Sanaa, Hodeidah, Taiz aur Dhamar par vyaapak hawai hamle kiye — ek din pehle Houthi hamle me Riyadh ke Kingdom Tower par 13 log ghayal hue the.",
-  "category": "World",
-  "exam_angle": "Yemen yuddh; Houthi; Saudi gathbandhan; Kingdom Tower; Riyadh.",
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
-  "genuineness": "verified",
-  "outlets": [
-   "The Hindu",
-   "Gulf Today",
-   "Jordan News",
-   "Gulf News"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0722-01",
-  "published_ist": "2026-12-11T05:16:00+05:30",
-  "headline": "Congo me Ebola 13,000 paar",
-  "detail": "Congo me Ebola ke pusht mamle 13,037 ho gaye aur 6,495 logon ki maut hui — yeh record me dusra sabse bada prakop hai, jo 8 pranton me phaila hai.",
-  "category": "World",
-  "exam_angle": "Ebola; Bundibugyo prajati; Congo; mahamari.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
-  "genuineness": "corroborated",
-  "outlets": [
-   "Reuters",
-   "DRC government data"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0722-02",
-  "published_ist": "2026-12-11T05:13:00+05:30",
-  "headline": "Colombia rashtrapati par drone hamla",
-  "detail": "Rashtrapati Abelardo De La Espriella ke helicopter ko Pasto me drone se nishana banaya gaya — do nagrik mare gaye, chaar giraftar; sarkar ne purv-FARC ke Jacobo Arenas gut ko zimmedar bataya.",
-  "category": "World",
-  "exam_angle": "Colombia; rashtrapati par hamla; FARC asantusht gut; drone hamla.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/americas/colombia-president-says-four-arrested-attack-that-targeted-him-2026-12-10/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "CNN",
-   "The Times"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0722-03",
-  "published_ist": "2026-12-11T03:30:00+05:30",
-  "headline": "'American Pie' gayak Don McLean nahi rahe",
-  "detail": "'American Pie' (1971) ke gayak Don McLean ka 81 saal ki umar me nidhan — Palm Springs me hriday gati rukne se maut hui, unke prabandhak ne pushti ki.",
-  "category": "World",
-  "exam_angle": "'American Pie'; Don McLean; 1971; Buddy Holly ko shraddhanjali.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/us/don-mclean-american-pie-singer-dies-81-2026-12-10/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "CNN",
-   "People"
-  ],
-  "image": "../images/world/world-20261211-0722-03.jpg",
-  "image_credit": "RCraig09, CC BY-SA 4.0, via Wikimedia Commons"
- },
- {
-  "id": "world-20261211-0822-01",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Ecuador me El Niño baadh, 56 ki maut",
-  "detail": "El Niño se judi baarish se Ecuador me August se ab tak kam se kam 56 log mare, lagbhag 45,000 parivaron ke ghar ya vyavsay tabah hue — 19,000 hectare se zyada fasal barbad hui.",
-  "category": "World",
-  "exam_angle": "El Niño; Ecuador baadh; SNGR; jalvayu sankat.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "Anadolu Agency",
-   "Xinhua",
-   "Phys.org"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0822-02",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "America-Korea parmanu baatchit phir shuru",
-  "detail": "America aur Dakshin Korea ne parmanu pandubbi, uranium samvardhan aur kharch parmanu indhan ke punah sansadhan par baatchit jaldi phir shuru karne par sahmati di — pehla daur June me hua tha, dusre daur ki tareekh abhi tay nahi.",
-  "category": "World",
-  "exam_angle": "US-Dakshin Korea; parmanu pandubbi; uranium samvardhan; punah sansadhan.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/markets/commodities/south-korea-us-agree-swiftly-resume-talks-nuclear-fuel-enrichment-yonhap-reports-2026-12-10/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "Yonhap",
-   "Korea Herald",
-   "Al Jazeera",
-   "The Straits Times"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0822-03",
-  "published_ist": "2026-12-11T02:51:00+05:30",
-  "headline": "Venezuela me bhookamp, Caracas me dahshat",
-  "detail": "Venezuela me 4.6 teevrata ka uthla bhookamp aaya — Caracas me log imaraton se bahar nikle; karyavahak Rashtrapati Rodriguez ne kaha koi bada nuksan nahi hua.",
-  "category": "World",
-  "exam_angle": "Venezuela bhookamp; USGS 4.6; La Guaira; June 2026 bhookamp.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/americas/quake-felt-venezuelas-capital-caracas-reuters-witnesses-2026-12-10/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "AP",
-   "Lianhe Zaobao"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0822-04",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Hezbollah pradarshan se Lebanon cabinet tali",
-  "detail": "Hezbollah samarthakon ne Beirut me sadkein band kar di — mantri Grand Serail nahi pahunch sake, to PM Nawaf Salam ne cabinet baithak agle hafte tak taal di; visfotak taskari mamle par 10 din se pradarshan chal raha hai.",
-  "category": "World",
-  "exam_angle": "Lebanon; Hezbollah; Nawaf Salam; Grand Serail; hathiyar taskari.",
-  "source": "Arab News",
-  "source_url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945",
-  "genuineness": "verified",
-  "outlets": [
-   "Arab News",
-   "Al Jazeera",
-   "Dawn",
-   "The Jerusalem Post"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0922-01",
-  "published_ist": "2026-12-11T07:49:00+05:30",
-  "headline": "Asia bazaar gira, Taiwan 5% toota",
-  "detail": "AI funding ki chinta se Asia ke bazaar dharaashayi — Taiwan ka Taiex 5%, Korea ka Kospi 4.6% aur Japan ka Nikkei 3% gira; Fed ke aur byaaj badhane ke sanket se bhi dabav badha.",
-  "category": "World",
-  "exam_angle": "Asia share bazaar; Taiex 5%; Kospi; Nikkei; AI funding; Fed byaaj.",
-  "source": "Nikkei Asia",
-  "source_url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "Nikkei Asia",
-   "The Wall Street Journal"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0922-02",
-  "published_ist": "2026-12-11T04:08:00+05:30",
-  "headline": "House ne Iran jung rokne ka prastav pass kiya",
-  "detail": "America ki House ne 213-208 se prastav pass kiya — Iran se sena wapas bulane ki mang, jab tak Congress anumati na de; chaar Republican bhi samarthan me.",
-  "category": "World",
-  "exam_angle": "US War Powers Resolution; House vote 213-208; Iran yuddh; Congress.",
-  "source": "The Jerusalem Post",
-  "source_url": "https://www.jpost.com/american-politics/article-917836",
-  "genuineness": "verified",
-  "outlets": [
-   "U.S. House of Representatives",
-   "The Jerusalem Post",
-   "RTHK",
-   "Korea Times"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0922-03",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Trump: America-China vyapar viram badhega",
-  "detail": "Trump ne kaha America-China vyapar viram 10 January ki samay-seema ke baad bhi badhega — China aur zyada soybean khareedega; G20 me Xi se mulakat se pehle elan.",
-  "category": "World",
-  "exam_angle": "US-China vyapar viram; G20 Miami; 10 January samay-seema; soybean.",
-  "source": "Channel News Asia",
-  "source_url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
-  "genuineness": "verified",
-  "outlets": [
-   "Associated Press",
-   "Nikkei",
-   "South China Morning Post"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-0922-04",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Saudi yuvraj G20 me nahi jayenge",
-  "detail": "Saudi yuvraj Mohammed bin Salman Houthi hamlo ke badhte khatre ke karan Florida G20 shikhar sammelan me nahi jayenge — videsh mantri Faisal bin Farhan netritva karenge.",
-  "category": "World",
-  "exam_angle": "G20 shikhar sammelan; Saudi Arabia; Houthi hamle; Mohammed bin Salman.",
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
-  "genuineness": "verified",
-  "outlets": [
-   "Associated Press",
-   "Agence France-Presse",
-   "Fox News"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-1022-01",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "UNIFIL mission 31 December ko khatm",
-  "detail": "UN Suraksha Parishad ke masaude ne tay kiya — Lebanon me 1978 se chal raha UNIFIL shanti mission 31 December ko khatm hoga; 7,500 shanti-sainik January se wapsi shuru karenge, aur prastav par vote 17 December ko hoga.",
-  "category": "World",
-  "exam_angle": "UNIFIL; Lebanon; UN Security Council; 1978.",
-  "source": "Arab News",
-  "source_url": "https://www.arabnews.com/middle-east/un-proposal-confirms-exit-of-lebanon-peacekeepers-puts-off-decision-on-future-support-3016046",
-  "genuineness": "corroborated",
-  "outlets": [
-   "Associated Press",
-   "The Wall Street Journal"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-1022-02",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "November pehli baar 2°C se zyada garam",
-  "detail": "Copernicus ke anusaar November 2026 pehla mahina raha jab duniya ka ausat tapman audyogik-kal se pehle ke star se 2.05°C zyada raha — 2026 ke 2024 jitna ya usse zyada garam rehne ki 70% se zyada sambhavna hai.",
-  "category": "World",
-  "exam_angle": "Copernicus; 2°C; Paris Agreement; 2026 sabse garam saal.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
-  "genuineness": "verified",
-  "outlets": [
-   "Copernicus Climate Change Service",
-   "Al Jazeera",
-   "Xinhua",
-   "Weather.com",
-   "AFP"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-1022-03",
-  "published_ist": "2026-12-10T12:30:00+05:30",
-  "headline": "Uttar Korea ne doosre din missile daage",
-  "detail": "Uttar Korea ne 10 December ko doosre din bhi Pyongyang se kai short-range ballistic missile purvi samudra ki taraf daage — missile 900 km se zyada gaye; 9 December ko bhi pareekshan hua tha, lagbhag 40 din ke antaral ke baad.",
-  "category": "World",
-  "exam_angle": "Uttar Korea; ballistic missile; KN-23; East Sea.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
-  "genuineness": "verified",
-  "outlets": [
-   "Associated Press",
-   "Reuters",
-   "Al Jazeera",
-   "Chosun Ilbo"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-1122-02",
-  "published_ist": "2026-12-11T12:00:00+05:30",
-  "headline": "Japan ne Russia ke paas missile tainat kiye",
-  "detail": "Japan ne Hokkaido ke Camp Kamifurano me Type-25 long-range missile tainat kiye — Russia ne ise seedha khatra batate hue virodh darj karaya.",
-  "category": "World",
-  "exam_angle": "Japan; Type-25 HVGP; Hokkaido; Russia; Kuril Islands.",
-  "source": "Free Malaysia Today",
-  "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/japan-deploys-long-range-missiles-near-russia",
-  "genuineness": "verified",
-  "outlets": [
-   "AFP",
-   "NHK",
-   "Xinhua",
-   "Kyodo"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-1122-03",
-  "published_ist": "2026-12-11T11:14:00+05:30",
-  "headline": "Colombia hawai hamle me 20 vidrohi mare",
-  "detail": "Colombia ke Antioquia me sena ke hawai hamle me Gulf Clan se jude 20 FARC asantusht mare gaye — do giraftar, do ne aatmasamarpan kiya; rashtrapati ne ise ab tak ka sabse sakht hamla bataya.",
-  "category": "World",
-  "exam_angle": "Colombia; FARC asantusht; Gulf Clan; Antioquia; Operation Dunkerque.",
-  "source": "Moneycontrol",
-  "source_url": "https://www.moneycontrol.com/world/a-day-after-drone-attack-on-president-colombia-says-20-farc-dissidents-working-with-gulf-clan-killed-in-airstrike-article-14101534.html",
-  "genuineness": "verified",
-  "outlets": [
-   "Moneycontrol",
-   "Xinhua",
-   "Associated Press",
-   "WION"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261211-1122-01",
-  "published_ist": "2026-12-10T12:00:00+05:30",
-  "headline": "Navi Pillay ko Nobel Shanti Puraskar mila",
-  "detail": "Dakshin Africa ki poorv UN manavadhikar pramukh Navi Pillay ko Oslo me 2026 ka Nobel Shanti Puraskar mila — unhone apne bhashan me ICC par hamlo ki ninda ki.",
-  "category": "World",
-  "exam_angle": "Nobel Shanti Puraskar 2026; Navi Pillay; ICC; Oslo.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "The Hindu",
-   "Associated Press",
-   "Firstpost"
-  ],
-  "image": "../images/world/world-20261211-1122-01.jpg",
-  "image_credit": "Antônio Cruz (Agência Brasil), CC BY 3.0 br, via Wikimedia Commons"
- }
+  {
+    "id": "world-20261211-0626-01",
+    "published_ist": "2026-12-11T02:30:00+05:30",
+    "headline": "Fed ne byaaj badhaya, Dow 1,586 gira",
+    "detail": "America ke Federal Reserve ne byaaj 25 basis point badha kar 4-4.25% kiya aur 2027 me do aur badhotri ka sanket diya — agle din Dow 1,586 ank (3.13%) gira, S&P 2.91% aur Nasdaq 3.03% toote; November me mehngai 3.7% rahi.",
+    "category": "World",
+    "exam_angle": "US Federal Reserve; FOMC; byaaj dar; Dow Jones; CPI 3.7%.",
+    "source": "TipRanks",
+    "source_url": "https://www.tipranks.com/news/u-s-stocks-plunge-on-concerns-about-the-ai-trade-and-rising-interest-rates",
+    "genuineness": "verified",
+    "outlets": [
+      "TipRanks",
+      "Channel News Asia",
+      "J.P. Morgan",
+      "FXStreet",
+      "Zacks"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1422-03",
+    "published_ist": "2026-12-11T02:05:00+05:30",
+    "headline": "Toofan Kaani Maldives se takraya",
+    "detail": "Toofan Kaani Maldives se takra gaya — lagbhag 150 saalon me pehli baar koi toofan seedha desh se guzra; Maldives ne rashtriya aapda ghoshit ki, 110-120 kmph ki hawa aur 1.5-2.5 meter unchi lehar ki chetavni hai.",
+    "category": "World",
+    "exam_angle": "Toofan Kaani; Maldives; 150 saal me pehla toofan; IMD; rashtriya aapda.",
+    "source": "MV+",
+    "source_url": "https://www.plus.mv/english/cyclone-kaani-island-nation-under-storm/",
+    "genuineness": "verified",
+    "outlets": [
+      "MV+",
+      "PSM News",
+      "IMD",
+      "The Times of India"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261210-1822-01",
+    "published_ist": "2026-12-10T21:00:00+05:30",
+    "headline": "Eisenkot PM bane, Netanyahu out",
+    "detail": "Knesset ne 58-50 se Eisenkot sarkar ko manzoori di — woh Israel ke 15th PM bane aur Netanyahu ka kul 19 saal ka karyakal khatm hua; Eisenkot ne turant shapat li.",
+    "category": "World",
+    "exam_angle": "Israel 38th government; Knesset confidence vote 58-50; Netanyahu 19 saal PM.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Haaretz",
+      "The Times",
+      "CNN"
+    ],
+    "image": "../images/world/world-20261210-1822-01.jpg",
+    "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": "world-20261211-0626-03",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Anthropic ka data center ruka, funding atki",
+    "detail": "Nvidia-samarthit Nscale ne West Virginia me Anthropic ke liye ban raha Monarch data center ka kaam roka — funding abhi band nahi hui; Anthropic ne $45 billion tak kharch ka wada kiya tha, kaam 2027 ki pehli timahi me phir shuru hone ki ummeed.",
+    "category": "World",
+    "exam_angle": "AI infrastructure; Nscale; Anthropic; Monarch Compute Campus; IPO 2027.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "genuineness": "verified",
+    "outlets": [
+      "The Wall Street Journal",
+      "TechCrunch",
+      "Morningstar",
+      "Motley Fool"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0626-02",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Saudi hamle: Sanaa, Hodeidah par bambari",
+    "detail": "Saudi-netritva wale gathbandhan ne Yemen ke Sanaa, Hodeidah, Taiz aur Dhamar par vyaapak hawai hamle kiye — ek din pehle Houthi hamle me Riyadh ke Kingdom Tower par 13 log ghayal hue the.",
+    "category": "World",
+    "exam_angle": "Yemen yuddh; Houthi; Saudi gathbandhan; Kingdom Tower; Riyadh.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
+    "genuineness": "verified",
+    "outlets": [
+      "The Hindu",
+      "Gulf Today",
+      "Jordan News",
+      "Gulf News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0722-01",
+    "published_ist": "2026-12-11T05:16:00+05:30",
+    "headline": "Congo me Ebola 13,000 paar",
+    "detail": "Congo me Ebola ke pusht mamle 13,037 ho gaye aur 6,495 logon ki maut hui — yeh record me dusra sabse bada prakop hai, jo 8 pranton me phaila hai.",
+    "category": "World",
+    "exam_angle": "Ebola; Bundibugyo prajati; Congo; mahamari.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "DRC government data"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0722-02",
+    "published_ist": "2026-12-11T05:13:00+05:30",
+    "headline": "Colombia rashtrapati par drone hamla",
+    "detail": "Rashtrapati Abelardo De La Espriella ke helicopter ko Pasto me drone se nishana banaya gaya — do nagrik mare gaye, chaar giraftar; sarkar ne purv-FARC ke Jacobo Arenas gut ko zimmedar bataya.",
+    "category": "World",
+    "exam_angle": "Colombia; rashtrapati par hamla; FARC asantusht gut; drone hamla.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/americas/colombia-president-says-four-arrested-attack-that-targeted-him-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "CNN",
+      "The Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0722-03",
+    "published_ist": "2026-12-11T03:30:00+05:30",
+    "headline": "'American Pie' gayak Don McLean nahi rahe",
+    "detail": "'American Pie' (1971) ke gayak Don McLean ka 81 saal ki umar me nidhan — Palm Springs me hriday gati rukne se maut hui, unke prabandhak ne pushti ki.",
+    "category": "World",
+    "exam_angle": "'American Pie'; Don McLean; 1971; Buddy Holly ko shraddhanjali.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us/don-mclean-american-pie-singer-dies-81-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "CNN",
+      "People"
+    ],
+    "image": "../images/world/world-20261211-0722-03.jpg",
+    "image_credit": "RCraig09, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": "world-20261211-0822-01",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Ecuador me El Niño baadh, 56 ki maut",
+    "detail": "El Niño se judi baarish se Ecuador me August se ab tak kam se kam 56 log mare, lagbhag 45,000 parivaron ke ghar ya vyavsay tabah hue — 19,000 hectare se zyada fasal barbad hui.",
+    "category": "World",
+    "exam_angle": "El Niño; Ecuador baadh; SNGR; jalvayu sankat.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Anadolu Agency",
+      "Xinhua",
+      "Phys.org"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0822-02",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "America-Korea parmanu baatchit phir shuru",
+    "detail": "America aur Dakshin Korea ne parmanu pandubbi, uranium samvardhan aur kharch parmanu indhan ke punah sansadhan par baatchit jaldi phir shuru karne par sahmati di — pehla daur June me hua tha, dusre daur ki tareekh abhi tay nahi.",
+    "category": "World",
+    "exam_angle": "US-Dakshin Korea; parmanu pandubbi; uranium samvardhan; punah sansadhan.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/markets/commodities/south-korea-us-agree-swiftly-resume-talks-nuclear-fuel-enrichment-yonhap-reports-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Yonhap",
+      "Korea Herald",
+      "Al Jazeera",
+      "The Straits Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0822-03",
+    "published_ist": "2026-12-11T02:51:00+05:30",
+    "headline": "Venezuela me bhookamp, Caracas me dahshat",
+    "detail": "Venezuela me 4.6 teevrata ka uthla bhookamp aaya — Caracas me log imaraton se bahar nikle; karyavahak Rashtrapati Rodriguez ne kaha koi bada nuksan nahi hua.",
+    "category": "World",
+    "exam_angle": "Venezuela bhookamp; USGS 4.6; La Guaira; June 2026 bhookamp.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/americas/quake-felt-venezuelas-capital-caracas-reuters-witnesses-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "AP",
+      "Lianhe Zaobao"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0822-04",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Hezbollah pradarshan se Lebanon cabinet tali",
+    "detail": "Hezbollah samarthakon ne Beirut me sadkein band kar di — mantri Grand Serail nahi pahunch sake, to PM Nawaf Salam ne cabinet baithak agle hafte tak taal di; visfotak taskari mamle par 10 din se pradarshan chal raha hai.",
+    "category": "World",
+    "exam_angle": "Lebanon; Hezbollah; Nawaf Salam; Grand Serail; hathiyar taskari.",
+    "source": "Arab News",
+    "source_url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945",
+    "genuineness": "verified",
+    "outlets": [
+      "Arab News",
+      "Al Jazeera",
+      "Dawn",
+      "The Jerusalem Post"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0922-01",
+    "published_ist": "2026-12-11T07:49:00+05:30",
+    "headline": "Asia bazaar gira, Taiwan 5% toota",
+    "detail": "AI funding ki chinta se Asia ke bazaar dharaashayi — Taiwan ka Taiex 5%, Korea ka Kospi 4.6% aur Japan ka Nikkei 3% gira; Fed ke aur byaaj badhane ke sanket se bhi dabav badha.",
+    "category": "World",
+    "exam_angle": "Asia share bazaar; Taiex 5%; Kospi; Nikkei; AI funding; Fed byaaj.",
+    "source": "Nikkei Asia",
+    "source_url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Nikkei Asia",
+      "The Wall Street Journal"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0922-02",
+    "published_ist": "2026-12-11T04:08:00+05:30",
+    "headline": "House ne Iran jung rokne ka prastav pass kiya",
+    "detail": "America ki House ne 213-208 se prastav pass kiya — Iran se sena wapas bulane ki mang, jab tak Congress anumati na de; chaar Republican bhi samarthan me.",
+    "category": "World",
+    "exam_angle": "US War Powers Resolution; House vote 213-208; Iran yuddh; Congress.",
+    "source": "The Jerusalem Post",
+    "source_url": "https://www.jpost.com/american-politics/article-917836",
+    "genuineness": "verified",
+    "outlets": [
+      "U.S. House of Representatives",
+      "The Jerusalem Post",
+      "RTHK",
+      "Korea Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0922-03",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Trump: America-China vyapar viram badhega",
+    "detail": "Trump ne kaha America-China vyapar viram 10 January ki samay-seema ke baad bhi badhega — China aur zyada soybean khareedega; G20 me Xi se mulakat se pehle elan.",
+    "category": "World",
+    "exam_angle": "US-China vyapar viram; G20 Miami; 10 January samay-seema; soybean.",
+    "source": "Channel News Asia",
+    "source_url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "Nikkei",
+      "South China Morning Post"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-0922-04",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Saudi yuvraj G20 me nahi jayenge",
+    "detail": "Saudi yuvraj Mohammed bin Salman Houthi hamlo ke badhte khatre ke karan Florida G20 shikhar sammelan me nahi jayenge — videsh mantri Faisal bin Farhan netritva karenge.",
+    "category": "World",
+    "exam_angle": "G20 shikhar sammelan; Saudi Arabia; Houthi hamle; Mohammed bin Salman.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "Agence France-Presse",
+      "Fox News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1022-01",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "UNIFIL mission 31 December ko khatm",
+    "detail": "UN Suraksha Parishad ke masaude ne tay kiya — Lebanon me 1978 se chal raha UNIFIL shanti mission 31 December ko khatm hoga; 7,500 shanti-sainik January se wapsi shuru karenge, aur prastav par vote 17 December ko hoga.",
+    "category": "World",
+    "exam_angle": "UNIFIL; Lebanon; UN Security Council; 1978.",
+    "source": "Arab News",
+    "source_url": "https://www.arabnews.com/middle-east/un-proposal-confirms-exit-of-lebanon-peacekeepers-puts-off-decision-on-future-support-3016046",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Associated Press",
+      "The Wall Street Journal"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1022-02",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "November pehli baar 2°C se zyada garam",
+    "detail": "Copernicus ke anusaar November 2026 pehla mahina raha jab duniya ka ausat tapman audyogik-kal se pehle ke star se 2.05°C zyada raha — 2026 ke 2024 jitna ya usse zyada garam rehne ki 70% se zyada sambhavna hai.",
+    "category": "World",
+    "exam_angle": "Copernicus; 2°C; Paris Agreement; 2026 sabse garam saal.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
+    "genuineness": "verified",
+    "outlets": [
+      "Copernicus Climate Change Service",
+      "Al Jazeera",
+      "Xinhua",
+      "Weather.com",
+      "AFP"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1022-03",
+    "published_ist": "2026-12-10T12:30:00+05:30",
+    "headline": "Uttar Korea ne doosre din missile daage",
+    "detail": "Uttar Korea ne 10 December ko doosre din bhi Pyongyang se kai short-range ballistic missile purvi samudra ki taraf daage — missile 900 km se zyada gaye; 9 December ko bhi pareekshan hua tha, lagbhag 40 din ke antaral ke baad.",
+    "category": "World",
+    "exam_angle": "Uttar Korea; ballistic missile; KN-23; East Sea.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "Reuters",
+      "Al Jazeera",
+      "Chosun Ilbo"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1122-02",
+    "published_ist": "2026-12-11T12:00:00+05:30",
+    "headline": "Japan ne Russia ke paas missile tainat kiye",
+    "detail": "Japan ne Hokkaido ke Camp Kamifurano me Type-25 long-range missile tainat kiye — Russia ne ise seedha khatra batate hue virodh darj karaya.",
+    "category": "World",
+    "exam_angle": "Japan; Type-25 HVGP; Hokkaido; Russia; Kuril Islands.",
+    "source": "Free Malaysia Today",
+    "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/japan-deploys-long-range-missiles-near-russia",
+    "genuineness": "verified",
+    "outlets": [
+      "AFP",
+      "NHK",
+      "Xinhua",
+      "Kyodo"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1122-03",
+    "published_ist": "2026-12-11T11:14:00+05:30",
+    "headline": "Colombia hawai hamle me 20 vidrohi mare",
+    "detail": "Colombia ke Antioquia me sena ke hawai hamle me Gulf Clan se jude 20 FARC asantusht mare gaye — do giraftar, do ne aatmasamarpan kiya; rashtrapati ne ise ab tak ka sabse sakht hamla bataya.",
+    "category": "World",
+    "exam_angle": "Colombia; FARC asantusht; Gulf Clan; Antioquia; Operation Dunkerque.",
+    "source": "Moneycontrol",
+    "source_url": "https://www.moneycontrol.com/world/a-day-after-drone-attack-on-president-colombia-says-20-farc-dissidents-working-with-gulf-clan-killed-in-airstrike-article-14101534.html",
+    "genuineness": "verified",
+    "outlets": [
+      "Moneycontrol",
+      "Xinhua",
+      "Associated Press",
+      "WION"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1122-01",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "Navi Pillay ko Nobel Shanti Puraskar mila",
+    "detail": "Dakshin Africa ki poorv UN manavadhikar pramukh Navi Pillay ko Oslo me 2026 ka Nobel Shanti Puraskar mila — unhone apne bhashan me ICC par hamlo ki ninda ki.",
+    "category": "World",
+    "exam_angle": "Nobel Shanti Puraskar 2026; Navi Pillay; ICC; Oslo.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "The Hindu",
+      "Associated Press",
+      "Firstpost"
+    ],
+    "image": "../images/world/world-20261211-1122-01.jpg",
+    "image_credit": "Antônio Cruz (Agência Brasil), CC BY 3.0 br, via Wikimedia Commons"
+  },
+  {
+    "id": "world-20261211-1222-01",
+    "published_ist": "2026-12-11T10:51:00+05:30",
+    "headline": "Russia ke bandargah, chemical plant par drone hamla",
+    "detail": "Raat bhar ke drone hamlo me Ust-Luga bandargah aur Veliky Novgorod ke Acron chemical plant ke paas aag lagi — bijli-pani band, nuksan abhi spasht nahi.",
+    "category": "World",
+    "exam_angle": "Ust-Luga bandargah; Acron plant; Russia-Ukraine yuddh; drone hamle.",
+    "source": "Kyiv Independent",
+    "source_url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+    "genuineness": "verified",
+    "outlets": [
+      "Kyiv Independent",
+      "LIGA.net",
+      "RBC-Ukraine",
+      "intnews"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1222-02",
+    "published_ist": "2026-12-11T11:10:00+05:30",
+    "headline": "Cyprus me naye crossing points par sahamati",
+    "detail": "UN mahasachiv Guterres ne bataya — Greek aur Turkish Cypriot neta Mia Milia aur Athienou route par naye crossing points kholne par sahmat hue, tees mahine me pragati report denge.",
+    "category": "World",
+    "exam_angle": "Cyprus; Green Line; UN; Guterres; crossing points.",
+    "source": "United Nations",
+    "source_url": "https://media.un.org/unifeed/en/asset/d370/d3702332",
+    "genuineness": "verified",
+    "outlets": [
+      "United Nations",
+      "Anadolu Agency",
+      "Free Malaysia Today",
+      "info.cy"
+    ],
+    "image": null,
+    "image_credit": null
+  }
 ]
