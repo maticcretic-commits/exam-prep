@@ -1,44 +1,6 @@
 {
-  "updated_ist": "2026-12-11T12:22:16+05:30",
+  "updated_ist": "2026-12-11T13:27:22+05:30",
   "items": [
-    {
-      "id": "world-20261211-1222-01",
-      "published_ist": "2026-12-11T10:51:00+05:30",
-      "headline": "Russia ke bandargah, chemical plant par drone hamla",
-      "detail": "Raat bhar ke drone hamlo me Ust-Luga bandargah aur Veliky Novgorod ke Acron chemical plant ke paas aag lagi — bijli-pani band, nuksan abhi spasht nahi.",
-      "category": "World",
-      "exam_angle": "Ust-Luga bandargah; Acron plant; Russia-Ukraine yuddh; drone hamle.",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
-      "genuineness": "verified",
-      "outlets": [
-        "Kyiv Independent",
-        "LIGA.net",
-        "RBC-Ukraine",
-        "intnews"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1222-02",
-      "published_ist": "2026-12-11T11:10:00+05:30",
-      "headline": "Cyprus me naye crossing points par sahamati",
-      "detail": "UN mahasachiv Guterres ne bataya — Greek aur Turkish Cypriot neta Mia Milia aur Athienou route par naye crossing points kholne par sahmat hue, tees mahine me pragati report denge.",
-      "category": "World",
-      "exam_angle": "Cyprus; Green Line; UN; Guterres; crossing points.",
-      "source": "United Nations",
-      "source_url": "https://media.un.org/unifeed/en/asset/d370/d3702332",
-      "genuineness": "verified",
-      "outlets": [
-        "United Nations",
-        "Anadolu Agency",
-        "Free Malaysia Today",
-        "info.cy"
-      ],
-      "image": null,
-      "image_credit": null
-    },
     {
       "id": "world-20261211-1122-02",
       "published_ist": "2026-12-11T12:00:00+05:30",
@@ -78,6 +40,44 @@
       "image_credit": null
     },
     {
+      "id": "world-20261211-1222-02",
+      "published_ist": "2026-12-11T11:10:00+05:30",
+      "headline": "Cyprus me naye crossing points par sahamati",
+      "detail": "UN mahasachiv Guterres ne bataya — Greek aur Turkish Cypriot neta Mia Milia aur Athienou route par naye crossing points kholne par sahmat hue, tees mahine me pragati report denge.",
+      "category": "World",
+      "exam_angle": "Cyprus; Green Line; UN; Guterres; crossing points.",
+      "source": "United Nations",
+      "source_url": "https://media.un.org/unifeed/en/asset/d370/d3702332",
+      "genuineness": "verified",
+      "outlets": [
+        "United Nations",
+        "Anadolu Agency",
+        "Free Malaysia Today",
+        "info.cy"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1222-01",
+      "published_ist": "2026-12-11T10:51:00+05:30",
+      "headline": "Russia ke bandargah, chemical plant par drone hamla",
+      "detail": "Raat bhar ke drone hamlo me Ust-Luga bandargah aur Veliky Novgorod ke Acron chemical plant ke paas aag lagi — bijli-pani band, nuksan abhi spasht nahi.",
+      "category": "World",
+      "exam_angle": "Ust-Luga bandargah; Acron plant; Russia-Ukraine yuddh; drone hamle.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "LIGA.net",
+        "RBC-Ukraine",
+        "intnews"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261211-0922-01",
       "published_ist": "2026-12-11T07:49:00+05:30",
       "headline": "Asia bazaar gira, Taiwan 5% toota",
@@ -91,6 +91,25 @@
         "Reuters",
         "Nikkei Asia",
         "The Wall Street Journal"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1322-01",
+      "published_ist": "2026-12-11T07:40:00+05:30",
+      "headline": "Indonesia me naye up-rashtrapati ka chunav",
+      "detail": "Sansad aaj naye up-rashtrapati chhunege — Gibran Rakabuming Raka ke diploma vivad me istife ke baad pad khaali hai, Prabowo ke chune do ummidvar maidan me hain.",
+      "category": "World",
+      "exam_angle": "Indonesia; up-rashtrapati chunav; Prabowo Subianto; Gibran Rakabuming Raka.",
+      "source": "Inquirer",
+      "source_url": "https://globalnation.inquirer.net/352304/indonesia-parliament-elects-new-vice-president-amid-power-struggle/amp",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Reuters",
+        "Philstar",
+        "Malay Mail"
       ],
       "image": null,
       "image_credit": null
@@ -225,6 +244,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261211-1322-02",
+      "published_ist": "2026-12-10T23:20:00+05:30",
+      "headline": "Jal sammelan me $43 arab ka vaada",
+      "detail": "Abu Dhabi me UN Water Conference khatm — UAE ne jal aur swachhta pariyojanaon ke liye $43.2 arab ka vaada kiya, 12,000 log shamil hue.",
+      "category": "World",
+      "exam_angle": "UN Water Conference; SDG 6; Abu Dhabi; UAE; jal suraksha.",
+      "source": "United Nations",
+      "source_url": "https://www.un.org/sustainabledevelopment/?p=119399",
+      "genuineness": "verified",
+      "outlets": [
+        "United Nations",
+        "Reuters",
+        "Aletihad"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261210-1822-01",
       "published_ist": "2026-12-10T21:00:00+05:30",
       "headline": "Eisenkot PM bane, Netanyahu out",
@@ -328,62 +365,6 @@
       "outlets": [
         "Reuters",
         "AP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1422-01",
-      "published_ist": "2026-12-10T12:46:00+05:30",
-      "headline": "EU ne sainya gatishilta samjhauta kiya",
-      "detail": "EU ne sainikon aur sainya saaman ki seema-paar aavajahi tez karne par samjhauta kiya — anumati paanch din me milegi, sankat me sainya parivahan ko prathamikta milegi.",
-      "category": "World",
-      "exam_angle": "Military Schengen; EU raksha taiyari; Russia khatra.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Le Temps",
-        "WION"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1022-03",
-      "published_ist": "2026-12-10T12:30:00+05:30",
-      "headline": "Uttar Korea ne doosre din missile daage",
-      "detail": "Uttar Korea ne 10 December ko doosre din bhi Pyongyang se kai short-range ballistic missile purvi samudra ki taraf daage — missile 900 km se zyada gaye; 9 December ko bhi pareekshan hua tha, lagbhag 40 din ke antaral ke baad.",
-      "category": "World",
-      "exam_angle": "Uttar Korea; ballistic missile; KN-23; East Sea.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Reuters",
-        "Al Jazeera",
-        "Chosun Ilbo"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-1422-02",
-      "published_ist": "2026-12-10T12:30:00+05:30",
-      "headline": "North Korea ne dusre din bhi missile daage",
-      "detail": "Dakshin Korea ki sena ne kaha North Korea ne guruvaar dopahar Pyongyang se kai short-range missile purvi samudra ki taraf daage — lagatar dusre din parikshan; Japan ne inhe ballistic missile mana.",
-      "category": "World",
-      "exam_angle": "KN-23 missile; Korea praaydweep tanav; G20 se pehle sanket.",
-      "source": "Yonhap",
-      "source_url": "https://en.yna.co.kr/view/AEN20261210009951315",
-      "genuineness": "verified",
-      "outlets": [
-        "Yonhap",
-        "The Straits Times",
-        "AP",
-        "Kyodo News"
       ],
       "image": null,
       "image_credit": null
