@@ -1,6 +1,63 @@
 {
- "updated_ist": "2026-12-11T10:26:25+05:30",
+ "updated_ist": "2026-12-11T11:26:16+05:30",
  "items": [
+  {
+   "id": "world-20261211-1122-02",
+   "published_ist": "2026-12-11T12:00:00+05:30",
+   "headline": "Japan ne Russia ke paas missile tainat kiye",
+   "detail": "Japan ne Hokkaido ke Camp Kamifurano me Type-25 long-range missile tainat kiye — Russia ne ise seedha khatra batate hue virodh darj karaya.",
+   "category": "World",
+   "exam_angle": "Japan; Type-25 HVGP; Hokkaido; Russia; Kuril Islands.",
+   "source": "Free Malaysia Today",
+   "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/japan-deploys-long-range-missiles-near-russia",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
+    "NHK",
+    "Xinhua",
+    "Kyodo"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-1122-03",
+   "published_ist": "2026-12-11T11:14:00+05:30",
+   "headline": "Colombia hawai hamle me 20 vidrohi mare",
+   "detail": "Colombia ke Antioquia me sena ke hawai hamle me Gulf Clan se jude 20 FARC asantusht mare gaye — do giraftar, do ne aatmasamarpan kiya; rashtrapati ne ise ab tak ka sabse sakht hamla bataya.",
+   "category": "World",
+   "exam_angle": "Colombia; FARC asantusht; Gulf Clan; Antioquia; Operation Dunkerque.",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/world/a-day-after-drone-attack-on-president-colombia-says-20-farc-dissidents-working-with-gulf-clan-killed-in-airstrike-article-14101534.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Moneycontrol",
+    "Xinhua",
+    "Associated Press",
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-1122-01",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Navi Pillay ko Nobel Shanti Puraskar mila",
+   "detail": "Dakshin Africa ki poorv UN manavadhikar pramukh Navi Pillay ko Oslo me 2026 ka Nobel Shanti Puraskar mila — unhone apne bhashan me ICC par hamlo ki ninda ki.",
+   "category": "World",
+   "exam_angle": "Nobel Shanti Puraskar 2026; Navi Pillay; ICC; Oslo.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Hindu",
+    "Associated Press",
+    "Firstpost"
+   ],
+   "image": "../images/world/world-20261211-1122-01.jpg",
+   "image_credit": "Antônio Cruz (Agência Brasil), CC BY 3.0 br, via Wikimedia Commons"
+  },
   {
    "id": "world-20261211-0922-01",
    "published_ist": "2026-12-11T07:49:00+05:30",
@@ -381,64 +438,6 @@
     "Associated Press",
     "Agence France-Presse",
     "Fox News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-0822-01",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Ecuador me El Niño baadh, 56 ki maut",
-   "detail": "El Niño se judi baarish se Ecuador me August se ab tak kam se kam 56 log mare, lagbhag 45,000 parivaron ke ghar ya vyavsay tabah hue — 19,000 hectare se zyada fasal barbad hui.",
-   "category": "World",
-   "exam_angle": "El Niño; Ecuador baadh; SNGR; jalvayu sankat.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Anadolu Agency",
-    "Xinhua",
-    "Phys.org"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-0822-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "America-Korea parmanu baatchit phir shuru",
-   "detail": "America aur Dakshin Korea ne parmanu pandubbi, uranium samvardhan aur kharch parmanu indhan ke punah sansadhan par baatchit jaldi phir shuru karne par sahmati di — pehla daur June me hua tha, dusre daur ki tareekh abhi tay nahi.",
-   "category": "World",
-   "exam_angle": "US-Dakshin Korea; parmanu pandubbi; uranium samvardhan; punah sansadhan.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/markets/commodities/south-korea-us-agree-swiftly-resume-talks-nuclear-fuel-enrichment-yonhap-reports-2026-12-10/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Yonhap",
-    "Korea Herald",
-    "Al Jazeera",
-    "The Straits Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-0822-04",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Hezbollah pradarshan se Lebanon cabinet tali",
-   "detail": "Hezbollah samarthakon ne Beirut me sadkein band kar di — mantri Grand Serail nahi pahunch sake, to PM Nawaf Salam ne cabinet baithak agle hafte tak taal di; visfotak taskari mamle par 10 din se pradarshan chal raha hai.",
-   "category": "World",
-   "exam_angle": "Lebanon; Hezbollah; Nawaf Salam; Grand Serail; hathiyar taskari.",
-   "source": "Arab News",
-   "source_url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945",
-   "genuineness": "verified",
-   "outlets": [
-    "Arab News",
-    "Al Jazeera",
-    "Dawn",
-    "The Jerusalem Post"
    ],
    "image": null,
    "image_credit": null
