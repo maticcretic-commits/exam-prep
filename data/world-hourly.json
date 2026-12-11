@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-11T09:24:56+05:30",
+ "updated_ist": "2026-12-11T10:26:25+05:30",
  "items": [
   {
    "id": "world-20261211-0922-01",
@@ -275,6 +275,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261211-1022-03",
+   "published_ist": "2026-12-10T12:30:00+05:30",
+   "headline": "Uttar Korea ne doosre din missile daage",
+   "detail": "Uttar Korea ne 10 December ko doosre din bhi Pyongyang se kai short-range ballistic missile purvi samudra ki taraf daage — missile 900 km se zyada gaye; 9 December ko bhi pareekshan hua tha, lagbhag 40 din ke antaral ke baad.",
+   "category": "World",
+   "exam_angle": "Uttar Korea; ballistic missile; KN-23; East Sea.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Reuters",
+    "Al Jazeera",
+    "Chosun Ilbo"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261210-1422-02",
    "published_ist": "2026-12-10T12:30:00+05:30",
    "headline": "North Korea ne dusre din bhi missile daage",
@@ -289,6 +308,43 @@
     "The Straits Times",
     "AP",
     "Kyodo News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-1022-01",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "UNIFIL mission 31 December ko khatm",
+   "detail": "UN Suraksha Parishad ke masaude ne tay kiya — Lebanon me 1978 se chal raha UNIFIL shanti mission 31 December ko khatm hoga; 7,500 shanti-sainik January se wapsi shuru karenge, aur prastav par vote 17 December ko hoga.",
+   "category": "World",
+   "exam_angle": "UNIFIL; Lebanon; UN Security Council; 1978.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/un-proposal-confirms-exit-of-lebanon-peacekeepers-puts-off-decision-on-future-support-3016046",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-1022-02",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "November pehli baar 2°C se zyada garam",
+   "detail": "Copernicus ke anusaar November 2026 pehla mahina raha jab duniya ka ausat tapman audyogik-kal se pehle ke star se 2.05°C zyada raha — 2026 ke 2024 jitna ya usse zyada garam rehne ki 70% se zyada sambhavna hai.",
+   "category": "World",
+   "exam_angle": "Copernicus; 2°C; Paris Agreement; 2026 sabse garam saal.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
+   "genuineness": "verified",
+   "outlets": [
+    "Copernicus Climate Change Service",
+    "Al Jazeera",
+    "Xinhua",
+    "Weather.com",
+    "AFP"
    ],
    "image": null,
    "image_credit": null
@@ -383,61 +439,6 @@
     "Al Jazeera",
     "Dawn",
     "The Jerusalem Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-0626-03",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Anthropic ka data center ruka, funding atki",
-   "detail": "Nvidia-samarthit Nscale ne West Virginia me Anthropic ke liye ban raha Monarch data center ka kaam roka — funding abhi band nahi hui; Anthropic ne $45 billion tak kharch ka wada kiya tha, kaam 2027 ki pehli timahi me phir shuru hone ki ummeed.",
-   "category": "World",
-   "exam_angle": "AI infrastructure; Nscale; Anthropic; Monarch Compute Campus; IPO 2027.",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "genuineness": "verified",
-   "outlets": [
-    "The Wall Street Journal",
-    "TechCrunch",
-    "Morningstar",
-    "Motley Fool"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-0626-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Saudi hamle: Sanaa, Hodeidah par bambari",
-   "detail": "Saudi-netritva wale gathbandhan ne Yemen ke Sanaa, Hodeidah, Taiz aur Dhamar par vyaapak hawai hamle kiye — ek din pehle Houthi hamle me Riyadh ke Kingdom Tower par 13 log ghayal hue the.",
-   "category": "World",
-   "exam_angle": "Yemen yuddh; Houthi; Saudi gathbandhan; Kingdom Tower; Riyadh.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "Gulf Today",
-    "Jordan News",
-    "Gulf News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2222-04",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Navi Pillay ko Nobel Shanti Puraskar",
-   "detail": "Navi Pillay ne Oslo me Nobel Shanti Puraskar liya — unhone ICC ko America ke pratibandhon se bachane ke liye vyavharik madad ki appeal ki.",
-   "category": "World",
-   "exam_angle": "Nobel Shanti Puraskar 2026; Navi Pillay; ICC; America pratibandh.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Business Today"
    ],
    "image": null,
    "image_credit": null
