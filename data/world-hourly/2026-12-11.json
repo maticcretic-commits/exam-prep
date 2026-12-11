@@ -223,5 +223,78 @@
   ],
   "image": null,
   "image_credit": null
+ },
+ {
+  "id": "world-20261211-0922-01",
+  "published_ist": "2026-12-11T07:49:00+05:30",
+  "headline": "Asia bazaar gira, Taiwan 5% toota",
+  "detail": "AI funding ki chinta se Asia ke bazaar dharaashayi — Taiwan ka Taiex 5%, Korea ka Kospi 4.6% aur Japan ka Nikkei 3% gira; Fed ke aur byaaj badhane ke sanket se bhi dabav badha.",
+  "category": "World",
+  "exam_angle": "Asia share bazaar; Taiex 5%; Kospi; Nikkei; AI funding; Fed byaaj.",
+  "source": "Nikkei Asia",
+  "source_url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Nikkei Asia",
+   "The Wall Street Journal"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261211-0922-02",
+  "published_ist": "2026-12-11T04:08:00+05:30",
+  "headline": "House ne Iran jung rokne ka prastav pass kiya",
+  "detail": "America ki House ne 213-208 se prastav pass kiya — Iran se sena wapas bulane ki mang, jab tak Congress anumati na de; chaar Republican bhi samarthan me.",
+  "category": "World",
+  "exam_angle": "US War Powers Resolution; House vote 213-208; Iran yuddh; Congress.",
+  "source": "The Jerusalem Post",
+  "source_url": "https://www.jpost.com/american-politics/article-917836",
+  "genuineness": "verified",
+  "outlets": [
+   "U.S. House of Representatives",
+   "The Jerusalem Post",
+   "RTHK",
+   "Korea Times"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261211-0922-03",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Trump: America-China vyapar viram badhega",
+  "detail": "Trump ne kaha America-China vyapar viram 10 January ki samay-seema ke baad bhi badhega — China aur zyada soybean khareedega; G20 me Xi se mulakat se pehle elan.",
+  "category": "World",
+  "exam_angle": "US-China vyapar viram; G20 Miami; 10 January samay-seema; soybean.",
+  "source": "Channel News Asia",
+  "source_url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+  "genuineness": "verified",
+  "outlets": [
+   "Associated Press",
+   "Nikkei",
+   "South China Morning Post"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261211-0922-04",
+  "published_ist": "2026-12-10T12:00:00+05:30",
+  "headline": "Saudi yuvraj G20 me nahi jayenge",
+  "detail": "Saudi yuvraj Mohammed bin Salman Houthi hamlo ke badhte khatre ke karan Florida G20 shikhar sammelan me nahi jayenge — videsh mantri Faisal bin Farhan netritva karenge.",
+  "category": "World",
+  "exam_angle": "G20 shikhar sammelan; Saudi Arabia; Houthi hamle; Mohammed bin Salman.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+  "genuineness": "verified",
+  "outlets": [
+   "Associated Press",
+   "Agence France-Presse",
+   "Fox News"
+  ],
+  "image": null,
+  "image_credit": null
  }
 ]
