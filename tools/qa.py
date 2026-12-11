@@ -22,133 +22,133 @@ ROOT = Path(__file__).resolve().parent.parent
 # legacy counts established via the page's real parse path (node eval)
 EXPECTED = {
     "ssc": {
-        "questions": 1378,
-        "oneliners": 793,
+        "questions": 1383,
+        "oneliners": 795,
         "capsules": 647,
         "listings": 0
     },
     "pte": {
-        "questions": 1031,
+        "questions": 1036,
         "oneliners": 224,
         "capsules": 157,
         "listings": 0
     },
     "toefl": {
-        "questions": 1129,
+        "questions": 1134,
         "oneliners": 235,
         "capsules": 173,
         "listings": 0
     },
     "gre": {
-        "questions": 1022,
+        "questions": 1026,
         "oneliners": 225,
         "capsules": 162,
         "listings": 0
     },
     "gmat": {
-        "questions": 1031,
+        "questions": 1036,
         "oneliners": 216,
         "capsules": 158,
         "listings": 0
     },
     "sat": {
-        "questions": 985,
+        "questions": 990,
         "oneliners": 216,
         "capsules": 158,
         "listings": 0
     },
     "ielts": {
-        "questions": 1073,
+        "questions": 1078,
         "oneliners": 241,
         "capsules": 175,
         "resources": 100,
         "listings": 0
     },
     "railways": {
-        "questions": 1433,
+        "questions": 1438,
         "capsules": 236,
-        "oneliners": 330,
+        "oneliners": 331,
         "listings": 0
     },
     "law": {
-        "questions": 1277,
-        "capsules": 433,
-        "oneliners": 621,
+        "questions": 1282,
+        "capsules": 434,
+        "oneliners": 624,
         "listings": 0
     },
     "neet": {
-        "questions": 1557,
+        "questions": 1562,
         "oneliners": 714,
         "capsules": 231,
         "listings": 0
     },
     "bpsc": {
-        "questions": 2504,
-        "capsules": 1246,
-        "oneliners": 1256,
+        "questions": 2509,
+        "capsules": 1247,
+        "oneliners": 1259,
         "listings": 0
     },
     "banking-certs": {
-        "questions": 2624,
-        "oneliners": 1404,
-        "capsules": 517,
+        "questions": 2629,
+        "oneliners": 1407,
+        "capsules": 518,
         "videos": 48,
         "listings": 0
     },
     "upsc": {
-        "questions": 1554,
-        "oneliners": 397,
-        "capsules": 320,
+        "questions": 1559,
+        "oneliners": 403,
+        "capsules": 321,
         "listings": 0
     },
     "jee": {
-        "questions": 1635,
+        "questions": 1640,
         "oneliners": 647,
         "capsules": 221,
         "listings": 0
     },
     "banking": {
-        "questions": 1414,
-        "capsules": 318,
-        "oneliners": 383,
+        "questions": 1419,
+        "capsules": 319,
+        "oneliners": 386,
         "listings": 0
     },
     "defence": {
-        "questions": 1525,
-        "capsules": 272,
-        "oneliners": 356,
+        "questions": 1530,
+        "capsules": 273,
+        "oneliners": 358,
         "listings": 0
     },
     "current-affairs": {
-        "questions": 1375,
-        "oneliners": 611,
-        "capsules": 433,
+        "questions": 1381,
+        "oneliners": 621,
+        "capsules": 435,
         "listings": 0
     },
     "software-ai-tech": {
-        "questions": 1342,
-        "oneliners": 776,
+        "questions": 1347,
+        "oneliners": 778,
         "capsules": 296,
         "listings": 0
     },
     "teaching": {
-        "questions": 1249,
+        "questions": 1254,
         "capsules": 235,
         "oneliners": 318,
         "listings": 0
     },
     "ca": {
-        "questions": 1404,
-        "oneliners": 323,
-        "capsules": 240,
+        "questions": 1409,
+        "oneliners": 326,
+        "capsules": 241,
         "listings": 0
     },
     "sarkari-vacancies": {
-        "questions": 301,
-        "oneliners": 271,
+        "questions": 305,
+        "oneliners": 273,
         "capsules": 143,
         "videos": 0,
-        "listings": 497
+        "listings": 501
     }
 }
 
