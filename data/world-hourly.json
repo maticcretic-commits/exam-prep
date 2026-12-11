@@ -1,59 +1,62 @@
 {
-  "updated_ist": "2026-12-11T14:28:22+05:30",
+  "updated_ist": "2026-12-11T15:24:35+05:30",
   "items": [
     {
-      "id": "world-20261211-1422-01",
-      "published_ist": "2026-12-10T12:00:00+05:30",
-      "headline": "UK ne videshi bharti 84% ghata di",
-      "detail": "UK Home Office ne videshi bharti ke liye eligible peshon ko lagbhag 175 se ghata kar sirf 28 kar diya — 32 peshe list se hataye gaye, niyam 1 January 2027 se lagu honge.",
+      "id": "world-20261211-1522-03",
+      "published_ist": "2026-12-11T14:44:00+05:30",
+      "headline": "UK arthvyavastha October me thami",
+      "detail": "UK ki GDP October me 0% rahi — seva kshetra 0.1% gira, halanki AI se jude kshetra 1.1% badhe; teen mahine me GDP 0.6% badhi.",
       "category": "World",
-      "exam_angle": "UK; Temporary Shortage List; Skilled Worker visa; Migration Advisory Committee.",
-      "source": "GOV.UK",
-      "source_url": "https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system",
+      "exam_angle": "UK GDP; ONS; AI-linked services; Bank of England.",
+      "source": "LSE",
+      "source_url": "https://www.lse.co.uk/news/uk-economy-unexpectedly-stalls-in-october-emidroinw3axcdj.html",
       "genuineness": "verified",
       "outlets": [
-        "GOV.UK",
-        "Nairametrics",
-        "Business Today",
-        "TheRadar"
+        "ONS",
+        "LSE",
+        "The Times",
+        "Business Times",
+        "FXStreet"
       ],
       "image": null,
       "image_credit": null
     },
     {
-      "id": "world-20261211-1422-02",
-      "published_ist": "2026-12-08T12:00:00+05:30",
-      "headline": "Arctic ka samudra pehli baar corrosive hua",
-      "detail": "Arctic Report Card 2026: March me samudri barf 48 saal me sabse kam rahi, Arctic chhatha sabse garam saal raha — Pacific Arctic pehla bada samudri kshetra bana jahan paani khara (corrosive) ho gaya.",
+      "id": "world-20261211-1522-01",
+      "published_ist": "2026-12-11T13:02:00+05:30",
+      "headline": "Xi Miami G20 me shamil honge",
+      "detail": "China ne pushti ki — Xi Jinping 13–16 December ko Miami me 21st G20 Summit me shamil honge, Trump ke nimantran par; netaon ka shikhar sammelan 14–15 December ko hoga.",
       "category": "World",
-      "exam_angle": "Arctic Report Card; AGU; sea ice; ocean acidification; Greenland Ice Sheet.",
-      "source": "Scientific American",
-      "source_url": "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/",
+      "exam_angle": "G20 2026; Miami; Xi Jinping; Trump; US-China.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/chinas-xi-will-attend-g20-summit-miami-december-13-16-beijing-says-2026-12-11/",
       "genuineness": "verified",
       "outlets": [
-        "Scientific American",
-        "Eos",
-        "CIRES",
-        "AGU"
+        "Reuters",
+        "SCMP",
+        "MFA China",
+        "Anadolu",
+        "Korea Times"
       ],
-      "image": "../images/world/world-20261211-1422-02.jpg",
-      "image_credit": "Scientific American"
+      "image": null,
+      "image_credit": null
     },
     {
-      "id": "world-20261211-1422-03",
-      "published_ist": "2026-12-09T12:00:00+05:30",
-      "headline": "Airbus ke 13,600 vimanon me switch khatra",
-      "detail": "New Zealand ki TAIC final report: Airbus ke 13,651 vimanon me lage engine-fire switch khud activate ho sakte hain — bina aag ke engine band ho sakta hai; EASA se turant badlav ki sifarish.",
+      "id": "world-20261211-1522-02",
+      "published_ist": "2026-12-11T13:01:00+05:30",
+      "headline": "Thai PM Anutin avishwas mat jeete",
+      "detail": "Thailand ke PM Anutin Charnvirakul ne avishwas prastav 346–148 se jeeta — chaar din ki bahas ke baad, 17 mantri bhi bache.",
       "category": "World",
-      "exam_angle": "Airbus; TAIC; EASA; A320; aviation safety.",
-      "source": "Aviation Week",
-      "source_url": "https://aviationweek.com/air-transport/safety-ops-regulation/new-zealand-probe-reiterates-airbus-fire-switch-risk",
+      "exam_angle": "Thailand; Anutin Charnvirakul; avishwas prastav; Bhumjaithai.",
+      "source": "Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
       "genuineness": "verified",
       "outlets": [
-        "Aviation Week",
-        "Moneycontrol",
-        "Business Standard",
-        "Free Press Journal"
+        "Bangkok Post",
+        "Channel News Asia",
+        "Al Jazeera",
+        "The Hindu",
+        "The Straits Times"
       ],
       "image": null,
       "image_credit": null
@@ -282,6 +285,25 @@
       "image_credit": null
     },
     {
+      "id": "world-20261211-1522-04",
+      "published_ist": "2026-12-11T00:12:00+05:30",
+      "headline": "Taganrog hamle me 14 ki maut",
+      "detail": "Rostov governor ke anusaar Budhvar ke Ukrainian hamle me Taganrog me 14 log mare, 9 lapata — Ukraine ne drone plant ko nishana bataya.",
+      "category": "World",
+      "exam_angle": "Taganrog; Rostov; Russia-Ukraine yuddh; Altant-Aero drone plant.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/death-toll-ukrainian-attack-russias-taganrog-rises-14-governor-says-2026-12-10/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "BBC",
+        "The Straits Times",
+        "Times Now"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261211-1322-02",
       "published_ist": "2026-12-10T23:20:00+05:30",
       "headline": "Jal sammelan me $43 arab ka vaada",
@@ -386,23 +408,6 @@
         "Reuters",
         "WION",
         "Espresso Italia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261210-2022-03",
-      "published_ist": "2026-12-10T15:00:00+05:30",
-      "headline": "FBI hack: 1 lakh se zyada log prabhavit",
-      "detail": "Hacking group ShinyHunters ne FBI ki bharti portal se 1 lakh se zyada logon ka data churaya — White House karmchari, nyayadhish aur Congress karmchari bhi shamil; antim sankhya aur bhi zyada ho sakti hai.",
-      "category": "World",
-      "exam_angle": "Cyber suraksha; FBI data breach; ShinyHunters group.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "AP"
       ],
       "image": null,
       "image_credit": null
