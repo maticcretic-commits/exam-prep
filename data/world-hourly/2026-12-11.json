@@ -484,5 +484,62 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261211-1422-01",
+    "published_ist": "2026-12-10T12:00:00+05:30",
+    "headline": "UK ne videshi bharti 84% ghata di",
+    "detail": "UK Home Office ne videshi bharti ke liye eligible peshon ko lagbhag 175 se ghata kar sirf 28 kar diya — 32 peshe list se hataye gaye, niyam 1 January 2027 se lagu honge.",
+    "category": "World",
+    "exam_angle": "UK; Temporary Shortage List; Skilled Worker visa; Migration Advisory Committee.",
+    "source": "GOV.UK",
+    "source_url": "https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system",
+    "genuineness": "verified",
+    "outlets": [
+      "GOV.UK",
+      "Nairametrics",
+      "Business Today",
+      "TheRadar"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1422-02",
+    "published_ist": "2026-12-08T12:00:00+05:30",
+    "headline": "Arctic ka samudra pehli baar corrosive hua",
+    "detail": "Arctic Report Card 2026: March me samudri barf 48 saal me sabse kam rahi, Arctic chhatha sabse garam saal raha — Pacific Arctic pehla bada samudri kshetra bana jahan paani khara (corrosive) ho gaya.",
+    "category": "World",
+    "exam_angle": "Arctic Report Card; AGU; sea ice; ocean acidification; Greenland Ice Sheet.",
+    "source": "Scientific American",
+    "source_url": "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/",
+    "genuineness": "verified",
+    "outlets": [
+      "Scientific American",
+      "Eos",
+      "CIRES",
+      "AGU"
+    ],
+    "image": "../images/world/world-20261211-1422-02.jpg",
+    "image_credit": "Scientific American"
+  },
+  {
+    "id": "world-20261211-1422-03",
+    "published_ist": "2026-12-09T12:00:00+05:30",
+    "headline": "Airbus ke 13,600 vimanon me switch khatra",
+    "detail": "New Zealand ki TAIC final report: Airbus ke 13,651 vimanon me lage engine-fire switch khud activate ho sakte hain — bina aag ke engine band ho sakta hai; EASA se turant badlav ki sifarish.",
+    "category": "World",
+    "exam_angle": "Airbus; TAIC; EASA; A320; aviation safety.",
+    "source": "Aviation Week",
+    "source_url": "https://aviationweek.com/air-transport/safety-ops-regulation/new-zealand-probe-reiterates-airbus-fire-switch-risk",
+    "genuineness": "verified",
+    "outlets": [
+      "Aviation Week",
+      "Moneycontrol",
+      "Business Standard",
+      "Free Press Journal"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
