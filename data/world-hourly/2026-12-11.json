@@ -541,5 +541,84 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261211-1522-03",
+    "published_ist": "2026-12-11T14:44:00+05:30",
+    "headline": "UK arthvyavastha October me thami",
+    "detail": "UK ki GDP October me 0% rahi — seva kshetra 0.1% gira, halanki AI se jude kshetra 1.1% badhe; teen mahine me GDP 0.6% badhi.",
+    "category": "World",
+    "exam_angle": "UK GDP; ONS; AI-linked services; Bank of England.",
+    "source": "LSE",
+    "source_url": "https://www.lse.co.uk/news/uk-economy-unexpectedly-stalls-in-october-emidroinw3axcdj.html",
+    "genuineness": "verified",
+    "outlets": [
+      "ONS",
+      "LSE",
+      "The Times",
+      "Business Times",
+      "FXStreet"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1522-01",
+    "published_ist": "2026-12-11T13:02:00+05:30",
+    "headline": "Xi Miami G20 me shamil honge",
+    "detail": "China ne pushti ki — Xi Jinping 13–16 December ko Miami me 21st G20 Summit me shamil honge, Trump ke nimantran par; netaon ka shikhar sammelan 14–15 December ko hoga.",
+    "category": "World",
+    "exam_angle": "G20 2026; Miami; Xi Jinping; Trump; US-China.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/china/chinas-xi-will-attend-g20-summit-miami-december-13-16-beijing-says-2026-12-11/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "SCMP",
+      "MFA China",
+      "Anadolu",
+      "Korea Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1522-02",
+    "published_ist": "2026-12-11T13:01:00+05:30",
+    "headline": "Thai PM Anutin avishwas mat jeete",
+    "detail": "Thailand ke PM Anutin Charnvirakul ne avishwas prastav 346–148 se jeeta — chaar din ki bahas ke baad, 17 mantri bhi bache.",
+    "category": "World",
+    "exam_angle": "Thailand; Anutin Charnvirakul; avishwas prastav; Bhumjaithai.",
+    "source": "Channel News Asia",
+    "source_url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
+    "genuineness": "verified",
+    "outlets": [
+      "Bangkok Post",
+      "Channel News Asia",
+      "Al Jazeera",
+      "The Hindu",
+      "The Straits Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-1522-04",
+    "published_ist": "2026-12-11T00:12:00+05:30",
+    "headline": "Taganrog hamle me 14 ki maut",
+    "detail": "Rostov governor ke anusaar Budhvar ke Ukrainian hamle me Taganrog me 14 log mare, 9 lapata — Ukraine ne drone plant ko nishana bataya.",
+    "category": "World",
+    "exam_angle": "Taganrog; Rostov; Russia-Ukraine yuddh; Altant-Aero drone plant.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/death-toll-ukrainian-attack-russias-taganrog-rises-14-governor-says-2026-12-10/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "BBC",
+      "The Straits Times",
+      "Times Now"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
