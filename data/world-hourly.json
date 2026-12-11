@@ -1,6 +1,41 @@
 {
-  "updated_ist": "2026-12-11T16:27:51+05:30",
+  "updated_ist": "2026-12-11T17:23:47+05:30",
   "items": [
+    {
+      "id": "world-20261211-1722-01",
+      "published_ist": "2026-12-11T15:30:00+05:30",
+      "headline": "America me shutdown ka khatra, Senate vote karegi",
+      "detail": "America ki Senate shukravar ko funding bill par vote karegi — House ne 344-74 se 19 March tak funding badhane wala bill pass kiya; nahi to saal ka teesra shutdown hoga.",
+      "category": "World",
+      "exam_angle": "US shutdown; Senate; funding bill 19 March; House vote 344-74.",
+      "source": "NPR",
+      "source_url": "https://www.nprillinois.org/2026-12-11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
+      "genuineness": "corroborated",
+      "outlets": [
+        "NPR",
+        "USA Today"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-1722-02",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Iran me shanivar ko rashtriya chhutti",
+      "detail": "Iran ne shanivar ko rashtriya chhutti ghoshit ki — indhan bachane aur flu rokne ke liye; aadhe se zyada pranton me school-university 10 din se zyada band rahenge.",
+      "category": "World",
+      "exam_angle": "Iran; urja sankat; flu; US nausena nakabandi.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261211-1627-01",
       "published_ist": "2026-12-11T13:58:00+05:30",
@@ -36,41 +71,6 @@
         "Gulf News",
         "Kuwait Times",
         "Shafaq"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1627-03",
-      "published_ist": "2026-12-10T17:49:00+05:30",
-      "headline": "IMF: Iran ke samudri tel niryat shunya hue",
-      "detail": "IMF ne kaha jung aur nausena nakabandi se Iran ke samudri tel niryat lagbhag shunya ho gaye; saat mahine se mehngai 80% se upar, mudra 60% giri.",
-      "category": "World",
-      "exam_angle": "IMF; Iran; tel niryat; mehngai; nausena nakabandi.",
-      "source": "New Indian Express",
-      "source_url": "https://www.newindianexpress.com/world/2026/Dec/10/imf-says-war-taking-heavy-toll-on-iran-economy-seaborne-oil-exports-at-zero",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Rudaw"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1627-04",
-      "published_ist": "2026-12-10T12:00:00+05:30",
-      "headline": "Zameen kharabi se saalana $878 arab ka nuksan",
-      "detail": "UNCCD ki Global Land Outlook 3 ke anusar zameen ki kharabi, marusthalikaran aur sukhe se har saal $878 arab ka nuksan hota hai; 1.7 arab log fasal nuksan wale kshetron me rehte hain.",
-      "category": "World",
-      "exam_angle": "UNCCD; Global Land Outlook 3; zameen kharabi; sukha.",
-      "source": "UNCCD",
-      "source_url": "https://www.unccd.int/news-stories/press-releases/global-food-supplies-risk-land-degradation-and-water-crises-converge-un",
-      "genuineness": "verified",
-      "outlets": [
-        "UNCCD",
-        "Carbon Brief",
-        "phys.org"
       ],
       "image": null,
       "image_credit": null
