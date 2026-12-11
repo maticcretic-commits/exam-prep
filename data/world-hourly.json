@@ -1,6 +1,23 @@
 {
-  "updated_ist": "2026-12-11T19:25:46+05:30",
+  "updated_ist": "2026-12-11T20:25:13+05:30",
   "items": [
+    {
+      "id": "world-20261211-2022-01",
+      "published_ist": "2026-12-11T18:03:00+05:30",
+      "headline": "EU ne tambaku tax badhaya, vape bhi",
+      "detail": "EU ke 27 deshon ne cigarette par minimum tax €90 se badha kar 2032 tak €200 per 1,000 karne par sahamati di; vape, heated tobacco aur nicotine pouch pehli baar tax ke dayre me aaye.",
+      "category": "World",
+      "exam_angle": "EU; ECOFIN; Tobacco Taxation Directive; €200/1,000 cigarette 2032; vape tax pehli baar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/markets/rates-bonds/eu-finance-ministers-agree-higher-minimum-tax-cigarettes-tobacco-products-2026-12-11/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261211-1822-02",
       "published_ist": "2026-12-11T16:46:00+05:30",
@@ -133,6 +150,24 @@
         "Al Jazeera",
         "The Hindu",
         "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-2022-02",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Nigeria hack me netaon ke passport leak",
+      "detail": "Nigeria ne mana 2025 me uske immigration system par bada cyberattack hua tha; researcher Eaton Zveare ne Modi, Macron aur Prince Harry samet kai netaon ke passport online dale, jin ki authenticity abhi verify nahi hui; UK jaanch kar raha hai.",
+      "category": "World",
+      "exam_angle": "Cybersecurity; Nigeria immigration data breach; passport leak; 6 desh; Eaton Zveare; UK jaanch.",
+      "source": "Associated Press",
+      "source_url": "https://www.theweek.in/wire-updates/international/2026/12/11/nigeria-confirms-data-breach-after-passports-of-royals-world-leaders-appear-to-be-posted-online.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "CNN",
+        "BBC"
       ],
       "image": null,
       "image_credit": null
@@ -413,44 +448,6 @@
         "J.P. Morgan",
         "FXStreet",
         "Zacks"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1922-01",
-      "published_ist": "2026-12-11T02:00:00+05:30",
-      "headline": "Eisenkot Israel ke naye PM bane",
-      "detail": "Gadi Eisenkot ne Israel ke 15th PM ki shapath li — Knesset ne unki sarkar ko 58-50 se manjuri di; Netanyahu ki satta khatm, Eisenkot ki alpsankhyak sarkar 14 din me October 7 jaanch aayog banayegi.",
-      "category": "World",
-      "exam_angle": "Israel; Eisenkot; Knesset 58-50; Netanyahu; October 7 jaanch aayog.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Xinhua",
-        "The Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1922-02",
-      "published_ist": "2026-12-11T02:00:00+05:30",
-      "headline": "Cyclone Kaani Maldives se guzra",
-      "detail": "Severe Cyclone Kaani subah Maldives se guzra — 110–120 km/h hawa, 33 dweep red alert par, 5,754 log surakshit jagah pahunche; desh me aapda ghoshit, koi hatahat nahi.",
-      "category": "World",
-      "exam_angle": "Cyclone Kaani; Maldives; IMD; red alert; Laamu Atoll.",
-      "source": "The Standard",
-      "source_url": "https://standard.mv/cyclone-kaani-crosses-maldives-expected-to-weaken-into-deep-depression-tonight/",
-      "genuineness": "verified",
-      "outlets": [
-        "Maldives Meteorological Service",
-        "India Meteorological Department",
-        "The Standard",
-        "Atoll Times"
       ],
       "image": null,
       "image_credit": null
