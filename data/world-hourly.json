@@ -1,6 +1,87 @@
 {
-  "updated_ist": "2026-12-11T21:26:19+05:30",
+  "updated_ist": "2026-12-11T22:25:23+05:30",
   "items": [
+    {
+      "id": "world-20261211-2222-01",
+      "published_ist": "2026-12-11T20:37:00+05:30",
+      "headline": "Houthiyon ne Jeddah, Riyadh khali karne ko kaha",
+      "detail": "Houthi pravakta Yahya Saree ne Jeddah bandargah aur Riyadh ke King Abdullah Financial District ke towers turant khali karne ko kaha; Saudi ne paschim ki taraf aaya ek Houthi drone giraya, aur Crown Prince MBS ne G20 me shamil hona radd kar diya.",
+      "category": "World",
+      "exam_angle": "Yemen; Houthi; Jeddah bandargah; KAFD; Saudi gathbandhan; G20 Miami.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Firstpost",
+        "Dawn",
+        "Gulf News",
+        "The Jerusalem Post",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-2222-02",
+      "published_ist": "2026-12-11T20:29:00+05:30",
+      "headline": "Zaporizhzhia me bus hamle, 25 ki maut",
+      "detail": "Zaporizhzhia me Russia ne ek municipal bus aur ek minibus par hamle kiye — 25 log mare, 23 ghayal, jin me ek bachcha bhi hai; Zelenskyy ne ise jaanboojh kar kiya gaya hamla bataya.",
+      "category": "World",
+      "exam_angle": "Zaporizhzhia; Russia-Ukraine yuddh; nagrik bus par hamla; Zelenskyy.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/russia-ukraine-war/ukraine-says-25-killed-in-2-russian-attacks-on-public-transportation-in-zaporizhzhia/4156105",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "Kyiv Independent",
+        "Kyiv Post",
+        "Ukrainska Pravda",
+        "Hromadske",
+        "Ukrinform",
+        "Interfax-Ukraine",
+        "Le Temps",
+        "NDTV"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-2222-03",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Japan raksha kharch GDP ka 3% karega",
+      "detail": "PM Sanae Takaichi ne elan kiya — Japan vitt varsh 2027-31 me raksha par 66.3 trillion yen (lagbhag $413 arab) kharch karega; vitt varsh 2031 tak raksha aur suraksha kharch GDP ka lagbhag 3% hoga.",
+      "category": "World",
+      "exam_angle": "Japan; Sanae Takaichi; raksha kharch 66.3 trillion yen; 3% GDP; vitt varsh 2031.",
+      "source": "Kyodo News",
+      "source_url": "https://english.kyodonews.net/articles/-/94320",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyodo News",
+        "Nikkei Asia",
+        "Jiji Press",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261211-2222-04",
+      "published_ist": "2026-12-11T08:58:00+05:30",
+      "headline": "America me 'Department of War' naam ruka",
+      "detail": "America ke House aur Senate ke raksha vidheyakon me 'Department of War' naam badalne ka prastav nahi rakha gaya; dono sadanon ne lagbhag $1.15 trillion ke raksha budget ka prastav diya, aur Iran yuddh ki lagat par report mangi.",
+      "category": "World",
+      "exam_angle": "US NDAA; Department of War; Trump; Iran yuddh lagat; $1.15 trillion.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Associated Press",
+        "Hromadske"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261211-2022-01",
       "published_ist": "2026-12-11T18:03:00+05:30",
@@ -375,79 +456,6 @@
         "Reuters",
         "Nikkei Asia",
         "The Wall Street Journal"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1322-01",
-      "published_ist": "2026-12-11T07:40:00+05:30",
-      "headline": "Indonesia me naye up-rashtrapati ka chunav",
-      "detail": "Sansad aaj naye up-rashtrapati chhunege — Gibran Rakabuming Raka ke diploma vivad me istife ke baad pad khaali hai, Prabowo ke chune do ummidvar maidan me hain.",
-      "category": "World",
-      "exam_angle": "Indonesia; up-rashtrapati chunav; Prabowo Subianto; Gibran Rakabuming Raka.",
-      "source": "Inquirer",
-      "source_url": "https://globalnation.inquirer.net/352304/indonesia-parliament-elects-new-vice-president-amid-power-struggle/amp",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Reuters",
-        "Philstar",
-        "Malay Mail"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-0722-01",
-      "published_ist": "2026-12-11T05:16:00+05:30",
-      "headline": "Congo me Ebola 13,000 paar",
-      "detail": "Congo me Ebola ke pusht mamle 13,037 ho gaye aur 6,495 logon ki maut hui — yeh record me dusra sabse bada prakop hai, jo 8 pranton me phaila hai.",
-      "category": "World",
-      "exam_angle": "Ebola; Bundibugyo prajati; Congo; mahamari.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "DRC government data"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-0722-02",
-      "published_ist": "2026-12-11T05:13:00+05:30",
-      "headline": "Colombia rashtrapati par drone hamla",
-      "detail": "Rashtrapati Abelardo De La Espriella ke helicopter ko Pasto me drone se nishana banaya gaya — do nagrik mare gaye, chaar giraftar; sarkar ne purv-FARC ke Jacobo Arenas gut ko zimmedar bataya.",
-      "category": "World",
-      "exam_angle": "Colombia; rashtrapati par hamla; FARC asantusht gut; drone hamla.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/colombia-president-says-four-arrested-attack-that-targeted-him-2026-12-10/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-0922-02",
-      "published_ist": "2026-12-11T04:08:00+05:30",
-      "headline": "House ne Iran jung rokne ka prastav pass kiya",
-      "detail": "America ki House ne 213-208 se prastav pass kiya — Iran se sena wapas bulane ki mang, jab tak Congress anumati na de; chaar Republican bhi samarthan me.",
-      "category": "World",
-      "exam_angle": "US War Powers Resolution; House vote 213-208; Iran yuddh; Congress.",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/american-politics/article-917836",
-      "genuineness": "verified",
-      "outlets": [
-        "U.S. House of Representatives",
-        "The Jerusalem Post",
-        "RTHK",
-        "Korea Times"
       ],
       "image": null,
       "image_credit": null
