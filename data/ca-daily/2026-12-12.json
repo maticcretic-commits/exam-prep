@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-12",
+ "date_hi": "12 December 2026",
+ "date_en": "12 December 2026",
+ "episodes": [
+  {
+   "episode": 228,
+   "video_hi": "N9cel97cxw0",
+   "video_hinglish": "N9cel97cxw0",
+   "capsules": [
+    {
+     "id": "ca-ep228-s1",
+     "headline_hi": "Vande Bharat mein khana ab aapki marzi",
+     "headline_hinglish": "Vande Bharat mein khana ab aapki marzi",
+     "detail_hi": "39 trains par anivarya khana radd, na khaayein to 359 rupay tak bachenge.",
+     "detail_hinglish": "39 trains par anivarya khana radd, na khaayein to 359 rupay tak bachenge.",
+     "category_hi": "Railways",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep228-s2",
+     "headline_hi": "Reliance dega sarkar ko 16,371 crore",
+     "headline_hinglish": "Reliance dega sarkar ko 16,371 crore",
+     "detail_hi": "KG-D6 gas vivad ka samjhauta, Supreme Court ne mamla nipataya.",
+     "detail_hinglish": "KG-D6 gas vivad ka samjhauta, Supreme Court ne mamla nipataya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep228-s3",
+     "headline_hi": "PhonePe ko pehli baar 201 crore munafa",
+     "headline_hinglish": "PhonePe ko pehli baar 201 crore munafa",
+     "detail_hi": "Chhe mahine mein 201.2 crore ka munafa, IPO ki taiyaari tez.",
+     "detail_hinglish": "Chhe mahine mein 201.2 crore ka munafa, IPO ki taiyaari tez.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep228-s4",
+     "headline_hi": "Pavan Kapoor banenge agle Foreign Secretary",
+     "headline_hinglish": "Pavan Kapoor banenge agle Foreign Secretary",
+     "detail_hi": "30 December ko Vikram Misri se padbhar lenge, 2028 tak karyakal.",
+     "detail_hinglish": "30 December ko Vikram Misri se padbhar lenge, 2028 tak karyakal.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep228-s5",
+     "headline_hi": "Khelo India Youth Games Telangana mein shuru",
+     "headline_hinglish": "Khelo India Youth Games Telangana mein shuru",
+     "detail_hi": "Aathva sanskaran, 5,000 se zyada khiladi 27 khelon mein.",
+     "detail_hinglish": "Aathva sanskaran, 5,000 se zyada khiladi 27 khelon mein.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep228-mcq",
+    "q_hi": "IRCTC ne kitni Vande Bharat trains par anivarya khana lagu karne ki yojana banayi thi?",
+    "q_hinglish": "IRCTC ne kitni Vande Bharat trains par anivarya khana lagu karne ki yojana banayi thi?",
+    "options_hi": [
+     "29",
+     "39",
+     "49",
+     "59"
+    ],
+    "options_hinglish": [
+     "29",
+     "39",
+     "49",
+     "59"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
