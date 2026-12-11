@@ -1,6 +1,59 @@
 {
- "updated_ist": "2026-12-11T06:26:08+05:30",
+ "updated_ist": "2026-12-11T07:24:22+05:30",
  "items": [
+  {
+   "id": "world-20261211-0722-01",
+   "published_ist": "2026-12-11T05:16:00+05:30",
+   "headline": "Congo me Ebola 13,000 paar",
+   "detail": "Congo me Ebola ke pusht mamle 13,037 ho gaye aur 6,495 logon ki maut hui — yeh record me dusra sabse bada prakop hai, jo 8 pranton me phaila hai.",
+   "category": "World",
+   "exam_angle": "Ebola; Bundibugyo prajati; Congo; mahamari.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "DRC government data"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0722-02",
+   "published_ist": "2026-12-11T05:13:00+05:30",
+   "headline": "Colombia rashtrapati par drone hamla",
+   "detail": "Rashtrapati Abelardo De La Espriella ke helicopter ko Pasto me drone se nishana banaya gaya — do nagrik mare gaye, chaar giraftar; sarkar ne purv-FARC ke Jacobo Arenas gut ko zimmedar bataya.",
+   "category": "World",
+   "exam_angle": "Colombia; rashtrapati par hamla; FARC asantusht gut; drone hamla.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/americas/colombia-president-says-four-arrested-attack-that-targeted-him-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "The Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0722-03",
+   "published_ist": "2026-12-11T03:30:00+05:30",
+   "headline": "'American Pie' gayak Don McLean nahi rahe",
+   "detail": "'American Pie' (1971) ke gayak Don McLean ka 81 saal ki umar me nidhan — Palm Springs me hriday gati rukne se maut hui, unke prabandhak ne pushti ki.",
+   "category": "World",
+   "exam_angle": "'American Pie'; Don McLean; 1971; Buddy Holly ko shraddhanjali.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/don-mclean-american-pie-singer-dies-81-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "People"
+   ],
+   "image": "../images/world/world-20261211-0722-03.jpg",
+   "image_credit": "RCraig09, CC BY-SA 4.0, via Wikimedia Commons"
+  },
   {
    "id": "world-20261211-0626-01",
    "published_ist": "2026-12-11T02:30:00+05:30",
@@ -386,62 +439,6 @@
     "CNN",
     "Scientific American",
     "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1222-03",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Trump ne Iran hamle ka sanket diya",
-   "detail": "Rashtrapati Trump ne White House Hanukkah karyakram me kaha Iran ke Pickaxe Mountain parmanu sthal par 'ek aur' hamla ho sakta hai, lekin koi faisla ya samay-seema nahi batayi.",
-   "category": "World",
-   "exam_angle": "Iran parmanu karyakram; US-Iran tanav; Pickaxe Mountain.",
-   "source": "WION",
-   "source_url": "https://www.wionews.com/world/we-perhaps-have-another-one-to-do-trump-hints-iran-s-nuclear-nightmare-isn-t-over-1796876796075/amp",
-   "genuineness": "verified",
-   "outlets": [
-    "WION",
-    "The Jerusalem Post",
-    "The Times of Israel",
-    "Ynet"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1222-02",
-   "published_ist": "2026-12-10T11:18:00+05:30",
-   "headline": "EU me digital euro 2029 tak aayega",
-   "detail": "EU sansthanon ne digital euro ke kanooni dhanche par samjhauta kiya — ECB 2029 se ise jari karne ka lakshya rakhta hai, taaki Visa-Mastercard par nirbharta kam ho.",
-   "category": "World",
-   "exam_angle": "Digital euro; ECB; EU bhugtan samprabhuta.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Channel News Asia",
-    "European Parliament",
-    "Hürriyet Daily News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1925-03",
-   "published_ist": "2026-12-10T10:14:00+05:30",
-   "headline": "Canada ne Pakistan ko chetavni di",
-   "detail": "Canada ne Pakistan se kaha uske nagrikon ke parivaron ko pareshan karna band kare — videshi hastakshep aur transnational repression ki koi jagah nahi; sansad ki yachika e-7622 par sarkari jawab me ye chetavni di gayi.",
-   "category": "World",
-   "exam_angle": "Canada-Pakistan; transnational repression; petition e-7622; CSIS.",
-   "source": "WION",
-   "source_url": "https://www.wionews.com/world/no-place-for-transnational-repression-canada-warns-pakistan-against-harassment-of-its-citizens-interference-1796906067247/amp",
-   "genuineness": "verified",
-   "outlets": [
-    "WION",
-    "News18",
-    "India Today"
    ],
    "image": null,
    "image_credit": null
