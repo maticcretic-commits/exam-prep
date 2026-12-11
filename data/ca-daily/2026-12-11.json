@@ -72,6 +72,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 225,
+   "video_hi": "dzT5Vh1xcr4",
+   "video_hinglish": "dzT5Vh1xcr4",
+   "capsules": [
+    {
+     "id": "ca-ep225-s1",
+     "headline_hi": "Sindarov bane naye World Chess Champion",
+     "headline_hinglish": "Sindarov bane naye World Chess Champion",
+     "detail_hi": "Uzbekistan ke Javokhir Sindarov ne Geneva mein Gukesh ko 7.5-5.5 se hara kar World Chess Championship jeeta.",
+     "detail_hinglish": "Uzbekistan ke Javokhir Sindarov ne Geneva mein Gukesh ko 7.5-5.5 se hara kar World Chess Championship jeeta.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep225-s2",
+     "headline_hi": "Bharat Czech Strategic Partnership bani",
+     "headline_hinglish": "Bharat Czech Strategic Partnership bani",
+     "detail_hi": "Prague mein saat samjhaute hue, 2030 tak vyapar 8 arab dollar tak badhane ka lakshya hai.",
+     "detail_hinglish": "Prague mein saat samjhaute hue, 2030 tak vyapar 8 arab dollar tak badhane ka lakshya hai.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep225-s3",
+     "headline_hi": "Mahila arakshan abhi se lagu hoga?",
+     "headline_hinglish": "Mahila arakshan abhi se lagu hoga?",
+     "detail_hi": "Tathya: 14 rajyon ne anumodan de diya, lekin 33% mahila arakshan census aur delimitation ke baad hi lagu hoga.",
+     "detail_hinglish": "Tathya: 14 rajyon ne anumodan de diya, lekin 33% mahila arakshan census aur delimitation ke baad hi lagu hoga.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep225-s4",
+     "headline_hi": "RBI ne repo rate 6% kiya",
+     "headline_hinglish": "RBI ne repo rate 6% kiya",
+     "detail_hi": "RBI ne repo rate 50 basis point badha kar 6 pratishat kar diya hai.",
+     "detail_hinglish": "RBI ne repo rate 50 basis point badha kar 6 pratishat kar diya hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep225-s5",
+     "headline_hi": "Farzi app dhokhadhadi par 49 giraftar",
+     "headline_hinglish": "Farzi app dhokhadhadi par 49 giraftar",
+     "detail_hi": "I4C ne aath rajyon mein 38 jagah chhaape maar kar farzi app se dhokhadhadi karne wale 49 logon ko pakda.",
+     "detail_hinglish": "I4C ne aath rajyon mein 38 jagah chhaape maar kar farzi app se dhokhadhadi karne wale 49 logon ko pakda.",
+     "category_hi": "Security",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep225-mcq",
+    "q_hi": "RBI ne repo rate kitna kar diya hai?",
+    "q_hinglish": "RBI ne repo rate kitna kar diya hai?",
+    "options_hi": [
+     "5.5%",
+     "5.75%",
+     "6%",
+     "6.5%"
+    ],
+    "options_hinglish": [
+     "5.5%",
+     "5.75%",
+     "6%",
+     "6.5%"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
