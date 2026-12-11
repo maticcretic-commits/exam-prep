@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-11T07:24:22+05:30",
+ "updated_ist": "2026-12-11T08:27:15+05:30",
  "items": [
   {
    "id": "world-20261211-0722-01",
@@ -53,6 +53,24 @@
    ],
    "image": "../images/world/world-20261211-0722-03.jpg",
    "image_credit": "RCraig09, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "id": "world-20261211-0822-03",
+   "published_ist": "2026-12-11T02:51:00+05:30",
+   "headline": "Venezuela me bhookamp, Caracas me dahshat",
+   "detail": "Venezuela me 4.6 teevrata ka uthla bhookamp aaya — Caracas me log imaraton se bahar nikle; karyavahak Rashtrapati Rodriguez ne kaha koi bada nuksan nahi hua.",
+   "category": "World",
+   "exam_angle": "Venezuela bhookamp; USGS 4.6; La Guaira; June 2026 bhookamp.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/americas/quake-felt-venezuelas-capital-caracas-reuters-witnesses-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AP",
+    "Lianhe Zaobao"
+   ],
+   "image": null,
+   "image_credit": null
   },
   {
    "id": "world-20261211-0626-01",
@@ -239,6 +257,64 @@
    "image_credit": null
   },
   {
+   "id": "world-20261211-0822-01",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Ecuador me El Niño baadh, 56 ki maut",
+   "detail": "El Niño se judi baarish se Ecuador me August se ab tak kam se kam 56 log mare, lagbhag 45,000 parivaron ke ghar ya vyavsay tabah hue — 19,000 hectare se zyada fasal barbad hui.",
+   "category": "World",
+   "exam_angle": "El Niño; Ecuador baadh; SNGR; jalvayu sankat.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Anadolu Agency",
+    "Xinhua",
+    "Phys.org"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0822-02",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "America-Korea parmanu baatchit phir shuru",
+   "detail": "America aur Dakshin Korea ne parmanu pandubbi, uranium samvardhan aur kharch parmanu indhan ke punah sansadhan par baatchit jaldi phir shuru karne par sahmati di — pehla daur June me hua tha, dusre daur ki tareekh abhi tay nahi.",
+   "category": "World",
+   "exam_angle": "US-Dakshin Korea; parmanu pandubbi; uranium samvardhan; punah sansadhan.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/markets/commodities/south-korea-us-agree-swiftly-resume-talks-nuclear-fuel-enrichment-yonhap-reports-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Yonhap",
+    "Korea Herald",
+    "Al Jazeera",
+    "The Straits Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0822-04",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Hezbollah pradarshan se Lebanon cabinet tali",
+   "detail": "Hezbollah samarthakon ne Beirut me sadkein band kar di — mantri Grand Serail nahi pahunch sake, to PM Nawaf Salam ne cabinet baithak agle hafte tak taal di; visfotak taskari mamle par 10 din se pradarshan chal raha hai.",
+   "category": "World",
+   "exam_angle": "Lebanon; Hezbollah; Nawaf Salam; Grand Serail; hathiyar taskari.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/hezbollah-protesters-force-lebanon-cabinet-to-postpone-session-3015945",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Al Jazeera",
+    "Dawn",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261211-0626-03",
    "published_ist": "2026-12-10T12:00:00+05:30",
    "headline": "Anthropic ka data center ruka, funding atki",
@@ -365,80 +441,6 @@
     "Dawn",
     "CNN",
     "CBS News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1822-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Airbus ke 13,651 jets par engine khatra",
-   "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
-   "category": "World",
-   "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
-   "source": "NDTV",
-   "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
-   "genuineness": "verified",
-   "outlets": [
-    "Associated Press",
-    "NDTV",
-    "The Post",
-    "Simple Flying"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1522-04",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Australia me 14 companies par cyber hamla",
-   "detail": "Australia me kam se kam 14 badi companies par cyber hamle hue — Woolworths ki online seva teesre din bhi band rahi aur Australia Post ke 50 lakh grahakon ka data prabhavit hua; bankon aur niyamakon ne aapat baithak ki.",
-   "category": "World",
-   "exam_angle": "Australia cyberattack; Woolworths; Australia Post; ASD.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "WION",
-    "BBC",
-    "The Guardian"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1522-03",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Indonesia me aag ne 35 lakh hectare jalaya",
-   "detail": "Nusantara Atlas ke anusar Indonesia me 2026 ke pehle 11 mahino me 35 lakh hectare se zyada jungle aag me jala — 2019 se 35% zyada; kshetriya dhundh ka sankat badha.",
-   "category": "World",
-   "exam_angle": "Indonesia wildfire; Nusantara Atlas; haze crisis; 2019 record.",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
-   "genuineness": "corroborated",
-   "outlets": [
-    "AFP",
-    "Nusantara Atlas"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1222-04",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "November pehli baar 2°C se upar raha",
-   "detail": "Copernicus ke anusar November 2026 pehla mahina raha jab vaishvik taapman audyogik-kal se pehle ke star se 2.05°C upar raha; 2026 sabse garam saal ke barabar ho sakta hai.",
-   "category": "World",
-   "exam_angle": "Paris Agreement; Copernicus; El Niño; jalvayu parivartan.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/sustainability/cop/this-year-could-be-hottest-yet-november-warming-exceeds-2-degrees-eu-climate-2026-12-10/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "CNN",
-    "Scientific American",
-    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
