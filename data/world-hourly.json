@@ -1,99 +1,63 @@
 {
- "updated_ist": "2026-12-10T22:25:58+05:30",
+ "updated_ist": "2026-12-11T06:26:08+05:30",
  "items": [
   {
-   "id": "world-20261210-2222-01",
-   "published_ist": "2026-12-09T18:24:00+05:30",
-   "headline": "Taganrog par hamla, 8 ki maut",
-   "detail": "Ukraine ke missile-drone hamle me Russia ke Taganrog shahar me 8 log mare aur 78 ghayal hue — governor Yuri Slyusar ne kaha 4 imaratein aur 50 se zyada gaadiyan kshatigrast hui.",
+   "id": "world-20261211-0626-01",
+   "published_ist": "2026-12-11T02:30:00+05:30",
+   "headline": "Fed ne byaaj badhaya, Dow 1,586 gira",
+   "detail": "America ke Federal Reserve ne byaaj 25 basis point badha kar 4-4.25% kiya aur 2027 me do aur badhotri ka sanket diya — agle din Dow 1,586 ank (3.13%) gira, S&P 2.91% aur Nasdaq 3.03% toote; November me mehngai 3.7% rahi.",
    "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; Taganrog; Rostov; nagrik nishane.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/",
+   "exam_angle": "US Federal Reserve; FOMC; byaaj dar; Dow Jones; CPI 3.7%.",
+   "source": "TipRanks",
+   "source_url": "https://www.tipranks.com/news/u-s-stocks-plunge-on-concerns-about-the-ai-trade-and-rising-interest-rates",
    "genuineness": "verified",
    "outlets": [
-    "Reuters",
-    "The Straits Times",
-    "SANA",
-    "Deccan Herald"
+    "TipRanks",
+    "Channel News Asia",
+    "J.P. Morgan",
+    "FXStreet",
+    "Zacks"
    ],
    "image": null,
    "image_credit": null
   },
   {
-   "id": "world-20261210-2222-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Trump: Iran jung jeet rahe hain",
-   "detail": "Trump ne Truth Social par kaha America Iran se jung 'jeetne ki raah par' hai aur sainik wapas nahi bulaye jayenge — Iran ko parmanu hathiyar kabhi nahi milega.",
+   "id": "world-20261210-1422-03",
+   "published_ist": "2026-12-11T02:05:00+05:30",
+   "headline": "Toofan Kaani Maldives se takraya",
+   "detail": "Toofan Kaani Maldives se takra gaya — lagbhag 150 saalon me pehli baar koi toofan seedha desh se guzra; Maldives ne rashtriya aapda ghoshit ki, 110-120 kmph ki hawa aur 1.5-2.5 meter unchi lehar ki chetavni hai.",
    "category": "World",
-   "exam_angle": "US-Iran yuddh; Truth Social; Congress funding; parmanu karyakram.",
-   "source": "News18",
-   "source_url": "https://www.news18.com/world/trump-says-us-winning-a-war-with-iran-rules-out-bringing-troops-home-cant-do-that-ws-lrt-10460440.html",
+   "exam_angle": "Toofan Kaani; Maldives; 150 saal me pehla toofan; IMD; rashtriya aapda.",
+   "source": "MV+",
+   "source_url": "https://www.plus.mv/english/cyclone-kaani-island-nation-under-storm/",
+   "genuineness": "verified",
+   "outlets": [
+    "MV+",
+    "PSM News",
+    "IMD",
+    "The Times of India"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261210-1822-01",
+   "published_ist": "2026-12-10T21:00:00+05:30",
+   "headline": "Eisenkot PM bane, Netanyahu out",
+   "detail": "Knesset ne 58-50 se Eisenkot sarkar ko manzoori di — woh Israel ke 15th PM bane aur Netanyahu ka kul 19 saal ka karyakal khatm hua; Eisenkot ne turant shapat li.",
+   "category": "World",
+   "exam_angle": "Israel 38th government; Knesset confidence vote 58-50; Netanyahu 19 saal PM.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government",
    "genuineness": "verified",
    "outlets": [
     "Al Jazeera",
-    "News18",
-    "Moneycontrol",
-    "Ynet"
+    "Haaretz",
+    "The Times",
+    "CNN"
    ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2222-03",
-   "published_ist": "2026-12-09T12:00:00+05:30",
-   "headline": "Nvidia CEO ki salary ab $1",
-   "detail": "Nvidia ne CEO Jensen Huang ki salary $1 saal kar di — wapas aane par unhone $189 million ke unvested share bhi chhode; delayed quarterly filing bhi jama hui.",
-   "category": "World",
-   "exam_angle": "Nvidia; Jensen Huang; SEC filing; corporate governance; Megaspeed.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Wall Street Journal",
-    "CNN",
-    "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2222-04",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Navi Pillay ko Nobel Shanti Puraskar",
-   "detail": "Navi Pillay ne Oslo me Nobel Shanti Puraskar liya — unhone ICC ko America ke pratibandhon se bachane ke liye vyavharik madad ki appeal ki.",
-   "category": "World",
-   "exam_angle": "Nobel Shanti Puraskar 2026; Navi Pillay; ICC; America pratibandh.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Business Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2126-01",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "2027 sabse garam saal hoga",
-   "detail": "UK Met Office ne kaha 2027 lagbhag tay hai ki ab tak ka sabse garam saal hoga — ausat tapman 1850-1900 ke muqable 1.7°C upar rehne ka anumaan; El Niño aur greenhouse gases iske peeche hain.",
-   "category": "World",
-   "exam_angle": "Jalwayu parivartan; El Niño; 1.5°C lakshya; Met Office forecast.",
-   "source": "Phys.org",
-   "source_url": "https://phys.org/news/2026-12-hottest-uk-weather-agency.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Phys.org",
-    "Business Standard",
-    "CNN",
-    "The Tribune",
-    "The Statesman"
-   ],
-   "image": null,
-   "image_credit": null
+   "image": "../images/world/world-20261210-1822-01.jpg",
+   "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
   },
   {
    "id": "world-20261210-2022-01",
@@ -109,41 +73,6 @@
     "Reuters",
     "TIME",
     "USA Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2022-02",
-   "published_ist": "2026-12-10T16:15:00+05:30",
-   "headline": "Korea ke chief justice impeached, pehli baar",
-   "detail": "Dakshin Korea ki sansad ne Supreme Court ke mukhya nyayadhish Jo Hee-de ko 169–4 maton se impeach kiya — desh ke aadhunik itihas me pehli baar; ab Constitutional Court 180 din me faisla karega.",
-   "category": "World",
-   "exam_angle": "Pehli baar mukhya nyayadhish par mahaabhiyog; 2024 martial law se juda vivaad.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "Korea Herald"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2022-03",
-   "published_ist": "2026-12-10T15:00:00+05:30",
-   "headline": "FBI hack: 1 lakh se zyada log prabhavit",
-   "detail": "Hacking group ShinyHunters ne FBI ki bharti portal se 1 lakh se zyada logon ka data churaya — White House karmchari, nyayadhish aur Congress karmchari bhi shamil; antim sankhya aur bhi zyada ho sakti hai.",
-   "category": "World",
-   "exam_angle": "Cyber suraksha; FBI data breach; ShinyHunters group.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "AP"
    ],
    "image": null,
    "image_credit": null
@@ -167,6 +96,24 @@
    "image_credit": null
   },
   {
+   "id": "world-20261210-2022-02",
+   "published_ist": "2026-12-10T16:15:00+05:30",
+   "headline": "Korea ke chief justice impeached, pehli baar",
+   "detail": "Dakshin Korea ki sansad ne Supreme Court ke mukhya nyayadhish Jo Hee-de ko 169–4 maton se impeach kiya — desh ke aadhunik itihas me pehli baar; ab Constitutional Court 180 din me faisla karega.",
+   "category": "World",
+   "exam_angle": "Pehli baar mukhya nyayadhish par mahaabhiyog; 2024 martial law se juda vivaad.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Korea Herald"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261210-1622-01",
    "published_ist": "2026-12-10T15:44:00+05:30",
    "headline": "Putin: Russia ka parmanu bhandar NATO se bada",
@@ -180,6 +127,23 @@
     "Reuters",
     "WION",
     "Espresso Italia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261210-2022-03",
+   "published_ist": "2026-12-10T15:00:00+05:30",
+   "headline": "FBI hack: 1 lakh se zyada log prabhavit",
+   "detail": "Hacking group ShinyHunters ne FBI ki bharti portal se 1 lakh se zyada logon ka data churaya — White House karmchari, nyayadhish aur Congress karmchari bhi shamil; antim sankhya aur bhi zyada ho sakti hai.",
+   "category": "World",
+   "exam_angle": "Cyber suraksha; FBI data breach; ShinyHunters group.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "AP"
    ],
    "image": null,
    "image_credit": null
@@ -222,19 +186,95 @@
    "image_credit": null
   },
   {
-   "id": "world-20261210-1422-03",
-   "published_ist": "2026-12-10T12:27:00+05:30",
-   "headline": "Maldives me 150 saal baad pehla toofan",
-   "detail": "Toofan Kaani ke karan Maldives ne school band kiye aur sarkari karmchariyon ko ghar se kaam karne ko kaha — lagbhag 150 saalon me pehli baar koi toofan seedha desh se takrayega, shukravaar subah tak landfall ki ummeed.",
+   "id": "world-20261211-0626-03",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Anthropic ka data center ruka, funding atki",
+   "detail": "Nvidia-samarthit Nscale ne West Virginia me Anthropic ke liye ban raha Monarch data center ka kaam roka — funding abhi band nahi hui; Anthropic ne $45 billion tak kharch ka wada kiya tha, kaam 2027 ki pehli timahi me phir shuru hone ki ummeed.",
    "category": "World",
-   "exam_angle": "Toofan Kaani; Maldives; 150 saal me pehla toofan.",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/asia/maldives-readies-first-cyclone-nearly-150-years-6683796",
+   "exam_angle": "AI infrastructure; Nscale; Anthropic; Monarch Compute Campus; IPO 2027.",
+   "source": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
    "genuineness": "verified",
    "outlets": [
-    "Channel News Asia",
-    "WION",
-    "Moneycontrol"
+    "The Wall Street Journal",
+    "TechCrunch",
+    "Morningstar",
+    "Motley Fool"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0626-02",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Saudi hamle: Sanaa, Hodeidah par bambari",
+   "detail": "Saudi-netritva wale gathbandhan ne Yemen ke Sanaa, Hodeidah, Taiz aur Dhamar par vyaapak hawai hamle kiye — ek din pehle Houthi hamle me Riyadh ke Kingdom Tower par 13 log ghayal hue the.",
+   "category": "World",
+   "exam_angle": "Yemen yuddh; Houthi; Saudi gathbandhan; Kingdom Tower; Riyadh.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "The Hindu",
+    "Gulf Today",
+    "Jordan News",
+    "Gulf News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261210-2222-04",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Navi Pillay ko Nobel Shanti Puraskar",
+   "detail": "Navi Pillay ne Oslo me Nobel Shanti Puraskar liya — unhone ICC ko America ke pratibandhon se bachane ke liye vyavharik madad ki appeal ki.",
+   "category": "World",
+   "exam_angle": "Nobel Shanti Puraskar 2026; Navi Pillay; ICC; America pratibandh.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Business Today"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261210-2222-02",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Trump: Iran jung jeet rahe hain",
+   "detail": "Trump ne Truth Social par kaha America Iran se jung 'jeetne ki raah par' hai aur sainik wapas nahi bulaye jayenge — Iran ko parmanu hathiyar kabhi nahi milega.",
+   "category": "World",
+   "exam_angle": "US-Iran yuddh; Truth Social; Congress funding; parmanu karyakram.",
+   "source": "News18",
+   "source_url": "https://www.news18.com/world/trump-says-us-winning-a-war-with-iran-rules-out-bringing-troops-home-cant-do-that-ws-lrt-10460440.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "News18",
+    "Moneycontrol",
+    "Ynet"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261210-2126-01",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "2027 sabse garam saal hoga",
+   "detail": "UK Met Office ne kaha 2027 lagbhag tay hai ki ab tak ka sabse garam saal hoga — ausat tapman 1850-1900 ke muqable 1.7°C upar rehne ka anumaan; El Niño aur greenhouse gases iske peeche hain.",
+   "category": "World",
+   "exam_angle": "Jalwayu parivartan; El Niño; 1.5°C lakshya; Met Office forecast.",
+   "source": "Phys.org",
+   "source_url": "https://phys.org/news/2026-12-hottest-uk-weather-agency.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Phys.org",
+    "Business Standard",
+    "CNN",
+    "The Tribune",
+    "The Statesman"
    ],
    "image": null,
    "image_credit": null
@@ -259,45 +299,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261210-1822-01",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Knesset me aaj Eisenkot sarkar par vote",
-   "detail": "Israel ki Knesset aaj shaam Eisenkot ki nayi sarkar par vishwas mat karegi — jeet par woh 15th PM banenge aur Netanyahu ka kul 19 saal ka karyakal khatm hoga.",
-   "category": "World",
-   "exam_angle": "Israel 38th government; Knesset confidence vote; Netanyahu 19 saal PM.",
-   "source": "The Jerusalem Post",
-   "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701",
-   "genuineness": "verified",
-   "outlets": [
-    "The Jerusalem Post",
-    "The Times of Israel",
-    "Al Jazeera",
-    "Le Monde",
-    "Dawn"
-   ],
-   "image": "../images/world/world-20261210-1822-01.jpg",
-   "image_credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
-  },
-  {
-   "id": "world-20261210-1822-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Airbus ke 13,651 jets par engine khatra",
-   "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
-   "category": "World",
-   "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
-   "source": "NDTV",
-   "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
-   "genuineness": "verified",
-   "outlets": [
-    "Associated Press",
-    "NDTV",
-    "The Post",
-    "Simple Flying"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261210-1822-03",
    "published_ist": "2026-12-10T12:00:00+05:30",
    "headline": "Iran me ek din ki chhutti, tel sankat",
@@ -316,18 +317,20 @@
    "image_credit": null
   },
   {
-   "id": "world-20261210-1522-03",
+   "id": "world-20261210-1822-02",
    "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Indonesia me aag ne 35 lakh hectare jalaya",
-   "detail": "Nusantara Atlas ke anusar Indonesia me 2026 ke pehle 11 mahino me 35 lakh hectare se zyada jungle aag me jala — 2019 se 35% zyada; kshetriya dhundh ka sankat badha.",
+   "headline": "Airbus ke 13,651 jets par engine khatra",
+   "detail": "New Zealand ki TAIC ne kaha Airbus ke fire switch me kharabi se 13,651 vimanon ka engine bina chetavni band ho sakta hai — pichle 10 saal me 7 aise mamle mile.",
    "category": "World",
-   "exam_angle": "Indonesia wildfire; Nusantara Atlas; haze crisis; 2019 record.",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
-   "genuineness": "corroborated",
+   "exam_angle": "TAIC; Airbus A320/A330/A350/A380; fire switch design flaw.",
+   "source": "NDTV",
+   "source_url": "https://www.ndtv.com/world-news/over-13-000-airbus-jets-at-risk-of-midflight-engine-shutdown-new-zealand-regulator-12444034",
+   "genuineness": "verified",
    "outlets": [
-    "AFP",
-    "Nusantara Atlas"
+    "Associated Press",
+    "NDTV",
+    "The Post",
+    "Simple Flying"
    ],
    "image": null,
    "image_credit": null
@@ -352,20 +355,18 @@
    "image_credit": null
   },
   {
-   "id": "world-20261210-1222-03",
+   "id": "world-20261210-1522-03",
    "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Trump ne Iran hamle ka sanket diya",
-   "detail": "Rashtrapati Trump ne White House Hanukkah karyakram me kaha Iran ke Pickaxe Mountain parmanu sthal par 'ek aur' hamla ho sakta hai, lekin koi faisla ya samay-seema nahi batayi.",
+   "headline": "Indonesia me aag ne 35 lakh hectare jalaya",
+   "detail": "Nusantara Atlas ke anusar Indonesia me 2026 ke pehle 11 mahino me 35 lakh hectare se zyada jungle aag me jala — 2019 se 35% zyada; kshetriya dhundh ka sankat badha.",
    "category": "World",
-   "exam_angle": "Iran parmanu karyakram; US-Iran tanav; Pickaxe Mountain.",
-   "source": "WION",
-   "source_url": "https://www.wionews.com/world/we-perhaps-have-another-one-to-do-trump-hints-iran-s-nuclear-nightmare-isn-t-over-1796876796075/amp",
-   "genuineness": "verified",
+   "exam_angle": "Indonesia wildfire; Nusantara Atlas; haze crisis; 2019 record.",
+   "source": "The Straits Times",
+   "source_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
+   "genuineness": "corroborated",
    "outlets": [
-    "WION",
-    "The Jerusalem Post",
-    "The Times of Israel",
-    "Ynet"
+    "AFP",
+    "Nusantara Atlas"
    ],
    "image": null,
    "image_credit": null
@@ -385,6 +386,25 @@
     "CNN",
     "Scientific American",
     "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261210-1222-03",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Trump ne Iran hamle ka sanket diya",
+   "detail": "Rashtrapati Trump ne White House Hanukkah karyakram me kaha Iran ke Pickaxe Mountain parmanu sthal par 'ek aur' hamla ho sakta hai, lekin koi faisla ya samay-seema nahi batayi.",
+   "category": "World",
+   "exam_angle": "Iran parmanu karyakram; US-Iran tanav; Pickaxe Mountain.",
+   "source": "WION",
+   "source_url": "https://www.wionews.com/world/we-perhaps-have-another-one-to-do-trump-hints-iran-s-nuclear-nightmare-isn-t-over-1796876796075/amp",
+   "genuineness": "verified",
+   "outlets": [
+    "WION",
+    "The Jerusalem Post",
+    "The Times of Israel",
+    "Ynet"
    ],
    "image": null,
    "image_credit": null
@@ -422,24 +442,6 @@
     "WION",
     "News18",
     "India Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1122-01",
-   "published_ist": "2026-12-10T10:14:00+05:30",
-   "headline": "Modi chaar desh daure par, G20 Miami",
-   "detail": "PM Modi aaj 10 se 17 December ke chaar-deshi daure par nikle — pehle Prague, phir Canada, phir Miami me G20 shikhar sammelan aur ant me Belgium; pehli baar koi Bharatiya PM Czech Republic ja raha hai.",
-   "category": "World",
-   "exam_angle": "G20 Miami; Bharat-Canada CEPA; Bharat-EU FTA; Czech Republic pehli yatra.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "India TV",
-    "The Hindu Business Line"
    ],
    "image": null,
    "image_credit": null
