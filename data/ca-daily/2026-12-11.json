@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 227,
+   "video_hi": "aClnhtLZw7A",
+   "video_hinglish": "aClnhtLZw7A",
+   "capsules": [
+    {
+     "id": "ca-ep227-s1",
+     "headline_hi": "Modi ke chaar deshon ke daure par",
+     "headline_hinglish": "Modi ke chaar deshon ke daure par",
+     "detail_hi": "Czech ke saath rannitik saajhedari, Kanada se mukt vyapar samjhauta.",
+     "detail_hinglish": "Czech ke saath rannitik saajhedari, Kanada se mukt vyapar samjhauta.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep227-s2",
+     "headline_hi": "Tata Sons listing ki taiyaari",
+     "headline_hinglish": "Tata Sons listing ki taiyaari",
+     "detail_hi": "AGM manjuri ke 180 din mein listing ki yojana RBI ko saunpi.",
+     "detail_hinglish": "AGM manjuri ke 180 din mein listing ki yojana RBI ko saunpi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep227-s3",
+     "headline_hi": "Ganga jal samjhauta aaj khatm",
+     "headline_hinglish": "Ganga jal samjhauta aaj khatm",
+     "detail_hi": "Tees saal purana samjhauta aaj raat khatm, Bangladesh se baatchit jaari.",
+     "detail_hinglish": "Tees saal purana samjhauta aaj raat khatm, Bangladesh se baatchit jaari.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep227-s4",
+     "headline_hi": "Sagarmala 2.0 ko Cabinet manjuri",
+     "headline_hinglish": "Sagarmala 2.0 ko Cabinet manjuri",
+     "detail_hi": "Bandargah vikas ke liye 8,872 crore ki yojana manjuri.",
+     "detail_hinglish": "Bandargah vikas ke liye 8,872 crore ki yojana manjuri.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep227-s5",
+     "headline_hi": "Manipur visthapiton ko postal ballot",
+     "headline_hinglish": "Manipur visthapiton ko postal ballot",
+     "detail_hi": "Chunav Aayog ne visthapit matdaataon ko dak matdan ka vikalp diya.",
+     "detail_hinglish": "Chunav Aayog ne visthapit matdaataon ko dak matdan ka vikalp diya.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep227-mcq",
+    "q_hi": "Ganga jal samjhauta kab hua tha?",
+    "q_hinglish": "Ganga jal samjhauta kab hua tha?",
+    "options_hi": [
+     "1977",
+     "2006",
+     "1996",
+     "2016"
+    ],
+    "options_hinglish": [
+     "1977",
+     "2006",
+     "1996",
+     "2016"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
