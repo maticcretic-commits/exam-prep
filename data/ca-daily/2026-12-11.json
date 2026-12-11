@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 226,
+   "video_hi": "Z4xMGPJul4Q",
+   "video_hinglish": "Z4xMGPJul4Q",
+   "capsules": [
+    {
+     "id": "ca-ep226-s1",
+     "headline_hi": "Bharat ne High Seas Treaty ko manjuri di",
+     "headline_hinglish": "Bharat ne High Seas Treaty ko manjuri di",
+     "detail_hi": "Mantrimandal ne 10 December ko BBNJ samjhaute ke anumodan ko manjuri di.",
+     "detail_hinglish": "Mantrimandal ne 10 December ko BBNJ samjhaute ke anumodan ko manjuri di.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep226-s2",
+     "headline_hi": "Bharat America Energy Security Partnership shuru",
+     "headline_hinglish": "Bharat America Energy Security Partnership shuru",
+     "detail_hi": "Tel gas, bijli, naye indhan aur critical minerals par sahyog hoga.",
+     "detail_hinglish": "Tel gas, bijli, naye indhan aur critical minerals par sahyog hoga.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep226-s3",
+     "headline_hi": "Lakshya Sen ne World No 1 ko haraya",
+     "headline_hinglish": "Lakshya Sen ne World No 1 ko haraya",
+     "detail_hi": "Hangzhou mein Kunlavut Vitidsarn ko 21-10, 21-12 se 35 minute mein haraya.",
+     "detail_hinglish": "Hangzhou mein Kunlavut Vitidsarn ko 21-10, 21-12 se 35 minute mein haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep226-s4",
+     "headline_hi": "Lakshadweep mein nayi coral prajati mili",
+     "headline_hinglish": "Lakshadweep mein nayi coral prajati mili",
+     "detail_hi": "ZSI ne Bangaram dweep ke paas 35 meter gehrai mein Blastomussa angularis ki khoj ki.",
+     "detail_hinglish": "ZSI ne Bangaram dweep ke paas 35 meter gehrai mein Blastomussa angularis ki khoj ki.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep226-s5",
+     "headline_hi": "Cyclone Kaani Maldives ki taraf badha",
+     "headline_hinglish": "Cyclone Kaani Maldives ki taraf badha",
+     "detail_hi": "Kaani teevr chakravaati toofan bana, Maldives ki taraf badh raha hai.",
+     "detail_hinglish": "Kaani teevr chakravaati toofan bana, Maldives ki taraf badh raha hai.",
+     "category_hi": "Geography",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep226-mcq",
+    "q_hi": "High Seas Treaty ka sambandh kis se hai?",
+    "q_hinglish": "High Seas Treaty ka sambandh kis se hai?",
+    "options_hi": [
+     "Antariksh mein upgrah niyam",
+     "Samudra ke antarrashtriya jal mein jaiv vividhata",
+     "Himalaya ke glacier sanrakshan",
+     "Vanyajeev abhayaranya prabandhan"
+    ],
+    "options_hinglish": [
+     "Antariksh mein upgrah niyam",
+     "Samudra ke antarrashtriya jal mein jaiv vividhata",
+     "Himalaya ke glacier sanrakshan",
+     "Vanyajeev abhayaranya prabandhan"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
