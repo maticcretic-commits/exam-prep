@@ -1,6 +1,24 @@
 {
- "updated_ist": "2026-12-11T08:27:15+05:30",
+ "updated_ist": "2026-12-11T09:24:56+05:30",
  "items": [
+  {
+   "id": "world-20261211-0922-01",
+   "published_ist": "2026-12-11T07:49:00+05:30",
+   "headline": "Asia bazaar gira, Taiwan 5% toota",
+   "detail": "AI funding ki chinta se Asia ke bazaar dharaashayi — Taiwan ka Taiex 5%, Korea ka Kospi 4.6% aur Japan ka Nikkei 3% gira; Fed ke aur byaaj badhane ke sanket se bhi dabav badha.",
+   "category": "World",
+   "exam_angle": "Asia share bazaar; Taiex 5%; Kospi; Nikkei; AI funding; Fed byaaj.",
+   "source": "Nikkei Asia",
+   "source_url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Nikkei Asia",
+    "The Wall Street Journal"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261211-0722-01",
    "published_ist": "2026-12-11T05:16:00+05:30",
@@ -32,6 +50,25 @@
     "Reuters",
     "CNN",
     "The Times"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0922-02",
+   "published_ist": "2026-12-11T04:08:00+05:30",
+   "headline": "House ne Iran jung rokne ka prastav pass kiya",
+   "detail": "America ki House ne 213-208 se prastav pass kiya — Iran se sena wapas bulane ki mang, jab tak Congress anumati na de; chaar Republican bhi samarthan me.",
+   "category": "World",
+   "exam_angle": "US War Powers Resolution; House vote 213-208; Iran yuddh; Congress.",
+   "source": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/american-politics/article-917836",
+   "genuineness": "verified",
+   "outlets": [
+    "U.S. House of Representatives",
+    "The Jerusalem Post",
+    "RTHK",
+    "Korea Times"
    ],
    "image": null,
    "image_credit": null
@@ -257,6 +294,42 @@
    "image_credit": null
   },
   {
+   "id": "world-20261211-0922-03",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Trump: America-China vyapar viram badhega",
+   "detail": "Trump ne kaha America-China vyapar viram 10 January ki samay-seema ke baad bhi badhega — China aur zyada soybean khareedega; G20 me Xi se mulakat se pehle elan.",
+   "category": "World",
+   "exam_angle": "US-China vyapar viram; G20 Miami; 10 January samay-seema; soybean.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Nikkei",
+    "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261211-0922-04",
+   "published_ist": "2026-12-10T12:00:00+05:30",
+   "headline": "Saudi yuvraj G20 me nahi jayenge",
+   "detail": "Saudi yuvraj Mohammed bin Salman Houthi hamlo ke badhte khatre ke karan Florida G20 shikhar sammelan me nahi jayenge — videsh mantri Faisal bin Farhan netritva karenge.",
+   "category": "World",
+   "exam_angle": "G20 shikhar sammelan; Saudi Arabia; Houthi hamle; Mohammed bin Salman.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "Associated Press",
+    "Agence France-Presse",
+    "Fox News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261211-0822-01",
    "published_ist": "2026-12-10T12:00:00+05:30",
    "headline": "Ecuador me El Niño baadh, 56 ki maut",
@@ -365,82 +438,6 @@
    "outlets": [
     "Reuters",
     "Business Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2222-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Trump: Iran jung jeet rahe hain",
-   "detail": "Trump ne Truth Social par kaha America Iran se jung 'jeetne ki raah par' hai aur sainik wapas nahi bulaye jayenge — Iran ko parmanu hathiyar kabhi nahi milega.",
-   "category": "World",
-   "exam_angle": "US-Iran yuddh; Truth Social; Congress funding; parmanu karyakram.",
-   "source": "News18",
-   "source_url": "https://www.news18.com/world/trump-says-us-winning-a-war-with-iran-rules-out-bringing-troops-home-cant-do-that-ws-lrt-10460440.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "News18",
-    "Moneycontrol",
-    "Ynet"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-2126-01",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "2027 sabse garam saal hoga",
-   "detail": "UK Met Office ne kaha 2027 lagbhag tay hai ki ab tak ka sabse garam saal hoga — ausat tapman 1850-1900 ke muqable 1.7°C upar rehne ka anumaan; El Niño aur greenhouse gases iske peeche hain.",
-   "category": "World",
-   "exam_angle": "Jalwayu parivartan; El Niño; 1.5°C lakshya; Met Office forecast.",
-   "source": "Phys.org",
-   "source_url": "https://phys.org/news/2026-12-hottest-uk-weather-agency.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Phys.org",
-    "Business Standard",
-    "CNN",
-    "The Tribune",
-    "The Statesman"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1925-02",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Nigeria ne South Africa se nyay manga",
-   "detail": "Nigeria ne aarop lagaya Dakshin Africa ki police ne Mthatha me uske nagrik Peter Nonso Nnodu ko 5 December ko goli markar mara; shav 8 December ko nadi me mila, police ne jaanch shuru ki hai aur post-mortem ka intezar hai.",
-   "category": "World",
-   "exam_angle": "Nigeria-South Africa; extra-judicial killing ka aarop; Mthatha; 120 nagrikon ki maut ka daava.",
-   "source": "IOL",
-   "source_url": "https://iol.co.za/news/crime-and-courts/1-nigeria-demands-probe-into-death-of-national-found-in-mthatha-river/",
-   "genuineness": "verified",
-   "outlets": [
-    "BBC",
-    "IOL",
-    "Vanguard",
-    "3News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261210-1822-03",
-   "published_ist": "2026-12-10T12:00:00+05:30",
-   "headline": "Iran me ek din ki chhutti, tel sankat",
-   "detail": "Iran ne gas ki kami aur flu ke karan budhvar ko desh bhar me sarkari chhutti ghoshit ki — America ki nausena nakabandi aur pratibandhon se urja sankat badha.",
-   "category": "World",
-   "exam_angle": "Iran energy crisis; US naval blockade; Operation Economic Outcast.",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2050262",
-   "genuineness": "verified",
-   "outlets": [
-    "Dawn",
-    "CNN",
-    "CBS News"
    ],
    "image": null,
    "image_credit": null
