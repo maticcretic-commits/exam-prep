@@ -843,5 +843,40 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261211-2022-01",
+    "published_ist": "2026-12-11T18:03:00+05:30",
+    "headline": "EU ne tambaku tax badhaya, vape bhi",
+    "detail": "EU ke 27 deshon ne cigarette par minimum tax €90 se badha kar 2032 tak €200 per 1,000 karne par sahamati di; vape, heated tobacco aur nicotine pouch pehli baar tax ke dayre me aaye.",
+    "category": "World",
+    "exam_angle": "EU; ECOFIN; Tobacco Taxation Directive; €200/1,000 cigarette 2032; vape tax pehli baar.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/markets/rates-bonds/eu-finance-ministers-agree-higher-minimum-tax-cigarettes-tobacco-products-2026-12-11/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "The Hindu"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261211-2022-02",
+    "published_ist": "2026-12-11T12:00:00+05:30",
+    "headline": "Nigeria hack me netaon ke passport leak",
+    "detail": "Nigeria ne mana 2025 me uske immigration system par bada cyberattack hua tha; researcher Eaton Zveare ne Modi, Macron aur Prince Harry samet kai netaon ke passport online dale, jin ki authenticity abhi verify nahi hui; UK jaanch kar raha hai.",
+    "category": "World",
+    "exam_angle": "Cybersecurity; Nigeria immigration data breach; passport leak; 6 desh; Eaton Zveare; UK jaanch.",
+    "source": "Associated Press",
+    "source_url": "https://www.theweek.in/wire-updates/international/2026/12/11/nigeria-confirms-data-breach-after-passports-of-royals-world-leaders-appear-to-be-posted-online.html",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "CNN",
+      "BBC"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
