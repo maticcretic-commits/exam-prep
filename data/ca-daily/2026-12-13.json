@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-13",
+ "date_hi": "13 December 2026",
+ "date_en": "13 December 2026",
+ "episodes": [
+  {
+   "episode": 232,
+   "video_hi": "bI8qbpvOns8",
+   "video_hinglish": "bI8qbpvOns8",
+   "capsules": [
+    {
+     "id": "ca-ep232-s1",
+     "headline_hi": "Ottawa mein Modi ko guard of honour",
+     "headline_hinglish": "Ottawa mein Modi ko guard of honour",
+     "detail_hi": "Carney ke saath CEPA par baat, chaar naye samjhaute bhi hue.",
+     "detail_hinglish": "Carney ke saath CEPA par baat, chaar naye samjhaute bhi hue.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep232-s2",
+     "headline_hi": "668 tonne pratibandhit Cheeni samaan zabt",
+     "headline_hinglish": "668 tonne pratibandhit Cheeni samaan zabt",
+     "detail_hi": "Aapke kharche par seedha asar: lahsun-seb ki taskari roki, keematon par dabav ghatega.",
+     "detail_hinglish": "Aapke kharche par seedha asar: lahsun-seb ki taskari roki, keematon par dabav ghatega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep232-s3",
+     "headline_hi": "Bihar Police ko Rashtrapati Nishan mila",
+     "headline_hinglish": "Bihar Police ko Rashtrapati Nishan mila",
+     "detail_hi": "Patna mein Amit Shah ne diya, Bihar 21vi police force bani.",
+     "detail_hinglish": "Patna mein Amit Shah ne diya, Bihar 21vi police force bani.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep232-s4",
+     "headline_hi": "Manas mein barasingha 5 se 174 hue",
+     "headline_hinglish": "Manas mein barasingha 5 se 174 hue",
+     "detail_hi": "Assam ke park mein 17 saal ke sanrakshan se sankhya badhi.",
+     "detail_hinglish": "Assam ke park mein 17 saal ke sanrakshan se sankhya badhi.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep232-s5",
+     "headline_hi": "Titli Maji ne Khelo India swarn jeeta",
+     "headline_hinglish": "Titli Maji ne Khelo India swarn jeeta",
+     "detail_hi": "45 kilo varg mein kul 149 kilo vajan uthaya.",
+     "detail_hinglish": "45 kilo varg mein kul 149 kilo vajan uthaya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep232-mcq",
+    "q_hi": "Manas National Park kis rajya mein hai?",
+    "q_hinglish": "Manas National Park kis rajya mein hai?",
+    "options_hi": [
+     "Paschim Bengal",
+     "Assam",
+     "Arunachal Pradesh",
+     "Meghalaya"
+    ],
+    "options_hinglish": [
+     "Paschim Bengal",
+     "Assam",
+     "Arunachal Pradesh",
+     "Meghalaya"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
