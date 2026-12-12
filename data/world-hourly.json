@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-12T07:22:16+05:30",
+  "updated_ist": "2026-12-12T08:22:16+05:30",
   "items": [
+    {
+      "id": "world-20261212-0822-01",
+      "published_ist": "2026-12-12T07:29:00+05:30",
+      "headline": "America Senate ne shutdown taal diya",
+      "detail": "Senate ne 82-14 vote se stopgap bill pass karke President Trump ke paas bheja — sarkari funding 19 March tak badh gayi aur aadhi raat ki deadline se pehle shutdown tal gaya.",
+      "category": "World",
+      "exam_angle": "America; Senate; government shutdown; stopgap bill; 82-14 vote.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Wall Street Journal",
+        "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0822-02",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Ryanair ke 5 lakh grahakon ka data leak",
+      "detail": "Payment provider APEXX ke data breach me lagbhag 5 lakh yatriyon ke naam, sampark jaankari aur booking reference leak hue — Ryanair ke anusar payment jaankari leak nahi hui.",
+      "category": "World",
+      "exam_angle": "Ryanair; APEXX; data breach; 5 lakh yatri.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "SecurityAffairs",
+        "BleepingComputer"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0822-03",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Venezuela ne IDB ka purana karz chukaya",
+      "detail": "America Treasury ke 2.87 billion dollar bridge loan se Venezuela ne Inter-American Development Bank ke bakaya chukaye — IDB ne utni hi rakam ka naya loan dekar bridge loan wapas karaya.",
+      "category": "World",
+      "exam_angle": "Venezuela; IDB; bridge loan; US Treasury; 2.87 billion dollar.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan/article71806765.ece",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261212-0722-01",
       "published_ist": "2026-12-11T12:00:00+05:30",
@@ -401,61 +454,6 @@
         "Anadolu Agency",
         "AFP",
         "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1122-02",
-      "published_ist": "2026-12-11T12:00:00+05:30",
-      "headline": "Japan ne Russia ke paas missile tainat kiye",
-      "detail": "Japan ne Hokkaido ke Camp Kamifurano me Type-25 long-range missile tainat kiye — Russia ne ise seedha khatra batate hue virodh darj karaya.",
-      "category": "World",
-      "exam_angle": "Japan; Type-25 HVGP; Hokkaido; Russia; Kuril Islands.",
-      "source": "Free Malaysia Today",
-      "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/japan-deploys-long-range-missiles-near-russia",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "NHK",
-        "Xinhua",
-        "Kyodo"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-2122-03",
-      "published_ist": "2026-12-11T12:00:00+05:30",
-      "headline": "Tel mang 2025 se neeche rahegi, IEA",
-      "detail": "IEA ne kaha vaishvik tel mang is saal 2.7 million barrel rozana giregi aur 2027 me bhi 2025 ke star se neeche rahegi — Iran yuddh se aapoorti baadhit, Brent lagbhag 5% gira.",
-      "category": "World",
-      "exam_angle": "IEA; tel mang; Brent crude; Iran yuddh; Oil Market Report.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050570",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "CNBC TV18"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1122-03",
-      "published_ist": "2026-12-11T11:14:00+05:30",
-      "headline": "Colombia hawai hamle me 20 vidrohi mare",
-      "detail": "Colombia ke Antioquia me sena ke hawai hamle me Gulf Clan se jude 20 FARC asantusht mare gaye — do giraftar, do ne aatmasamarpan kiya; rashtrapati ne ise ab tak ka sabse sakht hamla bataya.",
-      "category": "World",
-      "exam_angle": "Colombia; FARC asantusht; Gulf Clan; Antioquia; Operation Dunkerque.",
-      "source": "Moneycontrol",
-      "source_url": "https://www.moneycontrol.com/world/a-day-after-drone-attack-on-president-colombia-says-20-farc-dissidents-working-with-gulf-clan-killed-in-airstrike-article-14101534.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Moneycontrol",
-        "Xinhua",
-        "Associated Press",
-        "WION"
       ],
       "image": null,
       "image_credit": null
