@@ -1,6 +1,77 @@
 {
- "updated_ist": "2026-12-12T12:23:19+05:30",
+ "updated_ist": "2026-12-12T13:23:37+05:30",
  "items": [
+  {
+   "id": "world-20261212-1322-01",
+   "published_ist": "2026-12-12T12:00:00+05:30",
+   "headline": "Puigdemont Spain wapsi par nikle",
+   "detail": "Catalan neta Carles Puigdemont nau saal Belgium me rehne ke baad Shanivaar Barcelona ke liye nikle; Supreme Court ne November ke aakhir me amnesty lagu karke unka mamla band kiya tha.",
+   "category": "World",
+   "exam_angle": "Spain; Catalonia; Carles Puigdemont; amnesty law; Junts.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/catalan-separatist-puigdemont-heads-back-spain-belgian-exile-after-amnesty-2026-12-12/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1322-02",
+   "published_ist": "2026-12-12T12:00:00+05:30",
+   "headline": "Japan ka record raksha budget elaan",
+   "detail": "Japan agle paanch saal me sena par 66.3 trillion yen (410 billion dollar) kharch karega, jo pichhle plan se 54% zyada hai; kul suraksha kharch 90 trillion yen hoga.",
+   "category": "World",
+   "exam_angle": "Japan; Sanae Takaichi; defence spending; GDP; G20.",
+   "source": "Channel NewsAsia",
+   "source_url": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "Yomiuri Shimbun"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1322-03",
+   "published_ist": "2026-12-12T07:18:00+05:30",
+   "headline": "Hormuz me tanker par agyaat projectile",
+   "detail": "Oman ke Khasab se 15 nautical mile uttar-purab me Hormuz se nikalte tanker par agyaat projectile laga; saara crew surakshit hai aur paryavaran nuksan ki khabar nahi hai.",
+   "category": "World",
+   "exam_angle": "Strait of Hormuz; Khasab; Oman; UKMTO; oil route.",
+   "source": "Dawn",
+   "source_url": "https://www.dawn.com/news/2050662",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Anadolu Agency"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1322-04",
+   "published_ist": "2026-12-12T08:28:00+05:30",
+   "headline": "Taliban ne mahila polio karmi roki",
+   "detail": "Afghanistan me Somvaar se shuru polio muhim se mahila karmi hatakar purush rakhe ja rahe hain; WHO ne gambhir asar ki chetaavni di hai, jabki mamle pichhle saal 21 se badhkar 50 ho gaye hain.",
+   "category": "World",
+   "exam_angle": "Afghanistan; Taliban; polio; WHO; UNICEF.",
+   "source": "Dawn",
+   "source_url": "https://www.dawn.com/news/2050696",
+   "genuineness": "corroborated",
+   "outlets": [
+    "AFP",
+    "ACW News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261212-1222-01",
    "published_ist": "2026-12-12T12:00:00+05:30",
@@ -139,25 +210,6 @@
     "AFP",
     "CNN",
     "New York Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-1022-03",
-   "published_ist": "2026-12-11T12:47:00+05:30",
-   "headline": "Dakshin Korea ka KOSPI 5.36% gira",
-   "detail": "KOSPI 286.77 ank girkar 5,064.32 par band hua, Samsung Electronics 5.89% aur SK hynix 8.12% gire.",
-   "category": "World",
-   "exam_angle": "KOSPI; South Korea; Samsung Electronics; SK hynix; sell-side sidecar.",
-   "source": "The Korea Times",
-   "source_url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens",
-   "genuineness": "verified",
-   "outlets": [
-    "The Korea Times",
-    "ChosunBiz",
-    "Money Today",
-    "Seoul Economic Daily"
    ],
    "image": null,
    "image_credit": null
