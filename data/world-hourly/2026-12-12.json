@@ -806,5 +806,74 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261212-1922-01",
+    "published_ist": "2026-12-12T18:24:00+05:30",
+    "headline": "Uganda Somalia se air crew wapas bulayega",
+    "detail": "Helicopter crash me 2 Ugandan pilot samet 13 mauton ke baad Uganda ne Somalia se bacha hua air crew turant wapas bulane ka elaan kiya; al-Shabaab ke khilaf dwipakshiya tainaati khatm hogi.",
+    "category": "World",
+    "exam_angle": "Uganda; Somalia; al-Shabaab; Baidoa; UPDF; Chris Magezi.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/africa/uganda-withdraw-remaining-air-crew-somalia-after-helicopter-crash-military-says-2026-12-12/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Addis Standard"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-1922-02",
+    "published_ist": "2026-12-12T16:10:00+05:30",
+    "headline": "Zelenskyy ne Trump ko Ukraine bulaya",
+    "detail": "Holiday ceasefire tay hone ke baad Zelenskyy ne Trump ko phir Ukraine aakar haalaat khud dekhne ka nyota diya; 1,702-1,702 kaidiyon ki adla-badli bhi tay hai.",
+    "category": "World",
+    "exam_angle": "Ukraine; Zelenskyy; Trump; holiday ceasefire; kaidi adla-badli.",
+    "source": "The Week",
+    "source_url": "https://www.theweek.in/wire-updates/international/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-set.html",
+    "genuineness": "verified",
+    "outlets": [
+      "Associated Press",
+      "ANI",
+      "IANS"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-1922-03",
+    "published_ist": "2026-12-12T15:26:00+05:30",
+    "headline": "Yemen jail hamle me 41 maut: Houthi",
+    "detail": "Houthi swasthya adhikariyon ke anusaar Saada ki jail par Shukravaar ke hawai hamle me mauton ka aankda 41 ho gaya; AP is daave ki swatantra pushti nahi kar paya.",
+    "category": "World",
+    "exam_angle": "Yemen; Houthi; Saada; Saudi Arabia.",
+    "source": "The Times of Israel",
+    "source_url": "https://www.timesofisrael.com/liveblog_entry/houthis-say-41-killed-in-saudi-strike-on-prison-run-by-the-iran-backed-rebels-in-north-yemen/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Associated Press",
+      "Gulf News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-1922-04",
+    "published_ist": "2026-12-12T12:00:00+05:30",
+    "headline": "Mangione ko umr qaid maangi gayi",
+    "detail": "America ke sanghiya abhiyojakon ne UnitedHealthcare CEO Brian Thompson ki hatya ko aatankwaad jaisa batakar Luigi Mangione ko umr qaid ki saza maangi; faisla 18 December ko sunaya jayega.",
+    "category": "World",
+    "exam_angle": null,
+    "source": "Channel NewsAsia",
+    "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-prosecutors-seek-life-sentence-6711801",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Associated Press"
+    ],
+    "image": "../images/world/world-20261212-1922-04.jpg",
+    "image_credit": "Channel NewsAsia"
   }
 ]
