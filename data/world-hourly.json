@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-12T17:23:41+05:30",
+  "updated_ist": "2026-12-12T18:24:34+05:30",
   "items": [
+    {
+      "id": "world-20261212-1822-01",
+      "published_ist": "2026-12-12T18:06:00+05:30",
+      "headline": "Serbia dhamaka: 7 maut, 1,300 ghayal",
+      "detail": "Belgrade police adhikari Ivan Cvijovic ne kaha Prva Iskra factory dhamakon me ek agnishaman karmi samet 7 log mare gaye aur lagbhag 1,300 ghayal hue; Bulgaria ne ghayalon ke ilaaj ki peshkash ki.",
+      "category": "World",
+      "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra-Namenska; Ivan Cvijovic; Bulgaria.",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "AFP"
+      ],
+      "image": "../images/world/world-20261212-1822-01.jpg",
+      "image_credit": "Channel NewsAsia"
+    },
     {
       "id": "world-20261212-1522-01",
       "published_ist": "2026-12-12T14:17:00+05:30",
@@ -15,6 +33,23 @@
         "Reuters",
         "Al Jazeera",
         "Channel News Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-1822-02",
+      "published_ist": "2026-12-12T13:51:00+05:30",
+      "headline": "Costa Rica ne 40 tonne drugs America bheje",
+      "detail": "Costa Rica ne Shukravaar lagbhag 40 tonne jabt cocaine aur marijuana America ko nasht karne ke liye diye; 2026 me kul 82.5 tonne jabti desh ka record hai, OIJ ne kaha.",
+      "category": "World",
+      "exam_angle": "Costa Rica; OIJ; Michael Soto; cocaine; drug trafficking.",
+      "source": "WION",
+      "source_url": "https://www.wionews.com/world/live-blog-latest-news-today-live-updates-1797053240838",
+      "genuineness": "corroborated",
+      "outlets": [
+        "WION",
+        "La Nación"
       ],
       "image": null,
       "image_credit": null
@@ -199,6 +234,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261212-1822-03",
+      "published_ist": "2026-12-12T09:53:00+05:30",
+      "headline": "Boston bomber ki maut saza barkaraar",
+      "detail": "America ke judge ne Dzhokhar Tsarnaev ki ye dalil khaarij kar di ki do juror pakshpaati the; 2013 Boston Marathon hamle me 3 log mare gaye the aur maut ki saza abhi barkaraar hai.",
+      "category": "World",
+      "exam_angle": "Boston Marathon bombing 2013; Dzhokhar Tsarnaev; George O'Toole.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us-judge-rejects-boston-marathon-bombers-bid-overturn-death-sentence-2026-12-12/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "CBS Boston"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261212-1022-01",
       "published_ist": "2026-12-12T09:34:00+05:30",
       "headline": "Anthropic 21 December ko Nasdaq-100 me shamil",
@@ -286,6 +338,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261212-1822-04",
+      "published_ist": "2026-12-12T08:28:00+05:30",
+      "headline": "UN mahaasachiv chunaav poll 16 December tak tala",
+      "detail": "Suraksha Parishad ne agle mahaasachiv ke liye 11va straw poll Shukravaar se hata kar 16 December kar diya; Antonio Guterres ka karyakaal 31 December ko khatm hota hai.",
+      "category": "World",
+      "exam_angle": "UN Secretary-General; straw poll; Antonio Guterres; Lana Nusseibeh; Rebeca Grynspan; G20 Miami.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2050687",
+      "genuineness": "verified",
+      "outlets": [
+        "Dawn",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261212-0922-02",
       "published_ist": "2026-12-12T07:36:00+05:30",
       "headline": "America me housing aid katauti par rok",
@@ -352,79 +422,6 @@
       "outlets": [
         "Reuters",
         "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-0622-01",
-      "published_ist": "2026-12-12T00:48:00+05:30",
-      "headline": "Milwaukee masjid par hamla, 1 ki maut",
-      "detail": "19 saal ke hamlaawar ne Milwaukee Islamic Dawah Center ke bahar goli chalai — 1 namazi ki maut, 1 ghayal; ek sashastr bystander ne hamlaawar ko goli maar kar roka; police ne ise Muslim samuday par targeted hamla bataya, swastika wala kavach bhi mila.",
-      "category": "World",
-      "exam_angle": "America; Milwaukee; masjid hamla; hate crime; swastika.",
-      "source": "NPR",
-      "source_url": "https://www.nprillinois.org/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say",
-      "genuineness": "verified",
-      "outlets": [
-        "NPR",
-        "The Wall Street Journal",
-        "Al Jazeera",
-        "Channel News Asia",
-        "Geo News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1122-01",
-      "published_ist": "2026-12-12T00:01:00+05:30",
-      "headline": "Iran me gas sankat, Shanivaar shutdown",
-      "detail": "Iran Shanivaar ko sarkari daftar aur school band rakhega, kyunki gas kami aur flu ke beech urja khapat 20% ghatani hai; Tehran samet adhiktar pranton me school 21 December tak online rahenge.",
-      "category": "World",
-      "exam_angle": "Iran; gas shortage; influenza; energy conservation; Fatemeh Mohajerani.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread-2026-12-11/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1722-03",
-      "published_ist": "2026-12-12T00:00:00+05:30",
-      "headline": "Maryland me cyber hamlo par aapatkaal",
-      "detail": "Governor Wes Moore ne AI-driven cyber hamlo ke baad aapatkaal ghoshit kiya; berozgaari bima portal band hai aur kam se kam ek darjan rajya prabhavit hue.",
-      "category": "World",
-      "exam_angle": "America; Maryland; Wes Moore; cyberattack; unemployment insurance; BEACON.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/legal/litigation/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-2026-12-11/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1622-03",
-      "published_ist": "2026-12-11T23:10:00+05:30",
-      "headline": "Mahila World Cup 2027 draw jaari",
-      "detail": "Brazil me 24 June 2027 se shuru hone wale Mahila World Cup me mezbaan Brazil pehla match New Zealand se khelega; Group A me North Korea bhi hai.",
-      "category": "World",
-      "exam_angle": "FIFA Women's World Cup 2027; Brazil; New Zealand; North Korea; Maracana.",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/11/sport/fifa-womens-world-cup-2027-draw-groups?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Al Jazeera",
-        "Sportstar"
       ],
       "image": null,
       "image_credit": null
