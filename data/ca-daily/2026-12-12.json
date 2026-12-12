@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 230,
+   "video_hi": "azaslT_RLVk",
+   "video_hinglish": "azaslT_RLVk",
+   "capsules": [
+    {
+     "id": "ca-ep230-s1",
+     "headline_hi": "Ganga jal sandhi 30 saal baad khatm",
+     "headline_hinglish": "Ganga jal sandhi 30 saal baad khatm",
+     "detail_hi": "1996 ki Bharat-Bangladesh sandhi 12 December ko samapt, nayi baatcheet baki.",
+     "detail_hinglish": "1996 ki Bharat-Bangladesh sandhi 12 December ko samapt, nayi baatcheet baki.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep230-s2",
+     "headline_hi": "Bihar Police ko Rashtrapati Nishan mila",
+     "headline_hinglish": "Bihar Police ko Rashtrapati Nishan mila",
+     "detail_hi": "Patna mein Amit Shah ne diya, Bihar 18va rajya ya kendra shasit pradesh bana.",
+     "detail_hinglish": "Patna mein Amit Shah ne diya, Bihar 18va rajya ya kendra shasit pradesh bana.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep230-s3",
+     "headline_hi": "Dholavira duniya ke best tourism villages mein",
+     "headline_hinglish": "Dholavira duniya ke best tourism villages mein",
+     "detail_hi": "Kutch ke Harappa sthal ko UN Tourism ka 2026 samman mila.",
+     "detail_hinglish": "Kutch ke Harappa sthal ko UN Tourism ka 2026 samman mila.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep230-s4",
+     "headline_hi": "RBI ka quantum-safe bank roadmap 2029 tak",
+     "headline_hinglish": "RBI ka quantum-safe bank roadmap 2029 tak",
+     "detail_hi": "Q-SAFE samiti ke 21 sujhaav, bankon ko suraksha badalni hogi.",
+     "detail_hinglish": "Q-SAFE samiti ke 21 sujhaav, bankon ko suraksha badalni hogi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep230-s5",
+     "headline_hi": "Poorvottar ko 30,000 crore ka package",
+     "headline_hinglish": "Poorvottar ko 30,000 crore ka package",
+     "detail_hi": "Aath rajyon ke liye PM-DevINE 2.0 samet yojanaen jaari rahengi.",
+     "detail_hinglish": "Aath rajyon ke liye PM-DevINE 2.0 samet yojanaen jaari rahengi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep230-mcq",
+    "q_hi": "Dholavira kis rajya mein sthit hai?",
+    "q_hinglish": "Dholavira kis rajya mein sthit hai?",
+    "options_hi": [
+     "Rajasthan",
+     "Gujarat",
+     "Odisha",
+     "Assam"
+    ],
+    "options_hinglish": [
+     "Rajasthan",
+     "Gujarat",
+     "Odisha",
+     "Assam"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
