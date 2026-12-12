@@ -1,6 +1,59 @@
 {
- "updated_ist": "2026-12-12T11:23:00+05:30",
+ "updated_ist": "2026-12-12T12:23:19+05:30",
  "items": [
+  {
+   "id": "world-20261212-1222-01",
+   "published_ist": "2026-12-12T12:00:00+05:30",
+   "headline": "Serbia visphotak factory me zoradar dhamake",
+   "detail": "Belgrade ke paas Baric me Prva Iskra visphotak factory parisar me Shanivaar subah kai dhamake hue; aas-paas ke nivasiyon ko khali karne ko kaha gaya aur Obrenovac me aapat sthiti ghoshit hui, jabki hatyaahaton ki pushti abhi nahi hui hai.",
+   "category": "World",
+   "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra; explosives factory.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "Kyiv Independent"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1222-02",
+   "published_ist": "2026-12-12T12:00:00+05:30",
+   "headline": "Tel ke daam 6% gire, August ke baad sabse kam",
+   "detail": "Brent crude 6% girkar 84.77 dollar prati barrel aur WTI 5.75% girkar 77.20 dollar par band hua, kyunki America House ke Iran-yuddh prastav aur Israel me netritva badlav se tanav kam hone ki ummeed badhi.",
+   "category": "World",
+   "exam_angle": "Brent crude; WTI; oil prices; Iran war; Strait of Hormuz.",
+   "source": "The Daily Star",
+   "source_url": "https://www.thedailystar.net/business/news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure-4358876",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Investopedia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1222-03",
+   "published_ist": "2026-12-11T14:30:00+05:30",
+   "headline": "Kyiv car bomb me Ukrainian general ki maut",
+   "detail": "Madhya Kyiv me car bomb dhamake me Brigadier General Serhii Sirchenko samet chaar sainik karmiyon ki maut hui; Ukraine ne ise aatanki hamla batakar jaanch shuru ki hai.",
+   "category": "World",
+   "exam_angle": "Ukraine; Kyiv; Serhii Sirchenko; Operational Command North; Russia-Ukraine war.",
+   "source": "Le Monde",
+   "source_url": "https://www.lemonde.fr/en/international/article/2026/12/11/car-bomb-attack-in-central-kyiv-kills-four-ukrainian-military-personnel_6801676_4.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Le Monde",
+    "Reuters",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261212-1122-01",
    "published_ist": "2026-12-12T00:01:00+05:30",
@@ -146,24 +199,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261212-0922-03",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Brazil me big tech, bankon par tax badha",
-   "detail": "Brazil Congress ne President Lula ke fiscal package ko antim manjuri di — big tech ki kul aay par 5% tax aur bankon ka social contribution tax 20% se badhakar 25% kiya gaya.",
-   "category": "World",
-   "exam_angle": "Brazil; Lula; big tech tax 5%; bank tax 25%; fiscal package.",
-   "source": "AsiaOne",
-   "source_url": "https://www.asiaone.com/world/brazils-congress-approves-another-fiscal-package-lula-curb-spending",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AsiaOne",
-    "Bloomberg Law"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "world-20261212-0822-01",
    "published_ist": "2026-12-12T07:29:00+05:30",
    "headline": "America Senate ne shutdown taal diya",
@@ -177,95 +212,6 @@
     "Reuters",
     "The Wall Street Journal",
     "CNN"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0822-02",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Ryanair ke 5 lakh grahakon ka data leak",
-   "detail": "Payment provider APEXX ke data breach me lagbhag 5 lakh yatriyon ke naam, sampark jaankari aur booking reference leak hue — Ryanair ke anusar payment jaankari leak nahi hui.",
-   "category": "World",
-   "exam_angle": "Ryanair; APEXX; data breach; 5 lakh yatri.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "SecurityAffairs",
-    "BleepingComputer"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0822-03",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Venezuela ne IDB ka purana karz chukaya",
-   "detail": "America Treasury ke 2.87 billion dollar bridge loan se Venezuela ne Inter-American Development Bank ke bakaya chukaye — IDB ne utni hi rakam ka naya loan dekar bridge loan wapas karaya.",
-   "category": "World",
-   "exam_angle": "Venezuela; IDB; bridge loan; US Treasury; 2.87 billion dollar.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan/article71806765.ece",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Bloomberg"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0722-01",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Maldives me 147 saal baad cyclone Kaani",
-   "detail": "Cyclone Kaani 11 December ko Laamu Atoll ke Kadhdhoo ke paas 110–120 km/h hawaon ke saath takraya — 1878 ke baad pehla aisa landfall; 4,240 se zyada log shelters me bheje gaye, koi maut ya ghayal ki khabar nahi.",
-   "category": "World",
-   "exam_angle": "Maldives; Cyclone Kaani; Laamu Atoll; Kadhdhoo; 1878.",
-   "source": "Xinhua",
-   "source_url": "http://www.chinaview.cn/20261211/8708acf14c694357b72bf66ea076edc1/c.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Xinhua",
-    "Moneycontrol",
-    "Sun (Maldives)"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0722-02",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Pakistan ko IMF se 1.2 billion dollar",
-   "detail": "IMF board ne Pakistan ke do loan programmes ke reviews poore karke lagbhag 1.2 billion dollar ki manjuri di — kul disbursement lagbhag 6 billion dollar ho gaya, lekin arthik jokhim ab bhi zyada bataya gaya.",
-   "category": "World",
-   "exam_angle": "Pakistan; IMF; EFF; RSF; 1.2 billion dollar.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Geo News",
-    "The Express Tribune"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0722-03",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Egypt ko IMF se 2.3 billion dollar",
-   "detail": "IMF ne Egypt ke do loan programmes ke final reviews poore karke lagbhag 2.3 billion dollar lene ki manjuri di — 1.5 billion ek programme se aur 800 million dusre se, kul funding lagbhag 9.5 billion dollar.",
-   "category": "World",
-   "exam_angle": "Egypt; IMF; EFF; RSF; 2.3 billion dollar.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/africa/egypt-gains-access-23-billion-after-imf-completes-final-reviews-2026-12-12/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Amwal Al Ghad",
-    "Al-Shorouk"
    ],
    "image": null,
    "image_credit": null
@@ -286,46 +232,6 @@
     "Al Jazeera",
     "Channel News Asia",
     "Geo News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0622-02",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Ukraine me chhuttiyon par ceasefire",
-   "detail": "Trump ne kaha Putin 31 December–2 January aur 6–8 January ko ladai rokne par raazi hue; Zelenskyy ne bhi samarthan diya, 24–26 December par vichar chal raha hai; 3,404 kaidi bhi badle jayenge.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; holiday ceasefire; Trump-Putin; kaidi adla-badli 3,404; Orthodox Christmas.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "CNN",
-    "The Wall Street Journal",
-    "Kyiv Independent",
-    "Associated Press"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-0622-03",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Somalia helicopter crash, 13 ki maut",
-   "detail": "Somalia ki sena ka helicopter Baidoa se Mogadishu lautte hue crash hua — sawaar 13 logon ki maut; pilot ne engine kharabi batayi thi, sampark tootne ke 10 minute baad helicopter gira.",
-   "category": "World",
-   "exam_angle": "Somalia; Bell 412; Baidoa; Mogadishu.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "Associated Press",
-    "Telegraph India"
    ],
    "image": null,
    "image_credit": null
@@ -371,25 +277,6 @@
     "Interfax-Ukraine",
     "Le Temps",
     "NDTV"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-2222-03",
-   "published_ist": "2026-12-11T12:00:00+05:30",
-   "headline": "Japan raksha kharch GDP ka 3% karega",
-   "detail": "PM Sanae Takaichi ne elan kiya — Japan vitt varsh 2027-31 me raksha par 66.3 trillion yen (lagbhag $413 arab) kharch karega; vitt varsh 2031 tak raksha aur suraksha kharch GDP ka lagbhag 3% hoga.",
-   "category": "World",
-   "exam_angle": "Japan; Sanae Takaichi; raksha kharch 66.3 trillion yen; 3% GDP; vitt varsh 2031.",
-   "source": "Kyodo News",
-   "source_url": "https://english.kyodonews.net/articles/-/94320",
-   "genuineness": "verified",
-   "outlets": [
-    "Kyodo News",
-    "Nikkei Asia",
-    "Jiji Press",
-    "AFP"
    ],
    "image": null,
    "image_credit": null
