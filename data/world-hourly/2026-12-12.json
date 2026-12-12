@@ -112,5 +112,58 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261212-0822-01",
+    "published_ist": "2026-12-12T07:29:00+05:30",
+    "headline": "America Senate ne shutdown taal diya",
+    "detail": "Senate ne 82-14 vote se stopgap bill pass karke President Trump ke paas bheja — sarkari funding 19 March tak badh gayi aur aadhi raat ki deadline se pehle shutdown tal gaya.",
+    "category": "World",
+    "exam_angle": "America; Senate; government shutdown; stopgap bill; 82-14 vote.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "The Wall Street Journal",
+      "CNN"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-0822-02",
+    "published_ist": "2026-12-11T12:00:00+05:30",
+    "headline": "Ryanair ke 5 lakh grahakon ka data leak",
+    "detail": "Payment provider APEXX ke data breach me lagbhag 5 lakh yatriyon ke naam, sampark jaankari aur booking reference leak hue — Ryanair ke anusar payment jaankari leak nahi hui.",
+    "category": "World",
+    "exam_angle": "Ryanair; APEXX; data breach; 5 lakh yatri.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "SecurityAffairs",
+      "BleepingComputer"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-0822-03",
+    "published_ist": "2026-12-11T12:00:00+05:30",
+    "headline": "Venezuela ne IDB ka purana karz chukaya",
+    "detail": "America Treasury ke 2.87 billion dollar bridge loan se Venezuela ne Inter-American Development Bank ke bakaya chukaye — IDB ne utni hi rakam ka naya loan dekar bridge loan wapas karaya.",
+    "category": "World",
+    "exam_angle": "Venezuela; IDB; bridge loan; US Treasury; 2.87 billion dollar.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan/article71806765.ece",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Bloomberg"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
