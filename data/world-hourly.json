@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-12T20:23:31+05:30",
+  "updated_ist": "2026-12-12T21:22:16+05:30",
   "items": [
     {
       "id": "world-20261212-2022-01",
@@ -86,6 +86,24 @@
         "Reuters",
         "dpa",
         "EFE"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-2122-01",
+      "published_ist": "2026-12-12T17:09:00+05:30",
+      "headline": "Zaporizhzhia bus hamlo me 27 maut",
+      "detail": "11 December ko minibus aur municipal bus par Russian hamlo me marne walon ki sankhya badhkar 27 ho gayi, jisme ek baccha bhi hai; 50 log ghayal hue.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia; nagrik bus hamle.",
+      "source": "The New Voice of Ukraine",
+      "source_url": "https://english.nv.ua/russian-war/death-toll-from-russian-strikes-on-zaporizhzhia-minibus-and-bus-rises-50667487.html",
+      "genuineness": "verified",
+      "outlets": [
+        "The New Voice of Ukraine",
+        "AFP",
+        "Reuters"
       ],
       "image": null,
       "image_credit": null
@@ -191,6 +209,23 @@
         "AFP",
         "LongeviQuest",
         "Gerontology Research Group"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-2122-02",
+      "published_ist": "2026-12-12T12:00:00+05:30",
+      "headline": "EU ne Zelenskyy ko Brussels bulaya",
+      "detail": "European Council adhyaksh Antonio Costa ne Zelenskyy ko 17 December ko Brussels me Ursula von der Leyen ke saath baithak ke liye bulaya aur holiday truce ko kootniti ka mauka kaha.",
+      "category": "World",
+      "exam_angle": "EU-Ukraine; Antonio Costa; Ursula von der Leyen; Brussels baithak 17 December.",
+      "source": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com/post/92798",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Kyiv Post",
+        "WION"
       ],
       "image": null,
       "image_credit": null
@@ -386,42 +421,6 @@
       "outlets": [
         "Reuters",
         "CBS Boston"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1022-01",
-      "published_ist": "2026-12-12T09:34:00+05:30",
-      "headline": "Anthropic 21 December ko Nasdaq-100 me shamil",
-      "detail": "Nasdaq ne kaha Anthropic samet paanch companiyan 21 December ko market khulne se pehle Nasdaq-100 me shamil hongi, jabki CoreWeave samet paanch companiyan bahar hongi.",
-      "category": "World",
-      "exam_angle": "Nasdaq-100; Anthropic; index reconstitution; CoreWeave.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Business Standard",
-        "Nasdaq"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-0922-01",
-      "published_ist": "2026-12-12T09:02:00+05:30",
-      "headline": "Joshua ne Fury ko harakar title jeeta",
-      "detail": "Cardiff me Anthony Joshua ne Tyson Fury ko majority decision (114-114, 116-112, 116-112) se haraya aur WBA 'super' heavyweight title jeetkar teesri baar world champion bane.",
-      "category": "World",
-      "exam_angle": "Boxing; Anthony Joshua; Tyson Fury; WBA 'super' heavyweight; Cardiff.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Ring",
-        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
