@@ -1,6 +1,60 @@
 {
-  "updated_ist": "2026-12-12T08:22:16+05:30",
+  "updated_ist": "2026-12-12T09:22:16+05:30",
   "items": [
+    {
+      "id": "world-20261212-0922-01",
+      "published_ist": "2026-12-12T09:02:00+05:30",
+      "headline": "Joshua ne Fury ko harakar title jeeta",
+      "detail": "Cardiff me Anthony Joshua ne Tyson Fury ko majority decision (114-114, 116-112, 116-112) se haraya aur WBA 'super' heavyweight title jeetkar teesri baar world champion bane.",
+      "category": "World",
+      "exam_angle": "Boxing; Anthony Joshua; Tyson Fury; WBA 'super' heavyweight; Cardiff.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Ring",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0922-02",
+      "published_ist": "2026-12-12T07:36:00+05:30",
+      "headline": "America me housing aid katauti par rok",
+      "detail": "Boston ke federal judge ne Trump prashasan ke us niyam par rok lagayi jisse mixed immigration status wale hazaron parivaron ki sarkari housing subsidy band ho jati; niyam 14 December se lagu hona tha.",
+      "category": "World",
+      "exam_angle": "America; HUD; mixed-status families; Judge Brian Murphy; Boston.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Bloomberg Law"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0922-03",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Brazil me big tech, bankon par tax badha",
+      "detail": "Brazil Congress ne President Lula ke fiscal package ko antim manjuri di — big tech ki kul aay par 5% tax aur bankon ka social contribution tax 20% se badhakar 25% kiya gaya.",
+      "category": "World",
+      "exam_angle": "Brazil; Lula; big tech tax 5%; bank tax 25%; fiscal package.",
+      "source": "AsiaOne",
+      "source_url": "https://www.asiaone.com/world/brazils-congress-approves-another-fiscal-package-lula-curb-spending",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AsiaOne",
+        "Bloomberg Law"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261212-0822-01",
       "published_ist": "2026-12-12T07:29:00+05:30",
@@ -233,23 +287,6 @@
       "image_credit": null
     },
     {
-      "id": "world-20261211-2222-04",
-      "published_ist": "2026-12-11T08:58:00+05:30",
-      "headline": "America me 'Department of War' naam ruka",
-      "detail": "America ke House aur Senate ke raksha vidheyakon me 'Department of War' naam badalne ka prastav nahi rakha gaya; dono sadanon ne lagbhag $1.15 trillion ke raksha budget ka prastav diya, aur Iran yuddh ki lagat par report mangi.",
-      "category": "World",
-      "exam_angle": "US NDAA; Department of War; Trump; Iran yuddh lagat; $1.15 trillion.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Hromadske"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
       "id": "world-20261211-2022-01",
       "published_ist": "2026-12-11T18:03:00+05:30",
       "headline": "EU ne tambaku tax badhaya, vape bhi",
@@ -418,42 +455,6 @@
         "Al Jazeera",
         "The Hindu",
         "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-2022-02",
-      "published_ist": "2026-12-11T12:00:00+05:30",
-      "headline": "Nigeria hack me netaon ke passport leak",
-      "detail": "Nigeria ne mana 2025 me uske immigration system par bada cyberattack hua tha; researcher Eaton Zveare ne Modi, Macron aur Prince Harry samet kai netaon ke passport online dale, jin ki authenticity abhi verify nahi hui; UK jaanch kar raha hai.",
-      "category": "World",
-      "exam_angle": "Cybersecurity; Nigeria immigration data breach; passport leak; 6 desh; Eaton Zveare; UK jaanch.",
-      "source": "Associated Press",
-      "source_url": "https://www.theweek.in/wire-updates/international/2026/12/11/nigeria-confirms-data-breach-after-passports-of-royals-world-leaders-appear-to-be-posted-online.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "CNN",
-        "BBC"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1722-02",
-      "published_ist": "2026-12-11T12:00:00+05:30",
-      "headline": "Iran me shanivar ko rashtriya chhutti",
-      "detail": "Iran ne shanivar ko rashtriya chhutti ghoshit ki — indhan bachane aur flu rokne ke liye; aadhe se zyada pranton me school-university 10 din se zyada band rahenge.",
-      "category": "World",
-      "exam_angle": "Iran; urja sankat; flu; US nausena nakabandi.",
-      "source": "Anadolu Agency",
-      "source_url": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
-      "genuineness": "verified",
-      "outlets": [
-        "Anadolu Agency",
-        "AFP",
-        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
