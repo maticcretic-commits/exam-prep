@@ -736,5 +736,75 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261212-1822-01",
+    "published_ist": "2026-12-12T18:06:00+05:30",
+    "headline": "Serbia dhamaka: 7 maut, 1,300 ghayal",
+    "detail": "Belgrade police adhikari Ivan Cvijovic ne kaha Prva Iskra factory dhamakon me ek agnishaman karmi samet 7 log mare gaye aur lagbhag 1,300 ghayal hue; Bulgaria ne ghayalon ke ilaaj ki peshkash ki.",
+    "category": "World",
+    "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra-Namenska; Ivan Cvijovic; Bulgaria.",
+    "source": "Channel NewsAsia",
+    "source_url": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Associated Press",
+      "AFP"
+    ],
+    "image": "../images/world/world-20261212-1822-01.jpg",
+    "image_credit": "Channel NewsAsia"
+  },
+  {
+    "id": "world-20261212-1822-02",
+    "published_ist": "2026-12-12T13:51:00+05:30",
+    "headline": "Costa Rica ne 40 tonne drugs America bheje",
+    "detail": "Costa Rica ne Shukravaar lagbhag 40 tonne jabt cocaine aur marijuana America ko nasht karne ke liye diye; 2026 me kul 82.5 tonne jabti desh ka record hai, OIJ ne kaha.",
+    "category": "World",
+    "exam_angle": "Costa Rica; OIJ; Michael Soto; cocaine; drug trafficking.",
+    "source": "WION",
+    "source_url": "https://www.wionews.com/world/live-blog-latest-news-today-live-updates-1797053240838",
+    "genuineness": "corroborated",
+    "outlets": [
+      "WION",
+      "La Nación"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-1822-03",
+    "published_ist": "2026-12-12T09:53:00+05:30",
+    "headline": "Boston bomber ki maut saza barkaraar",
+    "detail": "America ke judge ne Dzhokhar Tsarnaev ki ye dalil khaarij kar di ki do juror pakshpaati the; 2013 Boston Marathon hamle me 3 log mare gaye the aur maut ki saza abhi barkaraar hai.",
+    "category": "World",
+    "exam_angle": "Boston Marathon bombing 2013; Dzhokhar Tsarnaev; George O'Toole.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us-judge-rejects-boston-marathon-bombers-bid-overturn-death-sentence-2026-12-12/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "CBS Boston"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-1822-04",
+    "published_ist": "2026-12-12T08:28:00+05:30",
+    "headline": "UN mahaasachiv chunaav poll 16 December tak tala",
+    "detail": "Suraksha Parishad ne agle mahaasachiv ke liye 11va straw poll Shukravaar se hata kar 16 December kar diya; Antonio Guterres ka karyakaal 31 December ko khatm hota hai.",
+    "category": "World",
+    "exam_angle": "UN Secretary-General; straw poll; Antonio Guterres; Lana Nusseibeh; Rebeca Grynspan; G20 Miami.",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/2050687",
+    "genuineness": "verified",
+    "outlets": [
+      "Dawn",
+      "Reuters",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
