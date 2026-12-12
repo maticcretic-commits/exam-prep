@@ -1,6 +1,59 @@
 {
- "updated_ist": "2026-12-12T10:23:06+05:30",
+ "updated_ist": "2026-12-12T11:23:00+05:30",
  "items": [
+  {
+   "id": "world-20261212-1122-01",
+   "published_ist": "2026-12-12T00:01:00+05:30",
+   "headline": "Iran me gas sankat, Shanivaar shutdown",
+   "detail": "Iran Shanivaar ko sarkari daftar aur school band rakhega, kyunki gas kami aur flu ke beech urja khapat 20% ghatani hai; Tehran samet adhiktar pranton me school 21 December tak online rahenge.",
+   "category": "World",
+   "exam_angle": "Iran; gas shortage; influenza; energy conservation; Fatemeh Mohajerani.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread-2026-12-11/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1122-02",
+   "published_ist": "2026-12-11T16:10:44+05:30",
+   "headline": "Xi Jinping Miami G20 me jayenge",
+   "detail": "China ne pushti ki Xi Jinping 13 se 16 December tak Miami me 21ve G20 shikhar sammelan me hissa lenge aur aarthik vikas par bhashan denge; sammelan 14-15 December ko hoga.",
+   "category": "World",
+   "exam_angle": "G20 Summit; Miami; Xi Jinping; China; Mao Ning.",
+   "source": "Channel NewsAsia",
+   "source_url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
+   "genuineness": "verified",
+   "outlets": [
+    "China Ministry of Foreign Affairs",
+    "South China Morning Post",
+    "Channel NewsAsia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261212-1122-03",
+   "published_ist": "2026-12-11T14:08:55+05:30",
+   "headline": "Thai PM Anutin avishwas mat jeete",
+   "detail": "Anutin Charnvirakul ko 346 vote mile, 148 virodh me pade aur 5 sadasya tatasth rahe; chaar din ki bahas me vipaksh ne satta ke durupyog ka aarop lagaya tha.",
+   "category": "World",
+   "exam_angle": "Thailand; Anutin Charnvirakul; no-confidence vote; Bhumjaithai.",
+   "source": "Free Malaysia Today",
+   "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/thai-pm-survives-no-confidence-vote-amid-falling-poll-ratings",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
+    "Al Jazeera",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261212-1022-01",
    "published_ist": "2026-12-12T09:34:00+05:30",
@@ -394,62 +447,6 @@
     "SCMP",
     "Xinhua",
     "Le Temps"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-1722-01",
-   "published_ist": "2026-12-11T15:30:00+05:30",
-   "headline": "America me shutdown ka khatra, Senate vote karegi",
-   "detail": "America ki Senate shukravar ko House ke funding bill par vote karegi — House ne 344-74 se 19 March tak funding badhane wala bill pass kiya; Senate ka bada package budhvar ko 45-50 se fail ho gaya; nahi to shanivar se saal ka teesra shutdown hoga.",
-   "category": "World",
-   "exam_angle": "US shutdown; Senate; funding bill 19 March; House vote 344-74; Senate package 45-50 fail.",
-   "source": "NPR",
-   "source_url": "https://www.nprillinois.org/2026-12-11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
-   "genuineness": "corroborated",
-   "outlets": [
-    "NPR",
-    "USA Today"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-1822-01",
-   "published_ist": "2026-12-11T15:27:00+05:30",
-   "headline": "Kyiv me car dhamaka, 4 ki maut",
-   "detail": "Kyiv ke beech Velyka Zhytomyrska sadak par car me dhamaka hua — 4 log mare, ek mahila ghayal; police ne ise aatankwadi hamla maan kar jaanch shuru ki, mayor ne kaha yeh raat ke Russian hamle se juda nahi hai.",
-   "category": "World",
-   "exam_angle": "Kyiv car blast; Ukraine; aatankwadi hamla jaanch; Velyka Zhytomyrska.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/four-killed-kyiv-car-blast-police-say-2026-12-11/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Kyiv Independent",
-    "Anadolu Agency",
-    "Interfax-Ukraine"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261211-1522-03",
-   "published_ist": "2026-12-11T14:44:00+05:30",
-   "headline": "UK arthvyavastha October me thami",
-   "detail": "UK ki GDP October me 0% rahi — seva kshetra 0.1% gira, halanki AI se jude kshetra 1.1% badhe; teen mahine me GDP 0.6% badhi.",
-   "category": "World",
-   "exam_angle": "UK GDP; ONS; AI-linked services; Bank of England.",
-   "source": "LSE",
-   "source_url": "https://www.lse.co.uk/news/uk-economy-unexpectedly-stalls-in-october-emidroinw3axcdj.html",
-   "genuineness": "verified",
-   "outlets": [
-    "ONS",
-    "LSE",
-    "The Times",
-    "Business Times",
-    "FXStreet"
    ],
    "image": null,
    "image_credit": null
