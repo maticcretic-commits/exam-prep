@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 229,
+   "video_hi": "oKVlKEHNC_k",
+   "video_hinglish": "oKVlKEHNC_k",
+   "capsules": [
+    {
+     "id": "ca-ep229-s1",
+     "headline_hi": "Modi Canada pahunche, vyapar samjhauta kareeb",
+     "headline_hinglish": "Modi Canada pahunche, vyapar samjhauta kareeb",
+     "detail_hi": "Toronto mein bharatiya samudaay ko sambodhit kiya, 2030 tak 70 arab Canadian dollar vyapar lakshya.",
+     "detail_hinglish": "Toronto mein bharatiya samudaay ko sambodhit kiya, 2030 tak 70 arab Canadian dollar vyapar lakshya.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep229-s2",
+     "headline_hi": "Bharat-Israel FTA ka teesra daur poora",
+     "headline_hinglish": "Bharat-Israel FTA ka teesra daur poora",
+     "detail_hi": "Jerusalem mein 6 se 9 December tak baatcheet, agla daur jald hoga.",
+     "detail_hinglish": "Jerusalem mein 6 se 9 December tak baatcheet, agla daur jald hoga.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep229-s3",
+     "headline_hi": "ADB se Bharat ko 366 million dollar karz",
+     "headline_hinglish": "ADB se Bharat ko 366 million dollar karz",
+     "detail_hi": "Karnataka, Nagaland aur Sikkim ki pariyojanaon ke liye teen samjhaute hue.",
+     "detail_hinglish": "Karnataka, Nagaland aur Sikkim ki pariyojanaon ke liye teen samjhaute hue.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep229-s4",
+     "headline_hi": "Haryana mein Nipah par satarkta jaari",
+     "headline_hinglish": "Haryana mein Nipah par satarkta jaari",
+     "detail_hi": "Sirsa ki 3 mauton ki jaanch, 19 namoone Pune bheje, abhi pushti nahi.",
+     "detail_hinglish": "Sirsa ki 3 mauton ki jaanch, 19 namoone Pune bheje, abhi pushti nahi.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep229-s5",
+     "headline_hi": "SBI data chori mein chhatra giraftar",
+     "headline_hinglish": "SBI data chori mein chhatra giraftar",
+     "detail_hi": "3.75 lakh grahak record dark web par bechne ka aarop hai.",
+     "detail_hinglish": "3.75 lakh grahak record dark web par bechne ka aarop hai.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep229-mcq",
+    "q_hi": "ADB ke teen karz samjhauton ki kul rakam kitni hai?",
+    "q_hinglish": "ADB ke teen karz samjhauton ki kul rakam kitni hai?",
+    "options_hi": [
+     "266.1 million dollar",
+     "316.1 million dollar",
+     "366.1 million dollar",
+     "416.1 million dollar"
+    ],
+    "options_hinglish": [
+     "266.1 million dollar",
+     "316.1 million dollar",
+     "366.1 million dollar",
+     "416.1 million dollar"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
