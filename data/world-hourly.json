@@ -1,6 +1,60 @@
 {
-  "updated_ist": "2026-12-12T06:24:15+05:30",
+  "updated_ist": "2026-12-12T07:22:16+05:30",
   "items": [
+    {
+      "id": "world-20261212-0722-01",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Maldives me 147 saal baad cyclone Kaani",
+      "detail": "Cyclone Kaani 11 December ko Laamu Atoll ke Kadhdhoo ke paas 110–120 km/h hawaon ke saath takraya — 1878 ke baad pehla aisa landfall; 4,240 se zyada log shelters me bheje gaye, koi maut ya ghayal ki khabar nahi.",
+      "category": "World",
+      "exam_angle": "Maldives; Cyclone Kaani; Laamu Atoll; Kadhdhoo; 1878.",
+      "source": "Xinhua",
+      "source_url": "http://www.chinaview.cn/20261211/8708acf14c694357b72bf66ea076edc1/c.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Xinhua",
+        "Moneycontrol",
+        "Sun (Maldives)"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0722-02",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Pakistan ko IMF se 1.2 billion dollar",
+      "detail": "IMF board ne Pakistan ke do loan programmes ke reviews poore karke lagbhag 1.2 billion dollar ki manjuri di — kul disbursement lagbhag 6 billion dollar ho gaya, lekin arthik jokhim ab bhi zyada bataya gaya.",
+      "category": "World",
+      "exam_angle": "Pakistan; IMF; EFF; RSF; 1.2 billion dollar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Geo News",
+        "The Express Tribune"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0722-03",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Egypt ko IMF se 2.3 billion dollar",
+      "detail": "IMF ne Egypt ke do loan programmes ke final reviews poore karke lagbhag 2.3 billion dollar lene ki manjuri di — 1.5 billion ek programme se aur 800 million dusre se, kul funding lagbhag 9.5 billion dollar.",
+      "category": "World",
+      "exam_angle": "Egypt; IMF; EFF; RSF; 2.3 billion dollar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/egypt-gains-access-23-billion-after-imf-completes-final-reviews-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Amwal Al Ghad",
+        "Al-Shorouk"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261212-0622-01",
       "published_ist": "2026-12-12T00:48:00+05:30",
@@ -402,63 +456,6 @@
         "Xinhua",
         "Associated Press",
         "WION"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1222-02",
-      "published_ist": "2026-12-11T11:10:00+05:30",
-      "headline": "Cyprus me naye crossing points par sahamati",
-      "detail": "UN mahasachiv Guterres ne bataya — Greek aur Turkish Cypriot neta Mia Milia aur Athienou route par naye crossing points kholne par sahmat hue, tees mahine me pragati report denge.",
-      "category": "World",
-      "exam_angle": "Cyprus; Green Line; UN; Guterres; crossing points.",
-      "source": "United Nations",
-      "source_url": "https://media.un.org/unifeed/en/asset/d370/d3702332",
-      "genuineness": "verified",
-      "outlets": [
-        "United Nations",
-        "Anadolu Agency",
-        "Free Malaysia Today",
-        "info.cy"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1222-01",
-      "published_ist": "2026-12-11T10:51:00+05:30",
-      "headline": "Russia ke bandargah, chemical plant par drone hamla",
-      "detail": "Raat bhar ke drone hamlo me Ust-Luga bandargah aur Veliky Novgorod ke Acron chemical plant ke paas aag lagi — bijli-pani band, nuksan abhi spasht nahi.",
-      "category": "World",
-      "exam_angle": "Ust-Luga bandargah; Acron plant; Russia-Ukraine yuddh; drone hamle.",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
-      "genuineness": "verified",
-      "outlets": [
-        "Kyiv Independent",
-        "LIGA.net",
-        "RBC-Ukraine",
-        "intnews"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-2122-02",
-      "published_ist": "2026-12-11T09:51:00+05:30",
-      "headline": "Myanmar me afeem kheti 21 saal me sabse zyada",
-      "detail": "UNODC ki report ke mutabik Myanmar me afeem ki kheti 9% badh kar 58,100 hectare ho gayi — 21 saal ka record; grih yuddh aur visthapan ke karan zyada parivar kheti ki taraf mude.",
-      "category": "World",
-      "exam_angle": "Myanmar; UNODC; afeem kheti; 58,100 hectare; Shan State.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/myanmars-opium-poppy-cultivation-hits-21-year-high-2026-12-11/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "UNODC",
-        "Associated Press",
-        "The Straits Times"
       ],
       "image": null,
       "image_credit": null
