@@ -1,6 +1,23 @@
 {
-  "updated_ist": "2026-12-12T18:24:34+05:30",
+  "updated_ist": "2026-12-12T19:23:27+05:30",
   "items": [
+    {
+      "id": "world-20261212-1922-01",
+      "published_ist": "2026-12-12T18:24:00+05:30",
+      "headline": "Uganda Somalia se air crew wapas bulayega",
+      "detail": "Helicopter crash me 2 Ugandan pilot samet 13 mauton ke baad Uganda ne Somalia se bacha hua air crew turant wapas bulane ka elaan kiya; al-Shabaab ke khilaf dwipakshiya tainaati khatm hogi.",
+      "category": "World",
+      "exam_angle": "Uganda; Somalia; al-Shabaab; Baidoa; UPDF; Chris Magezi.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/uganda-withdraw-remaining-air-crew-somalia-after-helicopter-crash-military-says-2026-12-12/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Addis Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261212-1822-01",
       "published_ist": "2026-12-12T18:06:00+05:30",
@@ -18,6 +35,41 @@
       ],
       "image": "../images/world/world-20261212-1822-01.jpg",
       "image_credit": "Channel NewsAsia"
+    },
+    {
+      "id": "world-20261212-1922-02",
+      "published_ist": "2026-12-12T16:10:00+05:30",
+      "headline": "Zelenskyy ne Trump ko Ukraine bulaya",
+      "detail": "Holiday ceasefire tay hone ke baad Zelenskyy ne Trump ko phir Ukraine aakar haalaat khud dekhne ka nyota diya; 1,702-1,702 kaidiyon ki adla-badli bhi tay hai.",
+      "category": "World",
+      "exam_angle": "Ukraine; Zelenskyy; Trump; holiday ceasefire; kaidi adla-badli.",
+      "source": "The Week",
+      "source_url": "https://www.theweek.in/wire-updates/international/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-set.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "ANI",
+        "IANS"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-1922-03",
+      "published_ist": "2026-12-12T15:26:00+05:30",
+      "headline": "Yemen jail hamle me 41 maut: Houthi",
+      "detail": "Houthi swasthya adhikariyon ke anusaar Saada ki jail par Shukravaar ke hawai hamle me mauton ka aankda 41 ho gaya; AP is daave ki swatantra pushti nahi kar paya.",
+      "category": "World",
+      "exam_angle": "Yemen; Houthi; Saada; Saudi Arabia.",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/houthis-say-41-killed-in-saudi-strike-on-prison-run-by-the-iran-backed-rebels-in-north-yemen/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Associated Press",
+        "Gulf News"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "id": "world-20261212-1522-01",
@@ -71,6 +123,23 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261212-1922-04",
+      "published_ist": "2026-12-12T12:00:00+05:30",
+      "headline": "Mangione ko umr qaid maangi gayi",
+      "detail": "America ke sanghiya abhiyojakon ne UnitedHealthcare CEO Brian Thompson ki hatya ko aatankwaad jaisa batakar Luigi Mangione ko umr qaid ki saza maangi; faisla 18 December ko sunaya jayega.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-prosecutors-seek-life-sentence-6711801",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "image": "../images/world/world-20261212-1922-04.jpg",
+      "image_credit": "Channel NewsAsia"
     },
     {
       "id": "world-20261212-1722-01",
@@ -351,77 +420,6 @@
         "Dawn",
         "Reuters",
         "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-0922-02",
-      "published_ist": "2026-12-12T07:36:00+05:30",
-      "headline": "America me housing aid katauti par rok",
-      "detail": "Boston ke federal judge ne Trump prashasan ke us niyam par rok lagayi jisse mixed immigration status wale hazaron parivaron ki sarkari housing subsidy band ho jati; niyam 14 December se lagu hona tha.",
-      "category": "World",
-      "exam_angle": "America; HUD; mixed-status families; Judge Brian Murphy; Boston.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Bloomberg Law"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-0822-01",
-      "published_ist": "2026-12-12T07:29:00+05:30",
-      "headline": "America Senate ne shutdown taal diya",
-      "detail": "Senate ne 82-14 vote se stopgap bill pass karke President Trump ke paas bheja — sarkari funding 19 March tak badh gayi aur aadhi raat ki deadline se pehle shutdown tal gaya.",
-      "category": "World",
-      "exam_angle": "America; Senate; government shutdown; stopgap bill; 82-14 vote.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Wall Street Journal",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1322-03",
-      "published_ist": "2026-12-12T07:18:00+05:30",
-      "headline": "Hormuz me tanker par agyaat projectile",
-      "detail": "Oman ke Khasab se 15 nautical mile uttar-purab me Hormuz se nikalte tanker par agyaat projectile laga; saara crew surakshit hai aur paryavaran nuksan ki khabar nahi hai.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; Khasab; Oman; UKMTO; oil route.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050662",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1422-03",
-      "published_ist": "2026-12-12T04:57:00+05:30",
-      "headline": "Brazil machhli naav doobi, 15 laapata",
-      "detail": "Brazil ke Rio Grande do Sul tat ke paas Alalunga V machhli naav doobne ke baad 10 log bacha liye gaye aur 15 ab bhi laapata hain; nausena aur vayu sena talaash kar rahi hain.",
-      "category": "World",
-      "exam_angle": "Brazil; Rio Grande do Sul; Alalunga V; navy search.",
-      "source": "The Straits Times",
-      "source_url": "https://www.straitstimes.com/world/ten-rescued-15-missing-after-fishing-ship-sinks-off-brazils-southern-coast",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "AFP"
       ],
       "image": null,
       "image_credit": null
