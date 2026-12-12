@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 231,
+   "video_hi": "Qd79ROmpsFs",
+   "video_hinglish": "Qd79ROmpsFs",
+   "capsules": [
+    {
+     "id": "ca-ep231-s1",
+     "headline_hi": "Mahilaon ko 33% arakshan ka rasta saaf",
+     "headline_hinglish": "Mahilaon ko 33% arakshan ka rasta saaf",
+     "detail_hi": "Rashtrapati Murmu ne teen kanoonon ko manjuri di, delimitation ke baad lagu hoga.",
+     "detail_hinglish": "Rashtrapati Murmu ne teen kanoonon ko manjuri di, delimitation ke baad lagu hoga.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep231-s2",
+     "headline_hi": "Canada se vyapar 70 arab dollar lakshya",
+     "headline_hinglish": "Canada se vyapar 70 arab dollar lakshya",
+     "detail_hi": "Toronto mein Modi ne kaha, CEPA samjhauta antim charan mein hai, lakshya 2030.",
+     "detail_hinglish": "Toronto mein Modi ne kaha, CEPA samjhauta antim charan mein hai, lakshya 2030.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep231-s3",
+     "headline_hi": "AK-203 SHER rifle poori desi bani",
+     "headline_hinglish": "AK-203 SHER rifle poori desi bani",
+     "detail_hi": "Amethi mein Rajnath Singh ko saunpi gayi, lagbhag 100 MSME jude hain.",
+     "detail_hinglish": "Amethi mein Rajnath Singh ko saunpi gayi, lagbhag 100 MSME jude hain.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep231-s4",
+     "headline_hi": "Haryana mein Nipah ke 19 sample negative",
+     "headline_hinglish": "Haryana mein Nipah ke 19 sample negative",
+     "detail_hi": "Sirsa ke teen mauton ke baad jaanch hui, sabhi sample negative aaye.",
+     "detail_hinglish": "Sirsa ke teen mauton ke baad jaanch hui, sabhi sample negative aaye.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep231-s5",
+     "headline_hi": "100 shahar bhiksha-mukt banenge 2031 tak",
+     "headline_hinglish": "100 shahar bhiksha-mukt banenge 2031 tak",
+     "detail_hi": "SMILE yojana se 216 shaharon mein 49,552 log pehchane gaye hain.",
+     "detail_hinglish": "SMILE yojana se 216 shaharon mein 49,552 log pehchane gaye hain.",
+     "category_hi": "Society",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep231-mcq",
+    "q_hi": "Delimitation Commission ke adhyaksh kaun honge?",
+    "q_hinglish": "Delimitation Commission ke adhyaksh kaun honge?",
+    "options_hi": [
+     "Mukhya Chunav Aayukt",
+     "Pradhan Mantri",
+     "Lok Sabha Adhyaksh",
+     "Sarvochch Nyayalaya ke nyayadhish"
+    ],
+    "options_hinglish": [
+     "Mukhya Chunav Aayukt",
+     "Pradhan Mantri",
+     "Lok Sabha Adhyaksh",
+     "Sarvochch Nyayalaya ke nyayadhish"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
