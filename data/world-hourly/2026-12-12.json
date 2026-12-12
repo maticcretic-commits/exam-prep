@@ -946,5 +946,58 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261212-2122-01",
+    "published_ist": "2026-12-12T17:09:00+05:30",
+    "headline": "Zaporizhzhia bus hamlo me 27 maut",
+    "detail": "11 December ko minibus aur municipal bus par Russian hamlo me marne walon ki sankhya badhkar 27 ho gayi, jisme ek baccha bhi hai; 50 log ghayal hue.",
+    "category": "World",
+    "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia; nagrik bus hamle.",
+    "source": "The New Voice of Ukraine",
+    "source_url": "https://english.nv.ua/russian-war/death-toll-from-russian-strikes-on-zaporizhzhia-minibus-and-bus-rises-50667487.html",
+    "genuineness": "verified",
+    "outlets": [
+      "The New Voice of Ukraine",
+      "AFP",
+      "Reuters"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-2122-02",
+    "published_ist": "2026-12-12T12:00:00+05:30",
+    "headline": "EU ne Zelenskyy ko Brussels bulaya",
+    "detail": "European Council adhyaksh Antonio Costa ne Zelenskyy ko 17 December ko Brussels me Ursula von der Leyen ke saath baithak ke liye bulaya aur holiday truce ko kootniti ka mauka kaha.",
+    "category": "World",
+    "exam_angle": "EU-Ukraine; Antonio Costa; Ursula von der Leyen; Brussels baithak 17 December.",
+    "source": "Kyiv Post",
+    "source_url": "https://www.kyivpost.com/post/92798",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Kyiv Post",
+      "WION"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261212-2122-03",
+    "published_ist": "2026-12-12T07:11:00+05:30",
+    "headline": "Chhah deshon ka passport data ujagar",
+    "detail": "Ek cybersecurity researcher ne Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka aur Ghana ke immigration systems ki kamiyon se laakhon records, bade netaon samet, ujagar hone ka daava kiya; Nigeria ne breach ki pushti ki.",
+    "category": "World",
+    "exam_angle": "Passport data breach; chhah desh; cybersecurity; immigration systems.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "CNN",
+      "Associated Press"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
