@@ -1,6 +1,66 @@
 {
-  "updated_ist": "2026-12-11T22:25:23+05:30",
+  "updated_ist": "2026-12-12T06:24:15+05:30",
   "items": [
+    {
+      "id": "world-20261212-0622-01",
+      "published_ist": "2026-12-12T00:48:00+05:30",
+      "headline": "Milwaukee masjid par hamla, 1 ki maut",
+      "detail": "19 saal ke hamlaawar ne Milwaukee Islamic Dawah Center ke bahar goli chalai — 1 namazi ki maut, 1 ghayal; ek sashastr bystander ne hamlaawar ko goli maar kar roka; police ne ise Muslim samuday par targeted hamla bataya, swastika wala kavach bhi mila.",
+      "category": "World",
+      "exam_angle": "America; Milwaukee; masjid hamla; hate crime; swastika.",
+      "source": "NPR",
+      "source_url": "https://www.nprillinois.org/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say",
+      "genuineness": "verified",
+      "outlets": [
+        "NPR",
+        "The Wall Street Journal",
+        "Al Jazeera",
+        "Channel News Asia",
+        "Geo News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0622-02",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Ukraine me chhuttiyon par ceasefire",
+      "detail": "Trump ne kaha Putin 31 December–2 January aur 6–8 January ko ladai rokne par raazi hue; Zelenskyy ne bhi samarthan diya, 24–26 December par vichar chal raha hai; 3,404 kaidi bhi badle jayenge.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; holiday ceasefire; Trump-Putin; kaidi adla-badli 3,404; Orthodox Christmas.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "CNN",
+        "The Wall Street Journal",
+        "Kyiv Independent",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-0622-03",
+      "published_ist": "2026-12-11T12:00:00+05:30",
+      "headline": "Somalia helicopter crash, 13 ki maut",
+      "detail": "Somalia ki sena ka helicopter Baidoa se Mogadishu lautte hue crash hua — sawaar 13 logon ki maut; pilot ne engine kharabi batayi thi, sampark tootne ke 10 minute baad helicopter gira.",
+      "category": "World",
+      "exam_angle": "Somalia; Bell 412; Baidoa; Mogadishu.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Associated Press",
+        "Telegraph India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261211-2222-01",
       "published_ist": "2026-12-11T20:37:00+05:30",
@@ -399,63 +459,6 @@
         "UNODC",
         "Associated Press",
         "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1627-02",
-      "published_ist": "2026-12-11T09:03:00+05:30",
-      "headline": "Saudi ne 2 Houthi drone giraye",
-      "detail": "Saudi ke netritva wale gathbandhan ne shukravar subah Riyadh aur dakshini Saudi ki taraf aaye do Houthi drone ko rok kar gira diya.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Houthi; Yemen; Riyadh.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3016074",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Gulf News",
-        "Kuwait Times",
-        "Shafaq"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-1822-03",
-      "published_ist": "2026-12-11T08:11:00+05:30",
-      "headline": "Canada ki pehli videshi jasusi seva",
-      "detail": "Canada ne apni pehli videshi jasusi seva banane ka elan kiya — PM Mark Carney ne kaha yeh vyapar, kootniti aur vaishvik rajniti par videsh me khufiya jaankari jutayegi; pehle CSIS ke andar chalegi, 2027 me kanoon aayega.",
-      "category": "World",
-      "exam_angle": "Canada; videshi jasusi seva; CSIS; Mark Carney; Five Eyes.",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/10/americas/canada-foreign-spy-service-intl-hnk?cid=external-feeds_iluminar_meta",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Channel News Asia",
-        "SCMP",
-        "Dawn",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261211-0922-01",
-      "published_ist": "2026-12-11T07:49:00+05:30",
-      "headline": "Asia bazaar gira, Taiwan 5% toota",
-      "detail": "AI funding ki chinta se Asia ke bazaar dharaashayi — Taiwan ka Taiex 5%, Korea ka Kospi 4.6% aur Japan ka Nikkei 3% gira; Fed ke aur byaaj badhane ke sanket se bhi dabav badha.",
-      "category": "World",
-      "exam_angle": "Asia share bazaar; Taiex 5%; Kospi; Nikkei; AI funding; Fed byaaj.",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Nikkei Asia",
-        "The Wall Street Journal"
       ],
       "image": null,
       "image_credit": null
