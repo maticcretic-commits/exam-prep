@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-12T21:22:16+05:30",
+  "updated_ist": "2026-12-12T22:22:16+05:30",
   "items": [
+    {
+      "id": "world-20261212-2222-01",
+      "published_ist": "2026-12-12T22:05:00+05:30",
+      "headline": "Antonsen-Farhan BWF World Tour final me",
+      "detail": "Hangzhou me Antonsen ne Lakshya Sen ko 21-11, 21-12 aur Farhan ne Chou Tien Chen ko teen game me harakar Ravivaar ka final pakka kiya.",
+      "category": "World",
+      "exam_angle": "BWF World Tour Finals; Anders Antonsen; Alwi Farhan; Hangzhou.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/antonsen-farhan-reach-mens-final-all-chinese-womens-title-match-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Sportstar",
+        "The Week"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261212-2022-01",
       "published_ist": "2026-12-12T19:39:00+05:30",
@@ -214,6 +232,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261212-2222-02",
+      "published_ist": "2026-12-12T12:00:00+05:30",
+      "headline": "G20 baad Trump-Xi dinner hoga",
+      "detail": "Miami G20 ke aakhiri din Mangalvaar raat Trump, Xi Jinping ke liye chhota dwipakshiya dinner rakhenge; 10 January ko khatm hone wale vyapar yuddh-viraam par baat sambhav hai.",
+      "category": "World",
+      "exam_angle": "G20 Summit Miami; Donald Trump; Xi Jinping; US-China trade truce.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The Tribune"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261212-2122-02",
       "published_ist": "2026-12-12T12:00:00+05:30",
       "headline": "EU ne Zelenskyy ko Brussels bulaya",
@@ -386,41 +421,6 @@
       "outlets": [
         "Reuters",
         "Investopedia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1522-03",
-      "published_ist": "2026-12-12T11:04:00+05:30",
-      "headline": "Brazil-Israel baatcheet phir shuru hogi",
-      "detail": "Brazil ne kaha ki naye Israeli PM Gadi Eisenkot ke saath baatcheet phir shuru karke Netanyahu kaal ke tanaav ko peeche chhoda jayega aur two-state solution par kaam hoga.",
-      "category": "World",
-      "exam_angle": "Brazil; Israel; Gadi Eisenkot; Lula; two-state solution; Mercosur.",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/new-chapter-brazil-ready-to-resume-dialogue-with-israel-under-pm-eisenkot-14066143.html",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "O Globo",
-        "CNN Brasil"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1822-03",
-      "published_ist": "2026-12-12T09:53:00+05:30",
-      "headline": "Boston bomber ki maut saza barkaraar",
-      "detail": "America ke judge ne Dzhokhar Tsarnaev ki ye dalil khaarij kar di ki do juror pakshpaati the; 2013 Boston Marathon hamle me 3 log mare gaye the aur maut ki saza abhi barkaraar hai.",
-      "category": "World",
-      "exam_angle": "Boston Marathon bombing 2013; Dzhokhar Tsarnaev; George O'Toole.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us-judge-rejects-boston-marathon-bombers-bid-overturn-death-sentence-2026-12-12/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "CBS Boston"
       ],
       "image": null,
       "image_credit": null
