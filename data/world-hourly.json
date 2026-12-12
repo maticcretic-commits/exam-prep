@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-12T19:23:27+05:30",
+  "updated_ist": "2026-12-12T20:23:31+05:30",
   "items": [
+    {
+      "id": "world-20261212-2022-01",
+      "published_ist": "2026-12-12T19:39:00+05:30",
+      "headline": "Belgium PM De Wever ne isteefa diya",
+      "detail": "Budget par paanch-dal gathbandhan me sahmati na banne par Raja Philippe ne isteefa sweekar kiya; sarkar karyavahak roop me kaam karegi.",
+      "category": "World",
+      "exam_angle": "Belgium; Brussels; Bart De Wever; King Philippe; N-VA.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261212-1922-01",
       "published_ist": "2026-12-12T18:24:00+05:30",
@@ -14,6 +32,24 @@
       "outlets": [
         "Reuters",
         "Addis Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-2022-02",
+      "published_ist": "2026-12-12T18:13:00+05:30",
+      "headline": "Gaza: Maa ki maut baad baccha jinda nikla",
+      "detail": "Khan Younis ke Mawasi me Israeli hamle me mata-pita ki maut ke baad Nasser Hospital me emergency caesarean se ladka jinda nikala gaya; peeth me shrapnel ka ghaav hai.",
+      "category": "World",
+      "exam_angle": "Gaza; Khan Younis; Mawasi; Nasser Hospital.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "The New Indian Express"
       ],
       "image": null,
       "image_credit": null
@@ -35,6 +71,41 @@
       ],
       "image": "../images/world/world-20261212-1822-01.jpg",
       "image_credit": "Channel NewsAsia"
+    },
+    {
+      "id": "world-20261212-2022-03",
+      "published_ist": "2026-12-12T17:34:00+05:30",
+      "headline": "Schwesig SPD saha-neta ke liye namit",
+      "detail": "Germany ki SPD ne Manuela Schwesig ko sarvasammati se saha-neta pad ke liye namit kiya; unhe saathi neta chunne ki zimmedari di gayi hai.",
+      "category": "World",
+      "exam_angle": "Germany; SPD; Manuela Schwesig; Lars Klingbeil; Mecklenburg-Western Pomerania.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/eastern-german-state-premier-nominated-lead-struggling-centre-left-spd-2026-12-12/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "dpa",
+        "EFE"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261212-2022-04",
+      "published_ist": "2026-12-12T16:35:00+05:30",
+      "headline": "China ne GM samet American automakers bulaye",
+      "detail": "Chinese connected vehicles par pratibandh wale American bill par Beijing ne GM samet automakers ko bulakar virodh jataya; bill se Chinese cars 2042 tak bahar ho sakti hain.",
+      "category": "World",
+      "exam_angle": "China; General Motors; Connected Vehicle Security Act; G20 Miami; Xi Jinping.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/autos-transportation/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-2026-12-12/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "PTI"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "id": "world-20261212-1922-02",
@@ -350,75 +421,6 @@
       "outlets": [
         "Reuters",
         "The Ring",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1722-02",
-      "published_ist": "2026-12-12T08:28:00+05:30",
-      "headline": "William Conqueror ke avashesh nikale jayenge",
-      "detail": "France agle saal William ke janm ke 1,000 saal par Caen me unke bache hue jaangh ki haddi ka adhyayan karega; Rani Matilda ke avashesh bhi nikale jayenge.",
-      "category": "World",
-      "exam_angle": "France; William the Conqueror; Caen; Matilda of Flanders; Philippe Charlier; 1066.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050693",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Dawn",
-        "The Guardian"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1422-02",
-      "published_ist": "2026-12-12T08:28:00+05:30",
-      "headline": "Gaza me Israeli hamlo me 10 maut",
-      "detail": "Shukravaar Gaza me alag-alag Israeli hamlo me 10 log mare gaye, jinme 6 saal ki ladki bhi thi; Israeli sena ne teen hamlo ki pushti ki hai.",
-      "category": "World",
-      "exam_angle": "Gaza; Israel; Gadi Eisenkot; Hamas; civil defence.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050691",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1322-04",
-      "published_ist": "2026-12-12T08:28:00+05:30",
-      "headline": "Taliban ne mahila polio karmi roki",
-      "detail": "Afghanistan me Somvaar se shuru polio muhim se mahila karmi hatakar purush rakhe ja rahe hain; WHO ne gambhir asar ki chetaavni di hai, jabki mamle pichhle saal 21 se badhkar 50 ho gaye hain.",
-      "category": "World",
-      "exam_angle": "Afghanistan; Taliban; polio; WHO; UNICEF.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050696",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "ACW News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1822-04",
-      "published_ist": "2026-12-12T08:28:00+05:30",
-      "headline": "UN mahaasachiv chunaav poll 16 December tak tala",
-      "detail": "Suraksha Parishad ne agle mahaasachiv ke liye 11va straw poll Shukravaar se hata kar 16 December kar diya; Antonio Guterres ka karyakaal 31 December ko khatm hota hai.",
-      "category": "World",
-      "exam_angle": "UN Secretary-General; straw poll; Antonio Guterres; Lana Nusseibeh; Rebeca Grynspan; G20 Miami.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2050687",
-      "genuineness": "verified",
-      "outlets": [
-        "Dawn",
-        "Reuters",
         "Al Jazeera"
       ],
       "image": null,
