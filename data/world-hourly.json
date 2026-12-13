@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-13T20:23:16+05:30",
+ "updated_ist": "2026-12-13T21:23:41+05:30",
  "items": [
   {
    "id": "world-20261213-2022-01",
@@ -74,6 +74,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261213-2122-01",
+   "published_ist": "2026-12-13T16:49:00+05:30",
+   "headline": "Pope Leo ne pehle 7 cardinal chune",
+   "detail": "22 February 2027 ke consistory me saat naye cardinal banege; inme New York ke Archbishop Ronald Hicks bhi hain.",
+   "category": "World",
+   "exam_angle": "Vatican; Pope Leo XIV; College of Cardinals; consistory.",
+   "source": "Vatican News",
+   "source_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Vatican News",
+    "Reuters",
+    "CNN",
+    "Associated Press"
+   ],
+   "image": "../images/world/world-20261213-2122-01.jpg",
+   "image_credit": "Vatican News"
+  },
+  {
    "id": "world-20261213-1722-01",
    "published_ist": "2026-12-13T16:14:51+05:30",
    "headline": "Serbia dhamaka: maut 13, shok teen din",
@@ -107,6 +126,42 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261213-2122-02",
+   "published_ist": "2026-12-13T15:02:00+05:30",
+   "headline": "France Greens Melenchon ke saath khade",
+   "detail": "Green sadasyon ke 67% vote se gathbandhan manzoor hua; neta Marine Tondelier ne apni ummeedwari wapas li.",
+   "category": "World",
+   "exam_angle": "France; Jean-Luc Melenchon; 2027 presidential election.",
+   "source": "Le Temps",
+   "source_url": "https://www.letemps.ch/en/world/france/french-greens-overwhelmingly-endorse-coalition-deal-with-jean-luc-melenchon",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "Anadolu Agency",
+    "Le Temps"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261213-2122-03",
+   "published_ist": "2026-12-13T14:37:00+05:30",
+   "headline": "Japan: Rajkumari Aiko ke samarthak sadak par",
+   "detail": "Purush-only uttaradhikar kanoon ke khilaf samarthakon ne 1.2 lakh se zyada hastakshar jutaye aur saptahik pradarshan kar rahe hain.",
+   "category": "World",
+   "exam_angle": "Japan; Princess Aiko; imperial succession; Sanae Takaichi.",
+   "source": "NPR",
+   "source_url": "http://www.khsu.org/2026-12-13/new-law-bans-japanese-princess-from-becoming-empress-prompting-protests",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "NPR"
+   ],
+   "image": "../images/world/world-20261213-2122-03.jpg",
+   "image_credit": "NPR"
   },
   {
    "id": "world-20261213-1622-01",
@@ -341,6 +396,25 @@
    "image_credit": null
   },
   {
+   "id": "world-20261213-2122-04",
+   "published_ist": "2026-12-13T07:45:58+05:30",
+   "headline": "America me Jacky Liang ke liye 100 rally",
+   "detail": "New York subway hamle me mare Cheeni chef ke liye Shanivaar 100 se zyada karyakram hue; parivaar antim sanskar ke liye pahuncha.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "South China Morning Post",
+    "CNN"
+   ],
+   "image": "../images/world/world-20261213-2122-04.jpg",
+   "image_credit": "Al Jazeera"
+  },
+  {
    "id": "world-20261213-0822-01",
    "published_ist": "2026-12-13T07:27:00+05:30",
    "headline": "Trump G20 me Vietnam trade deal sign karenge",
@@ -353,77 +427,6 @@
    "outlets": [
     "Reuters",
     "New York Post"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-0722-01",
-   "published_ist": "2026-12-13T06:54:23+05:30",
-   "headline": "Tel Aviv pradarshan: 30 giraftaar, 5 ghayal",
-   "detail": "Eisenkot sarkar ke paksh aur khilaf hazaron log utre; Ayalon highway paanch ghante band raha aur paanch policekarmi ghayal hue.",
-   "category": "World",
-   "exam_angle": "Israel; Tel Aviv; Gadi Eisenkot; Benjamin Netanyahu.",
-   "source": "The Times of Israel",
-   "source_url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
-   "genuineness": "verified",
-   "outlets": [
-    "The Times of Israel",
-    "Haaretz",
-    "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-1522-03",
-   "published_ist": "2026-12-13T06:45:58+05:30",
-   "headline": "Ron Prosor Israel ke America rajdoot bane",
-   "detail": "PM Gadi Eisenkot ne Germany me rajdoot Ron Prosor ko America ke liye naya rajdoot niyukt kiya, ve Yechiel Leiter ki jagah lenge.",
-   "category": "World",
-   "exam_angle": "Israel; Ron Prosor; Gadi Eisenkot; Yechiel Leiter.",
-   "source": "Firstpost",
-   "source_url": "https://www.firstpost.com/world/diplomatic-experience-israel-appoints-ron-prosor-as-next-ambassador-to-us-after-leiters-resignation-14066308.html",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "The Times of Israel",
-    "Xinhua"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-1122-03",
-   "published_ist": "2026-12-13T05:33:49+05:30",
-   "headline": "Iran ka daava: 59va American MQ-9 giraya",
-   "detail": "IRGC ke mutabik Bushehr ke dakshin me hawai seema me ghusa drone giraya gaya; America ki taraf se turant koi jawab nahi aaya.",
-   "category": "World",
-   "exam_angle": "Iran; IRGC; MQ-9 Reaper; Bushehr; America.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Anadolu Agency",
-    "Gulf News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-0922-01",
-   "published_ist": "2026-12-13T05:10:24+05:30",
-   "headline": "Saada jail hamle me maut 57 hui",
-   "detail": "Houthi adhikariyon ke mutabik 27 ghayal hospital me hain aur aankda swatantra roop se pusht nahi hua.",
-   "category": "World",
-   "exam_angle": "Yemen; Saada; Houthi; Saudi Arabia.",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2050887",
-   "genuineness": "corroborated",
-   "outlets": [
-    "AFP",
-    "Geo News"
    ],
    "image": null,
    "image_credit": null
