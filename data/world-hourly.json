@@ -1,5 +1,5 @@
 {
- "updated_ist": "2026-12-13T13:23:57+05:30",
+ "updated_ist": "2026-12-13T14:23:20+05:30",
  "items": [
   {
    "id": "world-20261213-1222-01",
@@ -139,6 +139,24 @@
    "outlets": [
     "Xinhua",
     "South China Morning Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261213-1422-01",
+   "published_ist": "2026-12-13T07:51:00+05:30",
+   "headline": "Myanmar ne ICJ faisle par panel banaya",
+   "detail": "15-sadasya committee Rohingya genocide par 19 November ke ICJ faisle ko lagu karne ke upaay, muavza aur jaanch dekhegi.",
+   "category": "World",
+   "exam_angle": "Myanmar; Rohingya; International Court of Justice (ICJ); Genocide Convention; Gambia.",
+   "source": "Bangkok Post",
+   "source_url": "https://www.bangkokpost.com/world/3371655/myanmar-forms-panel-to-review-icjs-rohingya-genocide-ruling",
+   "genuineness": "verified",
+   "outlets": [
+    "Bangkok Post",
+    "Democratic Voice of Burma",
+    "Development Media Group"
    ],
    "image": null,
    "image_credit": null
@@ -354,6 +372,23 @@
    "image_credit": null
   },
   {
+   "id": "world-20261213-1422-02",
+   "published_ist": "2026-12-12T23:33:00+05:30",
+   "headline": "Trump-Xi G20 ke baad dinner karenge",
+   "detail": "White House ke mutabik 15 December ko Miami me chhota bilateral dinner hoga; bade elaan ki ummeed nahi, trade truce par baat ho sakti hai.",
+   "category": "World",
+   "exam_angle": "G20 Miami; Donald Trump; Xi Jinping; America-China trade truce.",
+   "source": "Channel NewsAsia",
+   "source_url": "https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "AFP"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261213-0622-03",
    "published_ist": "2026-12-12T23:24:00+05:30",
    "headline": "Trump: Zelenskyy Moscow jaakar baat karein",
@@ -385,42 +420,6 @@
     "Reuters",
     "Sportstar",
     "The Week"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-0822-03",
-   "published_ist": "2026-12-12T21:57:37+05:30",
-   "headline": "Aden coastguard HQ hamle me chaar maut",
-   "detail": "Yemeni adhikariyon ke mutabik teen drone hamle me teen log ghayal aur do laapata hue; hamla Iran hathiyaar jahaz pakde jaane ke do din baad hua.",
-   "category": "World",
-   "exam_angle": "Yemen; Aden; Houthi; coastguard.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Associated Press",
-    "Channel NewsAsia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261212-2022-01",
-   "published_ist": "2026-12-12T19:39:00+05:30",
-   "headline": "Belgium PM De Wever ne isteefa diya",
-   "detail": "Budget par paanch-dal gathbandhan me sahmati na banne par Raja Philippe ne isteefa sweekar kiya; sarkar karyavahak roop me kaam karegi.",
-   "category": "World",
-   "exam_angle": "Belgium; Brussels; Bart De Wever; King Philippe; N-VA.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AP",
-    "Xinhua"
    ],
    "image": null,
    "image_credit": null
