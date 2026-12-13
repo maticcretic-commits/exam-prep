@@ -1,6 +1,58 @@
 {
-  "updated_ist": "2026-12-13T07:23:13+05:30",
+  "updated_ist": "2026-12-13T08:23:03+05:30",
   "items": [
+    {
+      "id": "world-20261213-0822-01",
+      "published_ist": "2026-12-13T07:27:00+05:30",
+      "headline": "Trump G20 me Vietnam trade deal sign karenge",
+      "detail": "White House ke mutabik Trump Miami G20 me Vietnam ke Rashtrapati To Lam ke saath trade agreement par hastakshar karenge.",
+      "category": "World",
+      "exam_angle": "G20; Donald Trump; Vietnam; To Lam; Miami.",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "New York Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-0822-02",
+      "published_ist": "2026-12-13T02:26:44+05:30",
+      "headline": "Houthi daava: Jeddah port, pipeline par hamla",
+      "detail": "Houthi pravakta ne Saudi lakshyon par paanch operations ka daava kiya; Saudi Arabia ki taraf se turant koi tippani nahi aayi aur daava swatantra roop se pusht nahi hua.",
+      "category": "World",
+      "exam_angle": "Yemen; Houthi; Jeddah; East-West pipeline; Saudi Arabia.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/yemens-houthis-claim-attacks-jeddah-port-saudi-oil-pipeline-2026-12-12/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-0822-03",
+      "published_ist": "2026-12-12T21:57:37+05:30",
+      "headline": "Aden coastguard HQ hamle me chaar maut",
+      "detail": "Yemeni adhikariyon ke mutabik teen drone hamle me teen log ghayal aur do laapata hue; hamla Iran hathiyaar jahaz pakde jaane ke do din baad hua.",
+      "category": "World",
+      "exam_angle": "Yemen; Aden; Houthi; coastguard.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "Channel NewsAsia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261213-0722-01",
       "published_ist": "2026-12-13T06:54:23+05:30",
@@ -370,58 +422,6 @@
         "Al Jazeera",
         "AP",
         "The Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261213-0622-04",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "Trump ne funding bill par hastakshar kiye",
-      "detail": "America me sarkari shutdown tal gaya; adhiktar federal agencyon ko 19 March tak funding mili, Senate me bill 82-14 se paas hua tha.",
-      "category": "World",
-      "exam_angle": "America; continuing resolution; government shutdown; US Senate; US House.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "USA TODAY",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-2222-02",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "G20 baad Trump-Xi dinner hoga",
-      "detail": "Miami G20 ke aakhiri din Mangalvaar raat Trump, Xi Jinping ke liye chhota dwipakshiya dinner rakhenge; 10 January ko khatm hone wale vyapar yuddh-viraam par baat sambhav hai.",
-      "category": "World",
-      "exam_angle": "G20 Summit Miami; Donald Trump; Xi Jinping; US-China trade truce.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "The Tribune"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-2122-02",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "EU ne Zelenskyy ko Brussels bulaya",
-      "detail": "European Council adhyaksh Antonio Costa ne Zelenskyy ko 17 December ko Brussels me Ursula von der Leyen ke saath baithak ke liye bulaya aur holiday truce ko kootniti ka mauka kaha.",
-      "category": "World",
-      "exam_angle": "EU-Ukraine; Antonio Costa; Ursula von der Leyen; Brussels baithak 17 December.",
-      "source": "Kyiv Post",
-      "source_url": "https://www.kyivpost.com/post/92798",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Kyiv Post",
-        "WION"
       ],
       "image": null,
       "image_credit": null
