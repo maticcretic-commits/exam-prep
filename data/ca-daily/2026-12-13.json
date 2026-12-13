@@ -212,6 +212,76 @@
     ],
     "answer_index": 0
    }
+  },
+  {
+   "episode": 235,
+   "video_hi": "sKUuZD1MXeg",
+   "video_hinglish": "sKUuZD1MXeg",
+   "capsules": [
+    {
+     "id": "ca-ep235-s1",
+     "headline_hi": "Kohli ka 56va ODI shatak, record toota",
+     "headline_hinglish": "Kohli ka 56va ODI shatak, record toota",
+     "detail_hi": "Sri Lanka ke khilaf 136 run, List A mein 61 shatak, Tendulkar peeche.",
+     "detail_hinglish": "Sri Lanka ke khilaf 136 run, List A mein 61 shatak, Tendulkar peeche.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep235-s2",
+     "headline_hi": "Dissanayake Gantantra Diwas 2027 ke mukhya atithi",
+     "headline_hinglish": "Dissanayake Gantantra Diwas 2027 ke mukhya atithi",
+     "detail_hi": "Sri Lanka ke Rashtrapati ne Bharat ka nyota sweekar kiya.",
+     "detail_hinglish": "Sri Lanka ke Rashtrapati ne Bharat ka nyota sweekar kiya.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep235-s3",
+     "headline_hi": "Mumbai 3.0: Raigad Pen City shuru",
+     "headline_hinglish": "Mumbai 3.0: Raigad Pen City shuru",
+     "detail_hi": "9 arab dollar nivesh, 2 lakh naukriyon ka lakshya, PPP model.",
+     "detail_hinglish": "9 arab dollar nivesh, 2 lakh naukriyon ka lakshya, PPP model.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep235-s4",
+     "headline_hi": "Bengal mein UCC par janata ki raay",
+     "headline_hinglish": "Bengal mein UCC par janata ki raay",
+     "detail_hi": "Portal par 37 sawal, 14 January tak sujhav diye ja sakte hain.",
+     "detail_hinglish": "Portal par 37 sawal, 14 January tak sujhav diye ja sakte hain.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep235-s5",
+     "headline_hi": "Manipur mahilaon ke liye 350 crore yojana",
+     "headline_hinglish": "Manipur mahilaon ke liye 350 crore yojana",
+     "detail_hi": "36 samudayon ki mahilaon ko madad aur bina byaaj karz milega.",
+     "detail_hinglish": "36 samudayon ki mahilaon ko madad aur bina byaaj karz milega.",
+     "category_hi": "Society",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep235-mcq",
+    "q_hi": "Kohli ke List A shatak ab kitne ho gaye hain?",
+    "q_hinglish": "Kohli ke List A shatak ab kitne ho gaye hain?",
+    "options_hi": [
+     "56",
+     "60",
+     "61",
+     "87"
+    ],
+    "options_hinglish": [
+     "56",
+     "60",
+     "61",
+     "87"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
