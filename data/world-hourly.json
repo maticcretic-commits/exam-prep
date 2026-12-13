@@ -1,6 +1,43 @@
 {
- "updated_ist": "2026-12-13T19:24:18+05:30",
+ "updated_ist": "2026-12-13T20:23:16+05:30",
  "items": [
+  {
+   "id": "world-20261213-2022-01",
+   "published_ist": "2026-12-13T20:06:47+05:30",
+   "headline": "Aleppo: ISIS hamle me Syrian jawan mara",
+   "detail": "Al-Maysar ilaake me ISIS thikane par chhaape ke dauraan ek aatankwadi ne khud ko uda liya, jisme Special Tasks Forces ka ek jawan mara gaya.",
+   "category": "World",
+   "exam_angle": "Syria; Aleppo; Islamic State; SANA.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/syrian-security-force-member-killed-operation-against-islamic-state-aleppo-2026-12-13/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Anadolu Agency",
+    "SANA"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261213-2022-02",
+   "published_ist": "2026-12-13T19:43:37+05:30",
+   "headline": "Israel: 7 October hamle ki rajya jaanch hogi",
+   "detail": "PM Eisenkot ne kaha cabinet somvaar ko State Commission of Inquiry manzoor karega; sadasya Supreme Court adhyaksh chunenge.",
+   "category": "World",
+   "exam_angle": "Israel; Gadi Eisenkot; 7 October 2023; State Commission of Inquiry.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "The Times of Israel",
+    "Haaretz",
+    "The Jerusalem Post"
+   ],
+   "image": "../images/world/world-20261213-2022-02.jpg",
+   "image_credit": "Al Jazeera"
+  },
   {
    "id": "world-20261213-1822-01",
    "published_ist": "2026-12-13T17:40:34+05:30",
@@ -387,41 +424,6 @@
    "outlets": [
     "AFP",
     "Geo News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-1522-04",
-   "published_ist": "2026-12-13T02:48:37+05:30",
-   "headline": "Shimada ne Grand Prix Final jeeta, Japan sweep",
-   "detail": "Chongqing me 18 saal ki Mao Shimada ne 247.42 ank se khitab jeeta, Ami Nakai dusri aur Mone Chiba teesri rahi.",
-   "category": "World",
-   "exam_angle": "ISU Grand Prix Final; Mao Shimada; Chongqing; figure skating.",
-   "source": "The Japan Times",
-   "source_url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/",
-   "genuineness": "verified",
-   "outlets": [
-    "Associated Press",
-    "Reuters",
-    "The Japan Times"
-   ],
-   "image": "../images/world/world-20261213-1522-04.jpg",
-   "image_credit": "The Japan Times"
-  },
-  {
-   "id": "world-20261213-0722-02",
-   "published_ist": "2026-12-13T02:44:53+05:30",
-   "headline": "Peru Senate ne REINFO yojana band ki",
-   "detail": "Senate ne 40-13 vote se informal mining formalization programme REINFO ko 31 December ko band karne ka prastav paas kiya; yogya khaan-mazdooron ko 2027 ke ant tak samay milega.",
-   "category": "World",
-   "exam_angle": "Peru; REINFO; Keiko Fujimori; informal mining.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/americas/peruvian-senate-votes-end-informal-mining-scheme-despite-protests-2026-12-12/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Razon y Saber"
    ],
    "image": null,
    "image_credit": null
