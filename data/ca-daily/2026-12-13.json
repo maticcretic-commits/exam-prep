@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 233,
+   "video_hi": "08yHT2bCSuc",
+   "video_hinglish": "08yHT2bCSuc",
+   "capsules": [
+    {
+     "id": "ca-ep233-s1",
+     "headline_hi": "Mahila arakshan kanoon ko Rashtrapati manjuri",
+     "headline_hinglish": "Mahila arakshan kanoon ko Rashtrapati manjuri",
+     "detail_hi": "107va samvidhan sanshodhan, delimitation ke baad 33% seat mahilaon ko.",
+     "detail_hinglish": "107va samvidhan sanshodhan, delimitation ke baad 33% seat mahilaon ko.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep233-s2",
+     "headline_hi": "30 saal purana Ganga samjhauta khatm",
+     "headline_hinglish": "30 saal purana Ganga samjhauta khatm",
+     "detail_hi": "Bharat-Bangladesh samjhauta 12 December ko samapt, naya samjhauta nahi bana.",
+     "detail_hinglish": "Bharat-Bangladesh samjhauta 12 December ko samapt, naya samjhauta nahi bana.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep233-s3",
+     "headline_hi": "RBI ne 36 NBFC registration radd kiye",
+     "headline_hinglish": "RBI ne 36 NBFC registration radd kiye",
+     "detail_hi": "26 Kolkata ki companiyan, ab ve vittiya karobar nahi kar sakengi.",
+     "detail_hinglish": "26 Kolkata ki companiyan, ab ve vittiya karobar nahi kar sakengi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep233-s4",
+     "headline_hi": "Messaging apps par SIM binding niyam",
+     "headline_hinglish": "Messaging apps par SIM binding niyam",
+     "detail_hi": "1 January 2027 se naye account sirf SIM binding ke saath banenge.",
+     "detail_hinglish": "1 January 2027 se naye account sirf SIM binding ke saath banenge.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep233-s5",
+     "headline_hi": "Bharat ne Hockey5s World Cup double jeeta",
+     "headline_hinglish": "Bharat ne Hockey5s World Cup double jeeta",
+     "detail_hi": "Cairo mein mahila team 3-2, purush team 8-5 se champion bani.",
+     "detail_hinglish": "Cairo mein mahila team 3-2, purush team 8-5 se champion bani.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep233-mcq",
+    "q_hi": "Ganga samjhauta kis barrage par paani bantware ke liye tha?",
+    "q_hinglish": "Ganga samjhauta kis barrage par paani bantware ke liye tha?",
+    "options_hi": [
+     "Bhakra",
+     "Hirakud",
+     "Farakka",
+     "Tehri"
+    ],
+    "options_hinglish": [
+     "Bhakra",
+     "Hirakud",
+     "Farakka",
+     "Tehri"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
