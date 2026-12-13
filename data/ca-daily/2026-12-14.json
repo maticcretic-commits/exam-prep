@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-14",
+ "date_hi": "14 December 2026",
+ "date_en": "14 December 2026",
+ "episodes": [
+  {
+   "episode": 236,
+   "video_hi": "BbBbw5QVBkQ",
+   "video_hinglish": "BbBbw5QVBkQ",
+   "capsules": [
+    {
+     "id": "ca-ep236-s1",
+     "headline_hi": "Bharat Canada CEPA: 50 arab dollar lakshya",
+     "headline_hinglish": "Bharat Canada CEPA: 50 arab dollar lakshya",
+     "detail_hi": "2030 tak vyapar 50 arab dollar, Canada 97.77% tariff line par duty khatm karega.",
+     "detail_hinglish": "2030 tak vyapar 50 arab dollar, Canada 97.77% tariff line par duty khatm karega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep236-s2",
+     "headline_hi": "Assam kisaan: 20% dekar karz-mukt",
+     "headline_hinglish": "Assam kisaan: 20% dekar karz-mukt",
+     "detail_hi": "Ek lakh tak KCC karz par sirf 20% dijiye, aapke kharche par seedha asar padega.",
+     "detail_hinglish": "Ek lakh tak KCC karz par sirf 20% dijiye, aapke kharche par seedha asar padega.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    },
+    {
+     "id": "ca-ep236-s3",
+     "headline_hi": "UP Kamal Yojana: 3 crore mahilayein",
+     "headline_hinglish": "UP Kamal Yojana: 3 crore mahilayein",
+     "detail_hi": "20,000 rupaye madad aur 10 lakh tak bina byaaj karz milega.",
+     "detail_hinglish": "20,000 rupaye madad aur 10 lakh tak bina byaaj karz milega.",
+     "category_hi": "Society",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep236-s4",
+     "headline_hi": "Railway: 12,000 non-AC coach banenge",
+     "headline_hinglish": "Railway: 12,000 non-AC coach banenge",
+     "detail_hi": "Sleeper aur general yatriyon ki waiting list ghatane ka plan hai.",
+     "detail_hinglish": "Sleeper aur general yatriyon ki waiting list ghatane ka plan hai.",
+     "category_hi": "Transport",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep236-s5",
+     "headline_hi": "Sansad hamla: 25 saal, shahidon ko naman",
+     "headline_hinglish": "Sansad hamla: 25 saal, shahidon ko naman",
+     "detail_hi": "Rashtrapati Murmu aur PM Modi ne 2001 ke shahidon ko shraddhanjali di.",
+     "detail_hinglish": "Rashtrapati Murmu aur PM Modi ne 2001 ke shahidon ko shraddhanjali di.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep236-mcq",
+    "q_hi": "Assam mein KCC karz-mukti ke liye kitne percent dene honge?",
+    "q_hinglish": "Assam mein KCC karz-mukti ke liye kitne percent dene honge?",
+    "options_hi": [
+     "10%",
+     "20%",
+     "50%",
+     "80%"
+    ],
+    "options_hinglish": [
+     "10%",
+     "20%",
+     "50%",
+     "80%"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
