@@ -781,5 +781,58 @@
   ],
   "image": "../images/world/world-20261213-2122-04.jpg",
   "image_credit": "Al Jazeera"
+ },
+ {
+  "id": "world-20261213-2222-01",
+  "published_ist": "2026-12-13T21:15:38+05:30",
+  "headline": "Vietnam American samaan par tariff zero karega",
+  "detail": "USTR Jamieson Greer ne kaha Vietnam sabhi American industrial samaan par tariff zero aur lagbhag sabhi krishi samaan par shulk khatm karega; deal somvaar ko G20 me sign hogi.",
+  "category": "World",
+  "exam_angle": "Vietnam; America; tariff; G20 Miami; Jamieson Greer.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "GMA Network"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261213-2222-02",
+  "published_ist": "2026-12-13T21:20:00+05:30",
+  "headline": "Iran ka daava: Hormuz me 5 tanker takraye",
+  "detail": "IRGC ke mutabik Ravivaar subah se paanch tanker naval mine se takrakar aag pakde; is daave ki swatantra pushti nahi hui hai.",
+  "category": "World",
+  "exam_angle": "Strait of Hormuz; IRGC; naval mine; Qeshm Island; Ghannam Island.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera",
+   "Anadolu Agency"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261213-2222-03",
+  "published_ist": "2026-12-13T15:38:22+05:30",
+  "headline": "Japan ka record 66.3 trillion yen raksha budget",
+  "detail": "PM Takaichi ne 2027 se paanch saal me 66.3 trillion yen ($411 arab) raksha kharch manzoor kiya; America ne ise protsahit karne wala kadam kaha.",
+  "category": "World",
+  "exam_angle": "Japan; Sanae Takaichi; raksha budget; GDP ka 3%; fiscal 2027.",
+  "source": "The Japan Times",
+  "source_url": "https://www.japantimes.co.jp/news/2026/12/12/japan/politics/japan-defense-spending-us-reaction/",
+  "genuineness": "verified",
+  "outlets": [
+   "The Japan Times",
+   "Chosun Ilbo",
+   "The Wall Street Journal"
+  ],
+  "image": "../images/world/world-20261213-2222-03.jpg",
+  "image_credit": "The Japan Times"
  }
 ]
