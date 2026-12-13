@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 234,
+   "video_hi": "VoBCgFqy80Q",
+   "video_hinglish": "VoBCgFqy80Q",
+   "capsules": [
+    {
+     "id": "ca-ep234-s1",
+     "headline_hi": "Madhya Pradesh UCC wala chautha rajya bana",
+     "headline_hinglish": "Madhya Pradesh UCC wala chautha rajya bana",
+     "detail_hi": "Rashtrapati manjuri mili, Uttarakhand, Gujarat, Assam ke baad MP chautha.",
+     "detail_hinglish": "Rashtrapati manjuri mili, Uttarakhand, Gujarat, Assam ke baad MP chautha.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep234-s2",
+     "headline_hi": "Poorvottar ko 99,135 pakke ghar manzoor",
+     "headline_hinglish": "Poorvottar ko 99,135 pakke ghar manzoor",
+     "detail_hi": "Chhah rajyon ke liye 1,288 crore, Meghalaya mein sadkein aur pul bhi.",
+     "detail_hinglish": "Chhah rajyon ke liye 1,288 crore, Meghalaya mein sadkein aur pul bhi.",
+     "category_hi": "Society",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep234-s3",
+     "headline_hi": "Sadak haadson mein 1.84 lakh mautein",
+     "headline_hinglish": "Sadak haadson mein 1.84 lakh mautein",
+     "detail_hi": "2025 mein record mautein, pichhle saal se 4.3 pratishat zyada.",
+     "detail_hinglish": "2025 mein record mautein, pichhle saal se 4.3 pratishat zyada.",
+     "category_hi": "Report",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep234-s4",
+     "headline_hi": "Sindarov ne Gukesh ko harakar vishwa khitab jeeta",
+     "headline_hinglish": "Sindarov ne Gukesh ko harakar vishwa khitab jeeta",
+     "detail_hi": "Geneva mein Uzbekistan ke Sindarov 7.5-5.5 se champion bane.",
+     "detail_hinglish": "Geneva mein Uzbekistan ke Sindarov 7.5-5.5 se champion bane.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep234-s5",
+     "headline_hi": "IRFC ko Maharatna ka darja mila",
+     "headline_hinglish": "IRFC ko Maharatna ka darja mila",
+     "detail_hi": "Bharat ki 15vi Maharatna company, Railway Mantralaya ki pehli.",
+     "detail_hinglish": "Bharat ki 15vi Maharatna company, Railway Mantralaya ki pehli.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep234-mcq",
+    "q_hi": "IRFC Bharat ki kaun si Maharatna company bani hai?",
+    "q_hinglish": "IRFC Bharat ki kaun si Maharatna company bani hai?",
+    "options_hi": [
+     "15vi",
+     "12vi",
+     "13vi",
+     "14vi"
+    ],
+    "options_hinglish": [
+     "15vi",
+     "12vi",
+     "13vi",
+     "14vi"
+    ],
+    "answer_index": 0
+   }
   }
  ]
 }
