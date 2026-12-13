@@ -670,5 +670,42 @@
   ],
   "image": null,
   "image_credit": null
+ },
+ {
+  "id": "world-20261213-2022-01",
+  "published_ist": "2026-12-13T20:06:47+05:30",
+  "headline": "Aleppo: ISIS hamle me Syrian jawan mara",
+  "detail": "Al-Maysar ilaake me ISIS thikane par chhaape ke dauraan ek aatankwadi ne khud ko uda liya, jisme Special Tasks Forces ka ek jawan mara gaya.",
+  "category": "World",
+  "exam_angle": "Syria; Aleppo; Islamic State; SANA.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/middle-east/syrian-security-force-member-killed-operation-against-islamic-state-aleppo-2026-12-13/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Anadolu Agency",
+   "SANA"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261213-2022-02",
+  "published_ist": "2026-12-13T19:43:37+05:30",
+  "headline": "Israel: 7 October hamle ki rajya jaanch hogi",
+  "detail": "PM Eisenkot ne kaha cabinet somvaar ko State Commission of Inquiry manzoor karega; sadasya Supreme Court adhyaksh chunenge.",
+  "category": "World",
+  "exam_angle": "Israel; Gadi Eisenkot; 7 October 2023; State Commission of Inquiry.",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
+  "genuineness": "verified",
+  "outlets": [
+   "Al Jazeera",
+   "The Times of Israel",
+   "Haaretz",
+   "The Jerusalem Post"
+  ],
+  "image": "../images/world/world-20261213-2022-02.jpg",
+  "image_credit": "Al Jazeera"
  }
 ]
