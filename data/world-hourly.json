@@ -1,6 +1,59 @@
 {
-  "updated_ist": "2026-12-13T09:23:04+05:30",
+  "updated_ist": "2026-12-13T10:23:16+05:30",
   "items": [
+    {
+      "id": "world-20261213-1022-01",
+      "published_ist": "2026-12-13T08:39:00+05:30",
+      "headline": "Airline data breach: 5.75 lakh yatri prabhavit",
+      "detail": "Ryanair-Jet2 ke APEXX breach me 5.75 lakh se zyada yatriyon ka data chori hua; Virgin Atlantic ke lagbhag 100 grahak bhi prabhavit hue.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times",
+        "Economic Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1022-02",
+      "published_ist": "2026-12-13T08:16:00+05:30",
+      "headline": "Putin G20 me Zoom se judenge",
+      "detail": "Trump ne kaha Putin Miami G20 me door se judenge, Lavrov Florida jayenge; Zelenskyy ko bulaya nahi gaya.",
+      "category": "World",
+      "exam_angle": "G20; Vladimir Putin; Donald Trump; Miami; Sergey Lavrov.",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/trump-says-putin-to-join-g20-summit-virtually-rules-out-zelenskys-participation-14066324.html",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "New York Post",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1022-03",
+      "published_ist": "2026-12-13T08:06:00+05:30",
+      "headline": "Xi Jinping G20 ke liye Miami rawana",
+      "detail": "Xi Trump ke bulave par 21ve G20 shikhar sammelan ke liye Beijing se rawana hue; Wang Yi bhi saath hain.",
+      "category": "World",
+      "exam_angle": "G20; Xi Jinping; Miami; Wang Yi.",
+      "source": "Xinhua",
+      "source_url": "https://english.news.cn/20261213/3440b5875afc4369abbb13977f654e83/c.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Xinhua",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261213-0822-01",
       "published_ist": "2026-12-13T07:27:00+05:30",
@@ -367,58 +420,6 @@
       "outlets": [
         "Associated Press",
         "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1522-01",
-      "published_ist": "2026-12-12T14:17:00+05:30",
-      "headline": "Serbia dhamaka: 700 ghayal, mautein pusht",
-      "detail": "Belgrade ke paas Prva Iskra raksha factory me dhamake me lagbhag 700 log ghayal hue aur kuch mauton ki pushti hui, jinme ek agnishaman karmi bhi tha, adhikari Luka Causic ne kaha.",
-      "category": "World",
-      "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra; explosives factory; Luka Causic.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/explosion-serbia-defence-facility-injures-700-official-says-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Channel News Asia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1822-02",
-      "published_ist": "2026-12-12T13:51:00+05:30",
-      "headline": "Costa Rica ne 40 tonne drugs America bheje",
-      "detail": "Costa Rica ne Shukravaar lagbhag 40 tonne jabt cocaine aur marijuana America ko nasht karne ke liye diye; 2026 me kul 82.5 tonne jabti desh ka record hai, OIJ ne kaha.",
-      "category": "World",
-      "exam_angle": "Costa Rica; OIJ; Michael Soto; cocaine; drug trafficking.",
-      "source": "WION",
-      "source_url": "https://www.wionews.com/world/live-blog-latest-news-today-live-updates-1797053240838",
-      "genuineness": "corroborated",
-      "outlets": [
-        "WION",
-        "La Nación"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261213-0922-03",
-      "published_ist": "2026-12-12T12:51:53+05:30",
-      "headline": "Beirut me Hezbollah pradarshan 12va din",
-      "detail": "Hamra Street par sainkadon samarthak jute; samooh ko nirastra karne ke sarkari faisle ke khilaf virodh jaari hai.",
-      "category": "World",
-      "exam_angle": "Lebanon; Beirut; Hezbollah; Joseph Aoun; Nawaf Salam.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Al Jazeera",
-        "AFP"
       ],
       "image": null,
       "image_credit": null
