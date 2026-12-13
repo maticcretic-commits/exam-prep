@@ -1,6 +1,41 @@
 {
-  "updated_ist": "2026-12-13T06:23:20+05:30",
+  "updated_ist": "2026-12-13T07:23:13+05:30",
   "items": [
+    {
+      "id": "world-20261213-0722-01",
+      "published_ist": "2026-12-13T06:54:23+05:30",
+      "headline": "Tel Aviv pradarshan: 30 giraftaar, 5 ghayal",
+      "detail": "Eisenkot sarkar ke paksh aur khilaf hazaron log utre; Ayalon highway paanch ghante band raha aur paanch policekarmi ghayal hue.",
+      "category": "World",
+      "exam_angle": "Israel; Tel Aviv; Gadi Eisenkot; Benjamin Netanyahu.",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+      "genuineness": "verified",
+      "outlets": [
+        "The Times of Israel",
+        "Haaretz",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-0722-02",
+      "published_ist": "2026-12-13T02:44:53+05:30",
+      "headline": "Peru Senate ne REINFO yojana band ki",
+      "detail": "Senate ne 40-13 vote se informal mining formalization programme REINFO ko 31 December ko band karne ka prastav paas kiya; yogya khaan-mazdooron ko 2027 ke ant tak samay milega.",
+      "category": "World",
+      "exam_angle": "Peru; REINFO; Keiko Fujimori; informal mining.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/peruvian-senate-votes-end-informal-mining-scheme-despite-protests-2026-12-12/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Razon y Saber"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261213-0622-01",
       "published_ist": "2026-12-13T02:37:00+05:30",
@@ -163,6 +198,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261213-0722-03",
+      "published_ist": "2026-12-12T17:10:51+05:30",
+      "headline": "Puigdemont nau saal baad Spain laute",
+      "detail": "Supreme Court ke amnesty faisle ke baad Catalan neta Carles Puigdemont Barcelona laute; ve 17 December ko nayi swatantrata yojana rakhenge.",
+      "category": "World",
+      "exam_angle": "Spain; Catalonia; Carles Puigdemont; amnesty law.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261212-2122-01",
       "published_ist": "2026-12-12T17:09:00+05:30",
       "headline": "Zaporizhzhia bus hamlo me 27 maut",
@@ -286,6 +339,42 @@
       "image_credit": null
     },
     {
+      "id": "world-20261213-0722-04",
+      "published_ist": "2026-12-12T12:00:00+05:30",
+      "headline": "Haiti me gang hinsa se hazaron visthapit",
+      "detail": "Port-au-Prince ke Carrefour ilaake se logon ko naavon se nikala gaya; UN ke mutabik 1-9 December ke beech 2,800 se zyada log visthapit hue.",
+      "category": "World",
+      "exam_angle": "Haiti; Port-au-Prince; Carrefour; El Salvador troops.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/haitians-fleeing-gang-violence-ferried-safety-fighting-displaces-thousands-2026-12-13/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "AP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-0722-05",
+      "published_ist": "2026-12-12T12:00:00+05:30",
+      "headline": "Germany me AfD ke khilaf bade pradarshan",
+      "detail": "Ayojakon ke mutabik Saxony-Anhalt me AfD premier banne ke baad 40 se zyada shahron me lagbhag 1,30,000 logon ne pradarshan kiya.",
+      "category": "World",
+      "exam_angle": "Germany; AfD; Saxony-Anhalt; Ulrich Siegmund.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "AP",
+        "The Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261213-0622-04",
       "published_ist": "2026-12-12T12:00:00+05:30",
       "headline": "Trump ne funding bill par hastakshar kiye",
@@ -333,95 +422,6 @@
       "outlets": [
         "Kyiv Post",
         "WION"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1922-04",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "Mangione ko umr qaid maangi gayi",
-      "detail": "America ke sanghiya abhiyojakon ne UnitedHealthcare CEO Brian Thompson ki hatya ko aatankwaad jaisa batakar Luigi Mangione ko umr qaid ki saza maangi; faisla 18 December ko sunaya jayega.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-prosecutors-seek-life-sentence-6711801",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Associated Press"
-      ],
-      "image": "../images/world/world-20261212-1922-04.jpg",
-      "image_credit": "Channel NewsAsia"
-    },
-    {
-      "id": "world-20261212-1722-01",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "America me Shen Yun daftar par chhaapa",
-      "detail": "Homeland Security adhikariyon ne New York ke Dragon Springs parisar ki talaashi li; Falun Gong se jude is nritya samuh ke vakil ne kaha abhi koi aarop saamne nahi aaya.",
-      "category": "World",
-      "exam_angle": "America; Shen Yun; Falun Gong; Dragon Springs; Homeland Security.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "The New York Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1622-01",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "Malaysia ki China-backed rail link shuru",
-      "detail": "18 billion dollar ki 665 km East Coast Rail Link ne Shanivaar operations shuru kiye; Gombak se Kota Bharu ka safar sadak ke 7 ghante ke badle lagbhag 4 ghante lagega.",
-      "category": "World",
-      "exam_angle": "Malaysia; East Coast Rail Link; ECRL; China; Belt and Road; Anwar Ibrahim; Kota Bharu.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/once-cancelled-malaysias-18-billion-china-backed-rail-link-takes-maiden-trip-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Malay Mail",
-        "Bernama",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1622-02",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "FIA: Russia Ukraine daftar band kare",
-      "detail": "FIA ne Russian Automobile Federation ko Ukraine me apne daftar teen mahine me band karne ko kaha, kyunki unki maujudgi FIA niyamon ka ullanghan hai.",
-      "category": "World",
-      "exam_angle": "FIA; Russian Automobile Federation; Ukraine; Crimea; Donetsk; Zaporizhzhia.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/sports/formula1/fia-orders-russian-automobile-federation-close-offices-ukraine-2026-12-12/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "BBC Sport"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1522-02",
-      "published_ist": "2026-12-12T12:00:00+05:30",
-      "headline": "Japan me Punch bandar ko shraddhanjali",
-      "detail": "Tokyo ke paas Ichikawa City Zoo me Shanivaar prashansakon ne phool chadha kar Punch ko yaad kiya; 1 saal 4 mahine ka ye Japanese macaque Shukravaar aant ke sankraman ke ilaaj ke dauraan mar gaya tha.",
-      "category": "World",
-      "exam_angle": "Japan; Ichikawa City Zoo; Punch; Japanese macaque.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/japan-fans-mourn-death-punch-lonely-monkey-with-flowers-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Japan Times",
-        "People"
       ],
       "image": null,
       "image_credit": null
