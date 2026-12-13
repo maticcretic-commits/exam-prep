@@ -1,6 +1,23 @@
 {
-  "updated_ist": "2026-12-13T11:23:12+05:30",
+  "updated_ist": "2026-12-13T12:22:52+05:30",
   "items": [
+    {
+      "id": "world-20261213-1222-01",
+      "published_ist": "2026-12-13T12:08:55+05:30",
+      "headline": "Kingdom Holding Riyad Bank me 17% legi",
+      "detail": "Saudi Kingdom Holding ne PIF se Riyad Bank ke 68 crore share 14.3 arab riyal ($3.8 arab) me lene ke liye gair-bandhankari samjhauta kiya.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Public Investment Fund (PIF); Riyad Bank; Kingdom Holding.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-firm-kingdom-holding-plans-buy-17-stake-riyad-bank-38-billion-2026-12-13/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Argaam"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261213-1122-01",
       "published_ist": "2026-12-13T10:06:46+05:30",
@@ -86,6 +103,24 @@
       "outlets": [
         "Xinhua",
         "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1222-02",
+      "published_ist": "2026-12-13T07:50:00+05:30",
+      "headline": "Vance: globalism ka daur khatm",
+      "detail": "G20 se pehle Miami me JD Vance ne American CEOs se naukriyan desh me rakhne aur karmachariyon ko munafe me hissa dene ko kaha.",
+      "category": "World",
+      "exam_angle": "G20 Summit Miami; JD Vance; America; globalisation.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/vance-tells-us-executives-at-g20-era-of-globalism-is-over/article71809900.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "USA TODAY",
+        "Economic Times"
       ],
       "image": null,
       "image_credit": null
@@ -225,6 +260,23 @@
       "outlets": [
         "AFP",
         "Washington Examiner"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1222-03",
+      "published_ist": "2026-12-13T00:00:00+05:30",
+      "headline": "Milwaukee masjid hamle baad Lang hirasat me",
+      "detail": "Masjid ke bahar goli-bari ke agle din takraav ke baad Jake Lang aur paanch saathiyon ko police ne hirasat me liya; truck se ek adhikari ghayal hua.",
+      "category": "World",
+      "exam_angle": "America; Milwaukee; Jake Lang.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/right-wing-firebrand-lang-detained-after-fleeing-riot-site-deadly-shooting-2026-12-13/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Milwaukee Journal Sentinel"
       ],
       "image": null,
       "image_credit": null
@@ -371,60 +423,6 @@
       ],
       "image": "../images/world/world-20261212-1822-01.jpg",
       "image_credit": "Channel NewsAsia"
-    },
-    {
-      "id": "world-20261212-2022-03",
-      "published_ist": "2026-12-12T17:34:00+05:30",
-      "headline": "Schwesig SPD saha-neta ke liye namit",
-      "detail": "Germany ki SPD ne Manuela Schwesig ko sarvasammati se saha-neta pad ke liye namit kiya; unhe saathi neta chunne ki zimmedari di gayi hai.",
-      "category": "World",
-      "exam_angle": "Germany; SPD; Manuela Schwesig; Lars Klingbeil; Mecklenburg-Western Pomerania.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/eastern-german-state-premier-nominated-lead-struggling-centre-left-spd-2026-12-12/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "dpa",
-        "EFE"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261213-0722-03",
-      "published_ist": "2026-12-12T17:10:51+05:30",
-      "headline": "Puigdemont nau saal baad Spain laute",
-      "detail": "Supreme Court ke amnesty faisle ke baad Catalan neta Carles Puigdemont Barcelona laute; ve 17 December ko nayi swatantrata yojana rakhenge.",
-      "category": "World",
-      "exam_angle": "Spain; Catalonia; Carles Puigdemont; amnesty law.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "AP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-2122-01",
-      "published_ist": "2026-12-12T17:09:00+05:30",
-      "headline": "Zaporizhzhia bus hamlo me 27 maut",
-      "detail": "11 December ko minibus aur municipal bus par Russian hamlo me marne walon ki sankhya badhkar 27 ho gayi, jisme ek baccha bhi hai; 50 log ghayal hue.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia; nagrik bus hamle.",
-      "source": "The New Voice of Ukraine",
-      "source_url": "https://english.nv.ua/russian-war/death-toll-from-russian-strikes-on-zaporizhzhia-minibus-and-bus-rises-50667487.html",
-      "genuineness": "verified",
-      "outlets": [
-        "The New Voice of Ukraine",
-        "AFP",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ]
 }
