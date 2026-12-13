@@ -1,6 +1,41 @@
 {
-  "updated_ist": "2026-12-13T16:23:10+05:30",
+  "updated_ist": "2026-12-13T17:23:43+05:30",
   "items": [
+    {
+      "id": "world-20261213-1722-01",
+      "published_ist": "2026-12-13T16:14:51+05:30",
+      "headline": "Serbia dhamaka: maut 13, shok teen din",
+      "detail": "Baric factory ke paas gharon se do aur laash mili; 1,700 se zyada ghayal hain, poora kasba khaali karaya gaya aur jaanch jaari hai.",
+      "category": "World",
+      "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra factory.",
+      "source": "The New Indian Express",
+      "source_url": "https://www.newindianexpress.com/amp/story/world/2026/Dec/13/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1722-02",
+      "published_ist": "2026-12-13T15:18:51+05:30",
+      "headline": "Transdniestria me naye neta ke liye voting",
+      "detail": "Moldova ke is alagavvadi kshetra me do ummeedvaar maidan me hain; Moldova ne kaha woh nateeje ko manyata nahi dega.",
+      "category": "World",
+      "exam_angle": "Moldova; Transdniestria; Dniestr nadi; Russia.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Izvestia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261213-1622-01",
       "published_ist": "2026-12-13T14:31:24+05:30",
@@ -387,41 +422,6 @@
       "outlets": [
         "Reuters",
         "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261213-1322-02",
-      "published_ist": "2026-12-13T02:25:33+05:30",
-      "headline": "Rome me Meloni-virodhi pradarshan me jhadp",
-      "detail": "Mehangai aur Meloni sarkar ke khilaf march me police ne water cannon chalaya; 8 policekarmi ghayal hue aur kam se kam 2 log hirasat me liye gaye.",
-      "category": "World",
-      "exam_angle": "Italy; Giorgia Meloni; Colosseum, Rome.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "ANSA",
-        "La Repubblica"
-      ],
-      "image": "../images/world/world-20261213-1322-02.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261213-0922-02",
-      "published_ist": "2026-12-13T01:38:00+05:30",
-      "headline": "NYC chef parivar ko $12 million mile",
-      "detail": "Jacky Liang Jie Cai ke parivar ke GoFundMe me lagbhag 1.6 lakh daan se $12.2 million jama hue.",
-      "category": "World",
-      "exam_angle": "New York; Jacky Liang Jie Cai; GoFundMe.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/chinese-chef-fundraiser-subway-12-million-6712421",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Washington Examiner"
       ],
       "image": null,
       "image_credit": null
