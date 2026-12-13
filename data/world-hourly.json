@@ -1,6 +1,41 @@
 {
- "updated_ist": "2026-12-13T21:23:41+05:30",
+ "updated_ist": "2026-12-13T22:23:45+05:30",
  "items": [
+  {
+   "id": "world-20261213-2222-02",
+   "published_ist": "2026-12-13T21:20:00+05:30",
+   "headline": "Iran ka daava: Hormuz me 5 tanker takraye",
+   "detail": "IRGC ke mutabik Ravivaar subah se paanch tanker naval mine se takrakar aag pakde; is daave ki swatantra pushti nahi hui hai.",
+   "category": "World",
+   "exam_angle": "Strait of Hormuz; IRGC; naval mine; Qeshm Island; Ghannam Island.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Anadolu Agency"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261213-2222-01",
+   "published_ist": "2026-12-13T21:15:38+05:30",
+   "headline": "Vietnam American samaan par tariff zero karega",
+   "detail": "USTR Jamieson Greer ne kaha Vietnam sabhi American industrial samaan par tariff zero aur lagbhag sabhi krishi samaan par shulk khatm karega; deal somvaar ko G20 me sign hogi.",
+   "category": "World",
+   "exam_angle": "Vietnam; America; tariff; G20 Miami; Jamieson Greer.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "GMA Network"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261213-2022-01",
    "published_ist": "2026-12-13T20:06:47+05:30",
@@ -109,6 +144,24 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261213-2222-03",
+   "published_ist": "2026-12-13T15:38:22+05:30",
+   "headline": "Japan ka record 66.3 trillion yen raksha budget",
+   "detail": "PM Takaichi ne 2027 se paanch saal me 66.3 trillion yen ($411 arab) raksha kharch manzoor kiya; America ne ise protsahit karne wala kadam kaha.",
+   "category": "World",
+   "exam_angle": "Japan; Sanae Takaichi; raksha budget; GDP ka 3%; fiscal 2027.",
+   "source": "The Japan Times",
+   "source_url": "https://www.japantimes.co.jp/news/2026/12/12/japan/politics/japan-defense-spending-us-reaction/",
+   "genuineness": "verified",
+   "outlets": [
+    "The Japan Times",
+    "Chosun Ilbo",
+    "The Wall Street Journal"
+   ],
+   "image": "../images/world/world-20261213-2222-03.jpg",
+   "image_credit": "The Japan Times"
   },
   {
    "id": "world-20261213-1722-02",
@@ -373,60 +426,6 @@
     "Bangkok Post",
     "Democratic Voice of Burma",
     "Development Media Group"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-1222-02",
-   "published_ist": "2026-12-13T07:50:00+05:30",
-   "headline": "Vance: globalism ka daur khatm",
-   "detail": "G20 se pehle Miami me JD Vance ne American CEOs se naukriyan desh me rakhne aur karmachariyon ko munafe me hissa dene ko kaha.",
-   "category": "World",
-   "exam_angle": "G20 Summit Miami; JD Vance; America; globalisation.",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/vance-tells-us-executives-at-g20-era-of-globalism-is-over/article71809900.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "The Hindu",
-    "USA TODAY",
-    "Economic Times"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-2122-04",
-   "published_ist": "2026-12-13T07:45:58+05:30",
-   "headline": "America me Jacky Liang ke liye 100 rally",
-   "detail": "New York subway hamle me mare Cheeni chef ke liye Shanivaar 100 se zyada karyakram hue; parivaar antim sanskar ke liye pahuncha.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Associated Press",
-    "South China Morning Post",
-    "CNN"
-   ],
-   "image": "../images/world/world-20261213-2122-04.jpg",
-   "image_credit": "Al Jazeera"
-  },
-  {
-   "id": "world-20261213-0822-01",
-   "published_ist": "2026-12-13T07:27:00+05:30",
-   "headline": "Trump G20 me Vietnam trade deal sign karenge",
-   "detail": "White House ke mutabik Trump Miami G20 me Vietnam ke Rashtrapati To Lam ke saath trade agreement par hastakshar karenge.",
-   "category": "World",
-   "exam_angle": "G20; Donald Trump; Vietnam; To Lam; Miami.",
-   "source": "Channel NewsAsia",
-   "source_url": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "New York Post"
    ],
    "image": null,
    "image_credit": null
