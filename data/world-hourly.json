@@ -1,6 +1,42 @@
 {
-  "updated_ist": "2026-12-13T10:23:16+05:30",
+  "updated_ist": "2026-12-13T11:23:12+05:30",
   "items": [
+    {
+      "id": "world-20261213-1122-01",
+      "published_ist": "2026-12-13T10:06:46+05:30",
+      "headline": "Judge ne Trump golf course yojana roki",
+      "detail": "Judge Ana Reyes ne East Potomac Golf Course ko mukadma chalne tak janata ke liye khula rakhne ka aadesh diya; band hone par park 51 mahine band rehta.",
+      "category": "World",
+      "exam_angle": "America; Donald Trump; East Potomac Park; Ana Reyes.",
+      "source": "Associated Press",
+      "source_url": "https://www.kxl.com/judge-blocks-trumps-dc-golf-course-redo-in-latest-setback-for-the-presidents-washington-revamp/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1122-02",
+      "published_ist": "2026-12-13T08:51:00+05:30",
+      "headline": "Louisiana runoff: Republicanon ne dono seat jeeti",
+      "detail": "Blake Miguez aur Gabe Firment ki jeet se 2026 midterm ke aakhiri House mukable khatm hue; Democrats ke paas 260-175 ka bahumat raha.",
+      "category": "World",
+      "exam_angle": "America; US House; Louisiana; midterm elections; Blake Miguez; Gabe Firment.",
+      "source": "USA TODAY",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/12/republicans-win-house-seats-in-louisiana/93214125007/",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "CNN",
+        "USA TODAY",
+        "The Wall Street Journal"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261213-1022-01",
       "published_ist": "2026-12-13T08:39:00+05:30",
@@ -85,6 +121,24 @@
         "The Times of Israel",
         "Haaretz",
         "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261213-1122-03",
+      "published_ist": "2026-12-13T05:33:49+05:30",
+      "headline": "Iran ka daava: 59va American MQ-9 giraya",
+      "detail": "IRGC ke mutabik Bushehr ke dakshin me hawai seema me ghusa drone giraya gaya; America ki taraf se turant koi jawab nahi aaya.",
+      "category": "World",
+      "exam_angle": "Iran; IRGC; MQ-9 Reaper; Bushehr; America.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Anadolu Agency",
+        "Gulf News"
       ],
       "image": null,
       "image_credit": null
@@ -368,58 +422,6 @@
         "The New Voice of Ukraine",
         "AFP",
         "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-2022-04",
-      "published_ist": "2026-12-12T16:35:00+05:30",
-      "headline": "China ne GM samet American automakers bulaye",
-      "detail": "Chinese connected vehicles par pratibandh wale American bill par Beijing ne GM samet automakers ko bulakar virodh jataya; bill se Chinese cars 2042 tak bahar ho sakti hain.",
-      "category": "World",
-      "exam_angle": "China; General Motors; Connected Vehicle Security Act; G20 Miami; Xi Jinping.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/autos-transportation/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-2026-12-12/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "PTI"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1922-02",
-      "published_ist": "2026-12-12T16:10:00+05:30",
-      "headline": "Zelenskyy ne Trump ko Ukraine bulaya",
-      "detail": "Holiday ceasefire tay hone ke baad Zelenskyy ne Trump ko phir Ukraine aakar haalaat khud dekhne ka nyota diya; 1,702-1,702 kaidiyon ki adla-badli bhi tay hai.",
-      "category": "World",
-      "exam_angle": "Ukraine; Zelenskyy; Trump; holiday ceasefire; kaidi adla-badli.",
-      "source": "The Week",
-      "source_url": "https://www.theweek.in/wire-updates/international/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-set.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "ANI",
-        "IANS"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261212-1922-03",
-      "published_ist": "2026-12-12T15:26:00+05:30",
-      "headline": "Yemen jail hamle me 41 maut: Houthi",
-      "detail": "Houthi swasthya adhikariyon ke anusaar Saada ki jail par Shukravaar ke hawai hamle me mauton ka aankda 41 ho gaya; AP is daave ki swatantra pushti nahi kar paya.",
-      "category": "World",
-      "exam_angle": "Yemen; Houthi; Saada; Saudi Arabia.",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/liveblog_entry/houthis-say-41-killed-in-saudi-strike-on-prison-run-by-the-iran-backed-rebels-in-north-yemen/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Gulf News"
       ],
       "image": null,
       "image_credit": null
