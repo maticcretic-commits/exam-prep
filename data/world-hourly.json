@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-14T15:23:17+05:30",
+  "updated_ist": "2026-12-14T15:24:15+05:30",
   "items": [
     {
       "id": "world-20261214-1422-01",
@@ -51,6 +51,44 @@
         "The Times of Israel",
         "Haaretz",
         "Israel Hayom"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1522-03",
+      "published_ist": "2026-12-14T11:03:20+05:30",
+      "headline": "Gaza hamle par aath deshon ki ninda",
+      "detail": "Aath Muslim-bahusankhyak deshon ne Israeli hawai hamle ko yuddhviram ullanghan bataya; hamle me saat log mare, jinme saat saal ki bachchi bhi thi.",
+      "category": "World",
+      "exam_angle": "Gaza; yuddhviram; OIC desh.",
+      "source": "Daily Sun",
+      "source_url": "https://www.daily-sun.com/world/914766",
+      "genuineness": "verified",
+      "outlets": [
+        "The Straits Times",
+        "Geo News",
+        "Gulf News",
+        "Daily Sun"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1522-02",
+      "published_ist": "2026-12-14T10:09:00+05:30",
+      "headline": "Miami me G20 shikhar sammelan shuru",
+      "detail": "Trump ke Doral resort me do din ki baithak me vyapar, oorja suraksha aur takneek par charcha hogi; Putin video se judenge.",
+      "category": "World",
+      "exam_angle": "G20; Miami; Trump-Xi mulaqat.",
+      "source": "ChosunBiz",
+      "source_url": "https://biz.chosun.com/en/en-international/2026/12/14/2MXCMMN5XNGYDBSU66RLE3OHQE/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Anadolu Agency",
+        "ChosunBiz"
       ],
       "image": null,
       "image_credit": null
@@ -392,42 +430,6 @@
         "CNN",
         "Reuters",
         "USA TODAY"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1422-03",
-      "published_ist": "2026-12-14T03:17:00+05:30",
-      "headline": "Indiana mall me goli, 19 saal ka yuva mara",
-      "detail": "Bloomington ke College Mall me Foot Locker dukaan ke andar goli chali; hamlaawar farar hai, university me chetaavni jaari hui thi.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com/story/news/nation/2026/12/13/indiana-university-college-mall-active-shooter/93222713007/",
-      "genuineness": "verified",
-      "outlets": [
-        "USA Today",
-        "Associated Press",
-        "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0622-05",
-      "published_ist": "2026-12-14T01:51:47+05:30",
-      "headline": "America ne Hormuz mine daava jhootha bataya",
-      "detail": "CENTCOM ne kaha recognised shipping lanes me koi jahaz mine se nahi takraya aur mukhya raaste mine-mukt hain; Iran ka daava apusht hai.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; CENTCOM; IRGC; JMIC.",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480",
-      "genuineness": "verified",
-      "outlets": [
-        "Gulf News",
-        "Al Jazeera",
-        "Anadolu Agency"
       ],
       "image": null,
       "image_credit": null
