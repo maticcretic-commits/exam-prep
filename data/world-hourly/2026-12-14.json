@@ -1,250 +1,323 @@
 [
- {
-  "id": "world-20261214-0622-01",
-  "published_ist": "2026-12-14T06:16:11+05:30",
-  "headline": "Serbia dhamaka: maut ka aankda 14",
-  "detail": "Belgrade ke paas Baric explosives factory me dhamakon ke baad maut 14 aur 1,700 se zyada ghayal hue; teen din ka rashtriya shok shuru hai.",
-  "category": "World",
-  "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-  "genuineness": "verified",
-  "outlets": [
-   "Al Jazeera",
-   "CNN",
-   "Reuters"
-  ],
-  "image": "../images/world/world-20261214-0622-01.jpg",
-  "image_credit": "Al Jazeera"
- },
- {
-  "id": "world-20261214-0622-02",
-  "published_ist": "2026-12-14T05:35:57+05:30",
-  "headline": "Eisenkot agle hafte Trump se milenge",
-  "detail": "Israel ke naye PM Gadi Eisenkot 20 December wale hafte me Florida ke Mar-a-Lago me Trump se milenge; Iran par baat hone ki ummeed hai.",
-  "category": "World",
-  "exam_angle": "Israel; Gadi Eisenkot; Donald Trump; Mar-a-Lago.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-  "genuineness": "verified",
-  "outlets": [
-   "Al Jazeera",
-   "CNN",
-   "The Wall Street Journal"
-  ],
-  "image": "../images/world/world-20261214-0622-02.jpg",
-  "image_credit": "Al Jazeera"
- },
- {
-  "id": "world-20261214-0622-03",
-  "published_ist": "2026-12-14T05:25:00+05:30",
-  "headline": "Japan vyapar bharosa 1991 ke baad sabse uncha",
-  "detail": "BOJ Tankan me bade manufacturers ka index +27 raha, jo September ke +24 se upar aur 1991 ke baad sabse zyada hai.",
-  "category": "World",
-  "exam_angle": "Japan; Bank of Japan; Tankan survey.",
-  "source": "Nikkei Asia",
-  "source_url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-rises-for-7th-quarter-in-row",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "Nikkei Asia",
-   "Bank of Japan"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0622-04",
-  "published_ist": "2026-12-14T03:23:13+05:30",
-  "headline": "Democrats ka 2028 convention Philadelphia me hoga",
-  "detail": "DNC ne 7-10 August 2028 ke convention ke liye Philadelphia ke Xfinity Mobile Arena ko chuna hai.",
-  "category": "World",
-  "exam_angle": "America; Democratic National Committee; Philadelphia; 2028 election.",
-  "source": "CNN",
-  "source_url": "https://www.cnn.com/2026/12/13/politics/dnc-convention-philadelphia-2028?cid=external-feeds_iluminar_meta",
-  "genuineness": "verified",
-  "outlets": [
-   "CNN",
-   "Reuters",
-   "USA TODAY"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0622-05",
-  "published_ist": "2026-12-14T01:51:47+05:30",
-  "headline": "America ne Hormuz mine daava jhootha bataya",
-  "detail": "CENTCOM ne kaha recognised shipping lanes me koi jahaz mine se nahi takraya aur mukhya raaste mine-mukt hain; Iran ka daava apusht hai.",
-  "category": "World",
-  "exam_angle": "Strait of Hormuz; CENTCOM; IRGC; JMIC.",
-  "source": "Gulf News",
-  "source_url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480",
-  "genuineness": "verified",
-  "outlets": [
-   "Gulf News",
-   "Al Jazeera",
-   "Anadolu Agency"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0722-01",
-  "published_ist": "2026-12-14T06:49:22+05:30",
-  "headline": "G20 se pehle Xi, EU netaon se mile",
-  "detail": "Miami me Xi Jinping ne Costa aur von der Leyen se vyapar asantulan, bazaar pahunch aur supply chain par baat ki.",
-  "category": "World",
-  "exam_angle": "G20 Miami; EU-China vyapar; Costa; von der Leyen.",
-  "source": "Firstpost",
-  "source_url": "https://www.firstpost.com/world/xi-jinping-eu-leaders-miami-trade-imbalances-market-access-14066472.html",
-  "genuineness": "verified",
-  "outlets": [
-   "Firstpost",
-   "Reuters",
-   "European Council"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0722-02",
-  "published_ist": "2026-12-14T06:38:32+05:30",
-  "headline": "UK chetaavni: Russia hybrid hamle badhayega",
-  "detail": "UK sainya pramukh Knighton kahenge ki Russia 2027 me Ukraine aur NATO par dabav badhayega, par NATO se yuddh nahi chahta.",
-  "category": "World",
-  "exam_angle": "NATO; hybrid warfare; Richard Knighton; RUSI.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/",
-  "genuineness": "corroborated",
-  "outlets": [
-   "Reuters",
-   "AFP"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0722-03",
-  "published_ist": "2026-12-14T06:34:16+05:30",
-  "headline": "China Gansu bhukamp: 14 mare, 66 ghayal",
-  "detail": "Huining me subah 5.8 tivrat ka bhukamp aaya; imaaratein girin, barf ke beech bachaav jaari hai.",
-  "category": "World",
-  "exam_angle": "Gansu; Huining; China Earthquake Networks Centre.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
-  "genuineness": "verified",
-  "outlets": [
-   "Reuters",
-   "Channel NewsAsia",
-   "SCMP"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0722-04",
-  "published_ist": "2026-12-14T00:00:00+05:30",
-  "headline": "Bondi hamle ko ek saal: shraddhanjali",
-  "detail": "Sydney Bondi Beach par 16 mauton ki pehli barsi par jhande aadhe jhuke, shaam ko ek minute ka maun hoga.",
-  "category": "World",
-  "exam_angle": "Bondi Beach; Sydney; Australia.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/asia-pacific/australia-marks-anniversary-deadly-bondi-shooting-with-tributes-calls-unity-2026-12-14/",
-  "genuineness": "corroborated",
-  "outlets": [
-   "Reuters",
-   "The Straits Times"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0822-01",
-  "published_ist": "2026-12-14T07:47:30+05:30",
-  "headline": "Microsoft Azure duniya bhar me thap",
-  "detail": "Storage kharabi se kai deshon me cloud seva band hui; 80% virtual machine theek hue, cyber hamle ke saboot nahi mile.",
-  "category": "World",
-  "exam_angle": "Microsoft Azure; cloud computing; RDAgent.",
-  "source": "Neowin",
-  "source_url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
-  "genuineness": "verified",
-  "outlets": [
-   "Neowin",
-   "Reuters",
-   "Microsoft"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0822-02",
-  "published_ist": "2026-12-14T07:42:10+05:30",
-  "headline": "Trump: Iran rok par veto mumkin",
-  "detail": "$1.15 trillion raksha bill me Iran karwai par rok lagi to Trump veto kar sakte hain; kaha, aakramak hokar khatm kar sakte hain.",
-  "category": "World",
-  "exam_angle": "NDAA; Iran; Donald Trump; G20 Miami.",
-  "source": "Reuters",
-  "source_url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
-  "genuineness": "corroborated",
-  "outlets": [
-   "Reuters",
-   "Al Jazeera"
-  ],
-  "image": null,
-  "image_credit": null
- },
- {
-  "id": "world-20261214-0822-03",
-  "published_ist": "2026-12-14T06:57:34+05:30",
-  "headline": "Canada ke purv PM Paul Martin nidhan",
-  "detail": "88 saal ke Martin Canada ke 21ve PM the; unhone G20 ki neev rakhne aur ghata khatm karne me badi bhoomika nibhai.",
-  "category": "World",
-  "exam_angle": "Paul Martin; Canada; G20 sthapna 1999.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
-  "genuineness": "verified",
-  "outlets": [
-   "Al Jazeera",
-   "Associated Press",
-   "Reuters"
-  ],
-  "image": "../images/world/world-20261214-0822-03.jpg",
-  "image_credit": "Al Jazeera"
- },
- {
-  "id": "world-20261214-0822-04",
-  "published_ist": "2026-12-14T06:55:12+05:30",
-  "headline": "Japan ANA par cyber hamla koshish",
-  "detail": "ANA ne 4.7 crore sadasyon ki seva aur cargo booking roki; data leak ki pushti nahi, udaanen aam hain.",
-  "category": "World",
-  "exam_angle": "ANA; Japan; cyber suraksha.",
-  "source": "The Japan Times",
-  "source_url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
-  "genuineness": "verified",
-  "outlets": [
-   "The Japan Times",
-   "Jiji Press",
-   "Nikkei"
-  ],
-  "image": "../images/world/world-20261214-0822-04.jpg",
-  "image_credit": "The Japan Times"
- },
- {
-  "id": "world-20261214-0822-05",
-  "published_ist": "2026-12-14T04:00:00+05:30",
-  "headline": "Araghchi Niger pahunche, Sahel baithak",
-  "detail": "Iran ke videsh mantri Niamey me Niger, Mali aur Burkina Faso ke adhikariyon se baat karenge.",
-  "category": "World",
-  "exam_angle": "Iran; Niger; Alliance of Sahel States.",
-  "source": "Al Jazeera",
-  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?update=5243225",
-  "genuineness": "corroborated",
-  "outlets": [
-   "Al Jazeera",
-   "IRNA"
-  ],
-  "image": null,
-  "image_credit": null
- }
+  {
+    "id": "world-20261214-0622-01",
+    "published_ist": "2026-12-14T06:16:11+05:30",
+    "headline": "Serbia dhamaka: maut ka aankda 14",
+    "detail": "Belgrade ke paas Baric explosives factory me dhamakon ke baad maut 14 aur 1,700 se zyada ghayal hue; teen din ka rashtriya shok shuru hai.",
+    "category": "World",
+    "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "CNN",
+      "Reuters"
+    ],
+    "image": "../images/world/world-20261214-0622-01.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261214-0622-02",
+    "published_ist": "2026-12-14T05:35:57+05:30",
+    "headline": "Eisenkot agle hafte Trump se milenge",
+    "detail": "Israel ke naye PM Gadi Eisenkot 20 December wale hafte me Florida ke Mar-a-Lago me Trump se milenge; Iran par baat hone ki ummeed hai.",
+    "category": "World",
+    "exam_angle": "Israel; Gadi Eisenkot; Donald Trump; Mar-a-Lago.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "CNN",
+      "The Wall Street Journal"
+    ],
+    "image": "../images/world/world-20261214-0622-02.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261214-0622-03",
+    "published_ist": "2026-12-14T05:25:00+05:30",
+    "headline": "Japan vyapar bharosa 1991 ke baad sabse uncha",
+    "detail": "BOJ Tankan me bade manufacturers ka index +27 raha, jo September ke +24 se upar aur 1991 ke baad sabse zyada hai.",
+    "category": "World",
+    "exam_angle": "Japan; Bank of Japan; Tankan survey.",
+    "source": "Nikkei Asia",
+    "source_url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-rises-for-7th-quarter-in-row",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Nikkei Asia",
+      "Bank of Japan"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0622-04",
+    "published_ist": "2026-12-14T03:23:13+05:30",
+    "headline": "Democrats ka 2028 convention Philadelphia me hoga",
+    "detail": "DNC ne 7-10 August 2028 ke convention ke liye Philadelphia ke Xfinity Mobile Arena ko chuna hai.",
+    "category": "World",
+    "exam_angle": "America; Democratic National Committee; Philadelphia; 2028 election.",
+    "source": "CNN",
+    "source_url": "https://www.cnn.com/2026/12/13/politics/dnc-convention-philadelphia-2028?cid=external-feeds_iluminar_meta",
+    "genuineness": "verified",
+    "outlets": [
+      "CNN",
+      "Reuters",
+      "USA TODAY"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0622-05",
+    "published_ist": "2026-12-14T01:51:47+05:30",
+    "headline": "America ne Hormuz mine daava jhootha bataya",
+    "detail": "CENTCOM ne kaha recognised shipping lanes me koi jahaz mine se nahi takraya aur mukhya raaste mine-mukt hain; Iran ka daava apusht hai.",
+    "category": "World",
+    "exam_angle": "Strait of Hormuz; CENTCOM; IRGC; JMIC.",
+    "source": "Gulf News",
+    "source_url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480",
+    "genuineness": "verified",
+    "outlets": [
+      "Gulf News",
+      "Al Jazeera",
+      "Anadolu Agency"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0722-01",
+    "published_ist": "2026-12-14T06:49:22+05:30",
+    "headline": "G20 se pehle Xi, EU netaon se mile",
+    "detail": "Miami me Xi Jinping ne Costa aur von der Leyen se vyapar asantulan, bazaar pahunch aur supply chain par baat ki.",
+    "category": "World",
+    "exam_angle": "G20 Miami; EU-China vyapar; Costa; von der Leyen.",
+    "source": "Firstpost",
+    "source_url": "https://www.firstpost.com/world/xi-jinping-eu-leaders-miami-trade-imbalances-market-access-14066472.html",
+    "genuineness": "verified",
+    "outlets": [
+      "Firstpost",
+      "Reuters",
+      "European Council"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0722-02",
+    "published_ist": "2026-12-14T06:38:32+05:30",
+    "headline": "UK chetaavni: Russia hybrid hamle badhayega",
+    "detail": "UK sainya pramukh Knighton kahenge ki Russia 2027 me Ukraine aur NATO par dabav badhayega, par NATO se yuddh nahi chahta.",
+    "category": "World",
+    "exam_angle": "NATO; hybrid warfare; Richard Knighton; RUSI.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "AFP"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0722-03",
+    "published_ist": "2026-12-14T06:34:16+05:30",
+    "headline": "China Gansu bhukamp: 14 mare, 66 ghayal",
+    "detail": "Huining me subah 5.8 tivrat ka bhukamp aaya; imaaratein girin, barf ke beech bachaav jaari hai.",
+    "category": "World",
+    "exam_angle": "Gansu; Huining; China Earthquake Networks Centre.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Channel NewsAsia",
+      "SCMP"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0722-04",
+    "published_ist": "2026-12-14T00:00:00+05:30",
+    "headline": "Bondi hamle ko ek saal: shraddhanjali",
+    "detail": "Sydney Bondi Beach par 16 mauton ki pehli barsi par jhande aadhe jhuke, shaam ko ek minute ka maun hoga.",
+    "category": "World",
+    "exam_angle": "Bondi Beach; Sydney; Australia.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/asia-pacific/australia-marks-anniversary-deadly-bondi-shooting-with-tributes-calls-unity-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "The Straits Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0822-01",
+    "published_ist": "2026-12-14T07:47:30+05:30",
+    "headline": "Microsoft Azure duniya bhar me thap",
+    "detail": "Storage kharabi se kai deshon me cloud seva band hui; 80% virtual machine theek hue, cyber hamle ke saboot nahi mile.",
+    "category": "World",
+    "exam_angle": "Microsoft Azure; cloud computing; RDAgent.",
+    "source": "Neowin",
+    "source_url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
+    "genuineness": "verified",
+    "outlets": [
+      "Neowin",
+      "Reuters",
+      "Microsoft"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0822-02",
+    "published_ist": "2026-12-14T07:42:10+05:30",
+    "headline": "Trump: Iran rok par veto mumkin",
+    "detail": "$1.15 trillion raksha bill me Iran karwai par rok lagi to Trump veto kar sakte hain; kaha, aakramak hokar khatm kar sakte hain.",
+    "category": "World",
+    "exam_angle": "NDAA; Iran; Donald Trump; G20 Miami.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0822-03",
+    "published_ist": "2026-12-14T06:57:34+05:30",
+    "headline": "Canada ke purv PM Paul Martin nidhan",
+    "detail": "88 saal ke Martin Canada ke 21ve PM the; unhone G20 ki neev rakhne aur ghata khatm karne me badi bhoomika nibhai.",
+    "category": "World",
+    "exam_angle": "Paul Martin; Canada; G20 sthapna 1999.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Associated Press",
+      "Reuters"
+    ],
+    "image": "../images/world/world-20261214-0822-03.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261214-0822-04",
+    "published_ist": "2026-12-14T06:55:12+05:30",
+    "headline": "Japan ANA par cyber hamla koshish",
+    "detail": "ANA ne 4.7 crore sadasyon ki seva aur cargo booking roki; data leak ki pushti nahi, udaanen aam hain.",
+    "category": "World",
+    "exam_angle": "ANA; Japan; cyber suraksha.",
+    "source": "The Japan Times",
+    "source_url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
+    "genuineness": "verified",
+    "outlets": [
+      "The Japan Times",
+      "Jiji Press",
+      "Nikkei"
+    ],
+    "image": "../images/world/world-20261214-0822-04.jpg",
+    "image_credit": "The Japan Times"
+  },
+  {
+    "id": "world-20261214-0822-05",
+    "published_ist": "2026-12-14T04:00:00+05:30",
+    "headline": "Araghchi Niger pahunche, Sahel baithak",
+    "detail": "Iran ke videsh mantri Niamey me Niger, Mali aur Burkina Faso ke adhikariyon se baat karenge.",
+    "category": "World",
+    "exam_angle": "Iran; Niger; Alliance of Sahel States.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?update=5243225",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Al Jazeera",
+      "IRNA"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0922-01",
+    "published_ist": "2026-12-14T08:30:00+05:30",
+    "headline": "Iran daava: Kuwait me US drone kendra nasht",
+    "detail": "IRGC ne Ali Al Salem base par missile-drone hamle ka daava kiya; Kuwait sena ne dushman drone rokne ki baat kahi, nuksan ki swatantra pushti nahi hui.",
+    "category": "World",
+    "exam_angle": "Kuwait me American sainya upasthiti aur Gulf suraksha pariksha ke liye mahatvapurna hai.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Anadolu Agency",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0922-02",
+    "published_ist": "2026-12-14T08:12:10+05:30",
+    "headline": "Hormuz me tanker par hamla, aag lagi",
+    "detail": "UKMTO ke anusaar Oman ke Limah ke paas agyaat projectile se tanker me aag lagi; koi jan-haani nahi batayi gayi.",
+    "category": "World",
+    "exam_angle": "Strait of Hormuz duniya ke tel vyapar ka sabse mahatvapurna chokepoint hai.",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/2051128",
+    "genuineness": "verified",
+    "outlets": [
+      "Dawn",
+      "Anadolu Agency",
+      "Arab News",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0922-03",
+    "published_ist": "2026-12-14T07:47:00+05:30",
+    "headline": "Burnham G20 me Putin ko chunauti denge",
+    "detail": "Britain ke PM Andy Burnham ne kaha ve Putin ke video se judne par Ukraine hamle ki ninda karenge; ve AI par vaishvik niyam bhi chahte hain.",
+    "category": "World",
+    "exam_angle": "Britain Mangalvaar ko G20 adhyakshta sambhalega; agla shikhar sammelan Manchester me hoga.",
+    "source": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/world/europe/uk-pm-plans-to-take-on-putin-at-g20-trump-hopes-for-respectful-exchange-between-leaders/articleshow/136713648.cms",
+    "genuineness": "verified",
+    "outlets": [
+      "South China Morning Post",
+      "The Times",
+      "Times of India"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-0922-04",
+    "published_ist": "2026-12-14T00:00:00+05:30",
+    "headline": "America House: Democrats 260, Republicans 175",
+    "detail": "Louisiana ke antim do runoff Republicans ne jeete, lekin House me Democrats ko 85 seaton ki badhat ke saath antim santulan 260-175 raha.",
+    "category": "World",
+    "exam_angle": "435 seaton wale US House of Representatives me bahumat ke liye 218 seat chahiye.",
+    "source": "South China Morning Post",
+    "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house",
+    "genuineness": "verified",
+    "outlets": [
+      "South China Morning Post",
+      "Inquirer",
+      "Geo News"
+    ],
+    "image": null,
+    "image_credit": null
+  }
 ]
