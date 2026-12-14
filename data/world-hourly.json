@@ -1,6 +1,43 @@
 {
-  "updated_ist": "2026-12-14T18:24:28+05:30",
+  "updated_ist": "2026-12-14T19:23:52+05:30",
   "items": [
+    {
+      "id": "world-20261214-1922-01",
+      "published_ist": "2026-12-14T18:04:00+05:30",
+      "headline": "EU: Iran cyber unit par pratibandh",
+      "detail": "France ke 700 supermarket ke fridge hack karne wale IRGC cyber unit aur teen commanderon par EU ne sampatti freeze aur yatra rok lagayi.",
+      "category": "World",
+      "exam_angle": "European Union; Iran; cyber hamla; France.",
+      "source": "Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "EU Council",
+        "Reuters",
+        "Associated Press"
+      ],
+      "image": "../images/world/world-20261214-1922-01.jpg",
+      "image_credit": "Times of India"
+    },
+    {
+      "id": "world-20261214-1922-02",
+      "published_ist": "2026-12-14T17:01:00+05:30",
+      "headline": "Ferrari F1 pramukh Vasseur ne istifa diya",
+      "detail": "Chaar saal baad Fred Vasseur ne vyaktigat karanon se turant prabhav se pad chhoda; CEO Benedetto Vigna antarim zimmedari sambhalenge.",
+      "category": "World",
+      "exam_angle": "Formula 1; Ferrari; Fred Vasseur.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/sport/vasseur-resigns-as-ferrari-team-principal-for-personal-reasons/article71813802.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "Formula 1",
+        "Sky Sports",
+        "Al Jazeera"
+      ],
+      "image": "../images/world/world-20261214-1922-02.jpg",
+      "image_credit": "The Hindu"
+    },
     {
       "id": "world-20261214-1822-01",
       "published_ist": "2026-12-14T16:34:22+05:30",
@@ -100,6 +137,24 @@
       "outlets": [
         "Reuters",
         "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1922-03",
+      "published_ist": "2026-12-14T14:31:00+05:30",
+      "headline": "Dnipro hamla: train samet teen maut",
+      "detail": "Russia ke hamle me Dnipro me commuter train aur ek vyavsay nishana bane; teen log mare aur saat ghayal hue.",
+      "category": "World",
+      "exam_angle": "Ukraine; Dnipro; Russia-Ukraine yuddh.",
+      "source": "Ukrainska Pravda",
+      "source_url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067627/",
+      "genuineness": "verified",
+      "outlets": [
+        "Ukrainska Pravda",
+        "The New Voice of Ukraine",
+        "Glavnoe"
       ],
       "image": null,
       "image_credit": null
@@ -375,59 +430,6 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261214-0822-02",
-      "published_ist": "2026-12-14T07:42:10+05:30",
-      "headline": "Trump: Iran rok par veto mumkin",
-      "detail": "$1.15 trillion raksha bill me Iran karwai par rok lagi to Trump veto kar sakte hain; kaha, aakramak hokar khatm kar sakte hain.",
-      "category": "World",
-      "exam_angle": "NDAA; Iran; Donald Trump; G20 Miami.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0822-03",
-      "published_ist": "2026-12-14T06:57:34+05:30",
-      "headline": "Canada ke purv PM Paul Martin nidhan",
-      "detail": "88 saal ke Martin Canada ke 21ve PM the; unhone G20 ki neev rakhne aur ghata khatm karne me badi bhoomika nibhai.",
-      "category": "World",
-      "exam_angle": "Paul Martin; Canada; G20 sthapna 1999.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "Reuters"
-      ],
-      "image": "../images/world/world-20261214-0822-03.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261214-0822-04",
-      "published_ist": "2026-12-14T06:55:12+05:30",
-      "headline": "Japan ANA par cyber hamla koshish",
-      "detail": "ANA ne 4.7 crore sadasyon ki seva aur cargo booking roki; data leak ki pushti nahi, udaanen aam hain.",
-      "category": "World",
-      "exam_angle": "ANA; Japan; cyber suraksha.",
-      "source": "The Japan Times",
-      "source_url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Japan Times",
-        "Jiji Press",
-        "Nikkei"
-      ],
-      "image": "../images/world/world-20261214-0822-04.jpg",
-      "image_credit": "The Japan Times"
     }
   ]
 }
