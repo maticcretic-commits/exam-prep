@@ -1,6 +1,94 @@
 {
- "updated_ist": "2026-12-14T07:22:52+05:30",
+ "updated_ist": "2026-12-14T08:23:40+05:30",
  "items": [
+  {
+   "id": "world-20261214-0822-01",
+   "published_ist": "2026-12-14T07:47:30+05:30",
+   "headline": "Microsoft Azure duniya bhar me thap",
+   "detail": "Storage kharabi se kai deshon me cloud seva band hui; 80% virtual machine theek hue, cyber hamle ke saboot nahi mile.",
+   "category": "World",
+   "exam_angle": "Microsoft Azure; cloud computing; RDAgent.",
+   "source": "Neowin",
+   "source_url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
+   "genuineness": "verified",
+   "outlets": [
+    "Neowin",
+    "Reuters",
+    "Microsoft"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261214-0822-02",
+   "published_ist": "2026-12-14T07:42:10+05:30",
+   "headline": "Trump: Iran rok par veto mumkin",
+   "detail": "$1.15 trillion raksha bill me Iran karwai par rok lagi to Trump veto kar sakte hain; kaha, aakramak hokar khatm kar sakte hain.",
+   "category": "World",
+   "exam_angle": "NDAA; Iran; Donald Trump; G20 Miami.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261214-0822-03",
+   "published_ist": "2026-12-14T06:57:34+05:30",
+   "headline": "Canada ke purv PM Paul Martin nidhan",
+   "detail": "88 saal ke Martin Canada ke 21ve PM the; unhone G20 ki neev rakhne aur ghata khatm karne me badi bhoomika nibhai.",
+   "category": "World",
+   "exam_angle": "Paul Martin; Canada; G20 sthapna 1999.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Associated Press",
+    "Reuters"
+   ],
+   "image": "../images/world/world-20261214-0822-03.jpg",
+   "image_credit": "Al Jazeera"
+  },
+  {
+   "id": "world-20261214-0822-04",
+   "published_ist": "2026-12-14T06:55:12+05:30",
+   "headline": "Japan ANA par cyber hamla koshish",
+   "detail": "ANA ne 4.7 crore sadasyon ki seva aur cargo booking roki; data leak ki pushti nahi, udaanen aam hain.",
+   "category": "World",
+   "exam_angle": "ANA; Japan; cyber suraksha.",
+   "source": "The Japan Times",
+   "source_url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
+   "genuineness": "verified",
+   "outlets": [
+    "The Japan Times",
+    "Jiji Press",
+    "Nikkei"
+   ],
+   "image": "../images/world/world-20261214-0822-04.jpg",
+   "image_credit": "The Japan Times"
+  },
+  {
+   "id": "world-20261214-0822-05",
+   "published_ist": "2026-12-14T04:00:00+05:30",
+   "headline": "Araghchi Niger pahunche, Sahel baithak",
+   "detail": "Iran ke videsh mantri Niamey me Niger, Mali aur Burkina Faso ke adhikariyon se baat karenge.",
+   "category": "World",
+   "exam_angle": "Iran; Niger; Alliance of Sahel States.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?update=5243225",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Al Jazeera",
+    "IRNA"
+   ],
+   "image": null,
+   "image_credit": null
+  },
   {
    "id": "world-20261214-0722-01",
    "published_ist": "2026-12-14T06:49:22+05:30",
@@ -336,96 +424,6 @@
    "outlets": [
     "Reuters",
     "Izvestia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-2122-02",
-   "published_ist": "2026-12-13T15:02:00+05:30",
-   "headline": "France Greens Melenchon ke saath khade",
-   "detail": "Green sadasyon ke 67% vote se gathbandhan manzoor hua; neta Marine Tondelier ne apni ummeedwari wapas li.",
-   "category": "World",
-   "exam_angle": "France; Jean-Luc Melenchon; 2027 presidential election.",
-   "source": "Le Temps",
-   "source_url": "https://www.letemps.ch/en/world/france/french-greens-overwhelmingly-endorse-coalition-deal-with-jean-luc-melenchon",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Associated Press",
-    "Anadolu Agency",
-    "Le Temps"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-2122-03",
-   "published_ist": "2026-12-13T14:37:00+05:30",
-   "headline": "Japan: Rajkumari Aiko ke samarthak sadak par",
-   "detail": "Purush-only uttaradhikar kanoon ke khilaf samarthakon ne 1.2 lakh se zyada hastakshar jutaye aur saptahik pradarshan kar rahe hain.",
-   "category": "World",
-   "exam_angle": "Japan; Princess Aiko; imperial succession; Sanae Takaichi.",
-   "source": "NPR",
-   "source_url": "http://www.khsu.org/2026-12-13/new-law-bans-japanese-princess-from-becoming-empress-prompting-protests",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Associated Press",
-    "NPR"
-   ],
-   "image": "../images/world/world-20261213-2122-03.jpg",
-   "image_credit": "NPR"
-  },
-  {
-   "id": "world-20261213-1622-01",
-   "published_ist": "2026-12-13T14:31:24+05:30",
-   "headline": "Dubai ka $110 arab ka record budget",
-   "detail": "Sheikh Mohammed ne 2027-2029 ke liye 403.5 arab dirham kharch manzoor kiya; 2027 me 54% hissa arthavyavastha, buniyadi dhanche aur parivahan par jayega.",
-   "category": "World",
-   "exam_angle": "Dubai; UAE; Sheikh Mohammed bin Rashid Al Maktoum; Dubai Economic Agenda D33.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/dubai-ruler-says-he-approved-record-110-billion-budget-2027-2029-2026-12-13/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Gulf News",
-    "Emirates News Agency (WAM)"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-1522-01",
-   "published_ist": "2026-12-13T14:30:24+05:30",
-   "headline": "Saudi nuclear deal Israel manyata se juda",
-   "detail": "America ne kaha Saudi ke saath nuclear samjhauta tabhi final hoga jab Riyadh Abraham Accords join karke Israel ko manyata dega.",
-   "category": "World",
-   "exam_angle": "Abraham Accords; 123 Agreement; Saudi Arabia; Israel; AP1000 reactor.",
-   "source": "The Nation",
-   "source_url": "https://www.nation.com.pk/13-Dec-2026/us-links-saudi-nuclear-deal-recognition-israel",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AFP",
-    "The Wall Street Journal"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261213-1522-02",
-   "published_ist": "2026-12-13T14:03:00+05:30",
-   "headline": "Iran ka daava: Hormuz me 3 tanker takraye",
-   "detail": "IRGC ke mutabik Shanivaar raat se teen tanker naval mine se takrakar aag pakde; is daave ki swatantra pushti nahi hui hai.",
-   "category": "World",
-   "exam_angle": "Strait of Hormuz; IRGC; Ghannam Island; Musandam Peninsula.",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2050955",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Anadolu Agency",
-    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
