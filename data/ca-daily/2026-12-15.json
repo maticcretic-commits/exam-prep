@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-15",
+ "date_hi": "15 December 2026",
+ "date_en": "15 December 2026",
+ "episodes": [
+  {
+   "episode": 240,
+   "video_hi": "-lIt77Es7o0",
+   "video_hinglish": "-lIt77Es7o0",
+   "capsules": [
+    {
+     "id": "ca-ep240-s1",
+     "headline_hi": "Bengal khaan dhamaka: 51 mazdoor fanse",
+     "headline_hinglish": "Bengal khaan dhamaka: 51 mazdoor fanse",
+     "detail_hi": "ECL ke anusaar 2 ki maut, zehreeli gas se rescue mushkil bana.",
+     "detail_hinglish": "ECL ke anusaar 2 ki maut, zehreeli gas se rescue mushkil bana.",
+     "category_hi": "Disaster",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep240-s2",
+     "headline_hi": "Thok mehengai 11.92%, eendhan 31.22% upar",
+     "headline_hinglish": "Thok mehengai 11.92%, eendhan 31.22% upar",
+     "detail_hi": "Aapke kharche par seedha asar: eendhan mehenga, thok mehengai do ank mein.",
+     "detail_hinglish": "Aapke kharche par seedha asar: eendhan mehenga, thok mehengai do ank mein.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep240-s3",
+     "headline_hi": "Bharat-Canada CEPA baatcheet poori hui",
+     "headline_hinglish": "Bharat-Canada CEPA baatcheet poori hui",
+     "detail_hi": "Samjhaute se kisaanon, kapda aur exporters ko naye mauke mil sakte hain.",
+     "detail_hinglish": "Samjhaute se kisaanon, kapda aur exporters ko naye mauke mil sakte hain.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep240-s4",
+     "headline_hi": "China Gansu bhukamp: 61 logon ki maut",
+     "headline_hinglish": "China Gansu bhukamp: 61 logon ki maut",
+     "detail_hi": "5.8 teevrata ke jhatke mein 121 log ghayal, rescue jaari hai.",
+     "detail_hinglish": "5.8 teevrata ke jhatke mein 121 log ghayal, rescue jaari hai.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep240-s5",
+     "headline_hi": "IndiGo ki 287 flights radd hui",
+     "headline_hinglish": "IndiGo ki 287 flights radd hui",
+     "detail_hi": "Microsoft outage se check-in thappa, 51 hazaar se zyada yatri pareshan hue.",
+     "detail_hinglish": "Microsoft outage se check-in thappa, 51 hazaar se zyada yatri pareshan hue.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep240-mcq",
+    "q_hi": "November mein thok mehengai kitni rahi?",
+    "q_hinglish": "November mein thok mehengai kitni rahi?",
+    "options_hi": [
+     "12.29%",
+     "11.92%",
+     "9.05%",
+     "31.22%"
+    ],
+    "options_hinglish": [
+     "12.29%",
+     "11.92%",
+     "9.05%",
+     "31.22%"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
