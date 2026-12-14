@@ -1,6 +1,58 @@
 {
-  "updated_ist": "2026-12-14T19:23:52+05:30",
+  "updated_ist": "2026-12-14T20:25:00+05:30",
   "items": [
+    {
+      "id": "world-20261214-2022-01",
+      "published_ist": "2026-12-14T19:34:06+05:30",
+      "headline": "Ecuador-Peru: El Niño par 90 din aapatkaal",
+      "detail": "Ecuador me gambhir mausam aur Peru me dengue badhne par dono deshon ne 90 din ki aapat sthiti ghoshit ki.",
+      "category": "World",
+      "exam_angle": "El Niño; Ecuador; Peru; dengue.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Roya News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-2022-02",
+      "published_ist": "2026-12-14T19:12:00+05:30",
+      "headline": "Gansu bhukamp: maut 62, talaash lagbhag poori",
+      "detail": "Gansu me 60 aur Ningxia me 2 maut hui, 120 se zyada ghayal hue; do daur ke baad bachaav talaash lagbhag poori ho gayi.",
+      "category": "World",
+      "exam_angle": "China; Gansu; bhukamp; Ningxia.",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk?cid=external-feeds_iluminar_meta",
+      "genuineness": "verified",
+      "outlets": [
+        "CNN",
+        "Associated Press",
+        "Channel NewsAsia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-2022-03",
+      "published_ist": "2026-12-14T18:27:27+05:30",
+      "headline": "Colombia hamla: 13 mare, 7 ghayal",
+      "detail": "Dakshin-paschim Cauca ke Padilla me sashastra samooh ke hamle me 13 log mare aur 7 ghayal hue, rashtrapati ne kaha.",
+      "category": "World",
+      "exam_angle": "Colombia; Cauca; sashastra samooh.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/least-13-killed-seven-injured-southwest-colombia-attack-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261214-1922-01",
       "published_ist": "2026-12-14T18:04:00+05:30",
@@ -373,60 +425,6 @@
         "Thai PBS World",
         "Bangkok Post",
         "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1122-02",
-      "published_ist": "2026-12-14T08:05:00+05:30",
-      "headline": "Trump: Saudi Abraham Accords se jude",
-      "detail": "Saudi raksha mantri se mulaqat me Trump ne Houthi hamlo par narazgi jatai; yuvraj Mohammed bin Salman G20 me nahi aaye.",
-      "category": "World",
-      "exam_angle": "Abraham Accords; Saudi Arabia; Houthi; G20 Miami.",
-      "source": "Moneycontrol",
-      "source_url": "https://www.moneycontrol.com/world/trump-says-not-happy-about-houthi-strikes-on-saudi-arabia-during-meeting-with-defence-minister-on-g20-sidelines-article-14102892.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Moneycontrol",
-        "Associated Press",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0822-01",
-      "published_ist": "2026-12-14T07:47:30+05:30",
-      "headline": "Microsoft Azure duniya bhar me thap",
-      "detail": "Storage kharabi se kai deshon me cloud seva band hui; 80% virtual machine theek hue, cyber hamle ke saboot nahi mile.",
-      "category": "World",
-      "exam_angle": "Microsoft Azure; cloud computing; RDAgent.",
-      "source": "Neowin",
-      "source_url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
-      "genuineness": "verified",
-      "outlets": [
-        "Neowin",
-        "Reuters",
-        "Microsoft"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0922-03",
-      "published_ist": "2026-12-14T07:47:00+05:30",
-      "headline": "Burnham G20 me Putin ko chunauti denge",
-      "detail": "Britain ke PM Andy Burnham ne kaha ve Putin ke video se judne par Ukraine hamle ki ninda karenge; ve AI par vaishvik niyam bhi chahte hain.",
-      "category": "World",
-      "exam_angle": "Britain Mangalvaar ko G20 adhyakshta sambhalega; agla shikhar sammelan Manchester me hoga.",
-      "source": "Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/europe/uk-pm-plans-to-take-on-putin-at-g20-trump-hopes-for-respectful-exchange-between-leaders/articleshow/136713648.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "South China Morning Post",
-        "The Times",
-        "Times of India"
       ],
       "image": null,
       "image_credit": null
