@@ -1,6 +1,23 @@
 {
-  "updated_ist": "2026-12-14T16:23:32+05:30",
+  "updated_ist": "2026-12-14T17:24:23+05:30",
   "items": [
+    {
+      "id": "world-20261214-1722-01",
+      "published_ist": "2026-12-14T16:23:40+05:30",
+      "headline": "Hormuz: chaar tanker me aag, Iran daava",
+      "detail": "Iran ki nausena ne kaha purvi Hormuz me chaar tanker naval mine se takra kar jal uthe; America ne raaste mine-mukt bataye.",
+      "category": "World",
+      "exam_angle": "Strait of Hormuz; Iran-US tanaav; samudri oorja raasta.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261214-1622-01",
       "published_ist": "2026-12-14T15:34:29+05:30",
@@ -19,6 +36,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261214-1722-02",
+      "published_ist": "2026-12-14T14:51:00+05:30",
+      "headline": "Serbia dhamaka: hazaaron beghar, bachaav jaari",
+      "detail": "Baric factory dhamakon ke baad saikdon ghar barbaad hue, hazaaron log beghar hain aur malbe me talaash jaari hai.",
+      "category": "World",
+      "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra factory.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/recovery-starts-questions-swirl-in-serbia-after-munitions-factory-blasts-kill-14-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261214-1622-02",
       "published_ist": "2026-12-14T14:18:17+05:30",
       "headline": "Transdniestria: Vitalie Neagu naye neta chune",
@@ -31,6 +65,41 @@
       "outlets": [
         "Reuters",
         "Izvestia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1722-03",
+      "published_ist": "2026-12-14T13:55:00+05:30",
+      "headline": "EU: Venezuela pratibandh hatana tala gaya",
+      "detail": "Spain ke anurodh par EU ne karyavahak rashtrapati Delcy Rodriguez par pratibandh hatane ka faisla taal diya, Kallas ne kaha.",
+      "category": "World",
+      "exam_angle": "European Union; Venezuela; pratibandh kootniti.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/eu-postpone-lifting-sanctions-venezuelas-rodriguez-spains-request-kallas-says-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Democrata"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1722-04",
+      "published_ist": "2026-12-14T13:52:58+05:30",
+      "headline": "EU pramukh Kallas jald Israel jayengi",
+      "detail": "Kaja Kallas ne kaha ve nayi Israeli sarkar ke saath sambandh sudharne par charcha ke liye jald Israel jayengi.",
+      "category": "World",
+      "exam_angle": "EU-Israel sambandh; Gaza manaviya pahunch.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/eus-kallas-visit-israel-suggests-priorities-engagement-2026-12-14/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times of Israel",
+        "Democrata"
       ],
       "image": null,
       "image_credit": null
@@ -357,78 +426,6 @@
         "Reuters",
         "Channel NewsAsia",
         "SCMP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0622-01",
-      "published_ist": "2026-12-14T06:16:11+05:30",
-      "headline": "Serbia dhamaka: maut ka aankda 14",
-      "detail": "Belgrade ke paas Baric explosives factory me dhamakon ke baad maut 14 aur 1,700 se zyada ghayal hue; teen din ka rashtriya shok shuru hai.",
-      "category": "World",
-      "exam_angle": "Serbia; Belgrade; Baric; Prva Iskra.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Reuters"
-      ],
-      "image": "../images/world/world-20261214-0622-01.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261214-1222-01",
-      "published_ist": "2026-12-14T05:58:00+05:30",
-      "headline": "Lee: Trump-Kim mulaqat ki zaroorat dono ko",
-      "detail": "Dakshin Korea ke rashtrapati Lee Jae Myung ne kaha Trump aur Kim Jong-un dono mulaqat ki zaroorat mehsoos karte hain, lekin samay tay karna mushkil hai.",
-      "category": "World",
-      "exam_angle": "Dakshin Korea; Uttar Korea; Trump-Kim vaarta; parmanu karyakram.",
-      "source": "Yonhap News Agency",
-      "source_url": "https://m-en.yna.co.kr/view/AEN20261214002600315",
-      "genuineness": "verified",
-      "outlets": [
-        "Yonhap News Agency",
-        "CNBC",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0622-02",
-      "published_ist": "2026-12-14T05:35:57+05:30",
-      "headline": "Eisenkot agle hafte Trump se milenge",
-      "detail": "Israel ke naye PM Gadi Eisenkot 20 December wale hafte me Florida ke Mar-a-Lago me Trump se milenge; Iran par baat hone ki ummeed hai.",
-      "category": "World",
-      "exam_angle": "Israel; Gadi Eisenkot; Donald Trump; Mar-a-Lago.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "The Wall Street Journal"
-      ],
-      "image": "../images/world/world-20261214-0622-02.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261214-0622-03",
-      "published_ist": "2026-12-14T05:25:00+05:30",
-      "headline": "Japan vyapar bharosa 1991 ke baad sabse uncha",
-      "detail": "BOJ Tankan me bade manufacturers ka index +27 raha, jo September ke +24 se upar aur 1991 ke baad sabse zyada hai.",
-      "category": "World",
-      "exam_angle": "Japan; Bank of Japan; Tankan survey.",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-rises-for-7th-quarter-in-row",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Nikkei Asia",
-        "Bank of Japan"
       ],
       "image": null,
       "image_credit": null
