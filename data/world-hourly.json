@@ -1,6 +1,23 @@
 {
-  "updated_ist": "2026-12-14T17:24:23+05:30",
+  "updated_ist": "2026-12-14T18:24:28+05:30",
   "items": [
+    {
+      "id": "world-20261214-1822-01",
+      "published_ist": "2026-12-14T16:34:22+05:30",
+      "headline": "EU: Russia par 22va pratibandh package manzoor",
+      "detail": "Videsh mantriyon ne package ko rajnaitik manzoori di; bank, crypto aur purv-ladakon ke visa par rok hogi, aupcharik vote 17 December tak hoga.",
+      "category": "World",
+      "exam_angle": "European Union; Russia pratibandh; Ukraine yuddh.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Kyiv Independent",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261214-1722-01",
       "published_ist": "2026-12-14T16:23:40+05:30",
@@ -19,6 +36,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261214-1822-02",
+      "published_ist": "2026-12-14T16:08:50+05:30",
+      "headline": "Kuwait: Iran hamla khatarnak badhaav hai",
+      "detail": "Kuwait ne Ali Al Salem base par drone-missile hamle ko samprabhuta ka ullanghan bataya aur aatm-raksha ka adhikar surakshit rakha.",
+      "category": "World",
+      "exam_angle": "Kuwait; Iran; Hormuz; Gulf suraksha.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Al Jazeera",
+        "Daily Sabah"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261214-1622-01",
       "published_ist": "2026-12-14T15:34:29+05:30",
       "headline": "Kremlin: punarnirman fund par US chup",
@@ -31,6 +65,24 @@
       "outlets": [
         "Reuters",
         "Hromadske"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1822-03",
+      "published_ist": "2026-12-14T15:24:45+05:30",
+      "headline": "UK: Russia ne oorja cyber hamla kiya",
+      "detail": "Burnham ne June hamle ke liye Russia ki FSB ko zimmedar bataya, Centre 16 par pratibandh lage; Kremlin ne aarop niradhar bataye.",
+      "category": "World",
+      "exam_angle": "Cyber suraksha; UK-Russia tanav; mahatvapurna buniyadi dhancha.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "The Times"
       ],
       "image": null,
       "image_credit": null
@@ -376,59 +428,6 @@
       ],
       "image": "../images/world/world-20261214-0822-04.jpg",
       "image_credit": "The Japan Times"
-    },
-    {
-      "id": "world-20261214-0722-01",
-      "published_ist": "2026-12-14T06:49:22+05:30",
-      "headline": "G20 se pehle Xi, EU netaon se mile",
-      "detail": "Miami me Xi Jinping ne Costa aur von der Leyen se vyapar asantulan, bazaar pahunch aur supply chain par baat ki.",
-      "category": "World",
-      "exam_angle": "G20 Miami; EU-China vyapar; Costa; von der Leyen.",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/xi-jinping-eu-leaders-miami-trade-imbalances-market-access-14066472.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Firstpost",
-        "Reuters",
-        "European Council"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0722-02",
-      "published_ist": "2026-12-14T06:38:32+05:30",
-      "headline": "UK chetaavni: Russia hybrid hamle badhayega",
-      "detail": "UK sainya pramukh Knighton kahenge ki Russia 2027 me Ukraine aur NATO par dabav badhayega, par NATO se yuddh nahi chahta.",
-      "category": "World",
-      "exam_angle": "NATO; hybrid warfare; Richard Knighton; RUSI.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/aerospace-defense/russia-intensify-ukraine-attacks-hybrid-warfare-2027-uk-military-chief-warn-2026-12-14/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0722-03",
-      "published_ist": "2026-12-14T06:34:16+05:30",
-      "headline": "China Gansu bhukamp: 14 mare, 66 ghayal",
-      "detail": "Huining me subah 5.8 tivrat ka bhukamp aaya; imaaratein girin, barf ke beech bachaav jaari hai.",
-      "category": "World",
-      "exam_angle": "Gansu; Huining; China Earthquake Networks Centre.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Channel NewsAsia",
-        "SCMP"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ]
 }
