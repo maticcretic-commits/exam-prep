@@ -820,5 +820,57 @@
     ],
     "image": "../images/world/world-20261214-1922-04.jpg",
     "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261214-2022-01",
+    "published_ist": "2026-12-14T19:34:06+05:30",
+    "headline": "Ecuador-Peru: El Niño par 90 din aapatkaal",
+    "detail": "Ecuador me gambhir mausam aur Peru me dengue badhne par dono deshon ne 90 din ki aapat sthiti ghoshit ki.",
+    "category": "World",
+    "exam_angle": "El Niño; Ecuador; Peru; dengue.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Roya News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-2022-02",
+    "published_ist": "2026-12-14T19:12:00+05:30",
+    "headline": "Gansu bhukamp: maut 62, talaash lagbhag poori",
+    "detail": "Gansu me 60 aur Ningxia me 2 maut hui, 120 se zyada ghayal hue; do daur ke baad bachaav talaash lagbhag poori ho gayi.",
+    "category": "World",
+    "exam_angle": "China; Gansu; bhukamp; Ningxia.",
+    "source": "CNN",
+    "source_url": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk?cid=external-feeds_iluminar_meta",
+    "genuineness": "verified",
+    "outlets": [
+      "CNN",
+      "Associated Press",
+      "Channel NewsAsia"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-2022-03",
+    "published_ist": "2026-12-14T18:27:27+05:30",
+    "headline": "Colombia hamla: 13 mare, 7 ghayal",
+    "detail": "Dakshin-paschim Cauca ke Padilla me sashastra samooh ke hamle me 13 log mare aur 7 ghayal hue, rashtrapati ne kaha.",
+    "category": "World",
+    "exam_angle": "Colombia; Cauca; sashastra samooh.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/americas/least-13-killed-seven-injured-southwest-colombia-attack-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Xinhua"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
