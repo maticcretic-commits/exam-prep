@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 237,
+   "video_hi": "VwUgcyXlsY8",
+   "video_hinglish": "VwUgcyXlsY8",
+   "capsules": [
+    {
+     "id": "ca-ep237-s1",
+     "headline_hi": "Miami G20: Modi ki badi baithakein",
+     "headline_hinglish": "Miami G20: Modi ki badi baithakein",
+     "detail_hi": "German aur British netaon se mulakat, Doral mein shikhar sammelan shuru.",
+     "detail_hinglish": "German aur British netaon se mulakat, Doral mein shikhar sammelan shuru.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep237-s2",
+     "headline_hi": "Kanpur drone hub: 500 crore ka project",
+     "headline_hinglish": "Kanpur drone hub: 500 crore ka project",
+     "detail_hi": "Rajnath Singh ne National Military Drone Technology Hub shuru kiya.",
+     "detail_hinglish": "Rajnath Singh ne National Military Drone Technology Hub shuru kiya.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep237-s3",
+     "headline_hi": "UGC NET December pariksha aaj se shuru",
+     "headline_hinglish": "UGC NET December pariksha aaj se shuru",
+     "detail_hi": "Pariksha 14 se 18 aur 21 December ko hogi, NTA aayojan karega.",
+     "detail_hinglish": "Pariksha 14 se 18 aur 21 December ko hogi, NTA aayojan karega.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep237-s4",
+     "headline_hi": "Sri Lanka ne 341 chase karke Bharat haraya",
+     "headline_hinglish": "Sri Lanka ne 341 chase karke Bharat haraya",
+     "detail_hi": "Visakhapatnam ODI mein chhah wicket se jeet, Kohli-Rohit ke shatak bekaar.",
+     "detail_hinglish": "Visakhapatnam ODI mein chhah wicket se jeet, Kohli-Rohit ke shatak bekaar.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep237-s5",
+     "headline_hi": "NHAI helpline 1033 ab AI se chalegi",
+     "headline_hinglish": "NHAI helpline 1033 ab AI se chalegi",
+     "detail_hi": "Emergency helpline ko artificial intelligence se upgrade karne ka prastav hai.",
+     "detail_hinglish": "Emergency helpline ko artificial intelligence se upgrade karne ka prastav hai.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep237-mcq",
+    "q_hi": "Kanpur drone hub kitne crore ka hai?",
+    "q_hinglish": "Kanpur drone hub kitne crore ka hai?",
+    "options_hi": [
+     "100 crore",
+     "250 crore",
+     "500 crore",
+     "1000 crore"
+    ],
+    "options_hinglish": [
+     "100 crore",
+     "250 crore",
+     "500 crore",
+     "1000 crore"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
