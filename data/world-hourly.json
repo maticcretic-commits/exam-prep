@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-14T14:24:34+05:30",
+  "updated_ist": "2026-12-14T15:23:17+05:30",
   "items": [
     {
       "id": "world-20261214-1422-01",
@@ -32,6 +32,25 @@
       "outlets": [
         "Reuters",
         "Al-Jadeed"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-1522-01",
+      "published_ist": "2026-12-14T12:09:00+05:30",
+      "headline": "Israel: 7 October jaanch commission manzoor",
+      "detail": "Cabinet ne sarvasammati se rajya jaanch commission banaya; yeh 2014 se 2026 tak ki Gaza neeti aur suraksha chook ki jaanch karega.",
+      "category": "World",
+      "exam_angle": "Israel; Gaza; jaanch commission.",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093",
+      "genuineness": "verified",
+      "outlets": [
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "Haaretz",
+        "Israel Hayom"
       ],
       "image": null,
       "image_credit": null
@@ -409,24 +428,6 @@
         "Gulf News",
         "Al Jazeera",
         "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-0922-04",
-      "published_ist": "2026-12-14T00:00:00+05:30",
-      "headline": "America House: Democrats 260, Republicans 175",
-      "detail": "Louisiana ke antim do runoff Republicans ne jeete, lekin House me Democrats ko 85 seaton ki badhat ke saath antim santulan 260-175 raha.",
-      "category": "World",
-      "exam_angle": "435 seaton wale US House of Representatives me bahumat ke liye 218 seat chahiye.",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house",
-      "genuineness": "verified",
-      "outlets": [
-        "South China Morning Post",
-        "Inquirer",
-        "Geo News"
       ],
       "image": null,
       "image_credit": null
