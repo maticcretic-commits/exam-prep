@@ -1,6 +1,42 @@
 {
-  "updated_ist": "2026-12-14T21:23:10+05:30",
+  "updated_ist": "2026-12-14T22:22:58+05:30",
   "items": [
+    {
+      "id": "world-20261214-2222-01",
+      "published_ist": "2026-12-14T21:29:00+05:30",
+      "headline": "G20 family photo: Trump beech, Xi-Erdogan saath",
+      "detail": "Doral me netaon ki family photo me Trump ke daayein Xi Jinping aur baayein Recep Tayyip Erdogan khade hue; PM Modi bhi upasthit rahe.",
+      "category": "World",
+      "exam_angle": "G20 Miami; Trump National Doral; Xi Jinping; Erdogan.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5244828",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "ANI",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261214-2222-02",
+      "published_ist": "2026-12-14T20:55:47+05:30",
+      "headline": "Riyadh par Houthi drone hamla nakaam",
+      "detail": "Saudi netritva wale gathbandhan ne kaha nagrik sthal ki ore aaya Houthi drone roka gaya; Al Faisaliah Tower ke paas dhamake ki awaaz suni gayi.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Riyadh; Houthi; Yemen.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-it-thwarts-houthi-drone-attack-riyadh-civilian-site-2026-12-14/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261214-2122-01",
       "published_ist": "2026-12-14T20:49:33+05:30",
@@ -386,43 +422,6 @@
         "Al Jazeera",
         "Anadolu Agency",
         "ChosunBiz"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1122-01",
-      "published_ist": "2026-12-14T08:32:15+05:30",
-      "headline": "Gansu bhukamp: maut ka aankda 39",
-      "detail": "5.8 tivrata wale bhukamp me 88 ghayal hue; 41 log ab bhi malbe me fanse bataye gaye hain.",
-      "category": "World",
-      "exam_angle": "Gansu; Huining; bhukamp tivrata aur aapda prabandhan.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Xinhua",
-        "Channel NewsAsia",
-        "South China Morning Post"
-      ],
-      "image": "../images/world/world-20261214-1122-01.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261214-0922-01",
-      "published_ist": "2026-12-14T08:30:00+05:30",
-      "headline": "Iran daava: Kuwait me US drone kendra nasht",
-      "detail": "IRGC ne Ali Al Salem base par missile-drone hamle ka daava kiya; Kuwait sena ne dushman drone rokne ki baat kahi, nuksan ki swatantra pushti nahi hui.",
-      "category": "World",
-      "exam_angle": "Kuwait me American sainya upasthiti aur Gulf suraksha pariksha ke liye mahatvapurna hai.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency",
-        "Al Jazeera"
       ],
       "image": null,
       "image_credit": null
