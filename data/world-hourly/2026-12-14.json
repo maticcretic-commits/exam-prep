@@ -427,5 +427,58 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261214-1422-01",
+    "published_ist": "2026-12-14T13:33:05+05:30",
+    "headline": "Gansu bhukamp: maut ka aankda 61",
+    "detail": "Gansu me 59 aur Ningxia me 2 maut hui, 116 ghayal hue; 6,300 se zyada ghar kshatigrast hue, barf me bachaav jaari hai.",
+    "category": "World",
+    "exam_angle": "Gansu; Huining; bhukamp tivrata aur aapda prabandhan.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Associated Press",
+      "Anadolu Agency"
+    ],
+    "image": "../images/world/world-20261214-1422-01.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261214-1422-02",
+    "published_ist": "2026-12-14T12:53:56+05:30",
+    "headline": "Beirut: Hezbollah samarthakon ne sadkein band ki",
+    "detail": "Pradarshankariyon ne Lebanon ke kendriya bank aur Grih Mantralaya ke paas sadkein band ki; hathiyar taskari mamle par dabav badha.",
+    "category": "World",
+    "exam_angle": "Lebanon; Beirut; Hezbollah.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Al-Jadeed"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-1422-03",
+    "published_ist": "2026-12-14T03:17:00+05:30",
+    "headline": "Indiana mall me goli, 19 saal ka yuva mara",
+    "detail": "Bloomington ke College Mall me Foot Locker dukaan ke andar goli chali; hamlaawar farar hai, university me chetaavni jaari hui thi.",
+    "category": "World",
+    "exam_angle": null,
+    "source": "USA Today",
+    "source_url": "https://www.usatoday.com/story/news/nation/2026/12/13/indiana-university-college-mall-active-shooter/93222713007/",
+    "genuineness": "verified",
+    "outlets": [
+      "USA Today",
+      "Associated Press",
+      "Gulf News"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
