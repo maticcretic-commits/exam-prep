@@ -747,5 +747,78 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261214-1922-01",
+    "published_ist": "2026-12-14T18:04:00+05:30",
+    "headline": "EU: Iran cyber unit par pratibandh",
+    "detail": "France ke 700 supermarket ke fridge hack karne wale IRGC cyber unit aur teen commanderon par EU ne sampatti freeze aur yatra rok lagayi.",
+    "category": "World",
+    "exam_angle": "European Union; Iran; cyber hamla; France.",
+    "source": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms",
+    "genuineness": "verified",
+    "outlets": [
+      "EU Council",
+      "Reuters",
+      "Associated Press"
+    ],
+    "image": "../images/world/world-20261214-1922-01.jpg",
+    "image_credit": "Times of India"
+  },
+  {
+    "id": "world-20261214-1922-02",
+    "published_ist": "2026-12-14T17:01:00+05:30",
+    "headline": "Ferrari F1 pramukh Vasseur ne istifa diya",
+    "detail": "Chaar saal baad Fred Vasseur ne vyaktigat karanon se turant prabhav se pad chhoda; CEO Benedetto Vigna antarim zimmedari sambhalenge.",
+    "category": "World",
+    "exam_angle": "Formula 1; Ferrari; Fred Vasseur.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/sport/vasseur-resigns-as-ferrari-team-principal-for-personal-reasons/article71813802.ece",
+    "genuineness": "verified",
+    "outlets": [
+      "The Hindu",
+      "Formula 1",
+      "Sky Sports",
+      "Al Jazeera"
+    ],
+    "image": "../images/world/world-20261214-1922-02.jpg",
+    "image_credit": "The Hindu"
+  },
+  {
+    "id": "world-20261214-1922-03",
+    "published_ist": "2026-12-14T14:31:00+05:30",
+    "headline": "Dnipro hamla: train samet teen maut",
+    "detail": "Russia ke hamle me Dnipro me commuter train aur ek vyavsay nishana bane; teen log mare aur saat ghayal hue.",
+    "category": "World",
+    "exam_angle": "Ukraine; Dnipro; Russia-Ukraine yuddh.",
+    "source": "Ukrainska Pravda",
+    "source_url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067627/",
+    "genuineness": "verified",
+    "outlets": [
+      "Ukrainska Pravda",
+      "The New Voice of Ukraine",
+      "Glavnoe"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261214-1922-04",
+    "published_ist": "2026-12-13T22:28:28+05:30",
+    "headline": "Somalia ki airline 35 saal baad lauti",
+    "detail": "Somali Airlines ke teen viman Mogadishu pahunche; 1991 me band hui rashtriya airline kshetriya udaanon se phir shuru hogi.",
+    "category": "World",
+    "exam_angle": "Somalia; Mogadishu; Somali Airlines.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Reuters",
+      "Gulf News"
+    ],
+    "image": "../images/world/world-20261214-1922-04.jpg",
+    "image_credit": "Al Jazeera"
   }
 ]
