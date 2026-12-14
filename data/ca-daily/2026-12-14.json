@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 238,
+   "video_hi": "VKBO36Am8SE",
+   "video_hinglish": "VKBO36Am8SE",
+   "capsules": [
+    {
+     "id": "ca-ep238-s1",
+     "headline_hi": "Bengal koyla khaan: 48 mazdoor fanse",
+     "headline_hinglish": "Bengal koyla khaan: 48 mazdoor fanse",
+     "detail_hi": "Asansol ke paas dhamake ke baad bachaav jaari, do adhikari giraftaar.",
+     "detail_hinglish": "Asansol ke paas dhamake ke baad bachaav jaari, do adhikari giraftaar.",
+     "category_hi": "Disaster",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep238-s2",
+     "headline_hi": "IndiGo ki 281 udaanen radd hui",
+     "headline_hinglish": "IndiGo ki 281 udaanen radd hui",
+     "detail_hi": "Microsoft Azure outage ke baad system bahaal, sevaayein sudhar rahi hain.",
+     "detail_hinglish": "Microsoft Azure outage ke baad system bahaal, sevaayein sudhar rahi hain.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep238-s3",
+     "headline_hi": "Navi Mumbai Metro: 2 crore yatri",
+     "headline_hinglish": "Navi Mumbai Metro: 2 crore yatri",
+     "detail_hi": "Line 1 ne teen saal mein do crore yatri yatraayein paar ki.",
+     "detail_hinglish": "Line 1 ne teen saal mein do crore yatri yatraayein paar ki.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep238-s4",
+     "headline_hi": "U19 team: Pakistan ko 99 se haraya",
+     "headline_hinglish": "U19 team: Pakistan ko 99 se haraya",
+     "detail_hi": "Dubai mein Bharat ki 99 run se badi jeet hui.",
+     "detail_hinglish": "Dubai mein Bharat ki 99 run se badi jeet hui.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep238-s5",
+     "headline_hi": "Rashtriya Urja Sanrakshan Diwas aaj",
+     "headline_hinglish": "Rashtriya Urja Sanrakshan Diwas aaj",
+     "detail_hi": "Vigyan Bhawan mein rashtriya puraskaar samaroh, Up-Rashtrapati mukhya atithi.",
+     "detail_hinglish": "Vigyan Bhawan mein rashtriya puraskaar samaroh, Up-Rashtrapati mukhya atithi.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep238-mcq",
+    "q_hi": "Navi Mumbai Metro Line 1 ne kitni yatri yatraayein paar ki?",
+    "q_hinglish": "Navi Mumbai Metro Line 1 ne kitni yatri yatraayein paar ki?",
+    "options_hi": [
+     "1 crore",
+     "2 crore",
+     "3 crore",
+     "5 crore"
+    ],
+    "options_hinglish": [
+     "1 crore",
+     "2 crore",
+     "3 crore",
+     "5 crore"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
