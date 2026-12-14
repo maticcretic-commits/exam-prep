@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 239,
+   "video_hi": "XF-3FQBEBlc",
+   "video_hinglish": "XF-3FQBEBlc",
+   "capsules": [
+    {
+     "id": "ca-ep239-s1",
+     "headline_hi": "Sach ya Jhooth: mehengai 6.17% hui",
+     "headline_hinglish": "Sach ya Jhooth: mehengai 6.17% hui",
+     "detail_hi": "Jhooth: November mehengai 6.17%, RBI ki 6% seema se upar doosre mahine.",
+     "detail_hinglish": "Jhooth: November mehengai 6.17%, RBI ki 6% seema se upar doosre mahine.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep239-s2",
+     "headline_hi": "Vyapar ghaata record 49.63 arab dollar",
+     "headline_hinglish": "Vyapar ghaata record 49.63 arab dollar",
+     "detail_hi": "November exports 42.08 arab dollar, imports 91.71 arab dollar rahe.",
+     "detail_hinglish": "November exports 42.08 arab dollar, imports 91.71 arab dollar rahe.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep239-s3",
+     "headline_hi": "India Gate chawal batch recall order",
+     "headline_hinglish": "India Gate chawal batch recall order",
+     "detail_hi": "FSSAI ne fungicide seema se zyada paane par ek batch asurakshit kaha.",
+     "detail_hinglish": "FSSAI ne fungicide seema se zyada paane par ek batch asurakshit kaha.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep239-s4",
+     "headline_hi": "Bharat-Germany: 75 saal, nayi roadmap",
+     "headline_hinglish": "Bharat-Germany: 75 saal, nayi roadmap",
+     "detail_hi": "Modi-Merz ne Miami mein raksha aur semiconductor sahyog badhaya.",
+     "detail_hinglish": "Modi-Merz ne Miami mein raksha aur semiconductor sahyog badhaya.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep239-s5",
+     "headline_hi": "Bank pension: 2019 se arrears milega",
+     "headline_hinglish": "Bank pension: 2019 se arrears milega",
+     "detail_hi": "Supreme Court ne RBI pattern par pension update teen mahine mein kaha.",
+     "detail_hinglish": "Supreme Court ne RBI pattern par pension update teen mahine mein kaha.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep239-mcq",
+    "q_hi": "November mein retail mehengai kitni rahi?",
+    "q_hinglish": "November mein retail mehengai kitni rahi?",
+    "options_hi": [
+     "5.09%",
+     "6.09%",
+     "9.04%",
+     "6.17%"
+    ],
+    "options_hinglish": [
+     "5.09%",
+     "6.09%",
+     "9.04%",
+     "6.17%"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
