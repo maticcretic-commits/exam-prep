@@ -158,5 +158,93 @@
   ],
   "image": null,
   "image_credit": null
+ },
+ {
+  "id": "world-20261214-0822-01",
+  "published_ist": "2026-12-14T07:47:30+05:30",
+  "headline": "Microsoft Azure duniya bhar me thap",
+  "detail": "Storage kharabi se kai deshon me cloud seva band hui; 80% virtual machine theek hue, cyber hamle ke saboot nahi mile.",
+  "category": "World",
+  "exam_angle": "Microsoft Azure; cloud computing; RDAgent.",
+  "source": "Neowin",
+  "source_url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/",
+  "genuineness": "verified",
+  "outlets": [
+   "Neowin",
+   "Reuters",
+   "Microsoft"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261214-0822-02",
+  "published_ist": "2026-12-14T07:42:10+05:30",
+  "headline": "Trump: Iran rok par veto mumkin",
+  "detail": "$1.15 trillion raksha bill me Iran karwai par rok lagi to Trump veto kar sakte hain; kaha, aakramak hokar khatm kar sakte hain.",
+  "category": "World",
+  "exam_angle": "NDAA; Iran; Donald Trump; G20 Miami.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261214-0822-03",
+  "published_ist": "2026-12-14T06:57:34+05:30",
+  "headline": "Canada ke purv PM Paul Martin nidhan",
+  "detail": "88 saal ke Martin Canada ke 21ve PM the; unhone G20 ki neev rakhne aur ghata khatm karne me badi bhoomika nibhai.",
+  "category": "World",
+  "exam_angle": "Paul Martin; Canada; G20 sthapna 1999.",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
+  "genuineness": "verified",
+  "outlets": [
+   "Al Jazeera",
+   "Associated Press",
+   "Reuters"
+  ],
+  "image": "../images/world/world-20261214-0822-03.jpg",
+  "image_credit": "Al Jazeera"
+ },
+ {
+  "id": "world-20261214-0822-04",
+  "published_ist": "2026-12-14T06:55:12+05:30",
+  "headline": "Japan ANA par cyber hamla koshish",
+  "detail": "ANA ne 4.7 crore sadasyon ki seva aur cargo booking roki; data leak ki pushti nahi, udaanen aam hain.",
+  "category": "World",
+  "exam_angle": "ANA; Japan; cyber suraksha.",
+  "source": "The Japan Times",
+  "source_url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
+  "genuineness": "verified",
+  "outlets": [
+   "The Japan Times",
+   "Jiji Press",
+   "Nikkei"
+  ],
+  "image": "../images/world/world-20261214-0822-04.jpg",
+  "image_credit": "The Japan Times"
+ },
+ {
+  "id": "world-20261214-0822-05",
+  "published_ist": "2026-12-14T04:00:00+05:30",
+  "headline": "Araghchi Niger pahunche, Sahel baithak",
+  "detail": "Iran ke videsh mantri Niamey me Niger, Mali aur Burkina Faso ke adhikariyon se baat karenge.",
+  "category": "World",
+  "exam_angle": "Iran; Niger; Alliance of Sahel States.",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?update=5243225",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Al Jazeera",
+   "IRNA"
+  ],
+  "image": null,
+  "image_credit": null
  }
 ]
