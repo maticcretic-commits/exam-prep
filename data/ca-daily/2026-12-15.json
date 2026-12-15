@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 241,
+   "video_hi": "YuaagtGJLv4",
+   "video_hinglish": "YuaagtGJLv4",
+   "capsules": [
+    {
+     "id": "ca-ep241-s1",
+     "headline_hi": "Bharat-America deal: 500 arab dollar lakshya",
+     "headline_hinglish": "Bharat-America deal: 500 arab dollar lakshya",
+     "detail_hi": "2030 tak vyapar badhega, kapda-chamda-ratna kshetra ko bada fayda hoga.",
+     "detail_hinglish": "2030 tak vyapar badhega, kapda-chamda-ratna kshetra ko bada fayda hoga.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep241-s2",
+     "headline_hi": "Rajasthan UCC bill pass, paanchva rajya",
+     "headline_hinglish": "Rajasthan UCC bill pass, paanchva rajya",
+     "detail_hi": "Shaadi, talaak aur virasat ke ek jaise niyam; Rashtrapati ki manzoori baaki.",
+     "detail_hinglish": "Shaadi, talaak aur virasat ke ek jaise niyam; Rashtrapati ki manzoori baaki.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep241-s3",
+     "headline_hi": "Teekakaran coverage 98% tak pahuncha",
+     "headline_hinglish": "Teekakaran coverage 98% tak pahuncha",
+     "detail_hi": "Ek crore se zyada ladkiyon ko HPV teeka laga, swasthya mantralaya ne bataya.",
+     "detail_hinglish": "Ek crore se zyada ladkiyon ko HPV teeka laga, swasthya mantralaya ne bataya.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep241-s4",
+     "headline_hi": "SEBI panel: FPI disclosure niyam hatenge",
+     "headline_hinglish": "SEBI panel: FPI disclosure niyam hatenge",
+     "detail_hi": "100 mein se 97 jawaab samarthan mein, 22 December ko board faisla karega.",
+     "detail_hinglish": "100 mein se 97 jawaab samarthan mein, 22 December ko board faisla karega.",
+     "category_hi": "Markets",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep241-s5",
+     "headline_hi": "Sooryavanshi: 42 gendon mein 102 run",
+     "headline_hinglish": "Sooryavanshi: 42 gendon mein 102 run",
+     "detail_hi": "15 saal ke Bihar captain ne 13 chhakke jade, List A itihaas banaya.",
+     "detail_hinglish": "15 saal ke Bihar captain ne 13 chhakke jade, List A itihaas banaya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep241-mcq",
+    "q_hi": "Rajasthan UCC bill pass karne wala kaun sa rajya bana?",
+    "q_hinglish": "Rajasthan UCC bill pass karne wala kaun sa rajya bana?",
+    "options_hi": [
+     "Teesra",
+     "Chauttha",
+     "Paanchva",
+     "Chhatha"
+    ],
+    "options_hinglish": [
+     "Teesra",
+     "Chauttha",
+     "Paanchva",
+     "Chhatha"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
