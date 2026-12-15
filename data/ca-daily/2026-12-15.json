@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 242,
+   "video_hi": "B5c4kYGFJjE",
+   "video_hinglish": "B5c4kYGFJjE",
+   "capsules": [
+    {
+     "id": "ca-ep242-s1",
+     "headline_hi": "Mahila arakshan 33%: 107va sanshodhan lagu",
+     "headline_hinglish": "Mahila arakshan 33%: 107va sanshodhan lagu",
+     "detail_hi": "Rashtrapati ki manzoori mili; delimitation ke baad Lok Sabha 850 tak badh sakti hai.",
+     "detail_hinglish": "Rashtrapati ki manzoori mili; delimitation ke baad Lok Sabha 850 tak badh sakti hai.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep242-s2",
+     "headline_hi": "G20 mein Modi ke DEEP FAIR FAST prastav",
+     "headline_hinglish": "G20 mein Modi ke DEEP FAIR FAST prastav",
+     "detail_hi": "Sudhar, sahi credit rating aur sasti remittance se Global South ko fayda hoga.",
+     "detail_hinglish": "Sudhar, sahi credit rating aur sasti remittance se Global South ko fayda hoga.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep242-s3",
+     "headline_hi": "IndiGo ki 287 flights Azure outage se radd",
+     "headline_hinglish": "IndiGo ki 287 flights Azure outage se radd",
+     "detail_hi": "Microsoft Azure band hone se 51,264 yatri prabhavit hue, mantralaya ne bataya.",
+     "detail_hinglish": "Microsoft Azure band hone se 51,264 yatri prabhavit hue, mantralaya ne bataya.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep242-s4",
+     "headline_hi": "UP CM Kamal: mahilaon ko 20,000 rupaye",
+     "headline_hinglish": "UP CM Kamal: mahilaon ko 20,000 rupaye",
+     "detail_hi": "Yogi sarkar ki yojana ke liye aavedan 15 December se shuru ho gaye hain.",
+     "detail_hinglish": "Yogi sarkar ki yojana ke liye aavedan 15 December se shuru ho gaye hain.",
+     "category_hi": "Welfare",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep242-s5",
+     "headline_hi": "41 saal baad mila durlabh pahadi mendhak",
+     "headline_hinglish": "41 saal baad mila durlabh pahadi mendhak",
+     "detail_hi": "Uttarkashi ke Maneri mein critically endangered Dehradun stream frog dobara mila.",
+     "detail_hinglish": "Uttarkashi ke Maneri mein critically endangered Dehradun stream frog dobara mila.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep242-mcq",
+    "q_hi": "Azure outage se IndiGo ki kitni flights radd huin?",
+    "q_hinglish": "Azure outage se IndiGo ki kitni flights radd huin?",
+    "options_hi": [
+     "187",
+     "287",
+     "387",
+     "487"
+    ],
+    "options_hinglish": [
+     "187",
+     "287",
+     "387",
+     "487"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
