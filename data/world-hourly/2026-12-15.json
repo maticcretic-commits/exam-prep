@@ -88,5 +88,75 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261215-0722-01",
+    "published_ist": "2026-12-15T06:32:58+05:30",
+    "headline": "Riyadh par Houthi ballistic missile roki gayi",
+    "detail": "Saudi gathbandhan ne kaha hawai raksha ne missile nasht ki; nagrik raksha ne khatra talne ki ghoshna ki.",
+    "category": "World",
+    "exam_angle": "Yemen Houthi; Saudi Arabia; West Asia suraksha.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Al Jazeera",
+      "Gulf News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-0722-02",
+    "published_ist": "2026-12-15T05:28:50+05:30",
+    "headline": "America ne Guterres ko vidaai me phatkara",
+    "detail": "UN Mahasabha me America ne Guterres ke netritva ko asafal bataya; ve 31 December ko pad chhodenge.",
+    "category": "World",
+    "exam_angle": "UN Mahasachiv; Antonio Guterres; UN sudhaar.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us-delivers-parting-shot-un-chief-guterres-2026-12-14/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "The National"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-0722-03",
+    "published_ist": "2026-12-15T04:46:05+05:30",
+    "headline": "IMF: Zambia ko $1.43 arab karz manzoor",
+    "detail": "36 mahine ke karyakram me turant lagbhag $205 million jaari honge, aadha budget aur aadha videshi bhandar ke liye.",
+    "category": "World",
+    "exam_angle": "IMF Extended Credit Facility; Zambia; SDR.",
+    "source": "IMF",
+    "source_url": "https://www.imf.org/en/news/articles/2026/12/14/pr-26411-imf-executive-board-approves-a-new-36-month-ecf-arrangement-with-zambia",
+    "genuineness": "corroborated",
+    "outlets": [
+      "IMF",
+      "Reuters"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-0722-04",
+    "published_ist": "2026-12-15T04:27:43+05:30",
+    "headline": "Israel ne Bekaa me Hezbollah thikane maare",
+    "detail": "Bhoomigat hathiyaar bhandar aur purana missile utpadan sthal nishana bane; turant hataahat ki khabar nahi.",
+    "category": "World",
+    "exam_angle": "Israel-Hezbollah; Lebanon Bekaa Valley; yuddh-viraam.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-eastern-lebanon-2026-12-14/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Times of Israel",
+      "Jerusalem Post"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
