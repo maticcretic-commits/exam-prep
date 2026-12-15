@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-15T11:23:40+05:30",
+  "updated_ist": "2026-12-15T12:24:27+05:30",
   "items": [
     {
       "id": "world-20261215-1122-01",
@@ -51,6 +51,24 @@
         "Reuters",
         "The Herald Business",
         "Chosun Ilbo"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-1222-02",
+      "published_ist": "2026-12-15T09:54:00+05:30",
+      "headline": "China ke Li Qiang January me Britain jayenge",
+      "detail": "Downing Street ke anusaar yah 2015 ke baad Britain me sabse unche star ki Chinese yatra hogi.",
+      "category": "World",
+      "exam_angle": "Li Qiang; China-Britain sambandh; G20 Miami.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/chinas-premier-li-qiang-to-visit-uk-in-highest-level-trip-since-2015/article71816534.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "The Times"
       ],
       "image": null,
       "image_credit": null
@@ -340,6 +358,59 @@
       "image_credit": null
     },
     {
+      "id": "world-20261215-1222-04",
+      "published_ist": "2026-12-15T00:00:00+05:30",
+      "headline": "G20 agenda me 65 yuddh gayab: IRC",
+      "detail": "IRC ke anusaar 35 deshon me 65 sashastra sangharsh chal rahe hain aur Sudan watchlist me sabse upar hai.",
+      "category": "World",
+      "exam_angle": "IRC Emergency Watchlist 2027; G20; Sudan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/uk/aid-group-criticizes-g20-ignoring-conflict-proliferation-2026-12-15/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Conflict Journal"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-1222-03",
+      "published_ist": "2026-12-15T00:00:00+05:30",
+      "headline": "Cyclone Yani Cook Islands se takraya",
+      "detail": "Pukapuka-Nassau me aapatkaal ghoshit hai; 150 km/h tak hawa chali, Pukapuka me koi ghayal nahi bataya gaya.",
+      "category": "World",
+      "exam_angle": "Cyclone Yani; Cook Islands; Pukapuka; Nassau.",
+      "source": "RNZ",
+      "source_url": "https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands",
+      "genuineness": "verified",
+      "outlets": [
+        "RNZ",
+        "Pacific Media Network",
+        "Cook Islands News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-1222-01",
+      "published_ist": "2026-12-15T00:00:00+05:30",
+      "headline": "Russia-Ukraine: Belarus me kaidi adla-badli",
+      "detail": "Belta ke anusaar 15-16 December ko sabse badi kaidi adla-badli hogi; Trump ne kul 3,404 kaidiyon ki baat kahi thi.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; kaidi adla-badli; Belarus.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261215-1122-03",
       "published_ist": "2026-12-15T00:00:00+05:30",
       "headline": "EU-Britain ne Russia par pratibandh lagaye",
@@ -353,78 +424,6 @@
         "Dawn",
         "Firstpost",
         "AnewZ"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-0822-04",
-      "published_ist": "2026-12-15T00:00:00+05:30",
-      "headline": "France PM Lecornu chaar avishwas vote bache",
-      "detail": "Pradhan Mantri Lecornu somvaar ko chaar avishwas prastaav paar kar gaye; 2027 budget bina vote aage badh raha hai.",
-      "category": "World",
-      "exam_angle": "France sansad; Article 49.3; alpsankhyak sarkaar.",
-      "source": "RTHK",
-      "source_url": "https://news.rthk.hk/rthk/en/component/k2/1881525-20261215.htm",
-      "genuineness": "verified",
-      "outlets": [
-        "RTHK",
-        "Xinhua",
-        "Turkish Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-0622-04",
-      "published_ist": "2026-12-14T23:00:52+05:30",
-      "headline": "Ukraine: teen chhutti yuddh-viraam tay",
-      "detail": "Trump ne 24-26 Dec, 31 Dec-2 Jan aur 6-8 Jan ke yuddh-viraam bataye; lagbhag 3,400 kaidi adla-badli par bhi baat hui.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine war; Christmas ceasefire; prisoner exchange; G20.",
-      "source": "Economic Times",
-      "source_url": "https://economictimes.indiatimes.com/news/international/world-news/trump-announces-three-day-christmas-truce-between-russia-and-ukraine-pushes-for-exchange-of-3400-prisoners/articleshow/136736386.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "Economic Times",
-        "Al Jazeera",
-        "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-0622-05",
-      "published_ist": "2026-12-14T22:02:00+05:30",
-      "headline": "Morocco ka pehla Israel rajdoot niyukt",
-      "detail": "Raja Mohammed VI ne Zineb Bentahila ko Israel me pehla rajdoot banaya; 2020 Abraham Accords ke baad sambandh aur gehre hue.",
-      "category": "World",
-      "exam_angle": "Morocco; Israel; Abraham Accords; Zineb Bentahila.",
-      "source": "Haaretz",
-      "source_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/morocco-announces-it-will-appoint-ambassador-to-israel/000001a2-761c-de8a-abe2-7e1cb9ef0000",
-      "genuineness": "verified",
-      "outlets": [
-        "Haaretz",
-        "Times of Israel",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-2222-01",
-      "published_ist": "2026-12-14T21:29:00+05:30",
-      "headline": "G20 family photo: Trump beech, Xi-Erdogan saath",
-      "detail": "Doral me netaon ki family photo me Trump ke daayein Xi Jinping aur baayein Recep Tayyip Erdogan khade hue; PM Modi bhi upasthit rahe.",
-      "category": "World",
-      "exam_angle": "G20 Miami; Trump National Doral; Xi Jinping; Erdogan.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5244828",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "ANI",
-        "AFP"
       ],
       "image": null,
       "image_credit": null
