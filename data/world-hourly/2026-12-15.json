@@ -584,5 +584,58 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261215-1522-01",
+    "published_ist": "2026-12-15T14:32:36+05:30",
+    "headline": "Niger se nikale 13,000 khanabadosh Nigeria pahunche",
+    "detail": "Yobe rajya me 12,998 Mahamid Arab sharanarthi pahunche; Niger ne samudaay ko 31 December tak desh chhodne ko kaha hai.",
+    "category": "World",
+    "exam_angle": "Niger; Nigeria; Yobe; Sahel; sharanarthi; Lake Chad.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "AFP",
+      "Vanguard"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1522-02",
+    "published_ist": "2026-12-15T13:20:28+05:30",
+    "headline": "UN mukhiya chunaav me gatrodh barkarar",
+    "detail": "Suraksha Parishad ke 10 gupt matdaan benateeja rahe; Guterres ka karyakaal 31 December ko khatm hoga, 11va matdaan Budhvaar ko hai.",
+    "category": "World",
+    "exam_angle": "United Nations; Secretary-General; Security Council; veto; Guterres.",
+    "source": "Saudi Gazette",
+    "source_url": "https://saudigazette.com.sa/article/666970/world/un-deadlock-leaves-world-body-without-a-successor-for-guterres",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Associated Press"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1522-03",
+    "published_ist": "2026-12-15T12:58:32+05:30",
+    "headline": "Spain me 5 lakh card data leak",
+    "detail": "Redsys ne maana 30 November ke cyber hamle me card number aur CVV khule; bank sutron ka anumaan 20-30 lakh card tak hai.",
+    "category": "World",
+    "exam_angle": "Spain; Redsys; payment gateway; card suraksha; cyber hamla.",
+    "source": "Orain",
+    "source_url": "https://orain.eus/en/current-events/economics/2026/12/15/redsys-intercepted-cyberattack-on-black-friday-and-stole-500000-card-data/",
+    "genuineness": "verified",
+    "outlets": [
+      "El País",
+      "El Confidencial",
+      "EFE"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
