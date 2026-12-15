@@ -1,6 +1,76 @@
 {
-  "updated_ist": "2026-12-15T06:23:14+05:30",
+  "updated_ist": "2026-12-15T07:22:53+05:30",
   "items": [
+    {
+      "id": "world-20261215-0722-01",
+      "published_ist": "2026-12-15T06:32:58+05:30",
+      "headline": "Riyadh par Houthi ballistic missile roki gayi",
+      "detail": "Saudi gathbandhan ne kaha hawai raksha ne missile nasht ki; nagrik raksha ne khatra talne ki ghoshna ki.",
+      "category": "World",
+      "exam_angle": "Yemen Houthi; Saudi Arabia; West Asia suraksha.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Gulf News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-0722-02",
+      "published_ist": "2026-12-15T05:28:50+05:30",
+      "headline": "America ne Guterres ko vidaai me phatkara",
+      "detail": "UN Mahasabha me America ne Guterres ke netritva ko asafal bataya; ve 31 December ko pad chhodenge.",
+      "category": "World",
+      "exam_angle": "UN Mahasachiv; Antonio Guterres; UN sudhaar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us-delivers-parting-shot-un-chief-guterres-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-0722-03",
+      "published_ist": "2026-12-15T04:46:05+05:30",
+      "headline": "IMF: Zambia ko $1.43 arab karz manzoor",
+      "detail": "36 mahine ke karyakram me turant lagbhag $205 million jaari honge, aadha budget aur aadha videshi bhandar ke liye.",
+      "category": "World",
+      "exam_angle": "IMF Extended Credit Facility; Zambia; SDR.",
+      "source": "IMF",
+      "source_url": "https://www.imf.org/en/news/articles/2026/12/14/pr-26411-imf-executive-board-approves-a-new-36-month-ecf-arrangement-with-zambia",
+      "genuineness": "corroborated",
+      "outlets": [
+        "IMF",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-0722-04",
+      "published_ist": "2026-12-15T04:27:43+05:30",
+      "headline": "Israel ne Bekaa me Hezbollah thikane maare",
+      "detail": "Bhoomigat hathiyaar bhandar aur purana missile utpadan sthal nishana bane; turant hataahat ki khabar nahi.",
+      "category": "World",
+      "exam_angle": "Israel-Hezbollah; Lebanon Bekaa Valley; yuddh-viraam.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-eastern-lebanon-2026-12-14/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Times of Israel",
+        "Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261215-0622-01",
       "published_ist": "2026-12-15T05:19:00+05:30",
@@ -350,76 +420,6 @@
       "outlets": [
         "Reuters",
         "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1922-03",
-      "published_ist": "2026-12-14T14:31:00+05:30",
-      "headline": "Dnipro hamla: train samet teen maut",
-      "detail": "Russia ke hamle me Dnipro me commuter train aur ek vyavsay nishana bane; teen log mare aur saat ghayal hue.",
-      "category": "World",
-      "exam_angle": "Ukraine; Dnipro; Russia-Ukraine yuddh.",
-      "source": "Ukrainska Pravda",
-      "source_url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067627/",
-      "genuineness": "verified",
-      "outlets": [
-        "Ukrainska Pravda",
-        "The New Voice of Ukraine",
-        "Glavnoe"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1622-02",
-      "published_ist": "2026-12-14T14:18:17+05:30",
-      "headline": "Transdniestria: Vitalie Neagu naye neta chune",
-      "detail": "Moldova ke alagavvadi kshetra me up-pradhan mantri Neagu ko 72.8% vote mile; Chisinau ne kaha woh chunav ko manyata nahi dega.",
-      "category": "World",
-      "exam_angle": "Moldova; Transdniestria; Europe ki bhoo-rajniti.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Izvestia"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1722-03",
-      "published_ist": "2026-12-14T13:55:00+05:30",
-      "headline": "EU: Venezuela pratibandh hatana tala gaya",
-      "detail": "Spain ke anurodh par EU ne karyavahak rashtrapati Delcy Rodriguez par pratibandh hatane ka faisla taal diya, Kallas ne kaha.",
-      "category": "World",
-      "exam_angle": "European Union; Venezuela; pratibandh kootniti.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/eu-postpone-lifting-sanctions-venezuelas-rodriguez-spains-request-kallas-says-2026-12-14/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Democrata"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1722-04",
-      "published_ist": "2026-12-14T13:52:58+05:30",
-      "headline": "EU pramukh Kallas jald Israel jayengi",
-      "detail": "Kaja Kallas ne kaha ve nayi Israeli sarkar ke saath sambandh sudharne par charcha ke liye jald Israel jayengi.",
-      "category": "World",
-      "exam_angle": "EU-Israel sambandh; Gaza manaviya pahunch.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/eus-kallas-visit-israel-suggests-priorities-engagement-2026-12-14/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Times of Israel",
-        "Democrata"
       ],
       "image": null,
       "image_credit": null
