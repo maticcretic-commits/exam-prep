@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-15T10:23:17+05:30",
+  "updated_ist": "2026-12-15T11:23:40+05:30",
   "items": [
+    {
+      "id": "world-20261215-1122-01",
+      "published_ist": "2026-12-15T10:34:26+05:30",
+      "headline": "Venezuela me 1,200 logon ko maafi",
+      "detail": "Antarim Rashtrapati Delcy Rodriguez ke aadesh se lagbhag 300 hirasat wale samet 1,200 logon ko raahat milegi.",
+      "category": "World",
+      "exam_angle": "Venezuela; Delcy Rodriguez; rajnaitik kaidi; maafi.",
+      "source": "Moneycontrol",
+      "source_url": "https://www.moneycontrol.com/world/venezuela-pardons-1-200-people-as-delcy-rodriguez-announces-major-prisoner-release-article-14104093.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Moneycontrol",
+        "Anadolu Agency",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
     {
       "id": "world-20261215-1022-01",
       "published_ist": "2026-12-15T10:03:19+05:30",
@@ -33,6 +51,24 @@
         "Reuters",
         "The Herald Business",
         "Chosun Ilbo"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-1122-02",
+      "published_ist": "2026-12-15T07:30:00+05:30",
+      "headline": "China factory growth November me dheemi",
+      "detail": "November me audyogik utpadan 4.6% aur khudra bikri sirf 0.5% badhi, dono anumaan se kam rahe.",
+      "category": "World",
+      "exam_angle": "China arthavyavastha; National Bureau of Statistics; audyogik utpadan; khudra bikri.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Nikkei Asia",
+        "South China Morning Post"
       ],
       "image": null,
       "image_credit": null
@@ -304,6 +340,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261215-1122-03",
+      "published_ist": "2026-12-15T00:00:00+05:30",
+      "headline": "EU-Britain ne Russia par pratibandh lagaye",
+      "detail": "Britain ne urja kshetra par June ke cyber hamle ke liye Russia ki FSB Centre 16 par pratibandh lagaya.",
+      "category": "World",
+      "exam_angle": "EU; Britain; Russia; FSB Centre 16; hybrid hamle; cyber suraksha.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2051329",
+      "genuineness": "verified",
+      "outlets": [
+        "Dawn",
+        "Firstpost",
+        "AnewZ"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261215-0822-04",
       "published_ist": "2026-12-15T00:00:00+05:30",
       "headline": "France PM Lecornu chaar avishwas vote bache",
@@ -371,60 +425,6 @@
         "Al Jazeera",
         "ANI",
         "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-2222-02",
-      "published_ist": "2026-12-14T20:55:47+05:30",
-      "headline": "Riyadh par Houthi drone hamla nakaam",
-      "detail": "Saudi netritva wale gathbandhan ne kaha nagrik sthal ki ore aaya Houthi drone roka gaya; Al Faisaliah Tower ke paas dhamake ki awaaz suni gayi.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Riyadh; Houthi; Yemen.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-it-thwarts-houthi-drone-attack-riyadh-civilian-site-2026-12-14/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-2122-01",
-      "published_ist": "2026-12-14T20:49:33+05:30",
-      "headline": "Oman paas jahaz hamla: do Bharatiya lapata",
-      "detail": "UAE-jhande wale MSV Emirates 5 par hamle me 11 Bharatiya crew me 6 bache, 3 ghayal aur 2 lapata hain; Bharat ne hamle ki ninda ki.",
-      "category": "World",
-      "exam_angle": "Oman; Khasab; Strait of Hormuz; samudri suraksha.",
-      "source": "The Tribune",
-      "source_url": "https://www.tribuneindia.com/news/india/vessel-with-11-indians-comes-under-attack-near-omans-khasab-india-condemns-strike/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Tribune",
-        "Economic Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-0922-04",
-      "published_ist": "2026-12-14T19:56:31+05:30",
-      "headline": "Meta outage ke baad seva bahaal",
-      "detail": "Instagram, Facebook, WhatsApp duniya bhar me band hue; Meta ne takneeki kharabi batayi, cyber hamla nahi.",
-      "category": "World",
-      "exam_angle": "Big Tech outage; Downdetector; cyber suraksha.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-service-outage-6714266",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel NewsAsia",
-        "CNN",
-        "The Telegraph India"
       ],
       "image": null,
       "image_credit": null
