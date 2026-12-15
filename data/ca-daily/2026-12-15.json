@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 243,
+   "video_hi": "YoTRCLejB9U",
+   "video_hinglish": "YoTRCLejB9U",
+   "capsules": [
+    {
+     "id": "ca-ep243-s1",
+     "headline_hi": "Article 142 se SC mitayega dharm tippani",
+     "headline_hinglish": "Article 142 se SC mitayega dharm tippani",
+     "detail_hi": "CJI Surya Kant bench: dharm par aam tippani faisle ke liye zaroori nahi.",
+     "detail_hinglish": "CJI Surya Kant bench: dharm par aam tippani faisle ke liye zaroori nahi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep243-s2",
+     "headline_hi": "Siang dam 11,200 MW: kendra team jayegi",
+     "headline_hinglish": "Siang dam 11,200 MW: kendra team jayegi",
+     "detail_hi": "17 December se do antar-mantralaya team Arunachal mein sthaniya logon se baat karengi.",
+     "detail_hinglish": "17 December se do antar-mantralaya team Arunachal mein sthaniya logon se baat karengi.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep243-s3",
+     "headline_hi": "Trade deficit record 49.63 billion dollar",
+     "headline_hinglish": "Trade deficit record 49.63 billion dollar",
+     "detail_hi": "November mein niryat 11.2% badha, lekin aayat 45.64% badhkar 91.71 billion dollar hua.",
+     "detail_hinglish": "November mein niryat 11.2% badha, lekin aayat 45.64% badhkar 91.71 billion dollar hua.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep243-s4",
+     "headline_hi": "SpiceJet flights 31 December tak radd",
+     "headline_hinglish": "SpiceJet flights 31 December tak radd",
+     "detail_hi": "Aarthik sankat ke beech share trading bhi 10 December se band hai.",
+     "detail_hinglish": "Aarthik sankat ke beech share trading bhi 10 December se band hai.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep243-s5",
+     "headline_hi": "Vinesh Phogat ka 6 mahine ban sthagit",
+     "headline_hinglish": "Vinesh Phogat ka 6 mahine ban sthagit",
+     "detail_hi": "Delhi High Court ne kaha, WFI ban par rok ka aadesh bilkul spasht hai.",
+     "detail_hinglish": "Delhi High Court ne kaha, WFI ban par rok ka aadesh bilkul spasht hai.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep243-mcq",
+    "q_hi": "Siang pariyojana ki prastavit kshamta kitni hai?",
+    "q_hinglish": "Siang pariyojana ki prastavit kshamta kitni hai?",
+    "options_hi": [
+     "9,200 MW",
+     "10,200 MW",
+     "11,200 MW",
+     "12,200 MW"
+    ],
+    "options_hinglish": [
+     "9,200 MW",
+     "10,200 MW",
+     "11,200 MW",
+     "12,200 MW"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
