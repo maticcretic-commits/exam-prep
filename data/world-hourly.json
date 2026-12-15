@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-15T08:23:54+05:30",
+  "updated_ist": "2026-12-15T09:23:15+05:30",
   "items": [
     {
       "id": "world-20261215-0722-01",
@@ -126,6 +126,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261215-0922-01",
+      "published_ist": "2026-12-15T04:04:25+05:30",
+      "headline": "Putin: Ukraine yuddh aakraman nahi",
+      "detail": "G20 me Putin ne shaanti ki baat ki; Europe ke netaon ne kaha yuddh khatm karna unhi ke haath hai.",
+      "category": "World",
+      "exam_angle": "G20 Miami; Russia-Ukraine yuddh; Vladimir Putin.",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/amp/story/world%2Famericas%2Fputin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard-1.500783851",
+      "genuineness": "verified",
+      "outlets": [
+        "Gulf News",
+        "USA Today",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261215-0622-02",
       "published_ist": "2026-12-15T03:17:25+05:30",
       "headline": "Bharat-US interim trade samjhauta tay",
@@ -175,6 +193,40 @@
         "The White House",
         "Associated Press",
         "Nikkei Asia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-0922-02",
+      "published_ist": "2026-12-15T01:46:18+05:30",
+      "headline": "Iran: US jahaz paas aaya to hamla",
+      "detail": "Suraksha pramukh Rezaei ne kaha nausena blockade todne ke aadesh jaari hue; doori tay nahi batayi gayi.",
+      "category": "World",
+      "exam_angle": "Strait of Hormuz; Iran; America nausena blockade.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261215-0922-03",
+      "published_ist": "2026-12-15T00:28:42+05:30",
+      "headline": "Vatican ne Iran se baatcheet kahi",
+      "detail": "Cardinal Parolin ne President Pezeshkian se kaha sirf baatcheet se nyaaypoorn, sthaayi shaanti aayegi.",
+      "category": "World",
+      "exam_angle": "Vatican; Iran; Paschim Asia shaanti.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-peace-2026-12-14/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Vatican News"
       ],
       "image": null,
       "image_credit": null
@@ -288,6 +340,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261215-0922-04",
+      "published_ist": "2026-12-14T19:56:31+05:30",
+      "headline": "Meta outage ke baad seva bahaal",
+      "detail": "Instagram, Facebook, WhatsApp duniya bhar me band hue; Meta ne takneeki kharabi batayi, cyber hamla nahi.",
+      "category": "World",
+      "exam_angle": "Big Tech outage; Downdetector; cyber suraksha.",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-service-outage-6714266",
+      "genuineness": "verified",
+      "outlets": [
+        "Channel NewsAsia",
+        "CNN",
+        "The Telegraph India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261214-2122-02",
       "published_ist": "2026-12-14T19:42:02+05:30",
       "headline": "UK, UAE ki UN ummeedvaar ke khilaf",
@@ -352,77 +422,6 @@
       "outlets": [
         "Reuters",
         "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1922-01",
-      "published_ist": "2026-12-14T18:04:00+05:30",
-      "headline": "EU: Iran cyber unit par pratibandh",
-      "detail": "France ke 700 supermarket ke fridge hack karne wale IRGC cyber unit aur teen commanderon par EU ne sampatti freeze aur yatra rok lagayi.",
-      "category": "World",
-      "exam_angle": "European Union; Iran; cyber hamla; France.",
-      "source": "Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "EU Council",
-        "Reuters",
-        "Associated Press"
-      ],
-      "image": "../images/world/world-20261214-1922-01.jpg",
-      "image_credit": "Times of India"
-    },
-    {
-      "id": "world-20261214-1922-02",
-      "published_ist": "2026-12-14T17:01:00+05:30",
-      "headline": "Ferrari F1 pramukh Vasseur ne istifa diya",
-      "detail": "Chaar saal baad Fred Vasseur ne vyaktigat karanon se turant prabhav se pad chhoda; CEO Benedetto Vigna antarim zimmedari sambhalenge.",
-      "category": "World",
-      "exam_angle": "Formula 1; Ferrari; Fred Vasseur.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/sport/vasseur-resigns-as-ferrari-team-principal-for-personal-reasons/article71813802.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "The Hindu",
-        "Formula 1",
-        "Sky Sports",
-        "Al Jazeera"
-      ],
-      "image": "../images/world/world-20261214-1922-02.jpg",
-      "image_credit": "The Hindu"
-    },
-    {
-      "id": "world-20261214-1822-01",
-      "published_ist": "2026-12-14T16:34:22+05:30",
-      "headline": "EU: Russia par 22va pratibandh package manzoor",
-      "detail": "Videsh mantriyon ne package ko rajnaitik manzoori di; bank, crypto aur purv-ladakon ke visa par rok hogi, aupcharik vote 17 December tak hoga.",
-      "category": "World",
-      "exam_angle": "European Union; Russia pratibandh; Ukraine yuddh.",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Kyiv Independent",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261214-1722-01",
-      "published_ist": "2026-12-14T16:23:40+05:30",
-      "headline": "Hormuz: chaar tanker me aag, Iran daava",
-      "detail": "Iran ki nausena ne kaha purvi Hormuz me chaar tanker naval mine se takra kar jal uthe; America ne raaste mine-mukt bataye.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; Iran-US tanaav; samudri oorja raasta.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "The Jerusalem Post"
       ],
       "image": null,
       "image_credit": null
