@@ -22,133 +22,133 @@ ROOT = Path(__file__).resolve().parent.parent
 # legacy counts established via the page's real parse path (node eval)
 EXPECTED = {
     "ssc": {
-        "questions": 1420,
-        "oneliners": 831,
+        "questions": 1423,
+        "oneliners": 836,
         "capsules": 659,
         "listings": 0
     },
     "pte": {
-        "questions": 1074,
-        "oneliners": 260,
+        "questions": 1079,
+        "oneliners": 265,
         "capsules": 168,
         "listings": 0
     },
     "toefl": {
-        "questions": 1172,
-        "oneliners": 271,
+        "questions": 1177,
+        "oneliners": 276,
         "capsules": 184,
         "listings": 0
     },
     "gre": {
-        "questions": 1061,
-        "oneliners": 261,
+        "questions": 1066,
+        "oneliners": 266,
         "capsules": 173,
         "listings": 0
     },
     "gmat": {
-        "questions": 1072,
-        "oneliners": 252,
+        "questions": 1077,
+        "oneliners": 257,
         "capsules": 169,
         "listings": 0
     },
     "sat": {
-        "questions": 1021,
-        "oneliners": 252,
+        "questions": 1025,
+        "oneliners": 257,
         "capsules": 169,
         "listings": 0
     },
     "ielts": {
-        "questions": 1115,
-        "oneliners": 277,
+        "questions": 1120,
+        "oneliners": 282,
         "capsules": 186,
         "resources": 100,
         "listings": 0
     },
     "railways": {
-        "questions": 1472,
+        "questions": 1476,
         "capsules": 247,
-        "oneliners": 367,
+        "oneliners": 372,
         "listings": 0
     },
     "law": {
-        "questions": 1320,
+        "questions": 1325,
         "capsules": 447,
-        "oneliners": 660,
+        "oneliners": 665,
         "listings": 0
     },
     "neet": {
-        "questions": 1600,
-        "oneliners": 750,
+        "questions": 1605,
+        "oneliners": 755,
         "capsules": 242,
         "listings": 0
     },
     "bpsc": {
-        "questions": 2547,
+        "questions": 2552,
         "capsules": 1258,
-        "oneliners": 1295,
+        "oneliners": 1300,
         "listings": 0
     },
     "banking-certs": {
-        "questions": 2666,
-        "oneliners": 1443,
+        "questions": 2671,
+        "oneliners": 1448,
         "capsules": 529,
         "videos": 48,
         "listings": 0
     },
     "upsc": {
-        "questions": 1597,
-        "oneliners": 439,
+        "questions": 1602,
+        "oneliners": 444,
         "capsules": 334,
         "listings": 0
     },
     "jee": {
-        "questions": 1678,
-        "oneliners": 682,
+        "questions": 1682,
+        "oneliners": 687,
         "capsules": 232,
         "listings": 0
     },
     "banking": {
-        "questions": 1457,
+        "questions": 1462,
         "capsules": 330,
-        "oneliners": 422,
+        "oneliners": 427,
         "listings": 0
     },
     "defence": {
-        "questions": 1568,
+        "questions": 1572,
         "capsules": 285,
-        "oneliners": 394,
+        "oneliners": 399,
         "listings": 0
     },
     "current-affairs": {
-        "questions": 1419,
-        "oneliners": 657,
-        "capsules": 448,
+        "questions": 1424,
+        "oneliners": 662,
+        "capsules": 449,
         "listings": 0
     },
     "software-ai-tech": {
-        "questions": 1385,
-        "oneliners": 814,
+        "questions": 1390,
+        "oneliners": 819,
         "capsules": 307,
         "listings": 0
     },
     "teaching": {
-        "questions": 1292,
+        "questions": 1297,
         "capsules": 246,
-        "oneliners": 354,
+        "oneliners": 359,
         "listings": 0
     },
     "ca": {
-        "questions": 1446,
-        "oneliners": 362,
+        "questions": 1451,
+        "oneliners": 367,
         "capsules": 252,
         "listings": 0
     },
     "sarkari-vacancies": {
-        "questions": 343,
-        "oneliners": 309,
+        "questions": 348,
+        "oneliners": 314,
         "capsules": 154,
         "videos": 0,
-        "listings": 542
+        "listings": 547
     }
 }
 
