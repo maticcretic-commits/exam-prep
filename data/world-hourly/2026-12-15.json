@@ -637,5 +637,76 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261215-1622-01",
+    "published_ist": "2026-12-15T15:53:02+05:30",
+    "headline": "Britain: Dakshin Sudan ke chaar par pratibandh",
+    "detail": "Atyachaar aur asthirta ke sandeh me sampatti freeze aur yatra rok lagi; £6.5 million atirikt manaviya madad bhi ghoshit hui.",
+    "category": "World",
+    "exam_angle": "South Sudan; sanctions; 2018 peace agreement.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/uk/uk-sanctions-south-sudan-individuals-suspected-driving-atrocities-instability-2026-12-15/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "GOV.UK",
+      "Eye Radio"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1622-02",
+    "published_ist": "2026-12-15T15:29:00+05:30",
+    "headline": "Russia hamlo se Ukraine ke 10 kshetra prabhavit",
+    "detail": "Raat bhar ke hamlo me 11 log ghayal hue, jinme ek baccha hai; Zaporizhzhia me ghar aur school kshatigrast hue.",
+    "category": "World",
+    "exam_angle": "Ukraine; Zaporizhzhia; Russia-Ukraine war.",
+    "source": "Ukrinform",
+    "source_url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html",
+    "genuineness": "verified",
+    "outlets": [
+      "Ukrinform",
+      "Interfax-Ukraine",
+      "Hromadske"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1622-03",
+    "published_ist": "2026-12-15T10:44:38+05:30",
+    "headline": "Colombia rashtrapati hamle ke chaar aaropi America bhejega",
+    "detail": "FARC-EMC se jude aaropiyon par Pasto me drone hamle ka aarop hai; pratyarpan par Supreme Court ka faisla zaroori hoga.",
+    "category": "World",
+    "exam_angle": "Colombia; FARC-EMC; extradition.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Associated Press",
+      "Reuters"
+    ],
+    "image": "../images/world/world-20261215-1622-03.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261215-1622-04",
+    "published_ist": "2026-12-15T07:10:03+05:30",
+    "headline": "China asteroid namuna lene wala teesra desh bana",
+    "detail": "Tianwen-2 ne 5 December ko Kamo'oalewa se namuna liya; capsule November 2027 me Prithvi ke paas chhoda jayega.",
+    "category": "World",
+    "exam_angle": "Tianwen-2; Kamo'oalewa; asteroid sample return; CNSA.",
+    "source": "Phys.org",
+    "source_url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Phys.org",
+      "CNSA"
+    ],
+    "image": "../images/world/world-20261215-1622-04.jpg",
+    "image_credit": "Phys.org"
   }
 ]
