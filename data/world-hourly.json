@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Atyachaar aur asthirta ke sandeh me sampatti freeze aur yatra rok lagi; £6.5 million atirikt manaviya madad bhi ghoshit hui.",
+      "exam_angle": "South Sudan; sanctions; 2018 peace agreement.",
+      "genuineness": "verified",
+      "headline": "Britain: Dakshin Sudan ke chaar par pratibandh",
+      "id": "world-20261215-1622-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "GOV.UK",
+        "Eye Radio"
+      ],
+      "published_ist": "2026-12-15T15:53:02+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/uk/uk-sanctions-south-sudan-individuals-suspected-driving-atrocities-instability-2026-12-15/"
+    },
+    {
+      "category": "World",
+      "detail": "Raat bhar ke hamlo me 11 log ghayal hue, jinme ek baccha hai; Zaporizhzhia me ghar aur school kshatigrast hue.",
+      "exam_angle": "Ukraine; Zaporizhzhia; Russia-Ukraine war.",
+      "genuineness": "verified",
+      "headline": "Russia hamlo se Ukraine ke 10 kshetra prabhavit",
+      "id": "world-20261215-1622-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Ukrinform",
+        "Interfax-Ukraine",
+        "Hromadske"
+      ],
+      "published_ist": "2026-12-15T15:29:00+05:30",
+      "source": "Ukrinform",
+      "source_url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html"
+    },
+    {
+      "category": "World",
       "detail": "Yobe rajya me 12,998 Mahamid Arab sharanarthi pahunche; Niger ne samudaay ko 31 December tak desh chhodne ko kaha hai.",
       "exam_angle": "Niger; Nigeria; Yobe; Sahel; sharanarthi; Lake Chad.",
       "genuineness": "verified",
@@ -104,6 +140,24 @@
       "published_ist": "2026-12-15T11:24:00+05:30",
       "source": "Arab News",
       "source_url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+    },
+    {
+      "category": "World",
+      "detail": "FARC-EMC se jude aaropiyon par Pasto me drone hamle ka aarop hai; pratyarpan par Supreme Court ka faisla zaroori hoga.",
+      "exam_angle": "Colombia; FARC-EMC; extradition.",
+      "genuineness": "verified",
+      "headline": "Colombia rashtrapati hamle ke chaar aaropi America bhejega",
+      "id": "world-20261215-1622-03",
+      "image": "../images/world/world-20261215-1622-03.jpg",
+      "image_credit": "Al Jazeera",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "Reuters"
+      ],
+      "published_ist": "2026-12-15T10:44:38+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president"
     },
     {
       "category": "World",
@@ -211,6 +265,23 @@
       "published_ist": "2026-12-15T07:16:00+05:30",
       "source": "Channel NewsAsia",
       "source_url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-us-seoul-threat-nuclear-posture-reset-6716361?cid=cna_flip_070214"
+    },
+    {
+      "category": "World",
+      "detail": "Tianwen-2 ne 5 December ko Kamo'oalewa se namuna liya; capsule November 2027 me Prithvi ke paas chhoda jayega.",
+      "exam_angle": "Tianwen-2; Kamo'oalewa; asteroid sample return; CNSA.",
+      "genuineness": "corroborated",
+      "headline": "China asteroid namuna lene wala teesra desh bana",
+      "id": "world-20261215-1622-04",
+      "image": "../images/world/world-20261215-1622-04.jpg",
+      "image_credit": "Phys.org",
+      "outlets": [
+        "Phys.org",
+        "CNSA"
+      ],
+      "published_ist": "2026-12-15T07:10:03+05:30",
+      "source": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html"
     },
     {
       "category": "World",
@@ -353,79 +424,7 @@
       "published_ist": "2026-12-15T04:46:05+05:30",
       "source": "IMF",
       "source_url": "https://www.imf.org/en/news/articles/2026/12/14/pr-26411-imf-executive-board-approves-a-new-36-month-ecf-arrangement-with-zambia"
-    },
-    {
-      "category": "World",
-      "detail": "Bhoomigat hathiyaar bhandar aur purana missile utpadan sthal nishana bane; turant hataahat ki khabar nahi.",
-      "exam_angle": "Israel-Hezbollah; Lebanon Bekaa Valley; yuddh-viraam.",
-      "genuineness": "verified",
-      "headline": "Israel ne Bekaa me Hezbollah thikane maare",
-      "id": "world-20261215-0722-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Times of Israel",
-        "Jerusalem Post"
-      ],
-      "published_ist": "2026-12-15T04:27:43+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-eastern-lebanon-2026-12-14/"
-    },
-    {
-      "category": "World",
-      "detail": "G20 me Putin ne shaanti ki baat ki; Europe ke netaon ne kaha yuddh khatm karna unhi ke haath hai.",
-      "exam_angle": "G20 Miami; Russia-Ukraine yuddh; Vladimir Putin.",
-      "genuineness": "verified",
-      "headline": "Putin: Ukraine yuddh aakraman nahi",
-      "id": "world-20261215-0922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Gulf News",
-        "USA Today",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-15T04:04:25+05:30",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/amp/story/world%2Famericas%2Fputin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard-1.500783851"
-    },
-    {
-      "category": "World",
-      "detail": "Finland ke Stubb ne chhah mahine me AI aapda ki chetaavni di; Trump AI daud me aage rehne par zor dete rahe.",
-      "exam_angle": "G20 Miami; AI niyaman; Alexander Stubb.",
-      "genuineness": "verified",
-      "headline": "G20 netaon ne AI niyaman maanga",
-      "id": "world-20261215-1022-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Gulf News",
-        "The Straits Times",
-        "The Hindu BusinessLine"
-      ],
-      "published_ist": "2026-12-15T03:51:00+05:30",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/world/americas/at-g20-summit-world-leaders-unite-on-one-thing-ai-needs-guardrails-1.500783832"
-    },
-    {
-      "category": "World",
-      "detail": "G20 kinare Modi-Trump maujoodgi me interim samjhauta tay hua; 2030 tak $500 arab vyapaar lakshya, antim text ke baad lagu hoga.",
-      "exam_angle": "G20 Miami; India-US interim trade agreement; $500 billion by 2030.",
-      "genuineness": "verified",
-      "headline": "Bharat-US interim trade samjhauta tay",
-      "id": "world-20261215-0622-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "The Hindu",
-        "Economic Times"
-      ],
-      "published_ist": "2026-12-15T03:17:25+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
     }
   ],
-  "updated_ist": "2026-12-15T15:24:03+05:30"
+  "updated_ist": "2026-12-15T16:28:01+05:30"
 }
