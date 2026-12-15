@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-16",
+ "date_hi": "16 December 2026",
+ "date_en": "16 December 2026",
+ "episodes": [
+  {
+   "episode": 244,
+   "video_hi": "RXCqNbsK5W4",
+   "video_hinglish": "RXCqNbsK5W4",
+   "capsules": [
+    {
+     "id": "ca-ep244-s1",
+     "headline_hi": "Bharat America trade deal: 17% tariff",
+     "headline_hinglish": "Bharat America trade deal: 17% tariff",
+     "detail_hi": "Dairy surakshit raha; niryat badhne se naukriyon aur aapki jeb par seedha asar padega.",
+     "detail_hinglish": "Dairy surakshit raha; niryat badhne se naukriyon aur aapki jeb par seedha asar padega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep244-s2",
+     "headline_hi": "Chinakuri khaan: 5 maut, 53 fanse",
+     "headline_hinglish": "Chinakuri khaan: 5 maut, 53 fanse",
+     "detail_hi": "Bachav team 1.2 km andar pahunchi, zehreeli gas se raasta ab bhi mushkil hai.",
+     "detail_hinglish": "Bachav team 1.2 km andar pahunchi, zehreeli gas se raasta ab bhi mushkil hai.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep244-s3",
+     "headline_hi": "Rajasthan UCC: paanchva rajya bana",
+     "headline_hinglish": "Rajasthan UCC: paanchva rajya bana",
+     "detail_hi": "14 December ko bill pass; Rashtrapati ki manzoori ke baad hi lagu hoga.",
+     "detail_hinglish": "14 December ko bill pass; Rashtrapati ki manzoori ke baad hi lagu hoga.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep244-s4",
+     "headline_hi": "Sri Lanka ne 341 run chase kiya",
+     "headline_hinglish": "Sri Lanka ne 341 run chase kiya",
+     "detail_hi": "Kohli 136, Rohit 116 ke baad bhi Bharat 6 wicket se haara; doosra ODI aaj Bengaluru mein.",
+     "detail_hinglish": "Kohli 136, Rohit 116 ke baad bhi Bharat 6 wicket se haara; doosra ODI aaj Bengaluru mein.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep244-s5",
+     "headline_hi": "16 December: Vijay Diwas aaj",
+     "headline_hinglish": "16 December: Vijay Diwas aaj",
+     "detail_hi": "1971 ki jeet ki yaad mein shaheedon ko shraddhanjali di jaati hai.",
+     "detail_hinglish": "1971 ki jeet ki yaad mein shaheedon ko shraddhanjali di jaati hai.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep244-mcq",
+    "q_hi": "UCC bill pass karne wala paanchva rajya kaun sa hai?",
+    "q_hinglish": "UCC bill pass karne wala paanchva rajya kaun sa hai?",
+    "options_hi": [
+     "Uttarakhand",
+     "Madhya Pradesh",
+     "Gujarat",
+     "Rajasthan"
+    ],
+    "options_hinglish": [
+     "Uttarakhand",
+     "Madhya Pradesh",
+     "Gujarat",
+     "Rajasthan"
+    ],
+    "answer_index": 3
+   }
+  }
+ ]
+}
