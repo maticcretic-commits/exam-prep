@@ -300,5 +300,77 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261215-1022-01",
+    "published_ist": "2026-12-15T10:03:19+05:30",
+    "headline": "Colombia ne Cuba-Nicaragua se sambandh tode",
+    "detail": "Rashtrapati De la Espriella ne dono deshon ke rajdooton ko 24 ghante me desh chhodne ko kaha.",
+    "category": "World",
+    "exam_angle": "Colombia; Cuba; Nicaragua; rajnaitik sambandh.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "The Wall Street Journal",
+      "Anadolu Agency"
+    ],
+    "image": "../images/world/world-20261215-1022-01.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261215-1022-02",
+    "published_ist": "2026-12-15T10:00:04+05:30",
+    "headline": "Dakshin Korea naya yuddh command soche",
+    "detail": "America se wartime OPCON hastantaran par baatcheet ke beech Seoul Joint Operations Command par vichaar kar raha hai.",
+    "category": "World",
+    "exam_angle": "Dakshin Korea; OPCON; America-Dakshin Korea gathbandhan.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us-2026-12-15/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "The Herald Business",
+      "Chosun Ilbo"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1022-03",
+    "published_ist": "2026-12-15T05:15:17+05:30",
+    "headline": "Bajaur me do polio karmi mare",
+    "detail": "Pakistan ke Bajaur me team par goli chali; jawabee karwai me do hamlaawar aur ek CTD constable bhi mare.",
+    "category": "World",
+    "exam_angle": "Pakistan; polio unmoolan; Bajaur; Khyber Pakhtunkhwa.",
+    "source": "The Express Tribune",
+    "source_url": "https://tribune.com.pk/story/2645615/two-polio-workers-cop-martyred-in-bajaur",
+    "genuineness": "verified",
+    "outlets": [
+      "Dawn",
+      "The Express Tribune",
+      "Business Recorder"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1022-04",
+    "published_ist": "2026-12-15T03:51:00+05:30",
+    "headline": "G20 netaon ne AI niyaman maanga",
+    "detail": "Finland ke Stubb ne chhah mahine me AI aapda ki chetaavni di; Trump AI daud me aage rehne par zor dete rahe.",
+    "category": "World",
+    "exam_angle": "G20 Miami; AI niyaman; Alexander Stubb.",
+    "source": "Gulf News",
+    "source_url": "https://gulfnews.com/world/americas/at-g20-summit-world-leaders-unite-on-one-thing-ai-needs-guardrails-1.500783832",
+    "genuineness": "verified",
+    "outlets": [
+      "Gulf News",
+      "The Straits Times",
+      "The Hindu BusinessLine"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
