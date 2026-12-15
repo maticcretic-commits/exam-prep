@@ -1,6 +1,24 @@
 {
-  "updated_ist": "2026-12-15T12:24:27+05:30",
+  "updated_ist": "2026-12-15T13:25:42+05:30",
   "items": [
+    {
+      "category": "World",
+      "detail": "Nakilat ke Al Kharsaah ko Somvaar agyaat vastu lagi; crew surakshit hai, nuksaan ka aaklan jaari hai.",
+      "exam_angle": "Strait of Hormuz; Qatar; Nakilat; LNG; samudri suraksha.",
+      "genuineness": "verified",
+      "headline": "Hormuz me Qatar LNG jahaz takraya",
+      "id": "world-20261215-1322-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Arab News",
+        "Anadolu Agency",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-15T11:24:00+05:30",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/tanker-hit-by-unknown-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+    },
     {
       "id": "world-20261215-1122-01",
       "published_ist": "2026-12-15T10:34:26+05:30",
@@ -90,6 +108,23 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "category": "World",
+      "detail": "Pyongyang ne America, Dakshin Korea aur Japan ke khatre ka hawala dekar saal-ant baithak me naye kadam ka sanket diya.",
+      "exam_angle": "Uttar Korea; KCNA; Kim Jong Sik; parmanu karyakram; Japan.",
+      "genuineness": "corroborated",
+      "headline": "Uttar Korea parmanu ranniti badlega",
+      "id": "world-20261215-1322-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Channel NewsAsia",
+        "Reuters"
+      ],
+      "published_ist": "2026-12-15T07:16:00+05:30",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-us-seoul-threat-nuclear-posture-reset-6716361?cid=cna_flip_070214"
     },
     {
       "id": "world-20261215-0722-01",
@@ -197,6 +232,24 @@
       ],
       "image": "../images/world/world-20261215-0822-02.jpg",
       "image_credit": "Al Jazeera"
+    },
+    {
+      "category": "World",
+      "detail": "Brazil ne teen din ke shok ki ghoshna ki; Kayapo neta Raoni ne jeevan bhar Amazon aur adivasi bhoomi bachayi.",
+      "exam_angle": "Raoni Metuktire; Amazon; Kayapo; Brazil; paryavaran.",
+      "genuineness": "verified",
+      "headline": "Amazon rakshak Raoni ka nidhan, 94",
+      "id": "world-20261215-1322-03",
+      "image": "../images/world/world-20261215-1322-03.jpg",
+      "image_credit": "The New Indian Express",
+      "outlets": [
+        "Associated Press",
+        "Reuters",
+        "Le Monde"
+      ],
+      "published_ist": "2026-12-15T04:55:00+05:30",
+      "source": "The New Indian Express",
+      "source_url": "https://www.newindianexpress.com/world/2026/Dec/15/amazon-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94"
     },
     {
       "id": "world-20261215-0722-03",
@@ -370,60 +423,6 @@
       "outlets": [
         "Reuters",
         "Conflict Journal"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-1222-03",
-      "published_ist": "2026-12-15T00:00:00+05:30",
-      "headline": "Cyclone Yani Cook Islands se takraya",
-      "detail": "Pukapuka-Nassau me aapatkaal ghoshit hai; 150 km/h tak hawa chali, Pukapuka me koi ghayal nahi bataya gaya.",
-      "category": "World",
-      "exam_angle": "Cyclone Yani; Cook Islands; Pukapuka; Nassau.",
-      "source": "RNZ",
-      "source_url": "https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands",
-      "genuineness": "verified",
-      "outlets": [
-        "RNZ",
-        "Pacific Media Network",
-        "Cook Islands News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-1222-01",
-      "published_ist": "2026-12-15T00:00:00+05:30",
-      "headline": "Russia-Ukraine: Belarus me kaidi adla-badli",
-      "detail": "Belta ke anusaar 15-16 December ko sabse badi kaidi adla-badli hogi; Trump ne kul 3,404 kaidiyon ki baat kahi thi.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; kaidi adla-badli; Belarus.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261215-1122-03",
-      "published_ist": "2026-12-15T00:00:00+05:30",
-      "headline": "EU-Britain ne Russia par pratibandh lagaye",
-      "detail": "Britain ne urja kshetra par June ke cyber hamle ke liye Russia ki FSB Centre 16 par pratibandh lagaya.",
-      "category": "World",
-      "exam_angle": "EU; Britain; Russia; FSB Centre 16; hybrid hamle; cyber suraksha.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2051329",
-      "genuineness": "verified",
-      "outlets": [
-        "Dawn",
-        "Firstpost",
-        "AnewZ"
       ],
       "image": null,
       "image_credit": null
