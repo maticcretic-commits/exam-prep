@@ -158,5 +158,77 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261215-0822-01",
+    "published_ist": "2026-12-15T06:30:39+05:30",
+    "headline": "Kim Jong Un ne parmanu adda dekha",
+    "detail": "Uttar Korea ke neta ne parmanu karyakram ke bade lakshya tay kiye; America-Dakshin Korea ki denuclearisation maang thukra di gayi.",
+    "category": "World",
+    "exam_angle": "Uttar Korea parmanu karyakram; KCNA; IAEA; Koreai prayadweep suraksha.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "The Straits Times",
+      "Free Malaysia Today"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-0822-02",
+    "published_ist": "2026-12-15T05:03:57+05:30",
+    "headline": "Comey par leak case kharij hua",
+    "detail": "America ke sanghiya judge ne purv FBI pramukh James Comey par 2016 leak ka case samay-seema ke kaaran kharij kar diya.",
+    "category": "World",
+    "exam_angle": "FBI; James Comey; America nyay vibhaag.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Reuters",
+      "CNN"
+    ],
+    "image": "../images/world/world-20261215-0822-02.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261215-0822-03",
+    "published_ist": "2026-12-15T02:37:27+05:30",
+    "headline": "Turkey S-400 hatayega, F-35 milega: Trump",
+    "detail": "Trump ne kaha Ankara ne Russian S-400 se chutkara paane ka samjhauta kiya hai, jisse America se F-35 bikri ka raasta khul gaya hai.",
+    "category": "World",
+    "exam_angle": "S-400; F-35; Turkey-America raksha sambandh; CAATSA pratibandh.",
+    "source": "The Straits Times",
+    "source_url": "https://www.straitstimes.com/world/united-states/trump-says-turkey-wants-to-buy-large-number-of-f-35s-talks-ongoing",
+    "genuineness": "verified",
+    "outlets": [
+      "The Straits Times",
+      "Times of Israel",
+      "Haaretz"
+    ],
+    "image": "../images/world/world-20261215-0822-03.jpg",
+    "image_credit": "The Straits Times"
+  },
+  {
+    "id": "world-20261215-0822-04",
+    "published_ist": "2026-12-15T00:00:00+05:30",
+    "headline": "France PM Lecornu chaar avishwas vote bache",
+    "detail": "Pradhan Mantri Lecornu somvaar ko chaar avishwas prastaav paar kar gaye; 2027 budget bina vote aage badh raha hai.",
+    "category": "World",
+    "exam_angle": "France sansad; Article 49.3; alpsankhyak sarkaar.",
+    "source": "RTHK",
+    "source_url": "https://news.rthk.hk/rthk/en/component/k2/1881525-20261215.htm",
+    "genuineness": "verified",
+    "outlets": [
+      "RTHK",
+      "Xinhua",
+      "Turkish Post"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
