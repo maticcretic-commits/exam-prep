@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Rashtrapati ke anusaar Inza, Cauca me bhor se pehle drone hamle se 50 se zyada log ghayal hue; mayor ne hamle ka tareeka aspasht bataya.",
+      "exam_angle": "Colombia; Cauca; drone attack; Abelardo de la Espriella.",
+      "genuineness": "verified",
+      "headline": "Colombia festival hamle me 50 se zyada ghayal",
+      "id": "world-20261215-2122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "EFE"
+      ],
+      "published_ist": "2026-12-15T20:57:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/drone-attack-injures-more-than-50-people-southwest-colombia-2026-12-15/"
+    },
+    {
+      "category": "World",
+      "detail": "G20, Florida me Chancellor Friedrich Merz ne kaha baatcheet me kshetra, suraksha aur yuddh ke baad ki vyavastha par charcha honi chahiye.",
+      "exam_angle": "Germany; Friedrich Merz; G20; Russia-Ukraine peace talks.",
+      "genuineness": "verified",
+      "headline": "Merz: Russia Ukraine shaanti baatcheet kare",
+      "id": "world-20261215-2122-02",
+      "image": "../images/world/world-20261215-2122-02.jpg",
+      "image_credit": "Arab News",
+      "outlets": [
+        "Reuters",
+        "Anadolu Agency",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-15T20:03:00+05:30",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/germanys-merz-calls-for-comprehensive-talks-over-peace-in-ukraine-3016566"
+    },
+    {
+      "category": "World",
       "detail": "Russian Raksha Mantralaya ke anusaar America aur UAE ki madhyasthata se Mangalvaar ko dono pakshon ne 500-500 yuddh-bandee saunpe; antim sankhya Budhvaar ko batayi jayegi.",
       "exam_angle": "Russia-Ukraine war; prisoner exchange; Belarus; US-UAE mediation.",
       "genuineness": "verified",
@@ -393,42 +429,7 @@
       "published_ist": "2026-12-15T09:54:00+05:30",
       "source": "The Hindu",
       "source_url": "https://www.thehindu.com/news/international/chinas-premier-li-qiang-to-visit-uk-in-highest-level-trip-since-2015/article71816534.ece"
-    },
-    {
-      "category": "World",
-      "detail": "November me audyogik utpadan 4.6% aur khudra bikri sirf 0.5% badhi, dono anumaan se kam rahe.",
-      "exam_angle": "China arthavyavastha; National Bureau of Statistics; audyogik utpadan; khudra bikri.",
-      "genuineness": "verified",
-      "headline": "China factory growth November me dheemi",
-      "id": "world-20261215-1122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Nikkei Asia",
-        "South China Morning Post"
-      ],
-      "published_ist": "2026-12-15T07:30:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/"
-    },
-    {
-      "category": "World",
-      "detail": "Pyongyang ne America, Dakshin Korea aur Japan ke khatre ka hawala dekar saal-ant baithak me naye kadam ka sanket diya.",
-      "exam_angle": "Uttar Korea; KCNA; Kim Jong Sik; parmanu karyakram; Japan.",
-      "genuineness": "corroborated",
-      "headline": "Uttar Korea parmanu ranniti badlega",
-      "id": "world-20261215-1322-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Channel NewsAsia",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-15T07:16:00+05:30",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-us-seoul-threat-nuclear-posture-reset-6716361?cid=cna_flip_070214"
     }
   ],
-  "updated_ist": "2026-12-15T20:26:44+05:30"
+  "updated_ist": "2026-12-15T21:25:49+05:30"
 }
