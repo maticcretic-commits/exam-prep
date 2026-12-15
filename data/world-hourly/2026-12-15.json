@@ -426,5 +426,76 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261215-1222-01",
+    "published_ist": "2026-12-15T00:00:00+05:30",
+    "headline": "Russia-Ukraine: Belarus me kaidi adla-badli",
+    "detail": "Belta ke anusaar 15-16 December ko sabse badi kaidi adla-badli hogi; Trump ne kul 3,404 kaidiyon ki baat kahi thi.",
+    "category": "World",
+    "exam_angle": "Russia-Ukraine yuddh; kaidi adla-badli; Belarus.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Al Jazeera",
+      "CNN"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1222-02",
+    "published_ist": "2026-12-15T09:54:00+05:30",
+    "headline": "China ke Li Qiang January me Britain jayenge",
+    "detail": "Downing Street ke anusaar yah 2015 ke baad Britain me sabse unche star ki Chinese yatra hogi.",
+    "category": "World",
+    "exam_angle": "Li Qiang; China-Britain sambandh; G20 Miami.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/chinas-premier-li-qiang-to-visit-uk-in-highest-level-trip-since-2015/article71816534.ece",
+    "genuineness": "verified",
+    "outlets": [
+      "AFP",
+      "Reuters",
+      "The Times"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1222-03",
+    "published_ist": "2026-12-15T00:00:00+05:30",
+    "headline": "Cyclone Yani Cook Islands se takraya",
+    "detail": "Pukapuka-Nassau me aapatkaal ghoshit hai; 150 km/h tak hawa chali, Pukapuka me koi ghayal nahi bataya gaya.",
+    "category": "World",
+    "exam_angle": "Cyclone Yani; Cook Islands; Pukapuka; Nassau.",
+    "source": "RNZ",
+    "source_url": "https://www.rnz.co.nz/news/pacific/3222527/cyclone-yani-brings-destructive-winds-and-damage-to-remote-cook-islands",
+    "genuineness": "verified",
+    "outlets": [
+      "RNZ",
+      "Pacific Media Network",
+      "Cook Islands News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261215-1222-04",
+    "published_ist": "2026-12-15T00:00:00+05:30",
+    "headline": "G20 agenda me 65 yuddh gayab: IRC",
+    "detail": "IRC ke anusaar 35 deshon me 65 sashastra sangharsh chal rahe hain aur Sudan watchlist me sabse upar hai.",
+    "category": "World",
+    "exam_angle": "IRC Emergency Watchlist 2027; G20; Sudan.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/uk/aid-group-criticizes-g20-ignoring-conflict-proliferation-2026-12-15/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Conflict Journal"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
