@@ -2,6 +2,58 @@
   "items": [
     {
       "category": "World",
+      "detail": "Erdogan ne kaha Turkey ne Indonesia se Russian S-400 par baat ki hai aur Moscow se kareebi salah chal rahi hai; Indonesia ne samjhaute se inkaar kiya.",
+      "exam_angle": "Turkey; Indonesia; S-400; Russia; F-35; NATO.",
+      "genuineness": "verified",
+      "headline": "Turkey: Indonesia se S-400 par baat hui",
+      "id": "world-20261216-2022-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Türkiye Today",
+        "Hurriyet Daily News"
+      ],
+      "published_ist": "2026-12-16T19:32:34+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/turkeys-erdogan-says-talks-with-indonesia-russia-over-s-400-missile-systems-2026-12-16/"
+    },
+    {
+      "category": "World",
+      "detail": "Putin ke farmaan se ExxonMobil ki Sakhalin-1 me 30% hissedari bechne ki samay-seema ek saal badhkar 1 January 2028 ho gayi.",
+      "exam_angle": "Russia; Sakhalin-1; ExxonMobil; ONGC Videsh; tel-gas.",
+      "genuineness": "corroborated",
+      "headline": "Sakhalin-1: Exxon hissedari seema 2028 tak",
+      "id": "world-20261216-2022-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Izvestia"
+      ],
+      "published_ist": "2026-12-16T19:29:01+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/putin-pushes-back-sale-deadline-exxons-sakhalin-1-stake-2028-2026-12-16/"
+    },
+    {
+      "category": "World",
+      "detail": "EU ke 27 deshon ke rajdoot Venezuela par pratibandh 31 January tak badhane par saiddhaantik roop se sahmat hue; sarkaron ki aupcharik manzoori baaki hai.",
+      "exam_angle": "European Union; Venezuela; pratibandh; Delcy Rodriguez.",
+      "genuineness": "corroborated",
+      "headline": "EU: Venezuela pratibandh 31 January tak",
+      "id": "world-20261216-2022-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Europa Press"
+      ],
+      "published_ist": "2026-12-16T18:44:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/eu-ambassadors-agree-temporarily-extend-venezuela-sanctions-2026-12-16/"
+    },
+    {
+      "category": "World",
       "detail": "Basra bandargah se 7-8 km paschim loading area me do videshi tanker drone se nishana bane, Iraq ki Security Media Cell ne kaha.",
       "exam_angle": "Iraq; Basra; drone hamla; tel tanker; Khadi suraksha.",
       "genuineness": "corroborated",
@@ -370,60 +422,7 @@
       "published_ist": "2026-12-16T11:44:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/china/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote-2026-12-16/"
-    },
-    {
-      "category": "World",
-      "detail": "El Salvador ki sena ke mutabik girohon se jhadap me teen sainik mare aur do ghayal hue; Haiti sarkar ne hamle par narazgi jatayi.",
-      "exam_angle": "Haiti; El Salvador; Port-au-Prince; gang violence; UN.",
-      "genuineness": "verified",
-      "headline": "Haiti me teen Salvadoran sainik mare",
-      "id": "world-20261216-1122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-16T10:19:01+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
-    },
-    {
-      "category": "World",
-      "detail": "November me crude import price saal bhar me 82.1% badhkar 125,120 yen per kilolitre ho gaya, 1979 ke baad sabse uncha.",
-      "exam_angle": "Japan; crude oil; Japan Crude Cocktail; Ministry of Finance; energy prices.",
-      "genuineness": "corroborated",
-      "headline": "Japan tel aayat daam record uncha",
-      "id": "world-20261216-1222-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-16T09:59:35+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/energy/japans-november-oil-import-price-yen-hits-record-iran-war-drags-2026-12-16/"
-    },
-    {
-      "category": "World",
-      "detail": "Anthropic, OpenAI aur Meta ne kaha Moscow network ne gair-ladaku naukriyon ke jhaanse se videshiyon ko Russia ki sena ke liye bharti kiya; sambandhit account band kiye gaye.",
-      "exam_angle": "Russia-Ukraine war; foreign recruitment; Anthropic; OpenAI; Meta.",
-      "genuineness": "verified",
-      "headline": "Tech companiyon ne Russian bharti network roka",
-      "id": "world-20261216-1322-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "ANI"
-      ],
-      "published_ist": "2026-12-16T09:51:37+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
     }
   ],
-  "updated_ist": "2026-12-16T19:24:21+05:30"
+  "updated_ist": "2026-12-16T20:23:12+05:30"
 }
