@@ -72,6 +72,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 245,
+   "video_hi": "RmeDIxMC-Ng",
+   "video_hinglish": "RmeDIxMC-Ng",
+   "capsules": [
+    {
+     "id": "ca-ep245-s1",
+     "headline_hi": "Berozgaari November mein 4.7% par aayi",
+     "headline_hinglish": "Berozgaari November mein 4.7% par aayi",
+     "detail_hi": "PLFS: October ke 4.9% se kam; mahila bhagidari 36.1% tak badhi.",
+     "detail_hinglish": "PLFS: October ke 4.9% se kam; mahila bhagidari 36.1% tak badhi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep245-s2",
+     "headline_hi": "G20 Doral ghoshna: 2027 UK adhyaksh",
+     "headline_hinglish": "G20 Doral ghoshna: 2027 UK adhyaksh",
+     "detail_hi": "Miami shikhar sammelan khatam; Korea 2028, Mexico 2029 mein host hoga.",
+     "detail_hinglish": "Miami shikhar sammelan khatam; Korea 2028, Mexico 2029 mein host hoga.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep245-s3",
+     "headline_hi": "SEBI: demat dormant ab 24 mahine",
+     "headline_hinglish": "SEBI: demat dormant ab 24 mahine",
+     "detail_hi": "Abhi 12 mahine ka niyam hai; sujhav par raay 4 January tak di ja sakti hai.",
+     "detail_hinglish": "Abhi 12 mahine ka niyam hai; sujhav par raay 4 January tak di ja sakti hai.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep245-s4",
+     "headline_hi": "ADB se $516.83 million karz manzoor",
+     "headline_hinglish": "ADB se $516.83 million karz manzoor",
+     "detail_hi": "Karnataka ki grameen sadkon aur Tripura ki solar yojana par kharch hoga.",
+     "detail_hinglish": "Karnataka ki grameen sadkon aur Tripura ki solar yojana par kharch hoga.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep245-s5",
+     "headline_hi": "U19 mahila team Asia Cup mein unbeaten",
+     "headline_hinglish": "U19 mahila team Asia Cup mein unbeaten",
+     "detail_hi": "Thailand ko 104 run se haraya; Kumari Palak 57 not out, match ki best khiladi.",
+     "detail_hinglish": "Thailand ko 104 run se haraya; Kumari Palak 57 not out, match ki best khiladi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep245-mcq",
+    "q_hi": "Doral ghoshna ke hisaab se 2027 mein G20 ka adhyaksh kaun sa desh hoga?",
+    "q_hinglish": "Doral ghoshna ke hisaab se 2027 mein G20 ka adhyaksh kaun sa desh hoga?",
+    "options_hi": [
+     "South Korea",
+     "Mexico",
+     "United Kingdom",
+     "Saudi Arabia"
+    ],
+    "options_hinglish": [
+     "South Korea",
+     "Mexico",
+     "United Kingdom",
+     "Saudi Arabia"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
