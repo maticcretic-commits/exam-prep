@@ -2,6 +2,24 @@
   "items": [
     {
       "category": "World",
+      "detail": "El Salvador ki sena ke mutabik girohon se jhadap me teen sainik mare aur do ghayal hue; Haiti sarkar ne hamle par narazgi jatayi.",
+      "exam_angle": "Haiti; El Salvador; Port-au-Prince; gang violence; UN.",
+      "genuineness": "verified",
+      "headline": "Haiti me teen Salvadoran sainik mare",
+      "id": "world-20261216-1122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-16T10:19:01+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+    },
+    {
+      "category": "World",
       "detail": "Dakshin Korea ke Rashtrapati Lee Jae Myung 18 December ko Mar-a-Lago me Trump se milenge; ye unki chauthi dwipakshiya baithak hogi.",
       "exam_angle": "Mar-a-Lago; Dakshin Korea-America gathbandhan; parmanu pandubbi.",
       "genuineness": "verified",
@@ -353,6 +371,24 @@
     },
     {
       "category": "World",
+      "detail": "Belarus me dono taraf se 500-500 yuddh kaidi chhode gaye; kul 3,404 kaidiyon ki adla-badli yuddh ki sabse badi hogi.",
+      "exam_angle": "Russia-Ukraine war; prisoner exchange; Belarus; Abu Dhabi talks; UAE mediation.",
+      "genuineness": "verified",
+      "headline": "Russia-Ukraine: 500-500 kaidi riha",
+      "id": "world-20261216-1122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "CNN",
+        "Channel News Asia"
+      ],
+      "published_ist": "2026-12-15T21:48:17+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    },
+    {
+      "category": "World",
       "detail": "Rashtrapati ke anusaar Inza, Cauca me bhor se pehle drone hamle se 50 se zyada log ghayal hue; mayor ne hamle ka tareeka aspasht bataya.",
       "exam_angle": "Colombia; Cauca; drone attack; Abelardo de la Espriella.",
       "genuineness": "verified",
@@ -386,42 +422,7 @@
       "published_ist": "2026-12-15T20:40:00+05:30",
       "source": "Anadolu Agency",
       "source_url": "https://www.aa.com.tr/en/turkiye/us-turkiye-azerbaijan-armenia-kazakhstan-uzbekistan-sign-declaration-advancing-tripp-transit-corridor/4160249"
-    },
-    {
-      "category": "World",
-      "detail": "16 December ko Anti-Ballistic Coalition baithak me Ukraine ki hawaai suraksha aur suraksha guarantee par charcha hogi.",
-      "exam_angle": "Anti-Ballistic Coalition; France; Ukraine; Emmanuel Macron.",
-      "genuineness": "corroborated",
-      "headline": "Zelenskyy Paris me Macron se milenge",
-      "id": "world-20261216-1022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "The New Voice of Ukraine"
-      ],
-      "published_ist": "2026-12-15T20:10:00+05:30",
-      "source": "The New Voice of Ukraine",
-      "source_url": "https://english.nv.ua/nation/zelenskyy-and-macron-to-discuss-ceasefire-security-guarantees-for-ukraine-on-dec-16-50668304.html"
-    },
-    {
-      "category": "World",
-      "detail": "G20, Florida me Chancellor Friedrich Merz ne kaha baatcheet me kshetra, suraksha aur yuddh ke baad ki vyavastha par charcha honi chahiye.",
-      "exam_angle": "Germany; Friedrich Merz; G20; Russia-Ukraine peace talks.",
-      "genuineness": "verified",
-      "headline": "Merz: Russia Ukraine shaanti baatcheet kare",
-      "id": "world-20261215-2122-02",
-      "image": "../images/world/world-20261215-2122-02.jpg",
-      "image_credit": "Arab News",
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-15T20:03:00+05:30",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/germanys-merz-calls-for-comprehensive-talks-over-peace-in-ukraine-3016566"
     }
   ],
-  "updated_ist": "2026-12-16T10:26:06+05:30"
+  "updated_ist": "2026-12-16T11:23:27+05:30"
 }
