@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 247,
+   "video_hi": "ksIuEmmybfk",
+   "video_hinglish": "ksIuEmmybfk",
+   "capsules": [
+    {
+     "id": "ca-ep247-s1",
+     "headline_hi": "G20 Doral Declaration manzoor, UK 2027 host",
+     "headline_hinglish": "G20 Doral Declaration manzoor, UK 2027 host",
+     "detail_hi": "Miami summit khatm; 2027 mein Britain, 2028 mein Korea host.",
+     "detail_hinglish": "Miami summit khatm; 2027 mein Britain, 2028 mein Korea host.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep247-s2",
+     "headline_hi": "Berozgaari November mein ghatkar 4.7%",
+     "headline_hinglish": "Berozgaari November mein ghatkar 4.7%",
+     "detail_hi": "PLFS: October ke 4.9% se kam; mahila LFPR 36.1% raha.",
+     "detail_hinglish": "PLFS: October ke 4.9% se kam; mahila LFPR 36.1% raha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep247-s3",
+     "headline_hi": "Chinakuri khaan haadsa: mrityu sankhya 18",
+     "headline_hinglish": "Chinakuri khaan haadsa: mrityu sankhya 18",
+     "detail_hi": "Asansol mein rescue jaari; sena ki team bhi mauke par.",
+     "detail_hinglish": "Asansol mein rescue jaari; sena ki team bhi mauke par.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep247-s4",
+     "headline_hi": "ADB se 516 million dollar loan manzoor",
+     "headline_hinglish": "ADB se 516 million dollar loan manzoor",
+     "detail_hi": "Karnataka sadkein aur Tripura saaf bijli ke liye samjhauta.",
+     "detail_hinglish": "Karnataka sadkein aur Tripura saaf bijli ke liye samjhauta.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep247-s5",
+     "headline_hi": "UP Parishad ki 12 seaton par chunav",
+     "headline_hinglish": "UP Parishad ki 12 seaton par chunav",
+     "detail_hi": "Matdaan 7 January 2027; ginati usi din shaam paanch baje.",
+     "detail_hinglish": "Matdaan 7 January 2027; ginati usi din shaam paanch baje.",
+     "category_hi": "Politics",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep247-mcq",
+    "q_hi": "PLFS ke anusaar November 2026 mein berozgaari dar kitni rahi?",
+    "q_hinglish": "PLFS ke anusaar November 2026 mein berozgaari dar kitni rahi?",
+    "options_hi": [
+     "4.9%",
+     "5.2%",
+     "4.7%",
+     "4.2%"
+    ],
+    "options_hinglish": [
+     "4.9%",
+     "5.2%",
+     "4.7%",
+     "4.2%"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
