@@ -2,6 +2,41 @@
   "items": [
     {
       "category": "World",
+      "detail": "Pezeshkian ne kaha America ke aarthik dabav ke beech council vyapaar aur nivesh ki rukawatein door karegi; baatcheet ka darwaza khula hai.",
+      "exam_angle": "Iran; Masoud Pezeshkian; US sanctions; Strait of Hormuz.",
+      "genuineness": "corroborated",
+      "headline": "Iran ne economic war council banayi",
+      "id": "world-20261216-2222-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Anadolu Agency",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-16T21:30:00+05:30",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/us-israel-iran-war/tehran-steps-up-efforts-to-protect-economy-amid-us-economic-war-says-iranian-president/4161690"
+    },
+    {
+      "category": "World",
+      "detail": "America ki Supreme Court E. Jean Carroll ke $83.3 million manhaani faisle ke khilaf Justice Department ki appeal sunegi.",
+      "exam_angle": "US Supreme Court; Donald Trump; E. Jean Carroll; Westfall Act.",
+      "genuineness": "verified",
+      "headline": "Trump Carroll appeal Supreme Court sunega",
+      "id": "world-20261216-2222-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "The Wall Street Journal"
+      ],
+      "published_ist": "2026-12-16T20:27:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/supreme-court-takes-up-justice-department-appeal-trump-loss-e-jean-carroll-2026-12-16/"
+    },
+    {
+      "category": "World",
       "detail": "Dakshin Syria me UNDOF facility par Israeli artillery shell girne se do Nepali peacekeeper mare aur 15 ghayal hue; IDF ne ise galti batakar jaanch kahi.",
       "exam_angle": "UNDOF; Nepal; Israel-Syria; Golan Heights; UN peacekeeping.",
       "genuineness": "verified",
@@ -17,23 +52,6 @@
       "published_ist": "2026-12-16T20:23:16+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-    },
-    {
-      "category": "World",
-      "detail": "Security Council aaj 11va informal poll karega; Antonio Guterres 31 December ko pad chhodenge aur abhi tak koi ummeedvaar sahmati nahi pa saka hai.",
-      "exam_angle": "United Nations; Security Council; Secretary-General; Antonio Guterres; Lana Nusseibeh; Rebeca Grynspan.",
-      "genuineness": "corroborated",
-      "headline": "UN pramukh chunaav: 11va poll aaj",
-      "id": "world-20261216-2122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "PassBlue"
-      ],
-      "published_ist": "2026-12-16T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/uk/un-security-council-meets-last-ditch-effort-break-deadlock-over-un-chief-2026-12-16/"
     },
     {
       "category": "World",
@@ -194,6 +212,24 @@
     },
     {
       "category": "World",
+      "detail": "Paris me Zelensky ke saath Macron ne Trump ke bayaan ko galat bataya aur kaha Kremlin shanti ke liye taiyaar nahi hai.",
+      "exam_angle": "France; Emmanuel Macron; Ukraine; Volodymyr Zelensky; Russia-Ukraine war; G20.",
+      "genuineness": "verified",
+      "headline": "Macron: Ukraine hi shanti chahta hai",
+      "id": "world-20261216-2222-03",
+      "image": "../images/world/world-20261216-2222-03.jpg",
+      "image_credit": "The Straits Times",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "AFP"
+      ],
+      "published_ist": "2026-12-16T17:34:00+05:30",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/europe/macron-backs-zelenskiy-in-rebuke-to-trump-touts-anti-ballistic-missile-progress"
+    },
+    {
+      "category": "World",
       "detail": "Spain police ne 20 ton asli pyaaz ke beech nakli pyaaz me chhupayi kareeb 100 kg cocaine pakdi aur chhah sandehiyon ko giraftar kiya.",
       "exam_angle": "Spain; drug trafficking; Barcelona port; Valencia.",
       "genuineness": "verified",
@@ -209,6 +245,23 @@
       "published_ist": "2026-12-16T17:33:26+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/spanish-police-find-100-kg-cocaine-hidden-fake-onions-2026-12-16/"
+    },
+    {
+      "category": "World",
+      "detail": "August me glacier tootne se aayi baadh me 4,027 mautein pusht hain, jinme 623 videshi shaamil hain, Nepal aapda pradhikaran ne kaha.",
+      "exam_angle": "Nepal; glacier collapse; flash flood; Nepal-China border; disaster management.",
+      "genuineness": "corroborated",
+      "headline": "Nepal baadh: 4,627 mare ya lapata",
+      "id": "world-20261216-2222-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Nepal National Disaster Management Authority"
+      ],
+      "published_ist": "2026-12-16T17:32:00+05:30",
+      "source": "Malay Mail",
+      "source_url": "https://www.malaymail.com/news/world/2026/12/16/nepal-confirms-4627-dead-or-missing-from-august-flood-after-glacier-collapse-on-china-border/247459"
     },
     {
       "category": "World",
@@ -368,61 +421,7 @@
       "published_ist": "2026-12-16T12:54:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-cruise-missile-launched-by-yemens-houthis-towards-riyadh-2026-12-16/"
-    },
-    {
-      "category": "World",
-      "detail": "November me mehngai 3.6% par sthir rahi, 3.7% ke anumaan se kam; Bank of England kal byaaj dar par faisla karega.",
-      "exam_angle": "Britain; CPI inflation; ONS; Bank of England; interest rates.",
-      "genuineness": "verified",
-      "headline": "Britain mehngai 3.6% par sthir",
-      "id": "world-20261216-1322-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Office for National Statistics",
-        "The Times"
-      ],
-      "published_ist": "2026-12-16T12:50:28+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/"
-    },
-    {
-      "category": "World",
-      "detail": "Seoul ke anusar Uttar Korea ne paschimi tat se kai short-range ballistic missile daghi, doosre hafte lagatar launch hua.",
-      "exam_angle": "North Korea; ballistic missile; South Korea; UN Security Council resolutions.",
-      "genuineness": "verified",
-      "headline": "Uttar Korea ne phir ballistic missile daghi",
-      "id": "world-20261216-1522-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Yonhap",
-        "SBS"
-      ],
-      "published_ist": "2026-12-16T12:50:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says-2026-12-16/"
-    },
-    {
-      "category": "World",
-      "detail": "Cyber hamlo ke baad Australia ki Woolworths ne kaha online services naye saal se pehle nahi lautengi; suraksha pakki hone par charanbaddh wapsi hogi.",
-      "exam_angle": "Australia; Woolworths; cyberattack; data breach.",
-      "genuineness": "verified",
-      "headline": "Woolworths online shopping 2027 tak band",
-      "id": "world-20261216-1422-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Mumbrella",
-        "Inside Retail"
-      ],
-      "published_ist": "2026-12-16T12:49:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/"
     }
   ],
-  "updated_ist": "2026-12-16T21:38:53+05:30"
+  "updated_ist": "2026-12-16T22:24:46+05:30"
 }
