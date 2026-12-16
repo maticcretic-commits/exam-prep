@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-17",
+ "date_hi": "17 December 2026",
+ "date_en": "17 December 2026",
+ "episodes": [
+  {
+   "episode": 248,
+   "video_hi": "BSO7xgMa-iI",
+   "video_hinglish": "BSO7xgMa-iI",
+   "capsules": [
+    {
+     "id": "ca-ep248-s1",
+     "headline_hi": "India-EU FTA sign, mother of all deals",
+     "headline_hinglish": "India-EU FTA sign, mother of all deals",
+     "detail_hi": "90.7% Bharatiya exports duty-free honge; naukri-kharche par seedha asar.",
+     "detail_hinglish": "90.7% Bharatiya exports duty-free honge; naukri-kharche par seedha asar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep248-s2",
+     "headline_hi": "Gaganyaan parachute ka safal test Sheopur mein",
+     "headline_hinglish": "Gaganyaan parachute ka safal test Sheopur mein",
+     "detail_hi": "5.25 tonne platform 2.5 km se giraya; two-stage reefing pehli baar.",
+     "detail_hinglish": "5.25 tonne platform 2.5 km se giraya; two-stage reefing pehli baar.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep248-s3",
+     "headline_hi": "Delhi SIR form ki deadline 31 December",
+     "headline_hinglish": "Delhi SIR form ki deadline 31 December",
+     "detail_hi": "Supreme Court: final voter list 31 January 2027 ko aayegi.",
+     "detail_hinglish": "Supreme Court: final voter list 31 January 2027 ko aayegi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep248-s4",
+     "headline_hi": "Pathirana 28 crore, IPL ka sabse mehenga khiladi",
+     "headline_hinglish": "Pathirana 28 crore, IPL ka sabse mehenga khiladi",
+     "detail_hi": "Mumbai Indians ne khareeda; Pant ka 27 crore record toota.",
+     "detail_hinglish": "Mumbai Indians ne khareeda; Pant ka 27 crore record toota.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep248-s5",
+     "headline_hi": "Tata Motors Sanand mein 4000 crore lagayegi",
+     "headline_hinglish": "Tata Motors Sanand mein 4000 crore lagayegi",
+     "detail_hi": "2028 se plant chalega; lagbhag 1000 naukriyan milengi.",
+     "detail_hinglish": "2028 se plant chalega; lagbhag 1000 naukriyan milengi.",
+     "category_hi": "Business",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep248-mcq",
+    "q_hi": "India-EU FTA mein kitne pratishat Bharatiya exports ko duty-free access milega?",
+    "q_hinglish": "India-EU FTA mein kitne pratishat Bharatiya exports ko duty-free access milega?",
+    "options_hi": [
+     "80.7%",
+     "90.7%",
+     "99.5%",
+     "96.8%"
+    ],
+    "options_hinglish": [
+     "80.7%",
+     "90.7%",
+     "99.5%",
+     "96.8%"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
