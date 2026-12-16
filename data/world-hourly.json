@@ -2,6 +2,57 @@
   "items": [
     {
       "category": "World",
+      "detail": "MSCI Asia-Pacific index 1.9% gira; Nikkei aur KOSPI 2% se zyada, Taiwan benchmark 3% gira.",
+      "exam_angle": "MSCI Asia-Pacific; Nikkei; KOSPI; AI trade; US Federal Reserve.",
+      "genuineness": "corroborated",
+      "headline": "Asia bazaar AI chinta se gira",
+      "id": "world-20261216-0822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "published_ist": "2026-12-16T07:36:53+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+    },
+    {
+      "category": "World",
+      "detail": "China seema ke paas sabzi processing factory aur Hadan leisure complex ka udghatan Tuesday ko hua, KCNA ne bataya.",
+      "exam_angle": "North Korea; Kim Jong Un; Sinuiju; KCNA; Workers' Party plenum.",
+      "genuineness": "corroborated",
+      "headline": "Kim ne Sinuiju factory, mall khola",
+      "id": "world-20261216-0822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "KCNA"
+      ],
+      "published_ist": "2026-12-16T06:26:48+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-opens-factory-shopping-mall-near-chinese-border-2026-12-16/"
+    },
+    {
+      "category": "World",
+      "detail": "Lavrov ne kaha America ke poorvi rajyon ke inkaar ke baad diesel jahazon ke liye anya khariddar mil gaye hain.",
+      "exam_angle": "Russia; Sergei Lavrov; diesel exports; US sanctions; G20 Miami.",
+      "genuineness": "corroborated",
+      "headline": "Russian diesel ko naye khariddar mile",
+      "id": "world-20261216-0822-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP"
+      ],
+      "published_ist": "2026-12-16T06:20:12+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/lavrov-says-other-buyers-found-shipped-russian-diesel-2026-12-16/"
+    },
+    {
+      "category": "World",
       "detail": "Lavrov ne kaha Ukraine par America se kuch sahmati bani hai; Europe ki bhoomika par unhone anishchitta jatayi.",
       "exam_angle": "Russia; Ukraine; Sergei Lavrov; G20 Miami; peace talks.",
       "genuineness": "corroborated",
@@ -140,6 +191,24 @@
       "published_ist": "2026-12-16T00:34:00+05:30",
       "source": "Dawn",
       "source_url": "https://www.dawn.com/news/2051451"
+    },
+    {
+      "category": "World",
+      "detail": "Houthiyon ne Riyadh, Jeddah aur Jubail ko nishana banane ka daava kiya; Saudi gathbandhan ne ek missile aur chhah drone rokne ki baat kahi.",
+      "exam_angle": "Yemen; Houthis; Saudi Arabia; Riyadh; Jeddah; Red Sea.",
+      "genuineness": "verified",
+      "headline": "Houthi: Saudi par chhah hamle kiye",
+      "id": "world-20261216-0822-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Khaleej Times",
+        "Xinhua",
+        "Reuters"
+      ],
+      "published_ist": "2026-12-16T00:16:15+05:30",
+      "source": "Khaleej Times",
+      "source_url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-houthi-missile-drone-attacks-december-15"
     },
     {
       "category": "World",
@@ -354,79 +423,7 @@
       "published_ist": "2026-12-15T15:53:02+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/uk/uk-sanctions-south-sudan-individuals-suspected-driving-atrocities-instability-2026-12-15/"
-    },
-    {
-      "category": "World",
-      "detail": "Baric visphot ke baad Serbia ne EU Civil Protection Mechanism sakriya kiya; haadse me 14 mare, 1,700 se zyada ghayal hue.",
-      "exam_angle": "Serbia; European Union; Ursula von der Leyen; EU Civil Protection Mechanism.",
-      "genuineness": "verified",
-      "headline": "Von der Leyen Guruwar Serbia jayengi",
-      "id": "world-20261215-1922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "Reuters",
-        "European Western Balkans"
-      ],
-      "published_ist": "2026-12-15T15:42:00+05:30",
-      "source": "Associated Press",
-      "source_url": "https://abc-news.co.uk/amp/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne pramukh arthvyavasthaon se urja utpadan badhane aur AI pragati ko badhava dene ka ahwan kiya.",
-      "exam_angle": "G20 Miami; Donald Trump; energy production; artificial intelligence.",
-      "genuineness": "verified",
-      "headline": "G20 antim din: urja, AI par zor",
-      "id": "world-20261215-1922-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "Al Jazeera",
-        "AFP"
-      ],
-      "published_ist": "2026-12-15T15:32:00+05:30",
-      "source": "Associated Press",
-      "source_url": "https://hawaiiantel.net/news/read/article/the_associated_press-trump_will_press_g20_leaders_for_more_energy_produ-ap/vendor/privacy"
-    },
-    {
-      "category": "World",
-      "detail": "Raat bhar ke hamlo me 11 log ghayal hue, jinme ek baccha hai; Zaporizhzhia me ghar aur school kshatigrast hue.",
-      "exam_angle": "Ukraine; Zaporizhzhia; Russia-Ukraine war.",
-      "genuineness": "verified",
-      "headline": "Russia hamlo se Ukraine ke 10 kshetra prabhavit",
-      "id": "world-20261215-1622-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Ukrinform",
-        "Interfax-Ukraine",
-        "Hromadske"
-      ],
-      "published_ist": "2026-12-15T15:29:00+05:30",
-      "source": "Ukrinform",
-      "source_url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html"
-    },
-    {
-      "category": "World",
-      "detail": "Yobe rajya me 12,998 Mahamid Arab sharanarthi pahunche; Niger ne samudaay ko 31 December tak desh chhodne ko kaha hai.",
-      "exam_angle": "Niger; Nigeria; Yobe; Sahel; sharanarthi; Lake Chad.",
-      "genuineness": "verified",
-      "headline": "Niger se nikale 13,000 khanabadosh Nigeria pahunche",
-      "id": "world-20261215-1522-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Vanguard"
-      ],
-      "published_ist": "2026-12-15T14:32:36+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/"
     }
   ],
-  "updated_ist": "2026-12-16T07:23:13+05:30"
+  "updated_ist": "2026-12-16T08:23:20+05:30"
 }
