@@ -2,6 +2,76 @@
   "items": [
     {
       "category": "World",
+      "detail": "Basra bandargah se 7-8 km paschim loading area me do videshi tanker drone se nishana bane, Iraq ki Security Media Cell ne kaha.",
+      "exam_angle": "Iraq; Basra; drone hamla; tel tanker; Khadi suraksha.",
+      "genuineness": "corroborated",
+      "headline": "Iraq: do videshi tanker par drone hamla",
+      "id": "world-20261216-1922-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Shafaq News"
+      ],
+      "published_ist": "2026-12-16T18:36:15+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/"
+    },
+    {
+      "category": "World",
+      "detail": "Ras Al Khafji se 96 nautical mile purab ek tanker par agyaat projectile gira aur engine room me aag lagi, UKMTO ne kaha.",
+      "exam_angle": "Saudi Arabia; Ras Al Khafji; UKMTO; samudri suraksha.",
+      "genuineness": "corroborated",
+      "headline": "Saudi kinare tanker par projectile, aag lagi",
+      "id": "world-20261216-1922-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "UKMTO"
+      ],
+      "published_ist": "2026-12-16T18:24:52+05:30",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2051660"
+    },
+    {
+      "category": "World",
+      "detail": "Suraksha pramukh Mohsen Rezaei ne kaha sena ko America ki nausena nakabandi todne aur be-asar karne ke aadesh mil chuke hain.",
+      "exam_angle": "Iran; America; nausena nakabandi; Strait of Hormuz.",
+      "genuineness": "verified",
+      "headline": "Iran: American nakabandi todne ke aadesh mile",
+      "id": "world-20261216-1922-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "The Jerusalem Post",
+        "Saudi Gazette"
+      ],
+      "published_ist": "2026-12-16T18:06:18+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+    },
+    {
+      "category": "World",
+      "detail": "Paris me Zelenskyy ke saath Macron ne kaha Freyja anti-ballistic missile ka pehla test 2027 ke shuru me hoga.",
+      "exam_angle": "France; Ukraine; Freyja; anti-ballistic missile; Macron.",
+      "genuineness": "verified",
+      "headline": "Macron: Freyja missile test 2027 shuru me",
+      "id": "world-20261216-1922-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "European Pravda"
+      ],
+      "published_ist": "2026-12-16T18:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/"
+    },
+    {
+      "category": "World",
       "detail": "Latvia ki suraksha agency SAB ne kaha 2027 me Russia ke hybrid hamle zyada aur bade honge, lekin NATO par paramparik hamle ka khatra kam hai.",
       "exam_angle": "Latvia; Russia; hybrid warfare; NATO; Baltic states.",
       "genuineness": "corroborated",
@@ -353,78 +423,7 @@
       "published_ist": "2026-12-16T09:51:37+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
-    },
-    {
-      "category": "World",
-      "detail": "Gannon Van Dyke ne kaha usne koi gupt jaankari nahi di; abhiyojan ka aarop hai ki usne satte se $400,000 se zyada jeete.",
-      "exam_angle": "Venezuela; Nicolas Maduro; Polymarket; prediction markets; insider trading.",
-      "genuineness": "verified",
-      "headline": "Maduro satte par sainik ne inkaar kiya",
-      "id": "world-20261216-1222-02",
-      "image": "../images/world/world-20261216-1222-02.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-16T09:18:34+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing"
-    },
-    {
-      "category": "World",
-      "detail": "Olympic champion Khelif ne Paris me France ki Elsa Hemat ko chhathe round me technical knockout se harakar professional debut jeeta.",
-      "exam_angle": "Imane Khelif; Algeria; professional boxing; Paris Olympics.",
-      "genuineness": "verified",
-      "headline": "Khelif ne pehla professional bout jeeta",
-      "id": "world-20261216-1322-03",
-      "image": "../images/world/world-20261216-1322-03.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-16T08:54:06+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout"
-    },
-    {
-      "category": "World",
-      "detail": "Christmas se pehle rashtrapati maafi ka faisla Pope Leo ko bataya gaya; siyasi kaidi shamil hain ya nahi, ye spasht nahi.",
-      "exam_angle": "Cuba; presidential pardon; Pope Leo; Vatican; Christmas.",
-      "genuineness": "corroborated",
-      "headline": "Cuba 709 kaidiyon ko maafi dega",
-      "id": "world-20261216-1222-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP"
-      ],
-      "published_ist": "2026-12-16T08:49:37+05:30",
-      "source": "Ynetnews",
-      "source_url": "https://www.ynetnews.com/article/jjrlzmtdb"
-    },
-    {
-      "category": "World",
-      "detail": "Dakshin Korea ke Rashtrapati Lee Jae Myung 18 December ko Mar-a-Lago me Trump se milenge; ye unki chauthi dwipakshiya baithak hogi.",
-      "exam_angle": "Mar-a-Lago; Dakshin Korea-America gathbandhan; parmanu pandubbi.",
-      "genuineness": "verified",
-      "headline": "Lee-Trump shikhar baithak Shukravar hogi",
-      "id": "world-20261216-0922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Yonhap",
-        "Korea Herald"
-      ],
-      "published_ist": "2026-12-16T08:38:45+05:30",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/east-asia/us-south-korea-lee-jae-myung-donald-trump-meeting-6719301"
     }
   ],
-  "updated_ist": "2026-12-16T18:25:29+05:30"
+  "updated_ist": "2026-12-16T19:24:21+05:30"
 }
