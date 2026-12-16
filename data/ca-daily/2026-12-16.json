@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 246,
+   "video_hi": "Yus_-VRhOWI",
+   "video_hinglish": "Yus_-VRhOWI",
+   "capsules": [
+    {
+     "id": "ca-ep246-s1",
+     "headline_hi": "Vijay Diwas: 1971 jeet ke 55 saal",
+     "headline_hinglish": "Vijay Diwas: 1971 jeet ke 55 saal",
+     "detail_hi": "16 December 1971 ko Dhaka mein surrender; Bangladesh ka janm hua.",
+     "detail_hinglish": "16 December 1971 ko Dhaka mein surrender; Bangladesh ka janm hua.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep246-s2",
+     "headline_hi": "Pehla ACITI shikhar sammelan Miami mein",
+     "headline_hinglish": "Pehla ACITI shikhar sammelan Miami mein",
+     "detail_hi": "Australia, Canada, Bharat ki takneek saajhedari; shuruaat November 2025 Johannesburg.",
+     "detail_hinglish": "Australia, Canada, Bharat ki takneek saajhedari; shuruaat November 2025 Johannesburg.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep246-s3",
+     "headline_hi": "RBI branch niyam badle, 2027 se lagu",
+     "headline_hinglish": "RBI branch niyam badle, 2027 se lagu",
+     "detail_hi": "Saat bank shreniyan shaamil; naye niyam 1 April 2027 se prabhavi.",
+     "detail_hinglish": "Saat bank shreniyan shaamil; naye niyam 1 April 2027 se prabhavi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep246-s4",
+     "headline_hi": "Nuclear lakshya: 2047 tak 100 GW",
+     "headline_hinglish": "Nuclear lakshya: 2047 tak 100 GW",
+     "detail_hi": "G20 mein PM ne dohraya; niji kshetra ki bhagidari par bhi baat.",
+     "detail_hinglish": "G20 mein PM ne dohraya; niji kshetra ki bhagidari par bhi baat.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep246-s5",
+     "headline_hi": "PM Modi Brussels yatra par aaj se",
+     "headline_hinglish": "PM Modi Brussels yatra par aaj se",
+     "detail_hi": "16-17 December: India-EU Business Roundtable, EU netaon se mulaqat.",
+     "detail_hinglish": "16-17 December: India-EU Business Roundtable, EU netaon se mulaqat.",
+     "category_hi": "World",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep246-mcq",
+    "q_hi": "Bharat ka nuclear capacity lakshya 100 GW kis saal tak hai?",
+    "q_hinglish": "Bharat ka nuclear capacity lakshya 100 GW kis saal tak hai?",
+    "options_hi": [
+     "2030",
+     "2047",
+     "2035",
+     "2050"
+    ],
+    "options_hinglish": [
+     "2030",
+     "2047",
+     "2035",
+     "2050"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
