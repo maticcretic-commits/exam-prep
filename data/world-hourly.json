@@ -2,6 +2,24 @@
   "items": [
     {
       "category": "World",
+      "detail": "November me mehngai 3.6% par sthir rahi, 3.7% ke anumaan se kam; Bank of England kal byaaj dar par faisla karega.",
+      "exam_angle": "Britain; CPI inflation; ONS; Bank of England; interest rates.",
+      "genuineness": "verified",
+      "headline": "Britain mehngai 3.6% par sthir",
+      "id": "world-20261216-1322-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Office for National Statistics",
+        "The Times"
+      ],
+      "published_ist": "2026-12-16T12:50:28+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/"
+    },
+    {
+      "category": "World",
       "detail": "El Salvador ki sena ke mutabik girohon se jhadap me teen sainik mare aur do ghayal hue; Haiti sarkar ne hamle par narazgi jatayi.",
       "exam_angle": "Haiti; El Salvador; Port-au-Prince; gang violence; UN.",
       "genuineness": "verified",
@@ -37,6 +55,24 @@
     },
     {
       "category": "World",
+      "detail": "Anthropic, OpenAI aur Meta ne kaha Moscow network ne gair-ladaku naukriyon ke jhaanse se videshiyon ko Russia ki sena ke liye bharti kiya; sambandhit account band kiye gaye.",
+      "exam_angle": "Russia-Ukraine war; foreign recruitment; Anthropic; OpenAI; Meta.",
+      "genuineness": "verified",
+      "headline": "Tech companiyon ne Russian bharti network roka",
+      "id": "world-20261216-1322-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "ANI"
+      ],
+      "published_ist": "2026-12-16T09:51:37+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+    },
+    {
+      "category": "World",
       "detail": "Gannon Van Dyke ne kaha usne koi gupt jaankari nahi di; abhiyojan ka aarop hai ki usne satte se $400,000 se zyada jeete.",
       "exam_angle": "Venezuela; Nicolas Maduro; Polymarket; prediction markets; insider trading.",
       "genuineness": "verified",
@@ -52,6 +88,24 @@
       "published_ist": "2026-12-16T09:18:34+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/amp/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing"
+    },
+    {
+      "category": "World",
+      "detail": "Olympic champion Khelif ne Paris me France ki Elsa Hemat ko chhathe round me technical knockout se harakar professional debut jeeta.",
+      "exam_angle": "Imane Khelif; Algeria; professional boxing; Paris Olympics.",
+      "genuineness": "verified",
+      "headline": "Khelif ne pehla professional bout jeeta",
+      "id": "world-20261216-1322-03",
+      "image": "../images/world/world-20261216-1322-03.jpg",
+      "image_credit": "Al Jazeera",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-16T08:54:06+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout"
     },
     {
       "category": "World",
@@ -368,60 +422,7 @@
       "published_ist": "2026-12-16T00:20:00+05:30",
       "source": "The Business Standard",
       "source_url": "https://www.tbsnews.net/bangladesh/muizzu-calls-bangladesh-visit-historic-thanks-dear-brother-tarique-warm-hospitality"
-    },
-    {
-      "category": "World",
-      "detail": "Houthiyon ne Riyadh, Jeddah aur Jubail ko nishana banane ka daava kiya; Saudi gathbandhan ne ek missile aur chhah drone rokne ki baat kahi.",
-      "exam_angle": "Yemen; Houthis; Saudi Arabia; Riyadh; Jeddah; Red Sea.",
-      "genuineness": "verified",
-      "headline": "Houthi: Saudi par chhah hamle kiye",
-      "id": "world-20261216-0822-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Khaleej Times",
-        "Xinhua",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-16T00:16:15+05:30",
-      "source": "Khaleej Times",
-      "source_url": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-houthi-missile-drone-attacks-december-15"
-    },
-    {
-      "category": "World",
-      "detail": "IMF ne $20 billion karz karyakram ki teesri sameeksha poori ki; Argentina ko lagbhag $900 million turant uplabdh hoga.",
-      "exam_angle": "IMF; Argentina; Extended Fund Facility; Kristalina Georgieva.",
-      "genuineness": "corroborated",
-      "headline": "IMF: Argentina ko $900 million milega",
-      "id": "world-20261216-0622-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "IMF"
-      ],
-      "published_ist": "2026-12-16T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/imf-clears-900-million-argentina-2026-12-16/"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne kaha S-400 hatne ke baad Turkey ke F-35 aur F-16 saude taiyaar hain, lekin America me Congress pramanikaran ab baki hai.",
-      "exam_angle": "S-400; F-35; NATO.",
-      "genuineness": "verified",
-      "headline": "Trump: Turkey ko F-35 milenge",
-      "id": "world-20261216-0922-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "USA Today"
-      ],
-      "published_ist": "2026-12-15T22:38:03+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go"
     }
   ],
-  "updated_ist": "2026-12-16T12:24:52+05:30"
+  "updated_ist": "2026-12-16T13:24:42+05:30"
 }
