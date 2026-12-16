@@ -472,5 +472,59 @@
     "published_ist": "2026-12-16T07:37:14+05:30",
     "source": "Al Jazeera",
     "source_url": "https://www.aljazeera.com/amp/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+  },
+  {
+    "category": "World",
+    "detail": "November me mehngai 3.6% par sthir rahi, 3.7% ke anumaan se kam; Bank of England kal byaaj dar par faisla karega.",
+    "exam_angle": "Britain; CPI inflation; ONS; Bank of England; interest rates.",
+    "genuineness": "verified",
+    "headline": "Britain mehngai 3.6% par sthir",
+    "id": "world-20261216-1322-01",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "Office for National Statistics",
+      "The Times"
+    ],
+    "published_ist": "2026-12-16T12:50:28+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/"
+  },
+  {
+    "category": "World",
+    "detail": "Anthropic, OpenAI aur Meta ne kaha Moscow network ne gair-ladaku naukriyon ke jhaanse se videshiyon ko Russia ki sena ke liye bharti kiya; sambandhit account band kiye gaye.",
+    "exam_angle": "Russia-Ukraine war; foreign recruitment; Anthropic; OpenAI; Meta.",
+    "genuineness": "verified",
+    "headline": "Tech companiyon ne Russian bharti network roka",
+    "id": "world-20261216-1322-02",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Al Jazeera",
+      "Reuters",
+      "ANI"
+    ],
+    "published_ist": "2026-12-16T09:51:37+05:30",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+  },
+  {
+    "category": "World",
+    "detail": "Olympic champion Khelif ne Paris me France ki Elsa Hemat ko chhathe round me technical knockout se harakar professional debut jeeta.",
+    "exam_angle": "Imane Khelif; Algeria; professional boxing; Paris Olympics.",
+    "genuineness": "verified",
+    "headline": "Khelif ne pehla professional bout jeeta",
+    "id": "world-20261216-1322-03",
+    "image": "../images/world/world-20261216-1322-03.jpg",
+    "image_credit": "Al Jazeera",
+    "outlets": [
+      "Al Jazeera",
+      "Reuters",
+      "Associated Press"
+    ],
+    "published_ist": "2026-12-16T08:54:06+05:30",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout"
   }
 ]
