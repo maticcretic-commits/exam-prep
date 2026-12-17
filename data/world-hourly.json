@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "world-20261217-2022-01",
+      "published_ist": "2026-12-17T19:59:15+05:30",
+      "headline": "Rwanda: EU deportee 2027 me lega",
+      "detail": "Paanch EU deshon se samjhota January 2027 me hoga; pehla pilot samooh saal ke beech tak aayega, sankhya abhi tay nahi.",
+      "category": "World",
+      "exam_angle": "Rwanda; European Union; migration; asylum seekers.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/rwanda-says-it-will-be-ready-receive-first-group-eu-deportees-by-mid-2027-2026-12-17/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The New Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-2022-02",
+      "published_ist": "2026-12-17T19:55:52+05:30",
+      "headline": "Yemen Taiz: 10 lakh log phanse",
+      "detail": "UN manav adhikar pramukh Volker Turk ne manaviya aapda ki chetaavni di; August-November me Taiz me 45 mare aur 172 ghayal darj hue.",
+      "category": "World",
+      "exam_angle": "Yemen; Taiz; Houthi; UN Human Rights; humanitarian crisis.",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/12/1169020",
+      "genuineness": "verified",
+      "outlets": [
+        "OHCHR",
+        "Reuters",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261217-1922-01",
       "published_ist": "2026-12-17T19:05:00+05:30",
       "headline": "Baghdad paas 181 drone zabt",
@@ -90,6 +125,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261217-2022-03",
+      "published_ist": "2026-12-17T17:26:00+05:30",
+      "headline": "Ukraine anaaj: Lukashenko bola Putin se poochho",
+      "detail": "Belarus se anaaj corridor par woh raazi hain agar Ukraine, Russia aur America sahmat hon; Kremlin ne kaha mudda agenda par nahi hai.",
+      "category": "World",
+      "exam_angle": "Belarus; Ukraine grain exports; Russia; humanitarian corridor.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/lukashenko-tells-us-ask-putin-if-you-want-ukraine-export-grain-via-belarus-2026-12-17/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Devdiscourse"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261217-1822-03",
       "published_ist": "2026-12-17T17:19:14+05:30",
       "headline": "Maduro aaj America court me immunity maangega",
@@ -121,6 +173,23 @@
         "International Criminal Court",
         "Reuters",
         "The Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-2022-04",
+      "published_ist": "2026-12-17T16:59:15+05:30",
+      "headline": "Hasina wapsi: Bangladesh me 136 platoon tainaat",
+      "detail": "Nau jilon me Border Guard Bangladesh tainaat hai, Gopalganj me 81 platoon; Hasina 31 December tak lautne ki baat keh chuki hain.",
+      "category": "World",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Border Guard Bangladesh; Gopalganj.",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/bangladesh-on-edge-over-sheikh-hasinas-return-plans-136-platoons-of-border-force-deployed-in-9-districts-14067395.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Dhaka Tribune",
+        "Firstpost"
       ],
       "image": null,
       "image_credit": null
@@ -354,76 +423,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "category": "World",
-      "detail": "Syria me Israeli shell se 4 Nepali peacekeeper mare, 11 ghayal; sena ne swatantra jaanch aur jawabdehi maangi.",
-      "exam_angle": "Nepal; UNDOF; Golan Heights; UN peacekeeping; Israel-Syria.",
-      "genuineness": "corroborated",
-      "headline": "Nepal sena: UN hamle ki uchch-stariya jaanch ho",
-      "id": "world-20261217-1122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The Himalayan Times"
-      ],
-      "published_ist": "2026-12-17T11:02:00+05:30",
-      "source": "The Himalayan Times",
-      "source_url": "https://thehimalayantimes.com/kathmandu/nepali-army-demands-high-level-probe-into-strike-that-killed-four-peacekeepers-in-syria"
-    },
-    {
-      "category": "World",
-      "detail": "13-14 saal ke bacche sirf mata-pita se jude account chala sakenge aur swatantra account 15 saal se milega; platformon ko umar jaanch karni hogi.",
-      "exam_angle": "Italy; social media niyaman; baccho ki online suraksha; AGCOM.",
-      "genuineness": "corroborated",
-      "headline": "Italy me 13 se kam social media band",
-      "id": "world-20261217-1222-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "ANSA"
-      ],
-      "published_ist": "2026-12-17T11:00:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/italy-joins-global-crackdown-on-childrens-social-media-use/article71825570.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Raat bhar ke hamlo me 2 bacche samet 23 log ghayal hue, kshetriya prashasan ne bataya.",
-      "exam_angle": "Ukraine; Zaporizhzhia; Russia-Ukraine yuddh.",
-      "genuineness": "corroborated",
-      "headline": "Zaporizhzhia par Russian hamle: 1 mara, 23 ghayal",
-      "id": "world-20261217-1122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Ukrinform"
-      ],
-      "published_ist": "2026-12-17T10:48:00+05:30",
-      "source": "Ukrinform",
-      "source_url": "https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html"
-    },
-    {
-      "id": "world-20261217-1622-02",
-      "published_ist": "2026-12-17T10:47:00+05:30",
-      "headline": "Australia Woolworths online shopping 2027 tak band",
-      "detail": "Cyber hamlo me lagbhag 1.4 crore grahak records expose hue; CEO Amanda Bardwell ne kaha seva surakshit hone par charanon me lautegi.",
-      "category": "World",
-      "exam_angle": "Australia; Woolworths; cyberattack; data breach.",
-      "source": "Associated Press",
-      "source_url": "https://www.wmconnect.com/tech/story/0001/20261217/dc18f0e74ef1e32b70edc18e8bb9b299",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Channel News Asia",
-        "Retail World Magazine"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-17T19:24:54+05:30"
+  "updated_ist": "2026-12-17T20:36:58+05:30"
 }
