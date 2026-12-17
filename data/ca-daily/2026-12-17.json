@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 251,
+   "video_hi": "XBtgfH7Xk54",
+   "video_hinglish": "XBtgfH7Xk54",
+   "capsules": [
+    {
+     "id": "ca-ep251-s1",
+     "headline_hi": "Brussels mein Modi-Zelenskyy shaanti baatcheet",
+     "headline_hinglish": "Brussels mein Modi-Zelenskyy shaanti baatcheet",
+     "detail_hi": "Ukraine yuddh khatm karne par zor; Zelenskyy ko Bharat nimantran.",
+     "detail_hinglish": "Ukraine yuddh khatm karne par zor; Zelenskyy ko Bharat nimantran.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep251-s2",
+     "headline_hi": "Chinakuri khaan mrityu sankhya 33 hui",
+     "headline_hinglish": "Chinakuri khaan mrityu sankhya 33 hui",
+     "detail_hi": "Kendra desh bhar ki sabhi khaanon ka safety audit karega.",
+     "detail_hinglish": "Kendra desh bhar ki sabhi khaanon ka safety audit karega.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep251-s3",
+     "headline_hi": "Ferozepur mein BSF ne ghuspaith roki",
+     "headline_hinglish": "Ferozepur mein BSF ne ghuspaith roki",
+     "detail_hi": "Mamdot mein sashastra ghuspaithiya mara; Operation Cutting Edge jaari.",
+     "detail_hinglish": "Mamdot mein sashastra ghuspaithiya mara; Operation Cutting Edge jaari.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep251-s4",
+     "headline_hi": "20 lakh logon ka drug survey January se",
+     "headline_hinglish": "20 lakh logon ka drug survey January se",
+     "detail_hi": "Nasha Mukt Bharat ke tahat; paanch chunavi rajya baad mein.",
+     "detail_hinglish": "Nasha Mukt Bharat ke tahat; paanch chunavi rajya baad mein.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep251-s5",
+     "headline_hi": "GOBARdhan: 59 biogas project manzoor",
+     "headline_hinglish": "GOBARdhan: 59 biogas project manzoor",
+     "detail_hi": "993 crore sahayata, 13 rajya; 32 hazaar rozgaar sambhav.",
+     "detail_hinglish": "993 crore sahayata, 13 rajya; 32 hazaar rozgaar sambhav.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep251-mcq",
+    "q_hi": "GOBARdhan scheme mein kitne compressed biogas project manzoor hue?",
+    "q_hinglish": "GOBARdhan scheme mein kitne compressed biogas project manzoor hue?",
+    "options_hi": [
+     "39",
+     "49",
+     "69",
+     "59"
+    ],
+    "options_hinglish": [
+     "39",
+     "49",
+     "69",
+     "59"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
