@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 250,
+   "video_hi": "OJ_D_vPm-Ww",
+   "video_hinglish": "OJ_D_vPm-Ww",
+   "capsules": [
+    {
+     "id": "ca-ep250-s1",
+     "headline_hi": "25 tonne Zorawar tank Leh pahuncha",
+     "headline_hinglish": "25 tonne Zorawar tank Leh pahuncha",
+     "detail_hi": "C-17 ne Chandigarh se Leh airlift kiya; DRDO ka halka tank.",
+     "detail_hinglish": "C-17 ne Chandigarh se Leh airlift kiya; DRDO ka halka tank.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep250-s2",
+     "headline_hi": "SEBI ne IPO GMP par rok lagayi",
+     "headline_hinglish": "SEBI ne IPO GMP par rok lagayi",
+     "detail_hi": "Exchange aur intermediary GMP nahi chhapenge; niveshak suraksha kadam.",
+     "detail_hinglish": "Exchange aur intermediary GMP nahi chhapenge; niveshak suraksha kadam.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep250-s3",
+     "headline_hi": "Aadhaar App 8.5 crore download paar",
+     "headline_hinglish": "Aadhaar App 8.5 crore download paar",
+     "detail_hi": "Ek crore se zyada mobile update; email seva 31 December muft.",
+     "detail_hinglish": "Ek crore se zyada mobile update; email seva 31 December muft.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep250-s4",
+     "headline_hi": "Paradip Port draft 18.2 metre, desh mein sabse zyada",
+     "headline_hinglish": "Paradip Port draft 18.2 metre, desh mein sabse zyada",
+     "detail_hi": "Bade Capesize jahaz aayenge; logistics kharcha kam hoga.",
+     "detail_hinglish": "Bade Capesize jahaz aayenge; logistics kharcha kam hoga.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep250-s5",
+     "headline_hi": "Justice Mishra Supreme Court ke liye sifarish",
+     "headline_hinglish": "Justice Mishra Supreme Court ke liye sifarish",
+     "detail_hi": "Collegium ki sifarish; 2033 mein CJI banne ki kataar mein.",
+     "detail_hinglish": "Collegium ki sifarish; 2033 mein CJI banne ki kataar mein.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep250-mcq",
+    "q_hi": "Zorawar halke tank ka vajan kitna hai, jo Leh airlift hua?",
+    "q_hinglish": "Zorawar halke tank ka vajan kitna hai, jo Leh airlift hua?",
+    "options_hi": [
+     "15 tonne",
+     "25 tonne",
+     "35 tonne",
+     "45 tonne"
+    ],
+    "options_hinglish": [
+     "15 tonne",
+     "25 tonne",
+     "35 tonne",
+     "45 tonne"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
