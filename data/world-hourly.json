@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "world-20261217-1422-01",
+   "published_ist": "2026-12-17T14:05:49+05:30",
+   "headline": "China: 3 EU companyon par subsidy jaanch",
+   "detail": "Commerce ministry ne teen EU companyon ke China units par videshi subsidy ke asar ki prarambhik jaanch shuru ki; aupcharik jaanch ka faisla natijon ke baad hoga.",
+   "category": "World",
+   "exam_angle": "China-EU vyapaar; foreign subsidy; trade remedies.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/china-hints-potential-foreign-subsidy-probes-against-eu-firms-2026-12-17/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Zaobao"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261217-1422-02",
+   "published_ist": "2026-12-17T13:21:08+05:30",
+   "headline": "Malaysia PM: sarkar girane ki koshish ruki",
+   "detail": "Anwar Ibrahim ne kaha sarkar girane ki koshish filhaal ruki hai; unhone party ka naam nahi liya, agla aam chunaav February 2028 tak hona hai.",
+   "category": "World",
+   "exam_angle": "Malaysia; Anwar Ibrahim; UMNO; unity government.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/malaysia-pm-says-bid-topple-government-on-hold-2026-12-17/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Bernama",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261217-1322-01",
    "published_ist": "2026-12-17T13:08:44+05:30",
    "headline": "Zelensky: Trump ka shaanti daava bakwaas",
@@ -14,6 +49,42 @@
     "Kyiv Independent",
     "Times of India",
     "Deccan Chronicle"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261217-1422-03",
+   "published_ist": "2026-12-17T12:58:39+05:30",
+   "headline": "America-China trade truce aur badhega",
+   "detail": "Beijing ke mutabik dono deshon ki team Kuala Lumpur samjhote ko aur badhayegi; avadhi nahi batayi gayi, maujuda truce 10 January tak hai.",
+   "category": "World",
+   "exam_angle": "America-China trade truce; tariff; Kuala Lumpur samjhota.",
+   "source": "Chosun Biz",
+   "source_url": "https://biz.chosun.com/en/en-international/2026/12/17/ZMQ6GTNHIBFQZFTCMGAOSND5B4/",
+   "genuineness": "verified",
+   "outlets": [
+    "South China Morning Post",
+    "Zaobao",
+    "Chosun Biz"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261217-1422-04",
+   "published_ist": "2026-12-17T12:57:00+05:30",
+   "headline": "Japan: adhikari maut par 5 giraftaar",
+   "detail": "September ki gair-adhikarik training ke baad second lieutenant ki maut par 4 serving aur 1 former SDF sadasya giraftaar hue; police ke mutabik unhe kode, bamboo talwaar aur stun gun se maara gaya tha.",
+   "category": "World",
+   "exam_angle": "Japan Self-Defense Forces; Shinjiro Koizumi.",
+   "source": "NHK World-Japan",
+   "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92795/",
+   "genuineness": "verified",
+   "outlets": [
+    "NHK World-Japan",
+    "Nikkei Asia",
+    "South China Morning Post"
    ],
    "image": null,
    "image_credit": null
@@ -354,79 +425,7 @@
    "published_ist": "2026-12-17T05:59:57+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/russian-tv-journalist-detained-us-returns-home-2026-12-17/"
-  },
-  {
-   "category": "World",
-   "detail": "Higher Planning Council ne Eisenkot sarkar ke pehle aise faisle me yojnaen aage badhayin, Peace Now ke mutabik; teen outposts ko bhi kanooni darja mila.",
-   "exam_angle": "West Bank; Peace Now; Gadi Eisenkot; Israeli settlements.",
-   "genuineness": "verified",
-   "headline": "West Bank: 3,104 settlement gharon ki yojna aage",
-   "id": "world-20261217-0822-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Times Now",
-    "Reuters",
-    "The Times of Israel",
-    "Anadolu Agency"
-   ],
-   "published_ist": "2026-12-17T05:52:00+05:30",
-   "source": "Times Now",
-   "source_url": "https://www.timesnownews.com/world/middle-east/israel-under-eisenkot-approves-new-settlement-plans-in-west-bank-article-156685739"
-  },
-  {
-   "category": "World",
-   "detail": "Senate ne sarvasammati se bill pass kiya; House vote ke baad ye Trump ke hastakshar ke liye jayega aur Commerce vibhag rok aage badha sakega.",
-   "exam_angle": "US Senate; China; connected vehicles; US-China trade.",
-   "genuineness": "corroborated",
-   "headline": "America Senate: Chinese caron par 2042 tak rok",
-   "id": "world-20261217-0722-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "South China Morning Post"
-   ],
-   "published_ist": "2026-12-17T05:29:37+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/"
-  },
-  {
-   "category": "World",
-   "detail": "PM Sebastien Lecornu ne Article 49.3 se 2027 budget ka antim charan bina vote lower house se aage badhaya; avishwas prastaav gir gaye.",
-   "exam_angle": "France; Sebastien Lecornu; Article 49.3; National Assembly.",
-   "genuineness": "verified",
-   "headline": "France sarkar avishwas prastaav se bachi",
-   "id": "world-20261217-0622-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Xinhua",
-    "Anadolu Agency"
-   ],
-   "published_ist": "2026-12-17T04:00:13+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/french-government-survives-no-confidence-votes-2026-12-16/"
-  },
-  {
-   "category": "World",
-   "detail": "European Council ne unhe niyukt kiya; ve 8 February 2027 ko Christine Lagarde ki jagah lenge aur unka karyakaal aath saal ka hoga.",
-   "exam_angle": "European Central Bank; European Council; Christine Lagarde; eurozone.",
-   "genuineness": "verified",
-   "headline": "Pablo Hernandez de Cos ECB adhyaksh honge",
-   "id": "world-20261217-0722-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "European Council",
-    "Reuters",
-    "The Straits Times"
-   ],
-   "published_ist": "2026-12-17T03:15:00+05:30",
-   "source": "European Council",
-   "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/"
   }
  ],
- "updated_ist": "2026-12-17T13:24:06+05:30"
+ "updated_ist": "2026-12-17T14:24:00+05:30"
 }
