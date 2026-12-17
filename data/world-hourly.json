@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "id": "world-20261217-2122-01",
+      "published_ist": "2026-12-17T20:58:35+05:30",
+      "headline": "Iran: ek din me 8 tanker par hamla",
+      "detail": "Samudri suraksha sroton ke mutabik February me yuddh shuru hone ke baad ye ek din me sabse zyada tanker hamle hain; 8 me se 6 crude oil le ja rahe the.",
+      "category": "World",
+      "exam_angle": "Iran; Strait of Hormuz; tel tanker; samudri suraksha; America-Iran yuddh.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Seatrade Maritime News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-2122-02",
+      "published_ist": "2026-12-17T20:05:24+05:30",
+      "headline": "Germany: 70 bachcho ke shoshan par 12 saal",
+      "detail": "Potsdam court ne 46 saal ke doctor ko lagbhag ek dashak me 70 bachcho ke yaun shoshan ka doshi paya aur jeevan bhar medicine practice par rok lagayi.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "NewsBytes",
+      "source_url": "https://www.newsbytesapp.com/news/world/steffen-p-sentenced-to-12-years-for-child-sexual-abuse/tldr",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "NewsBytes"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-2122-03",
+      "published_ist": "2026-12-17T20:02:00+05:30",
+      "headline": "Lutnick: Alice Huang par jald aarop lagega",
+      "detail": "Senate sunvaai me Commerce mantri Howard Lutnick ne kaha Nvidia chip China bhejne ke mamle me Alice Huang aur Kang Wei par bahut jald aarop lag sakte hain.",
+      "category": "World",
+      "exam_angle": "America; export control; Nvidia; China; Senate Banking Committee.",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/17/howard-lutnick-senate-hearing-nvidia-china--live/93276161007/",
+      "genuineness": "verified",
+      "outlets": [
+        "USA Today",
+        "New York Post",
+        "South China Morning Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261217-2022-01",
       "published_ist": "2026-12-17T19:59:15+05:30",
       "headline": "Rwanda: EU deportee 2027 me lega",
@@ -85,6 +137,23 @@
         "European Central Bank",
         "Associated Press",
         "Barron's"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-2122-04",
+      "published_ist": "2026-12-17T18:19:30+05:30",
+      "headline": "Iran GDP 10.8% sikuda, aadhikarik aankda",
+      "detail": "Sarkari statistics centre ke mutabik March ke ant se 22 September tak tel samet GDP 10.8% aur tel ke bina 4% sikudi.",
+      "category": "World",
+      "exam_angle": "Iran; GDP; America-Iran yuddh; tel arthavyavastha.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2051890/irans-half-year-gdp-contracts-108pc-amid-us-war-statistics-centre",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Statistical Center of Iran"
       ],
       "image": null,
       "image_credit": null
@@ -351,79 +420,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261217-1422-03",
-      "published_ist": "2026-12-17T12:58:39+05:30",
-      "headline": "America-China trade truce aur badhega",
-      "detail": "Beijing ke mutabik dono deshon ki team Kuala Lumpur samjhote ko aur badhayegi; avadhi nahi batayi gayi, maujuda truce 10 January tak hai.",
-      "category": "World",
-      "exam_angle": "America-China trade truce; tariff; Kuala Lumpur samjhota.",
-      "source": "Chosun Biz",
-      "source_url": "https://biz.chosun.com/en/en-international/2026/12/17/ZMQ6GTNHIBFQZFTCMGAOSND5B4/",
-      "genuineness": "verified",
-      "outlets": [
-        "South China Morning Post",
-        "Zaobao",
-        "Chosun Biz"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1422-04",
-      "published_ist": "2026-12-17T12:57:00+05:30",
-      "headline": "Japan: adhikari maut par 5 giraftaar",
-      "detail": "September ki gair-adhikarik training ke baad second lieutenant ki maut par 4 serving aur 1 former SDF sadasya giraftaar hue; police ke mutabik unhe kode, bamboo talwaar aur stun gun se maara gaya tha.",
-      "category": "World",
-      "exam_angle": "Japan Self-Defense Forces; Shinjiro Koizumi.",
-      "source": "NHK World-Japan",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92795/",
-      "genuineness": "verified",
-      "outlets": [
-        "NHK World-Japan",
-        "Nikkei Asia",
-        "South China Morning Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "category": "World",
-      "detail": "IEA ke mutabik Paschim Asia sangharsh se tel-gas mehenga hua aur koyla maang 2025 se 0.3% badhkar record par pahunchi; Bharat me matra ke hisab se 7% badhotri sabse zyada hai.",
-      "exam_angle": "IEA; koyla; urja suraksha; jalvayu parivartan.",
-      "genuineness": "verified",
-      "headline": "Duniya ki koyla maang record 8.9 arab tonne",
-      "id": "world-20261217-1222-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "The Edge Singapore"
-      ],
-      "published_ist": "2026-12-17T11:54:00+05:30",
-      "source": "The Hindu BusinessLine",
-      "source_url": "https://www.thehindubusinessline.com/economy/west-asia-conflict-to-drive-global-coal-demand-to-new-record-high-this-yeariea-says/article71825937.ece/amp/"
-    },
-    {
-      "id": "world-20261217-1322-02",
-      "published_ist": "2026-12-17T11:10:00+05:30",
-      "headline": "Djibouti tanker dooba, 19 bachaye gaye",
-      "detail": "Agyaat projectile se MT Lilac dooba; Djibouti ke anusaar 7 laapata, Bharatiya mantri ne 4 laapata (2 Bharatiya) bataye, talaash jaari hai.",
-      "category": "World",
-      "exam_angle": "Bab el-Mandeb; samudri suraksha; Gulf of Aden.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/two-indians-among-four-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti/article71825786.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency",
-        "The Hindu"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-17T20:36:58+05:30"
+  "updated_ist": "2026-12-17T21:23:21+05:30"
 }
