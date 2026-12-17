@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-18",
+ "date_hi": "18 December 2026",
+ "date_en": "18 December 2026",
+ "episodes": [
+  {
+   "episode": 252,
+   "video_hi": "Rme5S-8s7Ig",
+   "video_hinglish": "Rme5S-8s7Ig",
+   "capsules": [
+    {
+     "id": "ca-ep252-s1",
+     "headline_hi": "INS Amini aaj Navy mein shaamil",
+     "headline_hinglish": "INS Amini aaj Navy mein shaamil",
+     "detail_hi": "Visakhapatnam mein commission; naam Lakshadweep ke Amini dweep par.",
+     "detail_hinglish": "Visakhapatnam mein commission; naam Lakshadweep ke Amini dweep par.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep252-s2",
+     "headline_hi": "Gaganyaan parachute ka safal parikshan",
+     "headline_hinglish": "Gaganyaan parachute ka safal parikshan",
+     "detail_hi": "Sheopur mein two-stage reefing; Bharat mein pehli baar.",
+     "detail_hinglish": "Sheopur mein two-stage reefing; Bharat mein pehli baar.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep252-s3",
+     "headline_hi": "Reliance-ONGC ka Venezuela tel samjhauta",
+     "headline_hinglish": "Reliance-ONGC ka Venezuela tel samjhauta",
+     "detail_hi": "7.5 arab dollar project; tel aapoorti badhi to aapke kharche par seedha asar.",
+     "detail_hinglish": "7.5 arab dollar project; tel aapoorti badhi to aapke kharche par seedha asar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep252-s4",
+     "headline_hi": "Winter Session: 6 naye bill aayenge",
+     "headline_hinglish": "Winter Session: 6 naye bill aayenge",
+     "detail_hi": "21 se 30 December; anti-doping, GST aur banking sudhaar shaamil.",
+     "detail_hinglish": "21 se 30 December; anti-doping, GST aur banking sudhaar shaamil.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep252-s5",
+     "headline_hi": "Electronics niryat record 50 arab dollar",
+     "headline_hinglish": "Electronics niryat record 50 arab dollar",
+     "detail_hi": "April-December anumaan; smartphone hissa lagbhag 60 pratishat.",
+     "detail_hinglish": "April-December anumaan; smartphone hissa lagbhag 60 pratishat.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep252-mcq",
+    "q_hi": "Venezuela tel project ka roz ka utpaadan lakshya kitna hai?",
+    "q_hinglish": "Venezuela tel project ka roz ka utpaadan lakshya kitna hai?",
+    "options_hi": [
+     "70,000 barrel",
+     "210,000 barrel",
+     "150,000 barrel",
+     "300,000 barrel"
+    ],
+    "options_hinglish": [
+     "70,000 barrel",
+     "210,000 barrel",
+     "150,000 barrel",
+     "300,000 barrel"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
