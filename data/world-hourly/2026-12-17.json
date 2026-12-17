@@ -781,5 +781,76 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261217-1822-01",
+    "published_ist": "2026-12-17T17:52:00+05:30",
+    "headline": "Bank of England: byaaj dar 4% par barkaraar",
+    "detail": "MPC ne 5-4 vote se dar nahi badhayi; bank ne kaha February me badhotri ho sakti hai.",
+    "category": "World",
+    "exam_angle": "Bank of England; MPC; monetary policy; inflation.",
+    "source": "The Oldham Times",
+    "source_url": "https://www.theoldhamtimes.co.uk/news/national/26826964.bank-england-holds-interest-rates-4-warns-another-hike-possible/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "The Times",
+      "The Oldham Times"
+    ],
+    "image": "../images/world/world-20261217-1822-01.jpg",
+    "image_credit": "The Oldham Times"
+  },
+  {
+    "id": "world-20261217-1822-02",
+    "published_ist": "2026-12-17T17:51:00+05:30",
+    "headline": "Foxconn: Nvidia chip chori par staff barkhast",
+    "detail": "Taiwan factory se lagbhag 100 chip chori ke aarop par company ne police ko bataya; jaanch jaari hai.",
+    "category": "World",
+    "exam_angle": "Foxconn; Nvidia; Taiwan; chip export control.",
+    "source": "Taiwan News",
+    "source_url": "https://www.taiwannews.com.tw/news/6490087",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Taiwan News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261217-1822-03",
+    "published_ist": "2026-12-17T17:19:14+05:30",
+    "headline": "Maduro aaj America court me immunity maangega",
+    "detail": "Manhattan court me drug aur torture aaropon par sunwayi hogi; trial June me tay hai.",
+    "category": "World",
+    "exam_angle": "Venezuela; sovereign immunity; G20 ke baad America-Venezuela sambandh.",
+    "source": "CNBC-TV18",
+    "source_url": "https://www.cnbctv18.com/world/venezuela-maduro-due-in-court-to-argue-for-immunity-from-us-charges-20056508.htm",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Associated Press",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261217-1822-04",
+    "published_ist": "2026-12-17T15:39:27+05:30",
+    "headline": "South Africa: G20 par Nigeria-Kenya chuppi par naraazgi",
+    "detail": "Videsh mantri Lamola ne kaha dono mehmaan deshon ko Miami summit me South Africa ke bahishkaar par bolna chahiye tha.",
+    "category": "World",
+    "exam_angle": "G20; South Africa; African Union; Miami summit.",
+    "source": "Punch",
+    "source_url": "https://punchng.com/?p=2341821",
+    "genuineness": "verified",
+    "outlets": [
+      "Punch",
+      "Vanguard",
+      "CGTN"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
