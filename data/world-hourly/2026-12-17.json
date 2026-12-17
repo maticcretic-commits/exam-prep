@@ -729,5 +729,57 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261217-1722-01",
+    "published_ist": "2026-12-17T16:47:05+05:30",
+    "headline": "Iran daava: Hormuz me 2 tanker jale",
+    "detail": "IRGC ke mutabik mine se takraakar aag lagi; Reuters ne swatantra pushti nahi ki, jahazon ke naam bhi nahi bataye gaye.",
+    "category": "World",
+    "exam_angle": "Strait of Hormuz; IRGC; naval mines; tel aapoorti.",
+    "source": "Shafaq News",
+    "source_url": "https://www.shafaq.com/en/Middle-East/Iran-reports-new-tanker-mine-incidents-near-Strait-of-Hormuz",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Shafaq News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261217-1722-02",
+    "published_ist": "2026-12-17T13:58:24+05:30",
+    "headline": "France: 15 se kam social media rok bill",
+    "detail": "Macron sarkar sansad me sudhra bill layegi; pehla kanoon Constitutional Council ne radd kiya tha, 1 April se lagu karne ka lakshya hai.",
+    "category": "World",
+    "exam_angle": "France; social media regulation; Constitutional Council; Macron.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/legal/litigation/france-consider-revised-bill-bar-social-media-access-under-15s-2026-12-17/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "AFP"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261217-1722-03",
+    "published_ist": "2026-12-17T10:40:55+05:30",
+    "headline": "Ryazan drone hamla: 5 ghayal, aag lagi",
+    "detail": "Governor ke mutabik rehaishi imarat kshatigrast hui aur audyogik parisar me aag lagi; ghayalon me 2 bachche hain.",
+    "category": "World",
+    "exam_angle": "Russia-Ukraine yuddh; Ryazan; drone hamle.",
+    "source": "Kyiv Independent",
+    "source_url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
+    "genuineness": "verified",
+    "outlets": [
+      "Kyiv Independent",
+      "Ukrainska Pravda",
+      "TASS"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
