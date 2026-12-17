@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "world-20261217-1822-01",
+      "published_ist": "2026-12-17T17:52:00+05:30",
+      "headline": "Bank of England: byaaj dar 4% par barkaraar",
+      "detail": "MPC ne 5-4 vote se dar nahi badhayi; bank ne kaha February me badhotri ho sakti hai.",
+      "category": "World",
+      "exam_angle": "Bank of England; MPC; monetary policy; inflation.",
+      "source": "The Oldham Times",
+      "source_url": "https://www.theoldhamtimes.co.uk/news/national/26826964.bank-england-holds-interest-rates-4-warns-another-hike-possible/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times",
+        "The Oldham Times"
+      ],
+      "image": "../images/world/world-20261217-1822-01.jpg",
+      "image_credit": "The Oldham Times"
+    },
+    {
+      "id": "world-20261217-1822-02",
+      "published_ist": "2026-12-17T17:51:00+05:30",
+      "headline": "Foxconn: Nvidia chip chori par staff barkhast",
+      "detail": "Taiwan factory se lagbhag 100 chip chori ke aarop par company ne police ko bataya; jaanch jaari hai.",
+      "category": "World",
+      "exam_angle": "Foxconn; Nvidia; Taiwan; chip export control.",
+      "source": "Taiwan News",
+      "source_url": "https://www.taiwannews.com.tw/news/6490087",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Taiwan News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-1822-03",
+      "published_ist": "2026-12-17T17:19:14+05:30",
+      "headline": "Maduro aaj America court me immunity maangega",
+      "detail": "Manhattan court me drug aur torture aaropon par sunwayi hogi; trial June me tay hai.",
+      "category": "World",
+      "exam_angle": "Venezuela; sovereign immunity; G20 ke baad America-Venezuela sambandh.",
+      "source": "CNBC-TV18",
+      "source_url": "https://www.cnbctv18.com/world/venezuela-maduro-due-in-court-to-argue-for-immunity-from-us-charges-20056508.htm",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261217-1722-01",
       "published_ist": "2026-12-17T16:47:05+05:30",
       "headline": "Iran daava: Hormuz me 2 tanker jale",
@@ -13,6 +66,24 @@
       "outlets": [
         "Reuters",
         "Shafaq News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261217-1822-04",
+      "published_ist": "2026-12-17T15:39:27+05:30",
+      "headline": "South Africa: G20 par Nigeria-Kenya chuppi par naraazgi",
+      "detail": "Videsh mantri Lamola ne kaha dono mehmaan deshon ko Miami summit me South Africa ke bahishkaar par bolna chahiye tha.",
+      "category": "World",
+      "exam_angle": "G20; South Africa; African Union; Miami summit.",
+      "source": "Punch",
+      "source_url": "https://punchng.com/?p=2341821",
+      "genuineness": "verified",
+      "outlets": [
+        "Punch",
+        "Vanguard",
+        "CGTN"
       ],
       "image": null,
       "image_credit": null
@@ -353,78 +424,7 @@
       "published_ist": "2026-12-17T10:21:00+05:30",
       "source": "The Jerusalem Post",
       "source_url": "https://www.jpost.com/international/article-918479"
-    },
-    {
-      "category": "World",
-      "detail": "Nirmata Fire Point ka daava hai ki FP-5 Flamingo ne 2,185 km udkar record banaya; Perm ke governor ne 1 karmchari ki maut aur 7 ghayal bataye.",
-      "exam_angle": "Russia-Ukraine yuddh; cruise missile; Perm; raksha udyog.",
-      "genuineness": "verified",
-      "headline": "Ukraine Flamingo missile Perm plant tak pahunchi",
-      "id": "world-20261217-1222-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "NDTV",
-        "SOFX",
-        "Kyiv Independent"
-      ],
-      "published_ist": "2026-12-17T09:52:24+05:30",
-      "source": "SOFX",
-      "source_url": "https://www.sofx.com/ukrainian-fp-5-flamingo-missiles-hit-russian-propellant-plant-932-miles-from-border/"
-    },
-    {
-      "category": "World",
-      "detail": "Dan Rogers ne apne saalaana bhaashan me India ka naam nahi liya, par kaha CSIS har desh ke hastakshep par satark rahegi.",
-      "exam_angle": "Canada; CSIS; Dan Rogers; foreign interference; India-Canada sambandh.",
-      "genuineness": "corroborated",
-      "headline": "Canada jasus pramukh: Iran, Russia, China khatra",
-      "id": "world-20261217-1022-01",
-      "image": "../images/world/world-20261217-1022-01.jpg",
-      "image_credit": "Times Now",
-      "outlets": [
-        "Reuters",
-        "Times Now"
-      ],
-      "published_ist": "2026-12-17T09:51:00+05:30",
-      "source": "Times Now",
-      "source_url": "https://www.timesnownews.com/world/canada/canadas-spy-chief-flags-iran-russia-china-threats-no-mention-of-india-article-156686075"
-    },
-    {
-      "category": "World",
-      "detail": "Security Council Guterres ke uttaradhikari par sahmat nahi hui; unka karyakaal 31 December ko khatm hoga.",
-      "exam_angle": "UN Security Council; Secretary-General; Antonio Guterres; P5 veto.",
-      "genuineness": "verified",
-      "headline": "UN pramukh chunaav me 11vi baar gatrodh",
-      "id": "world-20261217-1122-04",
-      "image": "../images/world/world-20261217-1122-04.jpg",
-      "image_credit": "Korea Times",
-      "outlets": [
-        "Al Jazeera",
-        "Associated Press",
-        "The National"
-      ],
-      "published_ist": "2026-12-17T09:13:02+05:30",
-      "source": "Korea Times",
-      "source_url": "https://www.koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time"
-    },
-    {
-      "category": "World",
-      "detail": "Teen polls me approval 29.1-29.8% raha; chief justice impeachment aur mantri niyukti par vivaad bhaari pada.",
-      "exam_angle": "South Korea; Lee Jae Myung; approval rating; impeachment.",
-      "genuineness": "verified",
-      "headline": "South Korea: Lee ki lokpriyata 30% se neeche",
-      "id": "world-20261217-0922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Korea Herald",
-        "Korea JoongAng Daily"
-      ],
-      "published_ist": "2026-12-17T08:51:25+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/south-korean-president-lees-approval-rating-falls-below-30-three-polls-2026-12-17/"
     }
   ],
-  "updated_ist": "2026-12-17T17:29:58+05:30"
+  "updated_ist": "2026-12-17T18:30:54+05:30"
 }
