@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 249,
+   "video_hi": "DPC9iGUPh8c",
+   "video_hinglish": "DPC9iGUPh8c",
+   "capsules": [
+    {
+     "id": "ca-ep249-s1",
+     "headline_hi": "Teesri Vande Bharat Jammu-Srinagar aaj shuru",
+     "headline_hinglish": "Teesri Vande Bharat Jammu-Srinagar aaj shuru",
+     "detail_hi": "8 coach, 266 km safar; Udhampur-Katra halt, hafte mein 6 din.",
+     "detail_hinglish": "8 coach, 266 km safar; Udhampur-Katra halt, hafte mein 6 din.",
+     "category_hi": "Railways",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep249-s2",
+     "headline_hi": "Orchha UNESCO ke liye Bharat ki ekmatra nomination",
+     "headline_hinglish": "Orchha UNESCO ke liye Bharat ki ekmatra nomination",
+     "detail_hi": "Final dossier ASI ko gaya; 1 February 2027 ko Paris jayega.",
+     "detail_hinglish": "Final dossier ASI ko gaya; 1 February 2027 ko Paris jayega.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep249-s3",
+     "headline_hi": "Bhutan ko WHO ne malaria-free ghoshit kiya",
+     "headline_hinglish": "Bhutan ko WHO ne malaria-free ghoshit kiya",
+     "detail_hi": "48va desh bana; aakhri sthaniya case November 2021 mein tha.",
+     "detail_hinglish": "48va desh bana; aakhri sthaniya case November 2021 mein tha.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep249-s4",
+     "headline_hi": "Sensex 923 point gira, Nifty 25700 ke neeche",
+     "headline_hinglish": "Sensex 923 point gira, Nifty 25700 ke neeche",
+     "detail_hi": "Sensex 83537 par band; IT aur PSU bank share sabse zyada gire.",
+     "detail_hinglish": "Sensex 83537 par band; IT aur PSU bank share sabse zyada gire.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep249-s5",
+     "headline_hi": "Rohit ke 179, Bharat 96 run se jeeta",
+     "headline_hinglish": "Rohit ke 179, Bharat 96 run se jeeta",
+     "detail_hi": "Bengaluru mein Sri Lanka hara; ODI series 1-1 se barabar hui.",
+     "detail_hinglish": "Bengaluru mein Sri Lanka hara; ODI series 1-1 se barabar hui.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep249-mcq",
+    "q_hi": "Bhutan WHO se malaria-free praman paane wala kitva desh bana hai?",
+    "q_hinglish": "Bhutan WHO se malaria-free praman paane wala kitva desh bana hai?",
+    "options_hi": [
+     "45va",
+     "47va",
+     "48va",
+     "50va"
+    ],
+    "options_hinglish": [
+     "45va",
+     "47va",
+     "48va",
+     "50va"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
