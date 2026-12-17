@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "world-20261217-1522-01",
+   "published_ist": "2026-12-17T14:28:22+05:30",
+   "headline": "Philippines VP Sara Duterte pad se hati",
+   "detail": "Senate impeachment court ne 15-4 vote se unhe unexplained wealth par doshi thahraya; woh hamesha ke liye sarvajanik pad se vanchit rahengi.",
+   "category": "World",
+   "exam_angle": "Philippines; Sara Duterte; impeachment; Senate.",
+   "source": "Rappler",
+   "source_url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
+   "genuineness": "verified",
+   "outlets": [
+    "Rappler",
+    "Reuters",
+    "CNN"
+   ],
+   "image": "../images/world/world-20261217-1522-01.jpg",
+   "image_credit": "Rappler"
+  },
+  {
    "id": "world-20261217-1422-01",
    "published_ist": "2026-12-17T14:05:49+05:30",
    "headline": "China: 3 EU companyon par subsidy jaanch",
@@ -9,6 +27,23 @@
    "exam_angle": "China-EU vyapaar; foreign subsidy; trade remedies.",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/china/china-hints-potential-foreign-subsidy-probes-against-eu-firms-2026-12-17/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Zaobao"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261217-1522-02",
+   "published_ist": "2026-12-17T13:28:02+05:30",
+   "headline": "China: Japan-Taiwan samjhote par sakht virodh",
+   "detail": "Beijing ne Tokyo se one-China siddhant manne aur Taiwan mudde par seema paar na karne ko kaha; samjhota paanch kshetro me aarthik sahyog ka hai.",
+   "category": "World",
+   "exam_angle": "China-Japan-Taiwan; one-China principle; economic framework.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china-complains-japan-over-taiwan-economic-agreement-2026-12-17/",
    "genuineness": "corroborated",
    "outlets": [
     "Reuters",
@@ -175,6 +210,24 @@
    "published_ist": "2026-12-17T10:48:00+05:30",
    "source": "Ukrinform",
    "source_url": "https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html"
+  },
+  {
+   "id": "world-20261217-1522-03",
+   "published_ist": "2026-12-17T10:31:19+05:30",
+   "headline": "California: $200 million Nvidia chips baramad",
+   "detail": "Police ne chori ke do traileron se chips baramad kiye aur do log giraftaar kiye; chips ka prakar abhi nahi bataya gaya hai.",
+   "category": "World",
+   "exam_angle": "Nvidia; AI chips; cargo theft; California.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "USA Today"
+   ],
+   "image": "../images/world/world-20261217-1522-03.jpg",
+   "image_credit": "Al Jazeera"
   },
   {
    "category": "World",
@@ -373,59 +426,7 @@
    "published_ist": "2026-12-17T06:33:00+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
-  },
-  {
-   "category": "World",
-   "detail": "Trump ne kaha dono September me bane Super Intelligence Accord par hastakshar karenge; ye samjhota kanooni roop se baadhyakari nahi hai.",
-   "exam_angle": "White House Accord on Super Intelligence; Amazon; Microsoft; AI safety.",
-   "genuineness": "corroborated",
-   "headline": "Amazon-Microsoft White House AI samjhote me shamil",
-   "id": "world-20261217-0822-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Anadolu Agency"
-   ],
-   "published_ist": "2026-12-17T06:09:18+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
-  },
-  {
-   "category": "World",
-   "detail": "Munitions factory nireekshan me Kim ne quality control aur agle saal ke utpaadan targets par zor diya, KCNA ne bataya.",
-   "exam_angle": "North Korea; Kim Jong Un; KCNA; munitions; weapons production.",
-   "genuineness": "verified",
-   "headline": "Kim Jong Un: hathiyaar utpaadan badhao",
-   "id": "world-20261217-0922-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Chosun",
-    "Korea Herald"
-   ],
-   "published_ist": "2026-12-17T06:02:59+05:30",
-   "source": "Korea Herald",
-   "source_url": "https://www.koreaherald.com/article/10972219"
-  },
-  {
-   "category": "World",
-   "detail": "Channel One ke Mikhail Akinchenko G20 pratinidhimandal ke vimaan se laute; Putin ke mutabik Trump ne rihaai par sahmati di thi.",
-   "exam_angle": "Russia; Mikhail Akinchenko; Channel One; G20; America-Russia sambandh.",
-   "genuineness": "corroborated",
-   "headline": "America me hirasat Russian patrakar Moscow lauta",
-   "id": "world-20261217-1022-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Anadolu Agency"
-   ],
-   "published_ist": "2026-12-17T05:59:57+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/russian-tv-journalist-detained-us-returns-home-2026-12-17/"
   }
  ],
- "updated_ist": "2026-12-17T14:24:00+05:30"
+ "updated_ist": "2026-12-17T15:24:37+05:30"
 }
