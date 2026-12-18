@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 254,
+   "video_hi": "sYZkfLuhMFU",
+   "video_hinglish": "sYZkfLuhMFU",
+   "capsules": [
+    {
+     "id": "ca-ep254-s1",
+     "headline_hi": "FTA hat-trick: Canada, America, Europe deals",
+     "headline_hinglish": "FTA hat-trick: Canada, America, Europe deals",
+     "detail_hi": "Goyal: kisaanon ke anaaj par koi riyayat nahi di gayi.",
+     "detail_hinglish": "Goyal: kisaanon ke anaaj par koi riyayat nahi di gayi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep254-s2",
+     "headline_hi": "Mehul Choksi fugitive economic offender ghoshit",
+     "headline_hinglish": "Mehul Choksi fugitive economic offender ghoshit",
+     "detail_hi": "Mumbai court: ED ab desh-videsh sampatti zabt kar sakegi.",
+     "detail_hinglish": "Mumbai court: ED ab desh-videsh sampatti zabt kar sakegi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep254-s3",
+     "headline_hi": "Leh mein 4.3 teevrata ka bhookamp",
+     "headline_hinglish": "Leh mein 4.3 teevrata ka bhookamp",
+     "detail_hi": "Subah chaar bajkar chhah minute par, 119 kilometre gehrai mein jhatka.",
+     "detail_hinglish": "Subah chaar bajkar chhah minute par, 119 kilometre gehrai mein jhatka.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep254-s4",
+     "headline_hi": "Mumbai Metro Line 8 ko manjuri mili",
+     "headline_hinglish": "Mumbai Metro Line 8 ko manjuri mili",
+     "detail_hi": "34.89 kilometre, 20 station; dono bade airport judenge.",
+     "detail_hinglish": "34.89 kilometre, 20 station; dono bade airport judenge.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep254-s5",
+     "headline_hi": "RCB 16,660 crore mein biki",
+     "headline_hinglish": "RCB 16,660 crore mein biki",
+     "detail_hi": "Aditya Birla netritva wala consortium; IPL aur WPL dono shaamil.",
+     "detail_hinglish": "Aditya Birla netritva wala consortium; IPL aur WPL dono shaamil.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep254-mcq",
+    "q_hi": "Mumbai Metro Line 8 ki kul lambai kitni hogi?",
+    "q_hinglish": "Mumbai Metro Line 8 ki kul lambai kitni hogi?",
+    "options_hi": [
+     "24.89 kilometre",
+     "29.89 kilometre",
+     "39.89 kilometre",
+     "34.89 kilometre"
+    ],
+    "options_hinglish": [
+     "24.89 kilometre",
+     "29.89 kilometre",
+     "39.89 kilometre",
+     "34.89 kilometre"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
