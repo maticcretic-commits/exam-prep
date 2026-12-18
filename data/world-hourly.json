@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261218-0822-01",
+      "published_ist": "2026-12-18T07:54:03+05:30",
+      "headline": "South Korea: Texas plant ko $7.6 arab",
+      "detail": "Seoul ne Texas me AI data centres ke liye gas power plant ki dusri kisht manzoor ki; rakam 22 December tak bhejni hai.",
+      "category": "World",
+      "exam_angle": "South Korea; America; Texas; AI data centre; urja nivesh.",
+      "source": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/economy/20261218/korea-approves-76-bil-for-texas-energy-project",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "The Korea Times"
+      ],
+      "image": "../images/world/world-20261218-0822-01.jpg",
+      "image_credit": "The Korea Times"
+    },
+    {
       "id": "world-20261218-0622-01",
       "published_ist": "2026-12-18T05:45:29+05:30",
       "headline": "Bondi jaanch: khufiya nakami nahi, licence galat",
@@ -14,6 +31,24 @@
         "South China Morning Post",
         "Arab News",
         "Australian Security Magazine"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261218-0822-02",
+      "published_ist": "2026-12-18T05:37:56+05:30",
+      "headline": "Egypt Gaza police ko training dega",
+      "detail": "Board of Peace aur Gaza prashasan ne Egypt se samjhauta kiya; lagbhag 400 Palestinian January me 10 hafte ki training shuru karenge.",
+      "category": "World",
+      "exam_angle": "Gaza; Egypt; Board of Peace; NCAG; Trump shanti yojana.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "The Times of Israel"
       ],
       "image": null,
       "image_credit": null
@@ -71,6 +106,42 @@
       ],
       "image": "../images/world/world-20261218-0722-02.jpg",
       "image_credit": "Al Jazeera"
+    },
+    {
+      "id": "world-20261218-0822-03",
+      "published_ist": "2026-12-17T23:21:00+05:30",
+      "headline": "Poland Orlen par cyber hamla, trading ruki",
+      "detail": "Cyber hamle ke baad Orlen ne Plock refinery ko IT system se alag kiya aur gas trading roki; refinery aam taur par chalti rahi.",
+      "category": "World",
+      "exam_angle": "Poland; Orlen; cyber suraksha; urja buniyadi dhancha.",
+      "source": "Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-largest-oil-companies-in-europe-hacked-it-systems-gas-trading-hit-across-three-countries/articleshow/136830217.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Business Insider Polska",
+        "PAP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261218-0822-04",
+      "published_ist": "2026-12-17T23:00:00+05:30",
+      "headline": "EU ka Russia par 22va pratibandh package",
+      "detail": "EU ne aarthik pratibandh 36 mahine tak badhaye aur shadow fleet ke 74 aur jahaz suchi me jode; kul sankhya 735 se zyada hui.",
+      "category": "World",
+      "exam_angle": "European Union; Russia; shadow fleet; pratibandh; Ukraine yuddh.",
+      "source": "European Commission",
+      "source_url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17-0_en",
+      "genuineness": "verified",
+      "outlets": [
+        "European Commission",
+        "Reuters",
+        "OilPrice.com"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "id": "world-20261218-0722-03",
@@ -354,77 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261217-2022-03",
-      "published_ist": "2026-12-17T17:26:00+05:30",
-      "headline": "Ukraine anaaj: Lukashenko bola Putin se poochho",
-      "detail": "Belarus se anaaj corridor par woh raazi hain agar Ukraine, Russia aur America sahmat hon; Kremlin ne kaha mudda agenda par nahi hai.",
-      "category": "World",
-      "exam_angle": "Belarus; Ukraine grain exports; Russia; humanitarian corridor.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/lukashenko-tells-us-ask-putin-if-you-want-ukraine-export-grain-via-belarus-2026-12-17/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Devdiscourse"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1822-03",
-      "published_ist": "2026-12-17T17:19:14+05:30",
-      "headline": "Maduro aaj America court me immunity maangega",
-      "detail": "Manhattan court me drug aur torture aaropon par sunwayi hogi; trial June me tay hai.",
-      "category": "World",
-      "exam_angle": "Venezuela; sovereign immunity; G20 ke baad America-Venezuela sambandh.",
-      "source": "CNBC-TV18",
-      "source_url": "https://www.cnbctv18.com/world/venezuela-maduro-due-in-court-to-argue-for-immunity-from-us-charges-20056508.htm",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1922-04",
-      "published_ist": "2026-12-17T17:15:03+05:30",
-      "headline": "ICC: 2 Venezuela adhikariyon par warrant",
-      "detail": "Manavta ke khilaf apradhon ke aarop me warrant October 2025 me jaari hue the, ab saarvajanik kiye gaye hain.",
-      "category": "World",
-      "exam_angle": "International Criminal Court; Venezuela; crimes against humanity; The Hague.",
-      "source": "The Standard",
-      "source_url": "https://www.standardmedia.co.ke/world/article/2001564458/icc-unveils-arrest-warrants-for-two-venezuela-officials",
-      "genuineness": "verified",
-      "outlets": [
-        "International Criminal Court",
-        "Reuters",
-        "The Standard"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-2022-04",
-      "published_ist": "2026-12-17T16:59:15+05:30",
-      "headline": "Hasina wapsi: Bangladesh me 136 platoon tainaat",
-      "detail": "Nau jilon me Border Guard Bangladesh tainaat hai, Gopalganj me 81 platoon; Hasina 31 December tak lautne ki baat keh chuki hain.",
-      "category": "World",
-      "exam_angle": "Bangladesh; Sheikh Hasina; Border Guard Bangladesh; Gopalganj.",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/bangladesh-on-edge-over-sheikh-hasinas-return-plans-136-platoons-of-border-force-deployed-in-9-districts-14067395.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Dhaka Tribune",
-        "Firstpost"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-18T07:27:29+05:30"
+  "updated_ist": "2026-12-18T08:24:56+05:30"
 }
