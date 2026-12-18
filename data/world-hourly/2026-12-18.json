@@ -851,5 +851,75 @@
   "published_ist": "2026-12-18T07:28:11+05:30",
   "source": "Channel News Asia",
   "source_url": "https://www.channelnewsasia.com/business/oil-heads-5-weekly-gain-middle-east-tanker-attacks-reboot-risk-premium-6724551"
+ },
+ {
+  "id": "world-20261218-2022-01",
+  "published_ist": "2026-12-18T19:20:00+05:30",
+  "headline": "Romania: tanker aag, captain laapata",
+  "detail": "Panama-flag ORIS SOFI me Sulina Canal ke dakshin aag lagi; 13 crew surakshit mile, Turkish captain ki talaash jaari hai aur kaaran saaf nahi.",
+  "category": "World",
+  "exam_angle": null,
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "Romanian Naval Authority"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261218-2022-02",
+  "published_ist": "2026-12-18T16:40:00+05:30",
+  "headline": "Russia byaaj dar 14% par ruka",
+  "detail": "Central bank ne lagataar teesri baar dar sthir rakhi, par mahangaai anumaan se upar rehne par 2027 me badhotri ka sanket diya.",
+  "category": "World",
+  "exam_angle": "Central bank policy rate; mahangaai; Russia economy.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/markets/europe/russian-central-bank-warns-rate-hikes-drone-attacks-drive-up-prices-2026-12-18/",
+  "genuineness": "verified",
+  "outlets": [
+   "Reuters",
+   "Interfax",
+   "Dow Jones"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261218-2022-03",
+  "published_ist": "2026-12-18T16:00:00+05:30",
+  "headline": "Ukraine ke sab 6 EU cluster khule",
+  "detail": "EU ke 27 deshon ne aakhri 2 cluster sarvasammati se khole; ab urja, parivahan, paryavaran aur krishi samet sab vishayon par baatcheet hogi.",
+  "category": "World",
+  "exam_angle": "EU vistar; accession clusters; Ukraine.",
+  "source": "The New Voice of Ukraine",
+  "source_url": "https://english.nv.ua/nation/ukraine-opens-all-six-eu-accession-negotiation-clusters-in-brussels-50669242.html",
+  "genuineness": "verified",
+  "outlets": [
+   "The New Voice of Ukraine",
+   "Kyiv Post",
+   "Hromadske"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261218-2022-04",
+  "published_ist": "2026-12-18T15:03:10+05:30",
+  "headline": "Russia yuddh me 35 Thai bharti",
+  "detail": "Thailand ke videsh mantri ke anusaar 1 Thai ki maut aur 1 laapata hai; Bangkok ne Moscow se unka pata aur contract khatm karne me madad maangi.",
+  "category": "World",
+  "exam_angle": null,
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/asia-pacific/least-35-thais-recruited-russias-war-with-ukraine-foreign-minister-says-2026-12-18/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "Bangkok Post"
+  ],
+  "image": null,
+  "image_credit": null
  }
 ]
