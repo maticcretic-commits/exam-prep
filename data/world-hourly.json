@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "world-20261218-1922-01",
+   "published_ist": "2026-12-18T17:41:38+05:30",
+   "headline": "Lebanon: UNIFIL baad nayi multinational force maangi",
+   "detail": "Rashtrapati Joseph Aoun ne kaha 31 December ko UNIFIL mandate khatm hone ke baad dakshin me sena ki tainaati ke liye nayi force chahiye.",
+   "category": "World",
+   "exam_angle": "UNIFIL; Lebanon; Joseph Aoun; UN Security Council.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/middle-east/lebanon-seeks-new-multinational-force-as-un-mandate-nears-end-3016962",
+   "genuineness": "verified",
+   "outlets": [
+    "Arab News",
+    "Anadolu Agency",
+    "Xinhua"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1922-02",
+   "published_ist": "2026-12-18T17:01:50+05:30",
+   "headline": "Iraq sena ne Jurf al-Sakhar sambhala",
+   "detail": "PM Ali al-Zaidi ke aadesh par Kataib Hezbollah ki teen brigade bhang hui; 12 saal baad ilaake par sarkaar ka poora niyantran hai.",
+   "category": "World",
+   "exam_angle": "Iraq; Kataib Hezbollah; Ali al-Zaidi; Popular Mobilisation Forces.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "The National"
+   ],
+   "image": "../images/world/world-20261218-1922-02.jpg",
+   "image_credit": "Al Jazeera"
+  },
+  {
    "id": "world-20261218-1822-01",
    "published_ist": "2026-12-18T16:51:00+05:30",
    "headline": "Israel raksha mantralaya: pehli mahila pramukh chuni",
@@ -124,6 +160,24 @@
    "image_credit": null
   },
   {
+   "id": "world-20261218-1922-03",
+   "published_ist": "2026-12-18T14:31:00+05:30",
+   "headline": "Eisenkot: Israel sena Gaza me lambe samay rahegi",
+   "detail": "PM Gadi Eisenkot ne Hamas ko 18 mahine me nihattha karne ka sankalp dohraaya aur kaha sena Yellow Line se peeche nahi hategi.",
+   "category": "World",
+   "exam_angle": "Israel; Gadi Eisenkot; Gaza; Hamas.",
+   "source": "Haaretz",
+   "source_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/eisenkot-vows-to-disarm-hamas-within-18-months-condemns-violence-against-arabs/000001a2-8918-deb3-adbe-cddd2e840000",
+   "genuineness": "verified",
+   "outlets": [
+    "Haaretz",
+    "The Times of Israel",
+    "Arab News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-1422-02",
    "published_ist": "2026-12-18T13:12:00+05:30",
    "headline": "Japan ka sabse bada yuddhottar raksha vistaar",
@@ -223,6 +277,24 @@
    "outlets": [
     "Reuters",
     "MyRepublica"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1922-04",
+   "published_ist": "2026-12-18T10:24:47+05:30",
+   "headline": "ECB dar 2.75%, Britain 4% par ruka",
+   "detail": "ECB ne is saal teesri baar byaaj dar badhai, 23 December se laagu; Bank of England ne 5-4 vote se dar sthir rakhi.",
+   "category": "World",
+   "exam_angle": "European Central Bank; Bank of England; byaaj dar; Christine Lagarde.",
+   "source": "Reuters",
+   "source_url": "https://www.lse.co.uk/news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-xqqf9chddq98xry.html",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Times",
+    "Bank of England"
    ],
    "image": null,
    "image_credit": null
@@ -349,79 +421,7 @@
    ],
    "image": "../images/world/world-20261218-0822-01.jpg",
    "image_credit": "The Korea Times"
-  },
-  {
-   "id": "world-20261218-1022-03",
-   "published_ist": "2026-12-18T06:30:03+05:30",
-   "headline": "Peru bhooskhalan: 19 mare, 12 ghayal",
-   "detail": "Huancavelica me bhaari baarish ke baad bhooskhalan me 8 nabalig samet 19 mare; 23 ghar tabah aur 195 log prabhavit ya visthapit hue.",
-   "category": "World",
-   "exam_angle": "Peru; Huancavelica; Andes; El Nino; INDECI.",
-   "source": "Reuters",
-   "source_url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AFP",
-    "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1322-02",
-   "published_ist": "2026-12-18T06:08:00+05:30",
-   "headline": "Ukraine hamla: Crimean Bridge par yatayat band",
-   "detail": "Raat bhar ke hamle ke baad Moscow-nirmit Crimea pramukh Sergei Aksyonov ne kaha pul par yatayat asthayi roop se band hai; nuksan ka dayra abhi spasht nahi.",
-   "category": "World",
-   "exam_angle": "Kerch Bridge; Crimea; Russia-Ukraine yuddh.",
-   "source": "Kyiv Independent",
-   "source_url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Kyiv Independent",
-    "Kyiv Post"
-   ],
-   "image": "../images/world/world-20261218-1322-02.jpg",
-   "image_credit": "Kyiv Independent"
-  },
-  {
-   "id": "world-20261218-0622-01",
-   "published_ist": "2026-12-18T05:45:29+05:30",
-   "headline": "Bondi jaanch: khufiya nakami nahi, licence galat",
-   "detail": "Australia royal commission ne 74 sifarishen di; khufiya nakami ka koi uchit aadhaar nahi mila, par hamlaawar ko gun licence flawed process se mila tha.",
-   "category": "World",
-   "exam_angle": "Australia; Bondi Beach; Royal Commission; Virginia Bell; ASIO.",
-   "source": "Australian Security Magazine",
-   "source_url": "https://australiansecuritymagazine.com.au/bondi-royal-commission-calls-for-security-reforms-in-final-report/",
-   "genuineness": "verified",
-   "outlets": [
-    "South China Morning Post",
-    "Arab News",
-    "Australian Security Magazine"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-0822-02",
-   "published_ist": "2026-12-18T05:37:56+05:30",
-   "headline": "Egypt Gaza police ko training dega",
-   "detail": "Board of Peace aur Gaza prashasan ne Egypt se samjhauta kiya; lagbhag 400 Palestinian January me 10 hafte ki training shuru karenge.",
-   "category": "World",
-   "exam_angle": "Gaza; Egypt; Board of Peace; NCAG; Trump shanti yojana.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ],
- "updated_ist": "2026-12-18T18:24:44+05:30"
+ "updated_ist": "2026-12-18T19:23:51+05:30"
 }
