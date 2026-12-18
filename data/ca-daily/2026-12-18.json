@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 253,
+   "video_hi": "y_pFoKg0KBo",
+   "video_hinglish": "y_pFoKg0KBo",
+   "capsules": [
+    {
+     "id": "ca-ep253-s1",
+     "headline_hi": "Chinakuri khaan mrityu sankhya 36 hui",
+     "headline_hinglish": "Chinakuri khaan mrityu sankhya 36 hui",
+     "detail_hi": "Kendra desh bhar ki sabhi khaanon ka safety audit karega.",
+     "detail_hinglish": "Kendra desh bhar ki sabhi khaanon ka safety audit karega.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep253-s2",
+     "headline_hi": "Myth: Ganga kinare construction safe hai",
+     "headline_hinglish": "Myth: Ganga kinare construction safe hai",
+     "detail_hi": "Fact: Supreme Court ne 100-year floodplain mein construction roka.",
+     "detail_hinglish": "Fact: Supreme Court ne 100-year floodplain mein construction roka.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep253-s3",
+     "headline_hi": "Bharat ki pehli Climate Finance Taxonomy aayi",
+     "headline_hinglish": "Bharat ki pehli Climate Finance Taxonomy aayi",
+     "detail_hi": "Vitt Mantralaya ka framework; net zero 2070 ki ore kadam.",
+     "detail_hinglish": "Vitt Mantralaya ka framework; net zero 2070 ki ore kadam.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep253-s4",
+     "headline_hi": "CISF ne 2,000 tonne avaidh koyla pakda",
+     "headline_hinglish": "CISF ne 2,000 tonne avaidh koyla pakda",
+     "detail_hi": "Hazaribagh mein sabse badi ekal baramadgi; drone se pata chala.",
+     "detail_hinglish": "Hazaribagh mein sabse badi ekal baramadgi; drone se pata chala.",
+     "category_hi": "Security",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep253-s5",
+     "headline_hi": "Bima Sugam par Bima Vahan shuru",
+     "headline_hinglish": "Bima Sugam par Bima Vahan shuru",
+     "detail_hi": "12 insurer; nayi car aur two-wheeler ka standard cover milega.",
+     "detail_hinglish": "12 insurer; nayi car aur two-wheeler ka standard cover milega.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep253-mcq",
+    "q_hi": "CISF ne Hazaribagh mein kitna avaidh koyla baramad kiya?",
+    "q_hinglish": "CISF ne Hazaribagh mein kitna avaidh koyla baramad kiya?",
+    "options_hi": [
+     "500 tonne",
+     "1,000 tonne",
+     "2,000 tonne",
+     "5,000 tonne"
+    ],
+    "options_hinglish": [
+     "500 tonne",
+     "1,000 tonne",
+     "2,000 tonne",
+     "5,000 tonne"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
