@@ -1,6 +1,75 @@
 {
  "items": [
   {
+   "id": "world-20261218-1422-01",
+   "published_ist": "2026-12-18T13:33:02+05:30",
+   "headline": "Lampedusa naav durghatna: 4 mare, 32 bache",
+   "detail": "Italy ke Lampedusa kinare pravasiyon ki rubber dinghy chattano se takra gayi; 32 log bacha liye gaye, 3 hospital me hain aur laapata logon ki talaash jaari hai.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "LaPresse",
+    "The Sun"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1422-02",
+   "published_ist": "2026-12-18T13:12:00+05:30",
+   "headline": "Japan ka sabse bada yuddhottar raksha vistaar",
+   "detail": "Nayi suraksha yojana me 66.3 trillion yen ka paanch-saal raksha budget, drone utpadan aur parmanu-chalit pandubbi par vichaar shaamil hai; China, North Korea aur Russia ke khatron ka hawala diya gaya.",
+   "category": "World",
+   "exam_angle": "Japan raksha neeti; Indo-Pacific; China.",
+   "source": "Nikkei Asia",
+   "source_url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Nikkei Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1422-03",
+   "published_ist": "2026-12-18T13:11:51+05:30",
+   "headline": "Turkey: EU 'Made in Europe' niyamon par chetaavni",
+   "detail": "Ankara ne kaha customs union ke adhikaron aur apne udyog ki raksha ke liye har zaroori kadam uthayega; Turkey abhi prastavit suchi se bahar hai.",
+   "category": "World",
+   "exam_angle": "EU-Turkey customs union; vyapaar neeti.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/turkey-vows-protect-trade-interests-over-eus-made-europe-rules-2026-12-18/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Hurriyet Daily News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1422-04",
+   "published_ist": "2026-12-18T12:51:00+05:30",
+   "headline": "Malaysia: UMNO Anwar sarkaar me bana rahega",
+   "detail": "UMNO ne kaha sansad bhang hone tak Anwar Ibrahim ki ekta sarkaar ko samarthan jaari rahega, haalaanki baad me bayan bina kaaran diye hata liya gaya.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/asia/malaysia-umno-unity-government-madani-anwar-brahim-6725101",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Channel News Asia"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-1222-01",
    "published_ist": "2026-12-18T10:46:27+05:30",
    "headline": "Kathmandu: Israeli embassy bahar shanti sainikon par pradarshan",
@@ -355,79 +424,7 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261218-0822-04",
-   "published_ist": "2026-12-17T23:00:00+05:30",
-   "headline": "EU ka Russia par 22va pratibandh package",
-   "detail": "EU ne aarthik pratibandh 36 mahine tak badhaye aur shadow fleet ke 74 aur jahaz suchi me jode; kul sankhya 735 se zyada hui.",
-   "category": "World",
-   "exam_angle": "European Union; Russia; shadow fleet; pratibandh; Ukraine yuddh.",
-   "source": "European Commission",
-   "source_url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17-0_en",
-   "genuineness": "verified",
-   "outlets": [
-    "European Commission",
-    "Reuters",
-    "OilPrice.com"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-0922-03",
-   "published_ist": "2026-12-17T22:21:48+05:30",
-   "headline": "ICC: do Venezuela adhikariyon par giraftari warrant",
-   "detail": "Court ne Alexander Enrique Granko Arteaga aur Ivan Rafael Hernandez Dala ke October 2025 ke warrant saarvajanik kiye; aaropon me yaatna, rape aur utpeedan shaamil hain.",
-   "category": "World",
-   "exam_angle": "ICC; Rome Statute; Venezuela; Nicolas Maduro; manavta ke khilaf apraadh.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/americas/icc-seeks-arrest-senior-venezuelan-officials-crimes-against-humanity-2026-12-17/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "AP",
-    "The Wall Street Journal"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-0722-03",
-   "published_ist": "2026-12-17T22:15:00+05:30",
-   "headline": "Russia-Ukraine yuddhviram Black Sea tak badha",
-   "detail": "Kremlin pravakta Peskov ne kaha teen 48-ghante ke tyohar yuddhviram Black Sea par bhi lagu honge, shart ye ki Ukraine wahan hamla na kare.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; Black Sea; yuddhviram; Dmitry Peskov.",
-   "source": "Kyiv Post",
-   "source_url": "https://www.kyivpost.com/post/93269",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Kyiv Post",
-    "Kyiv Independent"
-   ],
-   "image": "../images/world/world-20261218-0722-03.jpg",
-   "image_credit": "Kyiv Post"
-  },
-  {
-   "id": "world-20261218-0622-03",
-   "published_ist": "2026-12-17T21:57:52+05:30",
-   "headline": "Epstein bill: Congress ne Trump veto palta",
-   "detail": "House ne 415-5 aur Senate ne 98-1 se veto override kiya; peedhit, sansad aur rajya abhiyojak ab Epstein files ke liye DOJ par mukadma kar sakenge.",
-   "category": "World",
-   "exam_angle": "US Congress; veto override; two-thirds majority; Epstein Files Transparency Act II.",
-   "source": "Gulf News",
-   "source_url": "https://gulfnews.com/amp/story/world%2Famericas%2Fhouse-votes-415-5-to-override-trump-veto-on-epstein-files-bill-1.500787824",
-   "genuineness": "verified",
-   "outlets": [
-    "USA Today",
-    "Al Jazeera",
-    "Gulf News"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ],
- "updated_ist": "2026-12-18T13:34:17+05:30"
+ "updated_ist": "2026-12-18T14:29:10+05:30"
 }
