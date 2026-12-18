@@ -1,19 +1,53 @@
 {
  "items": [
   {
-   "id": "world-20261218-1422-01",
-   "published_ist": "2026-12-18T13:33:02+05:30",
-   "headline": "Lampedusa naav durghatna: 4 mare, 32 bache",
-   "detail": "Italy ke Lampedusa kinare pravasiyon ki rubber dinghy chattano se takra gayi; 32 log bacha liye gaye, 3 hospital me hain aur laapata logon ki talaash jaari hai.",
+   "id": "world-20261218-1622-01",
+   "published_ist": "2026-12-18T15:38:00+05:30",
+   "headline": "North Korea: Japan 'yuddh rajya' ban raha",
+   "detail": "KCNA ne Japan ki nayi suraksha yojana aur parmanu-chalit pandubbi vichaar par chetaavni di ki Japanese sainya thikane nishane par aa sakte hain.",
    "category": "World",
-   "exam_angle": null,
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/",
-   "genuineness": "verified",
+   "exam_angle": "North Korea; Japan raksha neeti; KCNA; Indo-Pacific.",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-war-state-nuclear-6725266",
+   "genuineness": "corroborated",
    "outlets": [
     "Reuters",
+    "Seoul Economic Daily"
+   ],
+   "image": "../images/world/world-20261218-1622-01.jpg",
+   "image_credit": "Channel News Asia"
+  },
+  {
+   "id": "world-20261218-1422-01",
+   "published_ist": "2026-12-18T15:27:00+05:30",
+   "headline": "Lampedusa naav durghatna: 14 mare, 32 bache",
+   "detail": "Corrected: mrityu sankhya 4 se badhkar 14 hui, jinme 6 bachche hain; Italy ke Lampedusa kinare dinghy chattano se takra gayi, 32 log bacha liye gaye aur talaash jaari hai.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "AFP",
     "LaPresse",
-    "The Sun"
+    "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1622-02",
+   "published_ist": "2026-12-18T14:42:27+05:30",
+   "headline": "Ukraine hamle: Luhansk-Zaporizhzhia me 4 mare",
+   "detail": "Moscow-niyukt rajyapalon ke anusaar Ukraine ke kai hamlo me 4 log mare aur 11 ghayal hue; Luhansk me rush hour me minibus nishana bani.",
+   "category": "World",
+   "exam_angle": "Russia-Ukraine yuddh; Luhansk; Zaporizhzhia.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/ukrainian-attacks-kill-four-russian-controlled-luhansk-zaporizhzhia-regions-2026-12-18/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
@@ -388,43 +422,7 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261218-0722-01",
-   "published_ist": "2026-12-18T02:09:15+05:30",
-   "headline": "UNDOF mandate badha, Israel wapsi ki maang",
-   "detail": "UN Security Council ne sarvasammati se UNDOF ka mandate 30 June 2027 tak badhaya; Russia aur France samet dooton ne Israel se dakshin Syria aur buffer zone khali karne ko kaha.",
-   "category": "World",
-   "exam_angle": "UNDOF; UN Security Council; Golan Heights; 1974 Disengagement Agreement.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "SANA",
-    "The Times of Israel"
-   ],
-   "image": "../images/world/world-20261218-0722-01.jpg",
-   "image_credit": "Al Jazeera"
-  },
-  {
-   "id": "world-20261218-0722-02",
-   "published_ist": "2026-12-18T00:46:08+05:30",
-   "headline": "America: Chinese caron par 2042 tak pratibandh",
-   "detail": "House ne 405-7 se bill pass karke Trump ke paas bheja, Senate pehle hi sarvasammati se pass kar chuka tha; pratibandh Russia, Iran aur North Korea ki caron par bhi lagega.",
-   "category": "World",
-   "exam_angle": "US Congress; Connected Vehicle Security Act; China; rashtriya suraksha.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "WIRED"
-   ],
-   "image": "../images/world/world-20261218-0722-02.jpg",
-   "image_credit": "Al Jazeera"
   }
  ],
- "updated_ist": "2026-12-18T15:28:37+05:30"
+ "updated_ist": "2026-12-18T16:25:23+05:30"
 }
