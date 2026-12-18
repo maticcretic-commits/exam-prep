@@ -212,6 +212,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 255,
+   "video_hi": "NINpIpMcd1I",
+   "video_hinglish": "NINpIpMcd1I",
+   "capsules": [
+    {
+     "id": "ca-ep255-s1",
+     "headline_hi": "IAF 25 Tejas Mk1A lega, HAL taiyaar",
+     "headline_hinglish": "IAF 25 Tejas Mk1A lega, HAL taiyaar",
+     "detail_hi": "Kul 180 vimaanon ka order; is vitt varsh mein induction shuru.",
+     "detail_hinglish": "Kul 180 vimaanon ka order; is vitt varsh mein induction shuru.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep255-s2",
+     "headline_hi": "Kotak ko IndusInd mein 9.99% hissedari manjuri",
+     "headline_hinglish": "Kotak ko IndusInd mein 9.99% hissedari manjuri",
+     "detail_hi": "RBI ki shart: ek saal mein khareed poori karni hogi.",
+     "detail_hinglish": "RBI ki shart: ek saal mein khareed poori karni hogi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep255-s3",
+     "headline_hi": "Semicon 2.0: chip design mein duniya top-5 lakshya",
+     "headline_hinglish": "Semicon 2.0: chip design mein duniya top-5 lakshya",
+     "detail_hi": "2032 tak global chip design workforce ka 40% Bharat mein.",
+     "detail_hinglish": "2032 tak global chip design workforce ka 40% Bharat mein.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep255-s4",
+     "headline_hi": "Hormuz mein tanker par hamla, 15 Bharatiya surakshit",
+     "headline_hinglish": "Hormuz mein tanker par hamla, 15 Bharatiya surakshit",
+     "detail_hi": "Singapore-flag wale MT Navig8 Prestige JKB ko projectile laga.",
+     "detail_hinglish": "Singapore-flag wale MT Navig8 Prestige JKB ko projectile laga.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep255-s5",
+     "headline_hi": "K M Nataraj Supreme Court judge ke liye sifarish",
+     "headline_hinglish": "K M Nataraj Supreme Court judge ke liye sifarish",
+     "detail_hi": "Collegium ki sifarish; Bar se seedhe 12vein vakil honge.",
+     "detail_hinglish": "Collegium ki sifarish; Bar se seedhe 12vein vakil honge.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep255-mcq",
+    "q_hi": "2032 tak global chip design workforce mein Bharat ka lakshya kitna hai?",
+    "q_hinglish": "2032 tak global chip design workforce mein Bharat ka lakshya kitna hai?",
+    "options_hi": [
+     "40 pratishat",
+     "30 pratishat",
+     "50 pratishat",
+     "60 pratishat"
+    ],
+    "options_hinglish": [
+     "40 pratishat",
+     "30 pratishat",
+     "50 pratishat",
+     "60 pratishat"
+    ],
+    "answer_index": 0
+   }
   }
  ]
 }
