@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "world-20261218-1822-01",
+   "published_ist": "2026-12-18T16:51:00+05:30",
+   "headline": "Israel raksha mantralaya: pehli mahila pramukh chuni",
+   "detail": "Poorva nyaay mantri Ayelet Shaked ko director-general chuna gaya; sarkaar ki manzoori ke baad ve is pad par pehli mahila hongi.",
+   "category": "World",
+   "exam_angle": "Israel; Ayelet Shaked; Avigdor Lieberman; raksha mantralaya.",
+   "source": "Times of India",
+   "source_url": "https://timesofindia.indiatimes.com/world/middle-east/from-fascism-perfume-ad-to-gaza-soccer-field-who-is-israels-new-defence-ministry-chief-ayelet-shaked/articleshow/136848083.cms",
+   "genuineness": "verified",
+   "outlets": [
+    "Times of India",
+    "The Times of Israel",
+    "The Jerusalem Post"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-1822-02",
+   "published_ist": "2026-12-18T16:50:28+05:30",
+   "headline": "Iran masjid paas goli: 2 mare, 10 ghayal",
+   "detail": "Zirkuh jile me Shukravaar ki namaaz ke baad hamlaawar ne goli chalayi; rajyapaal ne aatankwaad se inkaar kiya aur aaropi giraftaar hai.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "WION",
+   "source_url": "https://www.wionews.com/world/two-killed-10-injured-after-man-with-mental-illness-opens-fire-near-mosque-in-iran-1797592257232/amp",
+   "genuineness": "verified",
+   "outlets": [
+    "WION",
+    "AFP",
+    "Anadolu Agency"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-1722-01",
    "published_ist": "2026-12-18T16:15:40+05:30",
    "headline": "Puigdemont ne Catalan sansad seat chhodi",
@@ -34,6 +70,24 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261218-1822-03",
+   "published_ist": "2026-12-18T15:40:17+05:30",
+   "headline": "Britain: House of Lords khatm, Senate aayegi",
+   "detail": "PM Andy Burnham ne uski jagah chuni hui Senate of the Nations and Regions ka prastaav rakha; vidheyak 2027 me aayega.",
+   "category": "World",
+   "exam_angle": "UK Parliament; House of Lords; Senate; Andy Burnham; bicameral legislature.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "The Straits Times",
+    "The Wall Street Journal"
+   ],
+   "image": "../images/world/world-20261218-1822-03.jpg",
+   "image_credit": "Al Jazeera"
   },
   {
    "id": "world-20261218-1622-01",
@@ -137,6 +191,24 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261218-1822-04",
+   "published_ist": "2026-12-18T12:16:12+05:30",
+   "headline": "Philippines up-rashtrapati Sara Duterte pad se hati",
+   "detail": "Senate impeachment court ne 15-4 vote se aspasht sampatti me doshi paya; unpar jeevan bhar sarvajanik pad ka pratibandh laga.",
+   "category": "World",
+   "exam_angle": "Philippines; Sara Duterte; impeachment; Senate; Ferdinand Marcos Jr.",
+   "source": "The New Indian Express",
+   "source_url": "https://www.newindianexpress.com/amp/story/world/2026/Dec/18/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+   "genuineness": "verified",
+   "outlets": [
+    "The New Indian Express",
+    "CNN",
+    "Philstar"
+   ],
+   "image": "../images/world/world-20261218-1822-04.jpg",
+   "image_credit": "The New Indian Express"
   },
   {
    "id": "world-20261218-1522-01",
@@ -349,79 +421,7 @@
    ],
    "image": "../images/world/world-20261218-1322-02.jpg",
    "image_credit": "Kyiv Independent"
-  },
-  {
-   "id": "world-20261218-0622-01",
-   "published_ist": "2026-12-18T05:45:29+05:30",
-   "headline": "Bondi jaanch: khufiya nakami nahi, licence galat",
-   "detail": "Australia royal commission ne 74 sifarishen di; khufiya nakami ka koi uchit aadhaar nahi mila, par hamlaawar ko gun licence flawed process se mila tha.",
-   "category": "World",
-   "exam_angle": "Australia; Bondi Beach; Royal Commission; Virginia Bell; ASIO.",
-   "source": "Australian Security Magazine",
-   "source_url": "https://australiansecuritymagazine.com.au/bondi-royal-commission-calls-for-security-reforms-in-final-report/",
-   "genuineness": "verified",
-   "outlets": [
-    "South China Morning Post",
-    "Arab News",
-    "Australian Security Magazine"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-0822-02",
-   "published_ist": "2026-12-18T05:37:56+05:30",
-   "headline": "Egypt Gaza police ko training dega",
-   "detail": "Board of Peace aur Gaza prashasan ne Egypt se samjhauta kiya; lagbhag 400 Palestinian January me 10 hafte ki training shuru karenge.",
-   "category": "World",
-   "exam_angle": "Gaza; Egypt; Board of Peace; NCAG; Trump shanti yojana.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-0622-02",
-   "published_ist": "2026-12-18T05:29:52+05:30",
-   "headline": "Jalvayu fund: 5 deshon ko pehle $83.6m",
-   "detail": "Manila me FRLD board ne Armenia, Somalia, Jamaica, Ivory Coast aur Vanuatu ke liye pehli kisht manzoor ki; ye $2.9 arab ki maang ka 3% se bhi kam hai.",
-   "category": "World",
-   "exam_angle": "FRLD; Loss and Damage Fund; COP27; jalvayu vitt.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "BBC",
-    "AFP"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1122-02",
-   "published_ist": "2026-12-18T04:58:08+05:30",
-   "headline": "Canada: AI cyber hamlo ke liye taiyaar raho",
-   "detail": "PM Mark Carney ne kaha cyber hamle shahron ko kuch samay band kar sakte hain, isliye sarkar ne nagrikon ko emergency cash aur print record rakhne ki salah di.",
-   "category": "World",
-   "exam_angle": "Canada; Mark Carney; AI; cyber suraksha.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Anadolu Agency",
-    "The Economic Times"
-   ],
-   "image": "../images/world/world-20261218-1122-02.jpg",
-   "image_credit": "Al Jazeera"
   }
  ],
- "updated_ist": "2026-12-18T17:23:34+05:30"
+ "updated_ist": "2026-12-18T18:23:29+05:30"
 }
