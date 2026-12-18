@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-19",
+ "date_hi": "19 December 2026",
+ "date_en": "19 December 2026",
+ "episodes": [
+  {
+   "episode": 256,
+   "video_hi": "l0mrB_TG5Eg",
+   "video_hinglish": "l0mrB_TG5Eg",
+   "capsules": [
+    {
+     "id": "ca-ep256-s1",
+     "headline_hi": "Bharat-America submarine rescue samjhauta, 10 saal",
+     "headline_hinglish": "Bharat-America submarine rescue samjhauta, 10 saal",
+     "detail_hi": "Sankat mein phansi submarine ke crew ko dono nausenaayein bachaayengi.",
+     "detail_hinglish": "Sankat mein phansi submarine ke crew ko dono nausenaayein bachaayengi.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep256-s2",
+     "headline_hi": "Air India ki pehli desi green fuel udaan",
+     "headline_hinglish": "Air India ki pehli desi green fuel udaan",
+     "detail_hi": "Ek pratishat SAF se kiraye par 0.8% asar — aapki jeb par seedha asar pad sakta hai.",
+     "detail_hinglish": "Ek pratishat SAF se kiraye par 0.8% asar — aapki jeb par seedha asar pad sakta hai.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep256-s3",
+     "headline_hi": "Net direct tax 19.07 lakh crore pahuncha",
+     "headline_hinglish": "Net direct tax 19.07 lakh crore pahuncha",
+     "detail_hi": "17 December tak collection 12.16% badha, CBDT ka data.",
+     "detail_hinglish": "17 December tak collection 12.16% badha, CBDT ka data.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep256-s4",
+     "headline_hi": "PMI 58.2, saat mahine ka sabse uncha",
+     "headline_hinglish": "PMI 58.2, saat mahine ka sabse uncha",
+     "detail_hi": "December mein factory aur services dono ki raftaar tez hui.",
+     "detail_hinglish": "December mein factory aur services dono ki raftaar tez hui.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep256-s5",
+     "headline_hi": "Squash mein Bharat ka pehla World medal",
+     "headline_hinglish": "Squash mein Bharat ka pehla World medal",
+     "detail_hi": "France se semifinal haar kar team ko kansya padak mila.",
+     "detail_hinglish": "France se semifinal haar kar team ko kansya padak mila.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep256-mcq",
+    "q_hi": "2030 tak international flights mein SAF blending ka lakshya kitna hai?",
+    "q_hinglish": "2030 tak international flights mein SAF blending ka lakshya kitna hai?",
+    "options_hi": [
+     "1 pratishat",
+     "2 pratishat",
+     "5 pratishat",
+     "10 pratishat"
+    ],
+    "options_hinglish": [
+     "1 pratishat",
+     "2 pratishat",
+     "5 pratishat",
+     "10 pratishat"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
