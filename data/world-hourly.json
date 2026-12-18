@@ -37,6 +37,60 @@
       "image_credit": null
     },
     {
+      "id": "world-20261218-0722-01",
+      "published_ist": "2026-12-18T02:09:15+05:30",
+      "headline": "UNDOF mandate badha, Israel wapsi ki maang",
+      "detail": "UN Security Council ne sarvasammati se UNDOF ka mandate 30 June 2027 tak badhaya; Russia aur France samet dooton ne Israel se dakshin Syria aur buffer zone khali karne ko kaha.",
+      "category": "World",
+      "exam_angle": "UNDOF; UN Security Council; Golan Heights; 1974 Disengagement Agreement.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "SANA",
+        "The Times of Israel"
+      ],
+      "image": "../images/world/world-20261218-0722-01.jpg",
+      "image_credit": "Al Jazeera"
+    },
+    {
+      "id": "world-20261218-0722-02",
+      "published_ist": "2026-12-18T00:46:08+05:30",
+      "headline": "America: Chinese caron par 2042 tak pratibandh",
+      "detail": "House ne 405-7 se bill pass karke Trump ke paas bheja, Senate pehle hi sarvasammati se pass kar chuka tha; pratibandh Russia, Iran aur North Korea ki caron par bhi lagega.",
+      "category": "World",
+      "exam_angle": "US Congress; Connected Vehicle Security Act; China; rashtriya suraksha.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "WIRED"
+      ],
+      "image": "../images/world/world-20261218-0722-02.jpg",
+      "image_credit": "Al Jazeera"
+    },
+    {
+      "id": "world-20261218-0722-03",
+      "published_ist": "2026-12-17T22:15:00+05:30",
+      "headline": "Russia-Ukraine yuddhviram Black Sea tak badha",
+      "detail": "Kremlin pravakta Peskov ne kaha teen 48-ghante ke tyohar yuddhviram Black Sea par bhi lagu honge, shart ye ki Ukraine wahan hamla na kare.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; Black Sea; yuddhviram; Dmitry Peskov.",
+      "source": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com/post/93269",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Kyiv Post",
+        "Kyiv Independent"
+      ],
+      "image": "../images/world/world-20261218-0722-03.jpg",
+      "image_credit": "Kyiv Post"
+    },
+    {
       "id": "world-20261218-0622-03",
       "published_ist": "2026-12-17T21:57:52+05:30",
       "headline": "Epstein bill: Congress ne Trump veto palta",
@@ -370,60 +424,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261217-1722-01",
-      "published_ist": "2026-12-17T16:47:05+05:30",
-      "headline": "Iran daava: Hormuz me 2 tanker jale",
-      "detail": "IRGC ke mutabik mine se takraakar aag lagi; Reuters ne swatantra pushti nahi ki, jahazon ke naam bhi nahi bataye gaye.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; IRGC; naval mines; tel aapoorti.",
-      "source": "Shafaq News",
-      "source_url": "https://www.shafaq.com/en/Middle-East/Iran-reports-new-tanker-mine-incidents-near-Strait-of-Hormuz",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Shafaq News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1822-04",
-      "published_ist": "2026-12-17T15:39:27+05:30",
-      "headline": "South Africa: G20 par Nigeria-Kenya chuppi par naraazgi",
-      "detail": "Videsh mantri Lamola ne kaha dono mehmaan deshon ko Miami summit me South Africa ke bahishkaar par bolna chahiye tha.",
-      "category": "World",
-      "exam_angle": "G20; South Africa; African Union; Miami summit.",
-      "source": "Punch",
-      "source_url": "https://punchng.com/?p=2341821",
-      "genuineness": "verified",
-      "outlets": [
-        "Punch",
-        "Vanguard",
-        "CGTN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1622-01",
-      "published_ist": "2026-12-17T15:34:12+05:30",
-      "headline": "Iraq: SOMO pramukh hate, Haboubi naye chief",
-      "detail": "Ali Nizar al-Shatri February 2025 se Iraq ki state oil marketer SOMO ke pramukh the; hataye jaane ki aadhikarik wajah nahi batayi gayi.",
-      "category": "World",
-      "exam_angle": "Iraq; SOMO; state oil marketing; OPEC.",
-      "source": "Kurdistan24",
-      "source_url": "https://www.kurdistan24.net/en/story/960879",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Shafaq News",
-        "Kurdistan24"
-      ],
-      "image": "../images/world/world-20261217-1622-01.jpg",
-      "image_credit": "Kurdistan24"
     }
   ],
-  "updated_ist": "2026-12-18T06:25:21+05:30"
+  "updated_ist": "2026-12-18T07:27:29+05:30"
 }
