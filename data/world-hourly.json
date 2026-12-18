@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "world-20261218-2122-01",
+   "published_ist": "2026-12-18T20:53:40+05:30",
+   "headline": "Houthi daawa: Saudi urja thikaano par hamla",
+   "detail": "Houthiyon ne Riyadh-Jizan refinery, power station aur Hawiyah gas plant ko nishaana banane ka daawa kiya; Saudi pushti abhi nahi mili.",
+   "category": "World",
+   "exam_angle": "Yemen; Houthi; Saudi Arabia; Riyadh; Jizan.",
+   "source": "Dawn",
+   "source_url": "https://www.dawn.com/news/2052165/yemens-houthis-claim-they-targeted-saudi-gas-plant-power-stations-refineries",
+   "genuineness": "verified",
+   "outlets": [
+    "Dawn (AFP)",
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-2122-02",
+   "published_ist": "2026-12-18T20:29:17+05:30",
+   "headline": "Zelenskiy: America samarthan maangte rahenge",
+   "detail": "Zelenskiy ne America ko mahatvapurna saajhedaar bataya, raksha madad aur Russia par pratibandh dabav jaari rakhne ki baat kahi; Rubio ke call na uthane ka daawa nakara.",
+   "category": "World",
+   "exam_angle": "Ukraine; Zelenskiy; America; Marco Rubio; Russia pratibandh.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/us/ukraines-zelenskiy-says-he-will-continue-push-us-support-2026-12-18/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "UNN"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-2022-01",
    "published_ist": "2026-12-18T19:20:00+05:30",
    "headline": "Romania: tanker aag, captain laapata",
@@ -385,43 +420,7 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261218-1322-01",
-   "published_ist": "2026-12-18T09:12:47+05:30",
-   "headline": "Sri Lanka-Russia: 22 saal baad videsh mantri Moscow",
-   "detail": "Vijitha Herath ne Sergey Lavrov se Moscow me baat ki; vyapaar, urja, paryatan aur raksha sahyog par zor, February 2027 me rajnaitik sambandhon ke 70 saal pure honge.",
-   "category": "World",
-   "exam_angle": "Sri Lanka-Russia sambandh; Hind Mahasagar kshetra.",
-   "source": "Daily News",
-   "source_url": "https://dailynews.lk/2026/12/18/breaking-news/1058048/sri-lankan-and-russian-foreign-ministers-hold-bilateral-talks-in-moscow/",
-   "genuineness": "verified",
-   "outlets": [
-    "Daily News",
-    "DD India",
-    "Hiru News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1122-01",
-   "published_ist": "2026-12-18T09:09:16+05:30",
-   "headline": "Romania: Russia se jude sabotage prayas nakaam",
-   "detail": "Raksha mantralaya ne kaha NATO airbase, drone-visphotak nirmataon aur urja sthalon ko nishana banane ki koshishen November ke ant se roki gayin, khatra ab bhi uncha hai.",
-   "category": "World",
-   "exam_angle": "Romania; NATO; Russia; Mihail Kogalniceanu; hybrid yuddh.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "Associated Press",
-    "The Straits Times"
-   ],
-   "image": "../images/world/world-20261218-1122-01.jpg",
-   "image_credit": "Al Jazeera"
   }
  ],
- "updated_ist": "2026-12-18T20:23:10+05:30"
+ "updated_ist": "2026-12-18T21:22:59+05:30"
 }
