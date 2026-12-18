@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "world-20261218-2022-01",
+   "published_ist": "2026-12-18T19:20:00+05:30",
+   "headline": "Romania: tanker aag, captain laapata",
+   "detail": "Panama-flag ORIS SOFI me Sulina Canal ke dakshin aag lagi; 13 crew surakshit mile, Turkish captain ki talaash jaari hai aur kaaran saaf nahi.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Romanian Naval Authority"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-1922-01",
    "published_ist": "2026-12-18T17:41:38+05:30",
    "headline": "Lebanon: UNIFIL baad nayi multinational force maangi",
@@ -73,6 +90,24 @@
    "image_credit": null
   },
   {
+   "id": "world-20261218-2022-02",
+   "published_ist": "2026-12-18T16:40:00+05:30",
+   "headline": "Russia byaaj dar 14% par ruka",
+   "detail": "Central bank ne lagataar teesri baar dar sthir rakhi, par mahangaai anumaan se upar rehne par 2027 me badhotri ka sanket diya.",
+   "category": "World",
+   "exam_angle": "Central bank policy rate; mahangaai; Russia economy.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/markets/europe/russian-central-bank-warns-rate-hikes-drone-attacks-drive-up-prices-2026-12-18/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Interfax",
+    "Dow Jones"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-1722-01",
    "published_ist": "2026-12-18T16:15:40+05:30",
    "headline": "Puigdemont ne Catalan sansad seat chhodi",
@@ -85,6 +120,24 @@
    "outlets": [
     "Reuters",
     "Democrata"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-2022-03",
+   "published_ist": "2026-12-18T16:00:00+05:30",
+   "headline": "Ukraine ke sab 6 EU cluster khule",
+   "detail": "EU ke 27 deshon ne aakhri 2 cluster sarvasammati se khole; ab urja, parivahan, paryavaran aur krishi samet sab vishayon par baatcheet hogi.",
+   "category": "World",
+   "exam_angle": "EU vistar; accession clusters; Ukraine.",
+   "source": "The New Voice of Ukraine",
+   "source_url": "https://english.nv.ua/nation/ukraine-opens-all-six-eu-accession-negotiation-clusters-in-brussels-50669242.html",
+   "genuineness": "verified",
+   "outlets": [
+    "The New Voice of Ukraine",
+    "Kyiv Post",
+    "Hromadske"
    ],
    "image": null,
    "image_credit": null
@@ -138,6 +191,23 @@
     "AFP",
     "LaPresse",
     "WION"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-2022-04",
+   "published_ist": "2026-12-18T15:03:10+05:30",
+   "headline": "Russia yuddh me 35 Thai bharti",
+   "detail": "Thailand ke videsh mantri ke anusaar 1 Thai ki maut aur 1 laapata hai; Bangkok ne Moscow se unka pata aur contract khatm karne me madad maangi.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/least-35-thais-recruited-russias-war-with-ukraine-foreign-minister-says-2026-12-18/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Bangkok Post"
    ],
    "image": null,
    "image_credit": null
@@ -351,77 +421,7 @@
    ],
    "image": "../images/world/world-20261218-1122-01.jpg",
    "image_credit": "Al Jazeera"
-  },
-  {
-   "id": "world-20261218-1022-01",
-   "published_ist": "2026-12-18T09:08:56+05:30",
-   "headline": "America hamla: Caribbean naav par 3 mare",
-   "detail": "Southern Command ne kaha naav narco-trafficking route par thi; AP ke anusar September 2025 se aise hamlo me kam se kam 253 mare, aur saboot saarvajanik nahi kiya gaya.",
-   "category": "World",
-   "exam_angle": "America; Caribbean; Southern Command; narco-trafficking.",
-   "source": "Associated Press",
-   "source_url": "https://www.kxl.com/latest-us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/",
-   "genuineness": "verified",
-   "outlets": [
-    "Associated Press",
-    "Reuters",
-    "U.S. Southern Command"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1222-02",
-   "published_ist": "2026-12-18T08:42:00+05:30",
-   "headline": "CATL ne Pentagon ke khilaf mukadma kiya",
-   "detail": "Duniya ki sabse badi battery nirmata CATL ne 'Chinese military company' tag ko Washington court me chunauti di; kaha, uski battery sirf nagrik upyog ke liye hai.",
-   "category": "World",
-   "exam_angle": "CATL; EV battery; America-China takraav; Pentagon.",
-   "source": "CnEVPost",
-   "source_url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "CnEVPost"
-   ],
-   "image": "../images/world/world-20261218-1222-02.jpg",
-   "image_credit": "CnEVPost"
-  },
-  {
-   "id": "world-20261218-1022-02",
-   "published_ist": "2026-12-18T08:27:00+05:30",
-   "headline": "Japan byaaj dar 1.5%, 31 saal uchch",
-   "detail": "Bank of Japan ne 7-2 vote se dar 0.25 point badhakar 1.5% ki, 1995 ke baad sabse zyada; ye is saal ki teesri badhotri hai.",
-   "category": "World",
-   "exam_angle": "Japan; Bank of Japan; Kazuo Ueda; maudrik neeti; yen.",
-   "source": "Nikkei Asia",
-   "source_url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
-   "genuineness": "verified",
-   "outlets": [
-    "Nikkei Asia",
-    "Dow Jones",
-    "Reuters"
-   ],
-   "image": "../images/world/world-20261218-1022-02.jpg",
-   "image_credit": "Nikkei Asia"
-  },
-  {
-   "id": "world-20261218-0822-01",
-   "published_ist": "2026-12-18T07:54:03+05:30",
-   "headline": "South Korea: Texas plant ko $7.6 arab",
-   "detail": "Seoul ne Texas me AI data centres ke liye gas power plant ki dusri kisht manzoor ki; rakam 22 December tak bhejni hai.",
-   "category": "World",
-   "exam_angle": "South Korea; America; Texas; AI data centre; urja nivesh.",
-   "source": "The Korea Times",
-   "source_url": "https://www.koreatimes.co.kr/economy/20261218/korea-approves-76-bil-for-texas-energy-project",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "The Korea Times"
-   ],
-   "image": "../images/world/world-20261218-0822-01.jpg",
-   "image_credit": "The Korea Times"
   }
  ],
- "updated_ist": "2026-12-18T19:23:51+05:30"
+ "updated_ist": "2026-12-18T20:23:10+05:30"
 }
