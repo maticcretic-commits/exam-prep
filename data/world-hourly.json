@@ -18,6 +18,42 @@
       "image_credit": null
     },
     {
+      "id": "world-20261218-1022-01",
+      "published_ist": "2026-12-18T09:08:56+05:30",
+      "headline": "America hamla: Caribbean naav par 3 mare",
+      "detail": "Southern Command ne kaha naav narco-trafficking route par thi; AP ke anusar September 2025 se aise hamlo me kam se kam 253 mare, aur saboot saarvajanik nahi kiya gaya.",
+      "category": "World",
+      "exam_angle": "America; Caribbean; Southern Command; narco-trafficking.",
+      "source": "Associated Press",
+      "source_url": "https://www.kxl.com/latest-us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Reuters",
+        "U.S. Southern Command"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261218-1022-02",
+      "published_ist": "2026-12-18T08:27:00+05:30",
+      "headline": "Japan byaaj dar 1.5%, 31 saal uchch",
+      "detail": "Bank of Japan ne 7-2 vote se dar 0.25 point badhakar 1.5% ki, 1995 ke baad sabse zyada; ye is saal ki teesri badhotri hai.",
+      "category": "World",
+      "exam_angle": "Japan; Bank of Japan; Kazuo Ueda; maudrik neeti; yen.",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
+      "genuineness": "verified",
+      "outlets": [
+        "Nikkei Asia",
+        "Dow Jones",
+        "Reuters"
+      ],
+      "image": "../images/world/world-20261218-1022-02.jpg",
+      "image_credit": "Nikkei Asia"
+    },
+    {
       "id": "world-20261218-0822-01",
       "published_ist": "2026-12-18T07:54:03+05:30",
       "headline": "South Korea: Texas plant ko $7.6 arab",
@@ -33,6 +69,24 @@
       ],
       "image": "../images/world/world-20261218-0822-01.jpg",
       "image_credit": "The Korea Times"
+    },
+    {
+      "id": "world-20261218-1022-03",
+      "published_ist": "2026-12-18T06:30:03+05:30",
+      "headline": "Peru bhooskhalan: 19 mare, 12 ghayal",
+      "detail": "Huancavelica me bhaari baarish ke baad bhooskhalan me 8 nabalig samet 19 mare; 23 ghar tabah aur 195 log prabhavit ya visthapit hue.",
+      "category": "World",
+      "exam_angle": "Peru; Huancavelica; Andes; El Nino; INDECI.",
+      "source": "Reuters",
+      "source_url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "id": "world-20261218-0622-01",
@@ -233,6 +287,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261218-1022-04",
+      "published_ist": "2026-12-17T21:53:27+05:30",
+      "headline": "EU ne Ukraine ko €2.9 arab diye",
+      "detail": "European Commission ki dasvi kisht ke saath raksha audyogik sajhedaari par samjhauta hua; Ukraine Plan ke tahat kul sahayata €43 arab se zyada ho gayi.",
+      "category": "World",
+      "exam_angle": "European Union; Ukraine Facility; Ursula von der Leyen; Zelenskyy.",
+      "source": "European Commission",
+      "source_url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+      "genuineness": "verified",
+      "outlets": [
+        "European Commission",
+        "Report.az",
+        "Vietnam News Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261218-0622-04",
       "published_ist": "2026-12-17T21:53:00+05:30",
       "headline": "Trump ne UN deputy Tammy Bruce hataya",
@@ -354,78 +426,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261217-1922-01",
-      "published_ist": "2026-12-17T19:05:00+05:30",
-      "headline": "Baghdad paas 181 drone zabt",
-      "detail": "Iraq ke counter-terrorism balon ne 3 godamon se missile, visphotak aur sainya saaman bhi zabt kiya; malik kaun hai, ye nahi bataya gaya.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Kurdistan24",
-      "source_url": "https://www.kurdistan24.net/en/story/960922",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Shafaq News",
-        "Kurdistan24"
-      ],
-      "image": "../images/world/world-20261217-1922-01.jpg",
-      "image_credit": "Kurdistan24"
-    },
-    {
-      "id": "world-20261217-1922-02",
-      "published_ist": "2026-12-17T18:50:28+05:30",
-      "headline": "EU: TikTok par €1.91 arab jurmana",
-      "detail": "Addictive design par ye Digital Services Act ka sabse bada jurmana hai; endless scroll band karne aur nabaligon ki raat-use rokne ka aadesh mila.",
-      "category": "World",
-      "exam_angle": "European Union; Digital Services Act; TikTok; social media regulation.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1922-03",
-      "published_ist": "2026-12-17T18:45:00+05:30",
-      "headline": "ECB ne byaaj dar 2.75% kiya",
-      "detail": "Governing Council ne teeno pramukh darein 25 basis point badhayi; nayi darein 23 December se laagu hongi.",
-      "category": "World",
-      "exam_angle": "European Central Bank; monetary policy; deposit facility rate; inflation.",
-      "source": "European Central Bank",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "genuineness": "verified",
-      "outlets": [
-        "European Central Bank",
-        "Associated Press",
-        "Barron's"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-2122-04",
-      "published_ist": "2026-12-17T18:19:30+05:30",
-      "headline": "Iran GDP 10.8% sikuda, aadhikarik aankda",
-      "detail": "Sarkari statistics centre ke mutabik March ke ant se 22 September tak tel samet GDP 10.8% aur tel ke bina 4% sikudi.",
-      "category": "World",
-      "exam_angle": "Iran; GDP; America-Iran yuddh; tel arthavyavastha.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2051890/irans-half-year-gdp-contracts-108pc-amid-us-war-statistics-centre",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Statistical Center of Iran"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-18T09:24:53+05:30"
+  "updated_ist": "2026-12-18T10:24:38+05:30"
 }
