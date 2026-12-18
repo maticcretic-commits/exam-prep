@@ -72,24 +72,6 @@
    "image_credit": null
   },
   {
-   "id": "world-20261218-1822-03",
-   "published_ist": "2026-12-18T15:40:17+05:30",
-   "headline": "Britain: House of Lords khatm, Senate aayegi",
-   "detail": "PM Andy Burnham ne uski jagah chuni hui Senate of the Nations and Regions ka prastaav rakha; vidheyak 2027 me aayega.",
-   "category": "World",
-   "exam_angle": "UK Parliament; House of Lords; Senate; Andy Burnham; bicameral legislature.",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
-   "genuineness": "verified",
-   "outlets": [
-    "Al Jazeera",
-    "The Straits Times",
-    "The Wall Street Journal"
-   ],
-   "image": "../images/world/world-20261218-1822-03.jpg",
-   "image_credit": "Al Jazeera"
-  },
-  {
    "id": "world-20261218-1622-01",
    "published_ist": "2026-12-18T15:38:00+05:30",
    "headline": "North Korea: Japan 'yuddh rajya' ban raha",
@@ -403,7 +385,43 @@
    ],
    "image": "../images/world/world-20261218-1322-02.jpg",
    "image_credit": "Kyiv Independent"
+  },
+  {
+   "id": "world-20261218-0622-01",
+   "published_ist": "2026-12-18T05:45:29+05:30",
+   "headline": "Bondi jaanch: khufiya nakami nahi, licence galat",
+   "detail": "Australia royal commission ne 74 sifarishen di; khufiya nakami ka koi uchit aadhaar nahi mila, par hamlaawar ko gun licence flawed process se mila tha.",
+   "category": "World",
+   "exam_angle": "Australia; Bondi Beach; Royal Commission; Virginia Bell; ASIO.",
+   "source": "Australian Security Magazine",
+   "source_url": "https://australiansecuritymagazine.com.au/bondi-royal-commission-calls-for-security-reforms-in-final-report/",
+   "genuineness": "verified",
+   "outlets": [
+    "South China Morning Post",
+    "Arab News",
+    "Australian Security Magazine"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261218-0822-02",
+   "published_ist": "2026-12-18T05:37:56+05:30",
+   "headline": "Egypt Gaza police ko training dega",
+   "detail": "Board of Peace aur Gaza prashasan ne Egypt se samjhauta kiya; lagbhag 400 Palestinian January me 10 hafte ki training shuru karenge.",
+   "category": "World",
+   "exam_angle": "Gaza; Egypt; Board of Peace; NCAG; Trump shanti yojana.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "image": null,
+   "image_credit": null
   }
  ],
- "updated_ist": "2026-12-18T18:24:07+05:30"
+ "updated_ist": "2026-12-18T18:24:44+05:30"
 }
