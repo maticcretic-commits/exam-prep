@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261218-0922-01",
+      "published_ist": "2026-12-18T09:16:28+05:30",
+      "headline": "Cuba ne raksha taiyaari badhai, America par aarop",
+      "detail": "Havana ne sambhavit hawai hamlo ke liye emergency plan badle, 1,700 se zyada sthaniya raksha abhyaas kiye aur America ki badhti nigrani par aarop lagaya.",
+      "category": "World",
+      "exam_angle": "Cuba; America; Guantanamo Bay; Caribbean; raksha.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261218-0822-01",
       "published_ist": "2026-12-18T07:54:03+05:30",
       "headline": "South Korea: Texas plant ko $7.6 arab",
@@ -67,6 +84,24 @@
         "Al Jazeera",
         "BBC",
         "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261218-0922-02",
+      "published_ist": "2026-12-18T02:48:33+05:30",
+      "headline": "America: 72 saal me pehla net pravas ghata",
+      "detail": "Census Bureau ke anusaar July 2025-July 2026 me net 28,344 log zyada bahar gaye; jansankhya sirf 0.15% badhkar 342.3 million hui.",
+      "category": "World",
+      "exam_angle": "America; Census Bureau; pravas; jansankhya vriddhi.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "AP",
+        "U.S. Census Bureau"
       ],
       "image": null,
       "image_credit": null
@@ -139,6 +174,24 @@
         "European Commission",
         "Reuters",
         "OilPrice.com"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261218-0922-03",
+      "published_ist": "2026-12-17T22:21:48+05:30",
+      "headline": "ICC: do Venezuela adhikariyon par giraftari warrant",
+      "detail": "Court ne Alexander Enrique Granko Arteaga aur Ivan Rafael Hernandez Dala ke October 2025 ke warrant saarvajanik kiye; aaropon me yaatna, rape aur utpeedan shaamil hain.",
+      "category": "World",
+      "exam_angle": "ICC; Rome Statute; Venezuela; Nicolas Maduro; manavta ke khilaf apraadh.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/icc-seeks-arrest-senior-venezuelan-officials-crimes-against-humanity-2026-12-17/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "The Wall Street Journal"
       ],
       "image": null,
       "image_credit": null
@@ -372,60 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261217-2222-01",
-      "published_ist": "2026-12-17T18:11:00+05:30",
-      "headline": "Britain: House of Lords khatm, Senate aayega",
-      "detail": "PM Andy Burnham ne 700 saal purane unelected sadan ki jagah agle chunav se Senate of the Nations and Regions ka prastaav rakha.",
-      "category": "World",
-      "exam_angle": "Britain; Andy Burnham; House of Lords; Senate of the Nations and Regions.",
-      "source": "Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/uk/uk-pm-andy-burnham-moves-to-scrap-700-year-old-house-of-lords-replace-it-with-elected-senate/articleshow/136821994.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "Times of India",
-        "Al Jazeera",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261217-1822-01",
-      "published_ist": "2026-12-17T17:52:00+05:30",
-      "headline": "Bank of England: byaaj dar 4% par barkaraar",
-      "detail": "MPC ne 5-4 vote se dar nahi badhayi; bank ne kaha February me badhotri ho sakti hai.",
-      "category": "World",
-      "exam_angle": "Bank of England; MPC; monetary policy; inflation.",
-      "source": "The Oldham Times",
-      "source_url": "https://www.theoldhamtimes.co.uk/news/national/26826964.bank-england-holds-interest-rates-4-warns-another-hike-possible/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Times",
-        "The Oldham Times"
-      ],
-      "image": "../images/world/world-20261217-1822-01.jpg",
-      "image_credit": "The Oldham Times"
-    },
-    {
-      "id": "world-20261217-1822-02",
-      "published_ist": "2026-12-17T17:51:00+05:30",
-      "headline": "Foxconn: Nvidia chip chori par staff barkhast",
-      "detail": "Taiwan factory se lagbhag 100 chip chori ke aarop par company ne police ko bataya; jaanch jaari hai.",
-      "category": "World",
-      "exam_angle": "Foxconn; Nvidia; Taiwan; chip export control.",
-      "source": "Taiwan News",
-      "source_url": "https://www.taiwannews.com.tw/news/6490087",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Taiwan News"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-18T08:24:56+05:30"
+  "updated_ist": "2026-12-18T09:24:53+05:30"
 }
