@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 257,
+   "video_hi": "cCixWPytY0Q",
+   "video_hinglish": "cCixWPytY0Q",
+   "capsules": [
+    {
+     "id": "ca-ep257-s1",
+     "headline_hi": "3 crore Aadhaar number band hue",
+     "headline_hinglish": "3 crore Aadhaar number band hue",
+     "detail_hi": "UIDAI ne mrityu record se jodkar durupyog rokne ki koshish ki.",
+     "detail_hinglish": "UIDAI ne mrityu record se jodkar durupyog rokne ki koshish ki.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep257-s2",
+     "headline_hi": "PM Surya Ghar: 1 crore target pura",
+     "headline_hinglish": "PM Surya Ghar: 1 crore target pura",
+     "detail_hi": "Naye aavedan ruke, kaam 31 March 2027 tak pura hoga.",
+     "detail_hinglish": "Naye aavedan ruke, kaam 31 March 2027 tak pura hoga.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep257-s3",
+     "headline_hi": "Sarkari bankon mein FDI 49% prastaav",
+     "headline_hinglish": "Sarkari bankon mein FDI 49% prastaav",
+     "detail_hi": "Abhi seema 20% hai, naya bill sansad mein aayega.",
+     "detail_hinglish": "Abhi seema 20% hai, naya bill sansad mein aayega.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep257-s4",
+     "headline_hi": "Japan se Delhi Metro ko 6,624 crore",
+     "headline_hinglish": "Japan se Delhi Metro ko 6,624 crore",
+     "detail_hi": "Phase 5A mein 13 naye station judenge.",
+     "detail_hinglish": "Phase 5A mein 13 naye station judenge.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep257-s5",
+     "headline_hi": "December 125 saal mein sabse garam",
+     "headline_hinglish": "December 125 saal mein sabse garam",
+     "detail_hi": "Pehle 15 din ausat taapmaan 20.67 degree raha.",
+     "detail_hinglish": "Pehle 15 din ausat taapmaan 20.67 degree raha.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep257-mcq",
+    "q_hi": "Sarkari bankon mein FDI ki prastaavit nayi seema kitni hai?",
+    "q_hinglish": "Sarkari bankon mein FDI ki prastaavit nayi seema kitni hai?",
+    "options_hi": [
+     "20 pratishat",
+     "49 pratishat",
+     "35 pratishat",
+     "74 pratishat"
+    ],
+    "options_hinglish": [
+     "20 pratishat",
+     "49 pratishat",
+     "35 pratishat",
+     "74 pratishat"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
