@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "world-20261219-1022-01",
+   "published_ist": "2026-12-19T09:18:00+05:30",
+   "headline": "America: 4,400 Somali sharanarthi nikaale jaayenge",
+   "detail": "Rubio ke faisle se green card bina wale Somali sharanarthiyon par removal proceedings shuru ho sakengi.",
+   "category": "World",
+   "exam_angle": "Somalia; Marco Rubio; green card; refugee.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "CNN",
+    "Associated Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261219-0922-01",
    "published_ist": "2026-12-19T08:04:38+05:30",
    "headline": "Los Angeles airport par radar kharabi, ground stop",
@@ -84,6 +102,23 @@
     "UN News",
     "Reuters",
     "The Times of Israel"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261219-1022-02",
+   "published_ist": "2026-12-19T01:47:00+05:30",
+   "headline": "Ukraine drone hamla: Kerch pul phir band",
+   "detail": "Crimea-Russia pul par rail traffic kuch ghante ruka, baad me phir shuru hua; nuksaan saaf nahi.",
+   "category": "World",
+   "exam_angle": "Kerch Bridge; Crimea; Ukraine; Russia.",
+   "source": "Channel NewsAsia",
+   "source_url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Channel NewsAsia",
+    "Al Jazeera"
    ],
    "image": null,
    "image_credit": null
@@ -264,6 +299,24 @@
    "image_credit": null
   },
   {
+   "id": "world-20261219-1022-03",
+   "published_ist": "2026-12-18T20:25:45+05:30",
+   "headline": "Lampedusa paas naav doobi, 15 mare",
+   "detail": "Libya se aayi dinghy chattanon se takraayi; 32 bachaaye gaye, 2 laapata hain.",
+   "category": "World",
+   "exam_angle": "Lampedusa; Italy; Libya; Mediterranean migration.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+   "genuineness": "verified",
+   "outlets": [
+    "Al Jazeera",
+    "CNN",
+    "Dawn"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261218-2222-03",
    "published_ist": "2026-12-18T20:01:58+05:30",
    "headline": "Germany: AfD pratibandh jaanch ko manzoori",
@@ -369,60 +422,7 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261218-2022-02",
-   "published_ist": "2026-12-18T16:40:00+05:30",
-   "headline": "Russia byaaj dar 14% par ruka",
-   "detail": "Central bank ne lagataar teesri baar dar sthir rakhi, par mahangaai anumaan se upar rehne par 2027 me badhotri ka sanket diya.",
-   "category": "World",
-   "exam_angle": "Central bank policy rate; mahangaai; Russia economy.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/markets/europe/russian-central-bank-warns-rate-hikes-drone-attacks-drive-up-prices-2026-12-18/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Interfax",
-    "Dow Jones"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1722-01",
-   "published_ist": "2026-12-18T16:15:40+05:30",
-   "headline": "Puigdemont ne Catalan sansad seat chhodi",
-   "detail": "2017 ke baad pehli baar chamber me aakar unhone kaha ki unhe sansad seat se zyada sadak aur jan-samvaad chahiye, taaki swatantrata andolan phir khada ho.",
-   "category": "World",
-   "exam_angle": "Catalonia; Spain; Carles Puigdemont; amnesty law.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/catalan-separatist-leader-puigdemont-quits-regional-parliament-2026-12-18/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Democrata"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-2022-03",
-   "published_ist": "2026-12-18T16:00:00+05:30",
-   "headline": "Ukraine ke sab 6 EU cluster khule",
-   "detail": "EU ke 27 deshon ne aakhri 2 cluster sarvasammati se khole; ab urja, parivahan, paryavaran aur krishi samet sab vishayon par baatcheet hogi.",
-   "category": "World",
-   "exam_angle": "EU vistar; accession clusters; Ukraine.",
-   "source": "The New Voice of Ukraine",
-   "source_url": "https://english.nv.ua/nation/ukraine-opens-all-six-eu-accession-negotiation-clusters-in-brussels-50669242.html",
-   "genuineness": "verified",
-   "outlets": [
-    "The New Voice of Ukraine",
-    "Kyiv Post",
-    "Hromadske"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ],
- "updated_ist": "2026-12-19T09:24:59+05:30"
+ "updated_ist": "2026-12-19T10:23:23+05:30"
 }
