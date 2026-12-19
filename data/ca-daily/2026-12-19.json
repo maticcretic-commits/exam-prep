@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 258,
+   "video_hi": "AHslLesiseY",
+   "video_hinglish": "AHslLesiseY",
+   "capsules": [
+    {
+     "id": "ca-ep258-s1",
+     "headline_hi": "Semicon 2.0: 1.27 lakh crore chip plan",
+     "headline_hinglish": "Semicon 2.0: 1.27 lakh crore chip plan",
+     "detail_hi": "2032 tak duniya ke 40% chip designers Bharat mein.",
+     "detail_hinglish": "2032 tak duniya ke 40% chip designers Bharat mein.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep258-s2",
+     "headline_hi": "Desh ka sabse bada sarkari data centre Manesar",
+     "headline_hinglish": "Desh ka sabse bada sarkari data centre Manesar",
+     "detail_hi": "14 MW, 440 crore, 250 rack se 1,000 tak badhega.",
+     "detail_hinglish": "14 MW, 440 crore, 250 rack se 1,000 tak badhega.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep258-s3",
+     "headline_hi": "Bacchon ke social media par naye niyam",
+     "headline_hinglish": "Bacchon ke social media par naye niyam",
+     "detail_hi": "13 saal se kam umar par time break ka prastaav.",
+     "detail_hinglish": "13 saal se kam umar par time break ka prastaav.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep258-s4",
+     "headline_hi": "21 December ab har saal Siddha Diwas",
+     "headline_hinglish": "21 December ab har saal Siddha Diwas",
+     "detail_hi": "Chennai mein dasvaan Siddha Diwas, theme Siddha for One Health.",
+     "detail_hinglish": "Chennai mein dasvaan Siddha Diwas, theme Siddha for One Health.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep258-s5",
+     "headline_hi": "Air India A350-1000 Delhi-London udaan kal se",
+     "headline_hinglish": "Air India A350-1000 Delhi-London udaan kal se",
+     "detail_hi": "20 December se Heathrow route par AI161 aur AI162 chalegi.",
+     "detail_hinglish": "20 December se Heathrow route par AI161 aur AI162 chalegi.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep258-mcq",
+    "q_hi": "Semicon 2.0 ke liye kul kitna paisa rakha gaya hai?",
+    "q_hinglish": "Semicon 2.0 ke liye kul kitna paisa rakha gaya hai?",
+    "options_hi": [
+     "64,000 crore",
+     "76,000 crore",
+     "1,27,500 crore",
+     "1,64,000 crore"
+    ],
+    "options_hinglish": [
+     "64,000 crore",
+     "76,000 crore",
+     "1,27,500 crore",
+     "1,64,000 crore"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
