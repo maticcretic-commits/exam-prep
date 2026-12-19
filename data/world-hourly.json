@@ -1,6 +1,76 @@
 {
  "items": [
   {
+   "id": "world-20261219-0622-01",
+   "published_ist": "2026-12-19T02:43:36+05:30",
+   "headline": "UNIFIL vaapsi prastaav paas, mandate 31 Dec khatm",
+   "detail": "Security Council ne Resolution 2844 13-0 se paas kiya; China-Russia abstain rahe aur 2027 tak charanbaddh vaapsi hogi.",
+   "category": "World",
+   "exam_angle": "UNIFIL; Lebanon; Resolution 2844; UN Security Council.",
+   "source": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169034",
+   "genuineness": "verified",
+   "outlets": [
+    "UN News",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261219-0622-02",
+   "published_ist": "2026-12-19T00:36:02+05:30",
+   "headline": "Romania paas 3 jahaazon par drone hamla",
+   "detail": "Sulina paas GMA Sultan aur Queen B II bhi hit hue; pehle tanker ke captain laapata hain aur ek crew se sampark nahi ho raha.",
+   "category": "World",
+   "exam_angle": "Romania; Black Sea; Sulina Canal; Danube.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/world/three-black-sea-ships-struck-by-drones-romania-says-3017012",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "image": "../images/world/world-20261219-0622-02.jpg",
+   "image_credit": "Arab News"
+  },
+  {
+   "id": "world-20261219-0622-03",
+   "published_ist": "2026-12-19T00:04:04+05:30",
+   "headline": "Hokkaido paas 7.2 bhookamp, megaquake chetaavni",
+   "detail": "Tsunami ka khatra nahi aur nuksaan ki khabar nahi; ek hafte tak 182 nagarpalikaon me savdhaani ki salah di gayi hai.",
+   "category": "World",
+   "exam_angle": "Japan; Hokkaido; megaquake advisory; Kuril Trench.",
+   "source": "The Korea Times",
+   "source_url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Associated Press",
+    "Jiji Press"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261219-0622-04",
+   "published_ist": "2026-12-18T23:41:00+05:30",
+   "headline": "Mangione ko 35 saal 5 mahine jail",
+   "detail": "UnitedHealthcare CEO Brian Thompson ki hatya me federal saza mili; February me rajya hatya mukadma abhi baaki hai.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "USA Today",
+    "New York Post"
+   ],
+   "image": "../images/world/world-20261219-0622-04.jpg",
+   "image_credit": "Channel News Asia"
+  },
+  {
    "id": "world-20261218-2222-01",
    "published_ist": "2026-12-18T21:35:00+05:30",
    "headline": "Gaza Shujayea drone hamla: 2 kishore mare",
@@ -351,76 +421,7 @@
    ],
    "image": "../images/world/world-20261218-2222-04.jpg",
    "image_credit": "Garowe Online"
-  },
-  {
-   "id": "world-20261218-1422-02",
-   "published_ist": "2026-12-18T13:12:00+05:30",
-   "headline": "Japan ka sabse bada yuddhottar raksha vistaar",
-   "detail": "Nayi suraksha yojana me 66.3 trillion yen ka paanch-saal raksha budget, drone utpadan aur parmanu-chalit pandubbi par vichaar shaamil hai; China, North Korea aur Russia ke khatron ka hawala diya gaya.",
-   "category": "World",
-   "exam_angle": "Japan raksha neeti; Indo-Pacific; China.",
-   "source": "Nikkei Asia",
-   "source_url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1422-03",
-   "published_ist": "2026-12-18T13:11:51+05:30",
-   "headline": "Turkey: EU 'Made in Europe' niyamon par chetaavni",
-   "detail": "Ankara ne kaha customs union ke adhikaron aur apne udyog ki raksha ke liye har zaroori kadam uthayega; Turkey abhi prastavit suchi se bahar hai.",
-   "category": "World",
-   "exam_angle": "EU-Turkey customs union; vyapaar neeti.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/turkey-vows-protect-trade-interests-over-eus-made-europe-rules-2026-12-18/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Hurriyet Daily News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1422-04",
-   "published_ist": "2026-12-18T12:51:00+05:30",
-   "headline": "Malaysia: UMNO Anwar sarkaar me bana rahega",
-   "detail": "UMNO ne kaha sansad bhang hone tak Anwar Ibrahim ki ekta sarkaar ko samarthan jaari rahega, haalaanki baad me bayan bina kaaran diye hata liya gaya.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/asia/malaysia-umno-unity-government-madani-anwar-brahim-6725101",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Channel News Asia"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1522-01",
-   "published_ist": "2026-12-18T11:33:03+05:30",
-   "headline": "South Korea: hacking par 20 saal tak jail",
-   "detail": "Data breach teen guna badhne par sarkaar critical infrastructure hacking ki adhiktam saza 10 se 20 saal karegi; saboot chhupane wali companiyon par revenue ka 3% tak jurmana hoga.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "The Korea Times",
-   "source_url": "https://www.koreatimes.co.kr/business/tech-science/20261218/breach-prone-korea-raises-maximum-prison-term-for-hackers-to-20-years",
-   "genuineness": "verified",
-   "outlets": [
-    "The Korea Times",
-    "Reuters",
-    "Chosun Biz"
-   ],
-   "image": "../images/world/world-20261218-1522-01.jpg",
-   "image_credit": "The Korea Times"
   }
  ],
- "updated_ist": "2026-12-18T22:23:34+05:30"
+ "updated_ist": "2026-12-19T06:24:20+05:30"
 }
