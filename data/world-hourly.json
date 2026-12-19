@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261219-1622-01",
+      "published_ist": "2026-12-19T16:05:14+05:30",
+      "headline": "Gaza hamla: maa-beti ki maut",
+      "detail": "Maghazi camp mein subah se pehle hamle mein 43 saal ki maa aur 14 saal ki beti mari; kai ghayal Al-Aqsa hospital le jaaye gaye.",
+      "category": "World",
+      "exam_angle": "Gaza; Maghazi; Al-Aqsa Hospital; ceasefire.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1422-01",
       "published_ist": "2026-12-19T13:53:00+05:30",
       "headline": "Rostov drone hamla: 3 ghayal, 350 nikale",
@@ -14,6 +32,42 @@
         "Reuters",
         "AzerNews",
         "Zamin.uz"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1622-02",
+      "published_ist": "2026-12-19T13:29:00+05:30",
+      "headline": "China: Dune 3 premiere radd",
+      "detail": "Dalai Lama se prerit poshaak par reported vivaad ke beech advance screening radd hui; 31 December release par sthiti saaf nahi.",
+      "category": "World",
+      "exam_angle": "China; Dalai Lama; Tibet; Dune: Part Three.",
+      "source": "Philstar",
+      "source_url": "https://www.philstar.com/entertainment/movies/2026/12/19/2577897/china-pulls-dune-screenings-reported-dalai-lama-furore",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1622-03",
+      "published_ist": "2026-12-19T12:55:00+05:30",
+      "headline": "Trump: 2027 mein Kim se mulaqaat",
+      "detail": "Mar-a-Lago mein Trump ne kaha mulaqaat agle saal tay hogi; tareekh aur jagah abhi nahi batayi.",
+      "category": "World",
+      "exam_angle": "North Korea; Kim Jong Un; Mar-a-Lago; South Korea.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "Nikkei Asia",
+        "Yonhap News Agency",
+        "Reuters"
       ],
       "image": null,
       "image_credit": null
@@ -214,6 +268,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-1622-04",
+      "published_ist": "2026-12-19T04:44:32+05:30",
+      "headline": "IMF: Congo ko $755 million manzoor",
+      "detail": "Ebola se ladne ke liye atirikt sahayta bhi mili; Bundibugyo prakop mein 6,000 se zyada mautein ho chuki hain.",
+      "category": "World",
+      "exam_angle": "IMF; DR Congo; Ebola; Bundibugyo; SDR.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Anadolu Agency",
+        "CGTN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-0822-02",
       "published_ist": "2026-12-19T04:11:55+05:30",
       "headline": "Trump: South Korea se sena hata sakte",
@@ -352,77 +424,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-0622-02",
-      "published_ist": "2026-12-19T00:36:02+05:30",
-      "headline": "Romania paas 3 jahaazon par drone hamla",
-      "detail": "Sulina paas GMA Sultan aur Queen B II bhi hit hue; pehle tanker ke captain laapata hain aur ek crew se sampark nahi ho raha.",
-      "category": "World",
-      "exam_angle": "Romania; Black Sea; Sulina Canal; Danube.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/three-black-sea-ships-struck-by-drones-romania-says-3017012",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "image": "../images/world/world-20261219-0622-02.jpg",
-      "image_credit": "Arab News"
-    },
-    {
-      "id": "world-20261219-1422-02",
-      "published_ist": "2026-12-19T00:20:52+05:30",
-      "headline": "Chagos: Mauritius-Britain roadmap par sahmat",
-      "detail": "PM Ramgoolam ke anusaar do mahine mein samadhaan hoga; Diego Garcia base 99 saal lease par rahega.",
-      "category": "World",
-      "exam_angle": "Chagos Islands; Diego Garcia; Mauritius; Indian Ocean.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "South China Morning Post"
-      ],
-      "image": "../images/world/world-20261219-1422-02.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261219-0622-03",
-      "published_ist": "2026-12-19T00:04:04+05:30",
-      "headline": "Hokkaido paas 7.2 bhookamp, megaquake chetaavni",
-      "detail": "Tsunami ka khatra nahi aur nuksaan ki khabar nahi; ek hafte tak 182 nagarpalikaon me savdhaani ki salah di gayi hai.",
-      "category": "World",
-      "exam_angle": "Japan; Hokkaido; megaquake advisory; Kuril Trench.",
-      "source": "The Korea Times",
-      "source_url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Associated Press",
-        "Jiji Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-0622-04",
-      "published_ist": "2026-12-18T23:41:00+05:30",
-      "headline": "Mangione ko 35 saal 5 mahine jail",
-      "detail": "UnitedHealthcare CEO Brian Thompson ki hatya me federal saza mili; February me rajya hatya mukadma abhi baaki hai.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "USA Today",
-        "New York Post"
-      ],
-      "image": "../images/world/world-20261219-0622-04.jpg",
-      "image_credit": "Channel News Asia"
     }
   ],
-  "updated_ist": "2026-12-19T15:23:58+05:30"
+  "updated_ist": "2026-12-19T16:24:29+05:30"
 }
