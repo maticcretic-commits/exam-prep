@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261219-1722-01",
+      "published_ist": "2026-12-19T16:24:00+05:30",
+      "headline": "Lampedusa: 2 aur laashen mili, pushti baaki",
+      "detail": "Pehle 15 laashen mili theen aur 32 bache the; nayi laashon mein ek bachcha hai, naav se sambandh ki pushti baaki hai.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Daily Sabah"
+      ],
+      "image": "../images/world/world-20261219-1722-01.jpg",
+      "image_credit": "Daily Sabah"
+    },
+    {
       "id": "world-20261219-1622-01",
       "published_ist": "2026-12-19T16:05:14+05:30",
       "headline": "Gaza hamla: maa-beti ki maut",
@@ -19,6 +36,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-1722-02",
+      "published_ist": "2026-12-19T14:01:49+05:30",
+      "headline": "West Bank: Israel ne 50+ checkpoint band kiye",
+      "detail": "Ramallah, Nablus, Qalqilya, Salfit aur Tubas mein aavaajaahi roki gayi; sena ne suraksha khatre ka hawala diya.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Anadolu Agency",
+        "Wafa"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1422-01",
       "published_ist": "2026-12-19T13:53:00+05:30",
       "headline": "Rostov drone hamla: 3 ghayal, 350 nikale",
@@ -32,6 +67,24 @@
         "Reuters",
         "AzerNews",
         "Zamin.uz"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1722-03",
+      "published_ist": "2026-12-19T13:45:36+05:30",
+      "headline": "Iran: BRICS pratibandhon par kadam uthaye",
+      "detail": "Jaipur baithak mein Iran ne paanch prastaav rakhe; vishesh tantra, banking sahyog aur rashtriya mudraon ka upyog shamil hai.",
+      "category": "World",
+      "exam_angle": "BRICS; Jaipur; Iran; unilateral sanctions.",
+      "source": "IRNA",
+      "source_url": "https://en.irna.ir/news/86353916/Iran-urges-BRICS-to-take-practical-action-against-unilateral",
+      "genuineness": "verified",
+      "outlets": [
+        "IRNA",
+        "Mehr News Agency",
+        "Press TV"
       ],
       "image": null,
       "image_credit": null
@@ -104,6 +157,24 @@
         "AFP",
         "The Fiji Times",
         "Fiji Sun"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1722-04",
+      "published_ist": "2026-12-19T10:24:24+05:30",
+      "headline": "Guantanamo mein pravasi detention par rok",
+      "detail": "American judge ne kaha ki Homeland Security ko videsh mein detention kendra chalane ka adhikaar nahi hai.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "Anadolu Agency"
       ],
       "image": null,
       "image_credit": null
@@ -355,76 +426,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-1522-03",
-      "published_ist": "2026-12-19T01:53:00+05:30",
-      "headline": "France: 2027 budget paas, sarkaar bachi",
-      "detail": "Lecornu sarkaar chaar antim avishvaas prastaav jeeti; ghaata 2027 mein GDP ka 5.0% rakhne ka lakshya hai.",
-      "category": "World",
-      "exam_angle": "France; Article 49.3; fiscal deficit.",
-      "source": "The Straits Times",
-      "source_url": "https://www.straitstimes.com/world/europe/france-passes-2027-budget-macrons-last-ahead-of-presidential-vote",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Xinhua"
-      ],
-      "image": "../images/world/world-20261219-1522-03.jpg",
-      "image_credit": "The Straits Times"
-    },
-    {
-      "id": "world-20261219-1022-02",
-      "published_ist": "2026-12-19T01:47:00+05:30",
-      "headline": "Ukraine drone hamla: Kerch pul phir band",
-      "detail": "Crimea-Russia pul par rail traffic kuch ghante ruka, baad me phir shuru hua; nuksaan saaf nahi.",
-      "category": "World",
-      "exam_angle": "Kerch Bridge; Crimea; Ukraine; Russia.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Channel NewsAsia",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-0922-03",
-      "published_ist": "2026-12-19T01:17:42+05:30",
-      "headline": "Serbia visphot factory: marne wale 16",
-      "detail": "Baric ke Prva Iskra plant me 12 chain-reaction dhamaako ke baad 48 log malbe se bachaaye gaye.",
-      "category": "World",
-      "exam_angle": "Serbia; Baric; Prva Iskra; Belgrade.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "image": "../images/world/world-20261219-0922-03.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261219-1522-04",
-      "published_ist": "2026-12-19T01:09:34+05:30",
-      "headline": "8 desh: jahazon par hamle band karo",
-      "detail": "Berlin mein Hormuz, Bab al-Mandab aur Black Sea mein surakshit aavaajaahi ki maang uthi.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; Bab al-Mandab; Black Sea; freedom of navigation.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Arab News"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-19T16:24:29+05:30"
+  "updated_ist": "2026-12-19T17:25:10+05:30"
 }
