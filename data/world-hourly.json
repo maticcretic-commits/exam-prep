@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261219-1222-01",
+      "published_ist": "2026-12-19T09:35:37+05:30",
+      "headline": "France virodh: 70,000 suraksha karmi tainaat",
+      "detail": "Christmas shopping ke aakhiri weekend par shehar-kendra aur mall ke paas pradarshan par rok lagi hai.",
+      "category": "World",
+      "exam_angle": "France; Yellow Vests; Laurent Nunez; Paris.",
+      "source": "The Economic Times",
+      "source_url": "https://economictimes.indiatimes.com/news/international/world-news/france-deploys-70000-officers-as-fresh-protests-raise-fears-of-christmas-shopping-disruption/articleshow/136868332.cms",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "AFP"
+      ],
+      "image": "../images/world/world-20261219-1222-01.jpg",
+      "image_credit": "The Economic Times"
+    },
+    {
       "id": "world-20261219-1022-01",
       "published_ist": "2026-12-19T09:18:00+05:30",
       "headline": "America: 4,400 Somali sharanarthi nikaale jaayenge",
@@ -17,6 +34,42 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261219-1222-02",
+      "published_ist": "2026-12-19T09:07:00+05:30",
+      "headline": "America: Israel ko $6 arab hathiyaar manzoor",
+      "detail": "Congress ki manzoori bypass karke sauda aage badha; kul 13 saudon mein 4 deshon ko $7.75 arab ke hathiyaar hain.",
+      "category": "World",
+      "exam_angle": "Israel; arms sale; Jeanne Shaheen; Gadi Eisenkot.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "The New York Times",
+        "US Department of State"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1222-03",
+      "published_ist": "2026-12-19T08:58:14+05:30",
+      "headline": "UN mahasachiv na mila, caretaker aayega",
+      "detail": "Guterres ka karyakaal 31 December khatm; Catherine Pollard do mahine ke caretaker ke liye aage ki gayi hain.",
+      "category": "World",
+      "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Antonio Guterres; Security Council.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "Associated Press"
+      ],
+      "image": "../images/world/world-20261219-1222-03.jpg",
+      "image_credit": "Al Jazeera"
     },
     {
       "id": "world-20261219-0922-01",
@@ -125,6 +178,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-1222-04",
+      "published_ist": "2026-12-19T02:23:31+05:30",
+      "headline": "America blacklist mein 47 nayi sansthaayein",
+      "detail": "Megaspeed Indonesia samet sansthaon par unnat chip tak pahunch ki rok lagi, China diversion ki chinta hai.",
+      "category": "World",
+      "exam_angle": "Entity List; Bureau of Industry and Security; Megaspeed; Nvidia; export controls.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "Bloomberg"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1022-02",
       "published_ist": "2026-12-19T01:47:00+05:30",
       "headline": "Ukraine drone hamla: Kerch pul phir band",
@@ -209,6 +280,24 @@
       ],
       "image": "../images/world/world-20261219-0622-04.jpg",
       "image_credit": "Channel News Asia"
+    },
+    {
+      "id": "world-20261219-1222-05",
+      "published_ist": "2026-12-18T23:37:00+05:30",
+      "headline": "Zaluzhnyi ka rajdoot pad se isteefa",
+      "detail": "Ukraine ke poorva sena pramukh ka isteefa Zelensky ki manzoori ke baad hi laagu hoga.",
+      "category": "World",
+      "exam_angle": "Ukraine; Valerii Zaluzhnyi; Volodymyr Zelensky; United Kingdom.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+      "genuineness": "verified",
+      "outlets": [
+        "Kyiv Independent",
+        "Reuters",
+        "AFP"
+      ],
+      "image": "../images/world/world-20261219-1222-05.jpg",
+      "image_credit": "Kyiv Independent"
     },
     {
       "id": "world-20261219-0922-04",
@@ -333,96 +422,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-1022-03",
-      "published_ist": "2026-12-18T20:25:45+05:30",
-      "headline": "Lampedusa paas naav doobi, 15 mare",
-      "detail": "Libya se aayi dinghy chattanon se takraayi; 32 bachaaye gaye, 2 laapata hain.",
-      "category": "World",
-      "exam_angle": "Lampedusa; Italy; Libya; Mediterranean migration.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "Dawn"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261218-2222-03",
-      "published_ist": "2026-12-18T20:01:58+05:30",
-      "headline": "Germany: AfD pratibandh jaanch ko manzoori",
-      "detail": "Bundesrat me 16 me se 12 rajyon ne AfD par pratibandh samet sambhav kadmon ki jaanch ke liye adhyayan samooh banane ka prastaav paas kiya.",
-      "category": "World",
-      "exam_angle": "Germany; Bundesrat; AfD; Friedrich Merz.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/german-upper-house-agrees-study-group-on-banning-far-right-afd-3016974",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Anadolu Agency",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-1122-03",
-      "published_ist": "2026-12-18T19:47:00+05:30",
-      "headline": "America: Cuba par naye pratibandh lage",
-      "detail": "11 sansthaon aur 5 vyaktiyon par vitt, nirman aur urja kshetra ko lekar pratibandh lage.",
-      "category": "World",
-      "exam_angle": "Cuba; America; sanctions; Havin Bank.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "US State Department",
-        "Central Florida Herald"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261218-2022-01",
-      "published_ist": "2026-12-18T19:20:00+05:30",
-      "headline": "Romania: tanker aag, captain laapata",
-      "detail": "Panama-flag ORIS SOFI me Sulina Canal ke dakshin aag lagi; 13 crew surakshit mile, Turkish captain ki talaash jaari hai aur kaaran saaf nahi.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Romanian Naval Authority"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261218-1922-01",
-      "published_ist": "2026-12-18T17:41:38+05:30",
-      "headline": "Lebanon: UNIFIL baad nayi multinational force maangi",
-      "detail": "Rashtrapati Joseph Aoun ne kaha 31 December ko UNIFIL mandate khatm hone ke baad dakshin me sena ki tainaati ke liye nayi force chahiye.",
-      "category": "World",
-      "exam_angle": "UNIFIL; Lebanon; Joseph Aoun; UN Security Council.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/lebanon-seeks-new-multinational-force-as-un-mandate-nears-end-3016962",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Anadolu Agency",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-19T11:23:35+05:30"
+  "updated_ist": "2026-12-19T12:25:42+05:30"
 }
