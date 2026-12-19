@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 259,
+   "video_hi": "QChXa9kadB8",
+   "video_hinglish": "QChXa9kadB8",
+   "capsules": [
+    {
+     "id": "ca-ep259-s1",
+     "headline_hi": "Sansad Winter Session 21 December se",
+     "headline_hinglish": "Sansad Winter Session 21 December se",
+     "detail_hi": "20 December all-party meeting, 6 naye bill agenda mein.",
+     "detail_hinglish": "20 December all-party meeting, 6 naye bill agenda mein.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep259-s2",
+     "headline_hi": "Canada se 250 billion dollar FDI",
+     "headline_hinglish": "Canada se 250 billion dollar FDI",
+     "detail_hi": "15 saal mein CEPA deal ke andar FDI ka vaada.",
+     "detail_hinglish": "15 saal mein CEPA deal ke andar FDI ka vaada.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep259-s3",
+     "headline_hi": "Mekedatu survey ko wildlife panel manzoori",
+     "headline_hinglish": "Mekedatu survey ko wildlife panel manzoori",
+     "detail_hi": "Cauvery sanctuary mein 20 borehole, construction ki ijazat nahi.",
+     "detail_hinglish": "Cauvery sanctuary mein 20 borehole, construction ki ijazat nahi.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep259-s4",
+     "headline_hi": "Japan Hokkaido mein 7.4 ka bhukamp",
+     "headline_hinglish": "Japan Hokkaido mein 7.4 ka bhukamp",
+     "detail_hi": "182 ilaakon mein megaquake advisory, ek hafte satarkta.",
+     "detail_hinglish": "182 ilaakon mein megaquake advisory, ek hafte satarkta.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep259-s5",
+     "headline_hi": "MSP par 3 lakh tonne se zyada khareed",
+     "headline_hinglish": "MSP par 3 lakh tonne se zyada khareed",
+     "detail_hi": "UP aur Chhattisgarh mein urad, moong, tur, moongfali.",
+     "detail_hinglish": "UP aur Chhattisgarh mein urad, moong, tur, moongfali.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep259-mcq",
+    "q_hi": "Canada ne Bharat mein kitne FDI ka vaada kiya hai?",
+    "q_hinglish": "Canada ne Bharat mein kitne FDI ka vaada kiya hai?",
+    "options_hi": [
+     "100 billion dollar",
+     "150 billion dollar",
+     "200 billion dollar",
+     "250 billion dollar"
+    ],
+    "options_hinglish": [
+     "100 billion dollar",
+     "150 billion dollar",
+     "200 billion dollar",
+     "250 billion dollar"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
