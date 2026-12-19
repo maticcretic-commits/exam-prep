@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261219-1322-01",
+      "published_ist": "2026-12-19T11:47:27+05:30",
+      "headline": "China: bimaar suar maans jaanch tez",
+      "detail": "Harbin adhikaariyon ko kendra ne bulaya; The Paper ke anusaar 917.4 tonne maans bheja gaya tha.",
+      "category": "World",
+      "exam_angle": "China; Harbin; Heilongjiang; food safety.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/markets/commodities/china-summons-city-officials-over-alleged-sale-sick-pig-meat-2026-12-19/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Xinhua",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1222-01",
       "published_ist": "2026-12-19T09:35:37+05:30",
       "headline": "France virodh: 70,000 suraksha karmi tainaat",
@@ -70,6 +88,23 @@
       ],
       "image": "../images/world/world-20261219-1222-03.jpg",
       "image_credit": "Al Jazeera"
+    },
+    {
+      "id": "world-20261219-1322-02",
+      "published_ist": "2026-12-19T08:36:00+05:30",
+      "headline": "Australia Kmart cyber hamla, graahak data leak",
+      "detail": "Yotpo platform se naam, email aur order jaankari nikli; password ya payment data surakshit bataya gaya.",
+      "category": "World",
+      "exam_angle": "Australia; Kmart; Yotpo; cyberattack.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "news.com.au"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "id": "world-20261219-0922-01",
@@ -336,6 +371,42 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-1322-03",
+      "published_ist": "2026-12-18T22:26:00+05:30",
+      "headline": "EU: Ukraine-Moldova ke saare cluster khule",
+      "detail": "Ab chhah cluster, 33 chapter par baatcheet hogi; sadasyata ke liye sudhaar aur benchmark baaki hain.",
+      "category": "World",
+      "exam_angle": "EU enlargement; Ukraine; Moldova; Marta Kos.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "European Western Balkans",
+        "Kyiv Independent"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1322-04",
+      "published_ist": "2026-12-18T21:51:00+05:30",
+      "headline": "Zelensky: 24 Dec-8 Jan lagataar yuddhviraam prastaav",
+      "detail": "Teen alag viraam ki jagah ek lamba viraam America ko sujhaya; Russia se sakaratmak sanket nahi mila.",
+      "category": "World",
+      "exam_angle": "Ukraine; Russia; Zelensky; Steve Witkoff.",
+      "source": "Ukrinform",
+      "source_url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Ukrinform",
+        "NHK",
+        "Hromadske"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261218-2222-01",
       "published_ist": "2026-12-18T21:35:00+05:30",
       "headline": "Gaza Shujayea drone hamla: 2 kishore mare",
@@ -351,78 +422,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-0822-03",
-      "published_ist": "2026-12-18T21:23:14+05:30",
-      "headline": "Canada: bina wajah police rok band",
-      "detail": "Supreme Court ne Quebec ka random traffic stop niyam radd kiya; court ne ise racial profiling aur adhikaar ullanghan maana.",
-      "category": "World",
-      "exam_angle": "Canada; Supreme Court; Quebec; racial profiling; Charter.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/canadas-top-court-bans-random-traffic-stops-over-racial-profiling-3016984",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "The Guardian"
-      ],
-      "image": "../images/world/world-20261219-0822-03.jpg",
-      "image_credit": "Arab News"
-    },
-    {
-      "id": "world-20261218-2222-02",
-      "published_ist": "2026-12-18T21:20:00+05:30",
-      "headline": "France: Israeli sainya addo yatra jaanch",
-      "detail": "Shiksha mantri Edouard Geffray ne kaha ki niji Jewish schoolon ke chhaatron ko Israeli sainya addo le jaane ki reporton ki jaanch hogi; zaroorat padi to karwai hogi.",
-      "category": "World",
-      "exam_angle": "France; Edouard Geffray; Israel; shiksha jaanch.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258030",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Anadolu Agency",
-        "Disclose"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261218-2122-01",
-      "published_ist": "2026-12-18T20:53:40+05:30",
-      "headline": "Houthi daawa: Saudi urja thikaano par hamla",
-      "detail": "Houthiyon ne Riyadh-Jizan refinery, power station aur Hawiyah gas plant ko nishaana banane ka daawa kiya; Saudi pushti abhi nahi mili.",
-      "category": "World",
-      "exam_angle": "Yemen; Houthi; Saudi Arabia; Riyadh; Jizan.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2052165/yemens-houthis-claim-they-targeted-saudi-gas-plant-power-stations-refineries",
-      "genuineness": "verified",
-      "outlets": [
-        "Dawn (AFP)",
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261218-2122-02",
-      "published_ist": "2026-12-18T20:29:17+05:30",
-      "headline": "Zelenskiy: America samarthan maangte rahenge",
-      "detail": "Zelenskiy ne America ko mahatvapurna saajhedaar bataya, raksha madad aur Russia par pratibandh dabav jaari rakhne ki baat kahi; Rubio ke call na uthane ka daawa nakara.",
-      "category": "World",
-      "exam_angle": "Ukraine; Zelenskiy; America; Marco Rubio; Russia pratibandh.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/ukraines-zelenskiy-says-he-will-continue-push-us-support-2026-12-18/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "UNN"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-19T12:25:42+05:30"
+  "updated_ist": "2026-12-19T13:24:27+05:30"
 }
