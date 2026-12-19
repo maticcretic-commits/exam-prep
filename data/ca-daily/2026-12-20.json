@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-20",
+ "date_hi": "20 December 2026",
+ "date_en": "20 December 2026",
+ "episodes": [
+  {
+   "episode": 260,
+   "video_hi": "_uCQGVJXD2s",
+   "video_hinglish": "_uCQGVJXD2s",
+   "capsules": [
+    {
+     "id": "ca-ep260-s1",
+     "headline_hi": "Delhi Metro ko Japan se 6,624 crore",
+     "headline_hinglish": "Delhi Metro ko Japan se 6,624 crore",
+     "detail_hi": "Phase 5A mein 3 corridor, 13 naye station banenge.",
+     "detail_hinglish": "Phase 5A mein 3 corridor, 13 naye station banenge.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep260-s2",
+     "headline_hi": "Maharashtra hospitals ko rate dikhana hoga",
+     "headline_hinglish": "Maharashtra hospitals ko rate dikhana hoga",
+     "detail_hi": "Aapke ilaaj ke kharche par seedha asar, chhupa charge nahi chalega.",
+     "detail_hinglish": "Aapke ilaaj ke kharche par seedha asar, chhupa charge nahi chalega.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep260-s3",
+     "headline_hi": "Bhuj se 2 nayi Amrit Bharat Express",
+     "headline_hinglish": "Bhuj se 2 nayi Amrit Bharat Express",
+     "detail_hi": "Malda Town aur Bhagalpur ke liye train manzoor hui.",
+     "detail_hinglish": "Malda Town aur Bhagalpur ke liye train manzoor hui.",
+     "category_hi": "Railways",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep260-s4",
+     "headline_hi": "India Optel ko Schedule A darja",
+     "headline_hinglish": "India Optel ko Schedule A darja",
+     "detail_hi": "Defence PSU ka order book 5,793 crore hai.",
+     "detail_hinglish": "Defence PSU ka order book 5,793 crore hai.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep260-s5",
+     "headline_hi": "Gill-Kohli shatak, Bharat ne series jeeti",
+     "headline_hinglish": "Gill-Kohli shatak, Bharat ne series jeeti",
+     "detail_hi": "Sri Lanka ko 9 wicket se harakar series 2-1.",
+     "detail_hinglish": "Sri Lanka ko 9 wicket se harakar series 2-1.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep260-mcq",
+    "q_hi": "Delhi Metro Phase 5A ke liye Japan ne kitna loan diya?",
+    "q_hinglish": "Delhi Metro Phase 5A ke liye Japan ne kitna loan diya?",
+    "options_hi": [
+     "5,624 crore",
+     "6,624 crore",
+     "7,624 crore",
+     "12,015 crore"
+    ],
+    "options_hinglish": [
+     "5,624 crore",
+     "6,624 crore",
+     "7,624 crore",
+     "12,015 crore"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
