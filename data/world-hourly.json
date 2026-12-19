@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "world-20261219-0922-01",
+   "published_ist": "2026-12-19T08:04:38+05:30",
+   "headline": "Los Angeles airport par radar kharabi, ground stop",
+   "detail": "FAA ne partial radar outage par LAX-bound flights roki; kharabi ki wajah turant saaf nahi hui.",
+   "category": "World",
+   "exam_angle": null,
+   "source": "New York Post",
+   "source_url": "https://nypost.com/2026/12/18/us-news/lax-ground-stop-friday-evening-due-to-partial-radar-outage/",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "New York Post",
+    "ABC7 Los Angeles"
+   ],
+   "image": "../images/world/world-20261219-0922-01.jpg",
+   "image_credit": "New York Post"
+  },
+  {
    "id": "world-20261219-0822-01",
    "published_ist": "2026-12-19T06:13:17+05:30",
    "headline": "Chile aag: 7 ko 38 saal tak jail",
@@ -36,6 +54,23 @@
    "image_credit": "The Korea Herald"
   },
   {
+   "id": "world-20261219-0922-02",
+   "published_ist": "2026-12-19T03:18:48+05:30",
+   "headline": "Kim Jong Un ki party baithak shuru",
+   "detail": "Pyongyang me 2026 policy review aur 2027 disha, parmanu taakat badhane ke upaay par charcha hogi.",
+   "category": "World",
+   "exam_angle": "North Korea; Workers' Party; Kim Jong Un; KCNA.",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/north-korea-says-it-convened-key-party-plenary-meeting-2026-12-18/",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Yonhap"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
    "id": "world-20261219-0622-01",
    "published_ist": "2026-12-19T02:43:36+05:30",
    "headline": "UNIFIL vaapsi prastaav paas, mandate 31 Dec khatm",
@@ -52,6 +87,23 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261219-0922-03",
+   "published_ist": "2026-12-19T01:17:42+05:30",
+   "headline": "Serbia visphot factory: marne wale 16",
+   "detail": "Baric ke Prva Iskra plant me 12 chain-reaction dhamaako ke baad 48 log malbe se bachaaye gaye.",
+   "category": "World",
+   "exam_angle": "Serbia; Baric; Prva Iskra; Belgrade.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "image": "../images/world/world-20261219-0922-03.jpg",
+   "image_credit": "Al Jazeera"
   },
   {
    "id": "world-20261219-0622-02",
@@ -104,6 +156,24 @@
    ],
    "image": "../images/world/world-20261219-0622-04.jpg",
    "image_credit": "Channel News Asia"
+  },
+  {
+   "id": "world-20261219-0922-04",
+   "published_ist": "2026-12-18T23:34:11+05:30",
+   "headline": "America: Iran tel vyapaar par naye pratibandh",
+   "detail": "12 entities, 4 vyakti aur ek jahaaz nishaane par; Bharat samet saat desho ke network par karwai hui.",
+   "category": "World",
+   "exam_angle": "Iran sanctions; Operation Economic Outcast; Executive Order 13846.",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "The Hindu",
+    "US Department of State"
+   ],
+   "image": "../images/world/world-20261219-0922-04.jpg",
+   "image_credit": "The Hindu"
   },
   {
    "id": "world-20261218-2222-01",
@@ -352,77 +422,7 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261218-1722-02",
-   "published_ist": "2026-12-18T15:58:00+05:30",
-   "headline": "Denmark me French Aster missile banegi",
-   "detail": "Denmark-France ne Aster 30 utpadan-rakhrakhaav aur aur SAMP/T havaai raksha khareed ka lakshya rakha; 2026-2035 laagat lagbhag 8 arab Danish crown anumanit hai.",
-   "category": "World",
-   "exam_angle": "Denmark; France; NATO; SAMP/T; Aster 30; MBDA.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/aerospace-defense/denmark-produce-french-missiles-will-buy-more-franco-italian-air-defence-2026-12-18/",
-   "genuineness": "verified",
-   "outlets": [
-    "Reuters",
-    "Rapporteur",
-    "DefenceNordic"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1622-01",
-   "published_ist": "2026-12-18T15:38:00+05:30",
-   "headline": "North Korea: Japan 'yuddh rajya' ban raha",
-   "detail": "KCNA ne Japan ki nayi suraksha yojana aur parmanu-chalit pandubbi vichaar par chetaavni di ki Japanese sainya thikane nishane par aa sakte hain.",
-   "category": "World",
-   "exam_angle": "North Korea; Japan raksha neeti; KCNA; Indo-Pacific.",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-war-state-nuclear-6725266",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Seoul Economic Daily"
-   ],
-   "image": "../images/world/world-20261218-1622-01.jpg",
-   "image_credit": "Channel News Asia"
-  },
-  {
-   "id": "world-20261218-1422-01",
-   "published_ist": "2026-12-18T15:27:00+05:30",
-   "headline": "Lampedusa naav durghatna: 14 mare, 32 bache",
-   "detail": "Corrected: mrityu sankhya 4 se badhkar 14 hui, jinme 6 bachche hain; Italy ke Lampedusa kinare dinghy chattano se takra gayi, 32 log bacha liye gaye aur talaash jaari hai.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece",
-   "genuineness": "verified",
-   "outlets": [
-    "AFP",
-    "LaPresse",
-    "WION"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-2022-04",
-   "published_ist": "2026-12-18T15:03:10+05:30",
-   "headline": "Russia yuddh me 35 Thai bharti",
-   "detail": "Thailand ke videsh mantri ke anusaar 1 Thai ki maut aur 1 laapata hai; Bangkok ne Moscow se unka pata aur contract khatm karne me madad maangi.",
-   "category": "World",
-   "exam_angle": null,
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/least-35-thais-recruited-russias-war-with-ukraine-foreign-minister-says-2026-12-18/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Bangkok Post"
-   ],
-   "image": null,
-   "image_credit": null
   }
  ],
- "updated_ist": "2026-12-19T08:23:50+05:30"
+ "updated_ist": "2026-12-19T09:24:59+05:30"
 }
