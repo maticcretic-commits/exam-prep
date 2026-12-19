@@ -316,5 +316,94 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261219-1222-01",
+    "published_ist": "2026-12-19T09:35:37+05:30",
+    "headline": "France virodh: 70,000 suraksha karmi tainaat",
+    "detail": "Christmas shopping ke aakhiri weekend par shehar-kendra aur mall ke paas pradarshan par rok lagi hai.",
+    "category": "World",
+    "exam_angle": "France; Yellow Vests; Laurent Nunez; Paris.",
+    "source": "The Economic Times",
+    "source_url": "https://economictimes.indiatimes.com/news/international/world-news/france-deploys-70000-officers-as-fresh-protests-raise-fears-of-christmas-shopping-disruption/articleshow/136868332.cms",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "AFP"
+    ],
+    "image": "../images/world/world-20261219-1222-01.jpg",
+    "image_credit": "The Economic Times"
+  },
+  {
+    "id": "world-20261219-1222-02",
+    "published_ist": "2026-12-19T09:07:00+05:30",
+    "headline": "America: Israel ko $6 arab hathiyaar manzoor",
+    "detail": "Congress ki manzoori bypass karke sauda aage badha; kul 13 saudon mein 4 deshon ko $7.75 arab ke hathiyaar hain.",
+    "category": "World",
+    "exam_angle": "Israel; arms sale; Jeanne Shaheen; Gadi Eisenkot.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece",
+    "genuineness": "verified",
+    "outlets": [
+      "AFP",
+      "The New York Times",
+      "US Department of State"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261219-1222-03",
+    "published_ist": "2026-12-19T08:58:14+05:30",
+    "headline": "UN mahasachiv na mila, caretaker aayega",
+    "detail": "Guterres ka karyakaal 31 December khatm; Catherine Pollard do mahine ke caretaker ke liye aage ki gayi hain.",
+    "category": "World",
+    "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Antonio Guterres; Security Council.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Reuters",
+      "Associated Press"
+    ],
+    "image": "../images/world/world-20261219-1222-03.jpg",
+    "image_credit": "Al Jazeera"
+  },
+  {
+    "id": "world-20261219-1222-04",
+    "published_ist": "2026-12-19T02:23:31+05:30",
+    "headline": "America blacklist mein 47 nayi sansthaayein",
+    "detail": "Megaspeed Indonesia samet sansthaon par unnat chip tak pahunch ki rok lagi, China diversion ki chinta hai.",
+    "category": "World",
+    "exam_angle": "Entity List; Bureau of Industry and Security; Megaspeed; Nvidia; export controls.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+    "genuineness": "verified",
+    "outlets": [
+      "Al Jazeera",
+      "Reuters",
+      "Bloomberg"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261219-1222-05",
+    "published_ist": "2026-12-18T23:37:00+05:30",
+    "headline": "Zaluzhnyi ka rajdoot pad se isteefa",
+    "detail": "Ukraine ke poorva sena pramukh ka isteefa Zelensky ki manzoori ke baad hi laagu hoga.",
+    "category": "World",
+    "exam_angle": "Ukraine; Valerii Zaluzhnyi; Volodymyr Zelensky; United Kingdom.",
+    "source": "Kyiv Independent",
+    "source_url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+    "genuineness": "verified",
+    "outlets": [
+      "Kyiv Independent",
+      "Reuters",
+      "AFP"
+    ],
+    "image": "../images/world/world-20261219-1222-05.jpg",
+    "image_credit": "Kyiv Independent"
   }
 ]
