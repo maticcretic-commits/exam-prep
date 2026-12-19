@@ -1,996 +1,1048 @@
 [
-  {
-    "category": "World",
-    "detail": "Security Council ne Resolution 2844 13-0 se paas kiya; China-Russia abstain rahe aur 2027 tak charanbaddh vaapsi hogi.",
-    "exam_angle": "UNIFIL; Lebanon; Resolution 2844; UN Security Council.",
-    "genuineness": "verified",
-    "headline": "UNIFIL vaapsi prastaav paas, mandate 31 Dec khatm",
-    "id": "world-20261219-0622-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "UN News",
-      "Reuters",
-      "The Times of Israel"
-    ],
-    "published_ist": "2026-12-19T02:43:36+05:30",
-    "source": "UN News",
-    "source_url": "https://news.un.org/en/story/2026/12/1169034"
-  },
-  {
-    "category": "World",
-    "detail": "Sulina paas GMA Sultan aur Queen B II bhi hit hue; pehle tanker ke captain laapata hain aur ek crew se sampark nahi ho raha.",
-    "exam_angle": "Romania; Black Sea; Sulina Canal; Danube.",
-    "genuineness": "corroborated",
-    "headline": "Romania paas 3 jahaazon par drone hamla",
-    "id": "world-20261219-0622-02",
-    "image": "../images/world/world-20261219-0622-02.jpg",
-    "image_credit": "Arab News",
-    "outlets": [
-      "Reuters",
-      "Al Jazeera"
-    ],
-    "published_ist": "2026-12-19T00:36:02+05:30",
-    "source": "Arab News",
-    "source_url": "https://www.arabnews.com/world/three-black-sea-ships-struck-by-drones-romania-says-3017012"
-  },
-  {
-    "category": "World",
-    "detail": "Tsunami ka khatra nahi aur nuksaan ki khabar nahi; ek hafte tak 182 nagarpalikaon me savdhaani ki salah di gayi hai.",
-    "exam_angle": "Japan; Hokkaido; megaquake advisory; Kuril Trench.",
-    "genuineness": "corroborated",
-    "headline": "Hokkaido paas 7.2 bhookamp, megaquake chetaavni",
-    "id": "world-20261219-0622-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Associated Press",
-      "Jiji Press"
-    ],
-    "published_ist": "2026-12-19T00:04:04+05:30",
-    "source": "The Korea Times",
-    "source_url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido"
-  },
-  {
-    "category": "World",
-    "detail": "UnitedHealthcare CEO Brian Thompson ki hatya me federal saza mili; February me rajya hatya mukadma abhi baaki hai.",
-    "exam_angle": null,
-    "genuineness": "verified",
-    "headline": "Mangione ko 35 saal 5 mahine jail",
-    "id": "world-20261219-0622-04",
-    "image": "../images/world/world-20261219-0622-04.jpg",
-    "image_credit": "Channel News Asia",
-    "outlets": [
-      "Reuters",
-      "USA Today",
-      "New York Post"
-    ],
-    "published_ist": "2026-12-18T23:41:00+05:30",
-    "source": "Channel News Asia",
-    "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111"
-  },
-  {
-    "category": "World",
-    "detail": "2024 Vina del Mar aag me 138 mare the; saat firefighters-forestry workers ko lambi saza mili.",
-    "exam_angle": "Chile; Vina del Mar; wildfire arson.",
-    "genuineness": "corroborated",
-    "headline": "Chile aag: 7 ko 38 saal tak jail",
-    "id": "world-20261219-0822-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "BBC News"
-    ],
-    "published_ist": "2026-12-19T06:13:17+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
-  },
-  {
-    "category": "World",
-    "detail": "Trade deficit aur sena kharch par deal nahi hua to America ko jaana hoga, Trump ne Lee Jae Myung se mulaqaat me kaha.",
-    "exam_angle": "South Korea; US troops; Lee Jae Myung; trade deficit.",
-    "genuineness": "verified",
-    "headline": "Trump: South Korea se sena hata sakte",
-    "id": "world-20261219-0822-02",
-    "image": "../images/world/world-20261219-0822-02.jpg",
-    "image_credit": "The Korea Herald",
-    "outlets": [
-      "Reuters",
-      "Associated Press",
-      "The Korea Herald"
-    ],
-    "published_ist": "2026-12-19T04:11:55+05:30",
-    "source": "The Korea Herald",
-    "source_url": "https://m.koreaherald.com/article/10974551"
-  },
-  {
-    "category": "World",
-    "detail": "Supreme Court ne Quebec ka random traffic stop niyam radd kiya; court ne ise racial profiling aur adhikaar ullanghan maana.",
-    "exam_angle": "Canada; Supreme Court; Quebec; racial profiling; Charter.",
-    "genuineness": "verified",
-    "headline": "Canada: bina wajah police rok band",
-    "id": "world-20261219-0822-03",
-    "image": "../images/world/world-20261219-0822-03.jpg",
-    "image_credit": "Arab News",
-    "outlets": [
-      "Reuters",
-      "AFP",
-      "The Guardian"
-    ],
-    "published_ist": "2026-12-18T21:23:14+05:30",
-    "source": "Arab News",
-    "source_url": "https://www.arabnews.com/world/canadas-top-court-bans-random-traffic-stops-over-racial-profiling-3016984"
-  },
-  {
-    "category": "World",
-    "detail": "FAA ne partial radar outage par LAX-bound flights roki; kharabi ki wajah turant saaf nahi hui.",
-    "exam_angle": null,
-    "genuineness": "verified",
-    "headline": "Los Angeles airport par radar kharabi, ground stop",
-    "id": "world-20261219-0922-01",
-    "image": "../images/world/world-20261219-0922-01.jpg",
-    "image_credit": "New York Post",
-    "outlets": [
-      "Reuters",
-      "New York Post",
-      "ABC7 Los Angeles"
-    ],
-    "published_ist": "2026-12-19T08:04:38+05:30",
-    "source": "New York Post",
-    "source_url": "https://nypost.com/2026/12/18/us-news/lax-ground-stop-friday-evening-due-to-partial-radar-outage/"
-  },
-  {
-    "category": "World",
-    "detail": "Pyongyang me 2026 policy review aur 2027 disha, parmanu taakat badhane ke upaay par charcha hogi.",
-    "exam_angle": "North Korea; Workers' Party; Kim Jong Un; KCNA.",
-    "genuineness": "corroborated",
-    "headline": "Kim Jong Un ki party baithak shuru",
-    "id": "world-20261219-0922-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Yonhap"
-    ],
-    "published_ist": "2026-12-19T03:18:48+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/asia-pacific/north-korea-says-it-convened-key-party-plenary-meeting-2026-12-18/"
-  },
-  {
-    "category": "World",
-    "detail": "Baric ke Prva Iskra plant me 12 chain-reaction dhamaako ke baad 48 log malbe se bachaaye gaye.",
-    "exam_angle": "Serbia; Baric; Prva Iskra; Belgrade.",
-    "genuineness": "corroborated",
-    "headline": "Serbia visphot factory: marne wale 16",
-    "id": "world-20261219-0922-03",
-    "image": "../images/world/world-20261219-0922-03.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "Reuters",
-      "Al Jazeera"
-    ],
-    "published_ist": "2026-12-19T01:17:42+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people"
-  },
-  {
-    "category": "World",
-    "detail": "12 entities, 4 vyakti aur ek jahaaz nishaane par; Bharat samet saat desho ke network par karwai hui.",
-    "exam_angle": "Iran sanctions; Operation Economic Outcast; Executive Order 13846.",
-    "genuineness": "verified",
-    "headline": "America: Iran tel vyapaar par naye pratibandh",
-    "id": "world-20261219-0922-04",
-    "image": "../images/world/world-20261219-0922-04.jpg",
-    "image_credit": "The Hindu",
-    "outlets": [
-      "Reuters",
-      "The Hindu",
-      "US Department of State"
-    ],
-    "published_ist": "2026-12-18T23:34:11+05:30",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece"
-  },
-  {
-    "category": "World",
-    "detail": "Rubio ke faisle se green card bina wale Somali sharanarthiyon par removal proceedings shuru ho sakengi.",
-    "exam_angle": "Somalia; Marco Rubio; green card; refugee.",
-    "genuineness": "verified",
-    "headline": "America: 4,400 Somali sharanarthi nikaale jaayenge",
-    "id": "world-20261219-1022-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "CNN",
-      "Associated Press"
-    ],
-    "published_ist": "2026-12-19T09:18:00+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/"
-  },
-  {
-    "category": "World",
-    "detail": "Crimea-Russia pul par rail traffic kuch ghante ruka, baad me phir shuru hua; nuksaan saaf nahi.",
-    "exam_angle": "Kerch Bridge; Crimea; Ukraine; Russia.",
-    "genuineness": "corroborated",
-    "headline": "Ukraine drone hamla: Kerch pul phir band",
-    "id": "world-20261219-1022-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Channel NewsAsia",
-      "Al Jazeera"
-    ],
-    "published_ist": "2026-12-19T01:47:00+05:30",
-    "source": "Channel NewsAsia",
-    "source_url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281"
-  },
-  {
-    "category": "World",
-    "detail": "Libya se aayi dinghy chattanon se takraayi; 32 bachaaye gaye, 2 laapata hain.",
-    "exam_angle": "Lampedusa; Italy; Libya; Mediterranean migration.",
-    "genuineness": "verified",
-    "headline": "Lampedusa paas naav doobi, 15 mare",
-    "id": "world-20261219-1022-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "CNN",
-      "Dawn"
-    ],
-    "published_ist": "2026-12-18T20:25:45+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/amp/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
-  },
-  {
-    "category": "World",
-    "detail": "Huancavelica mein baarish ke baad mudslide se lagbhag 40 ghar tabah hue, 350 log shiviron mein hain.",
-    "exam_angle": "Peru; Andes; El Nino; Huancavelica.",
-    "genuineness": "verified",
-    "headline": "Peru bhooskhalan: 21 mare, 11 laapata",
-    "id": "world-20261219-1122-01",
-    "image": "../images/world/world-20261219-1122-01.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "Al Jazeera",
-      "Reuters",
-      "AFP"
-    ],
-    "published_ist": "2026-12-19T06:38:07+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
-  },
-  {
-    "category": "World",
-    "detail": "Paanch saal ka bill Trump ke hastakshar ke liye gaya; khaadya sahayata badlav do saal tale.",
-    "exam_angle": "America; Senate; farm bill; SNAP.",
-    "genuineness": "verified",
-    "headline": "America Senate: farm bill 88-9 paas",
-    "id": "world-20261219-1122-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Economic Times",
-      "Reuters",
-      "Associated Press"
-    ],
-    "published_ist": "2026-12-18T22:34:23+05:30",
-    "source": "Economic Times",
-    "source_url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-passes-farm-bill-88-9-donald-trump-hails-strong-bipartisan-victory-set-to-sign/articleshow/136859073.cms"
-  },
-  {
-    "category": "World",
-    "detail": "11 sansthaon aur 5 vyaktiyon par vitt, nirman aur urja kshetra ko lekar pratibandh lage.",
-    "exam_angle": "Cuba; America; sanctions; Havin Bank.",
-    "genuineness": "verified",
-    "headline": "America: Cuba par naye pratibandh lage",
-    "id": "world-20261219-1122-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "US State Department",
-      "Central Florida Herald"
-    ],
-    "published_ist": "2026-12-18T19:47:00+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/amp/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
-  },
-  {
-    "category": "World",
-    "detail": "Cabinet ne paanch saal mein 66.3 trillion yen raksha kharch wali nayi suraksha ranneeti manzoor ki.",
-    "exam_angle": "Japan; Sanae Takaichi; defence spending; China.",
-    "genuineness": "verified",
-    "headline": "Japan: $410 arab raksha kharch yojna",
-    "id": "world-20261219-1122-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "New Indian Express",
-      "Al Jazeera",
-      "Asahi Shimbun"
-    ],
-    "published_ist": "2026-12-18T13:37:00+05:30",
-    "source": "New Indian Express",
-    "source_url": "https://www.newindianexpress.com/world/2026/Dec/18/japan-adopts-security-strategy-calling-for-record-spending-and-more-military-buildup"
-  },
-  {
-    "category": "World",
-    "detail": "Christmas shopping ke aakhiri weekend par shehar-kendra aur mall ke paas pradarshan par rok lagi hai.",
-    "exam_angle": "France; Yellow Vests; Laurent Nunez; Paris.",
-    "genuineness": "corroborated",
-    "headline": "France virodh: 70,000 suraksha karmi tainaat",
-    "id": "world-20261219-1222-01",
-    "image": "../images/world/world-20261219-1222-01.jpg",
-    "image_credit": "The Economic Times",
-    "outlets": [
-      "Reuters",
-      "AFP"
-    ],
-    "published_ist": "2026-12-19T09:35:37+05:30",
-    "source": "The Economic Times",
-    "source_url": "https://economictimes.indiatimes.com/news/international/world-news/france-deploys-70000-officers-as-fresh-protests-raise-fears-of-christmas-shopping-disruption/articleshow/136868332.cms"
-  },
-  {
-    "category": "World",
-    "detail": "Congress ki manzoori bypass karke sauda aage badha; kul 13 saudon mein 4 deshon ko $7.75 arab ke hathiyaar hain.",
-    "exam_angle": "Israel; arms sale; Jeanne Shaheen; Gadi Eisenkot.",
-    "genuineness": "verified",
-    "headline": "America: Israel ko $6 arab hathiyaar manzoor",
-    "id": "world-20261219-1222-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "AFP",
-      "The New York Times",
-      "US Department of State"
-    ],
-    "published_ist": "2026-12-19T09:07:00+05:30",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece"
-  },
-  {
-    "category": "World",
-    "detail": "Guterres ka karyakaal 31 December khatm; Catherine Pollard do mahine ke caretaker ke liye aage ki gayi hain.",
-    "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Antonio Guterres; Security Council.",
-    "genuineness": "verified",
-    "headline": "UN mahasachiv na mila, caretaker aayega",
-    "id": "world-20261219-1222-03",
-    "image": "../images/world/world-20261219-1222-03.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "Al Jazeera",
-      "Reuters",
-      "Associated Press"
-    ],
-    "published_ist": "2026-12-19T08:58:14+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-  },
-  {
-    "category": "World",
-    "detail": "Megaspeed Indonesia samet sansthaon par unnat chip tak pahunch ki rok lagi, China diversion ki chinta hai.",
-    "exam_angle": "Entity List; Bureau of Industry and Security; Megaspeed; Nvidia; export controls.",
-    "genuineness": "verified",
-    "headline": "America blacklist mein 47 nayi sansthaayein",
-    "id": "world-20261219-1222-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "Reuters",
-      "Bloomberg"
-    ],
-    "published_ist": "2026-12-19T02:23:31+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
-  },
-  {
-    "category": "World",
-    "detail": "Ukraine ke poorva sena pramukh ka isteefa Zelensky ki manzoori ke baad hi laagu hoga.",
-    "exam_angle": "Ukraine; Valerii Zaluzhnyi; Volodymyr Zelensky; United Kingdom.",
-    "genuineness": "verified",
-    "headline": "Zaluzhnyi ka rajdoot pad se isteefa",
-    "id": "world-20261219-1222-05",
-    "image": "../images/world/world-20261219-1222-05.jpg",
-    "image_credit": "Kyiv Independent",
-    "outlets": [
-      "Kyiv Independent",
-      "Reuters",
-      "AFP"
-    ],
-    "published_ist": "2026-12-18T23:37:00+05:30",
-    "source": "Kyiv Independent",
-    "source_url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
-  },
-  {
-    "category": "World",
-    "detail": "Harbin adhikaariyon ko kendra ne bulaya; The Paper ke anusaar 917.4 tonne maans bheja gaya tha.",
-    "exam_angle": "China; Harbin; Heilongjiang; food safety.",
-    "genuineness": "verified",
-    "headline": "China: bimaar suar maans jaanch tez",
-    "id": "world-20261219-1322-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Xinhua",
-      "The Straits Times"
-    ],
-    "published_ist": "2026-12-19T11:47:27+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/markets/commodities/china-summons-city-officials-over-alleged-sale-sick-pig-meat-2026-12-19/"
-  },
-  {
-    "category": "World",
-    "detail": "Yotpo platform se naam, email aur order jaankari nikli; password ya payment data surakshit bataya gaya.",
-    "exam_angle": "Australia; Kmart; Yotpo; cyberattack.",
-    "genuineness": "corroborated",
-    "headline": "Australia Kmart cyber hamla, graahak data leak",
-    "id": "world-20261219-1322-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "news.com.au"
-    ],
-    "published_ist": "2026-12-19T08:36:00+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/"
-  },
-  {
-    "category": "World",
-    "detail": "Ab chhah cluster, 33 chapter par baatcheet hogi; sadasyata ke liye sudhaar aur benchmark baaki hain.",
-    "exam_angle": "EU enlargement; Ukraine; Moldova; Marta Kos.",
-    "genuineness": "verified",
-    "headline": "EU: Ukraine-Moldova ke saare cluster khule",
-    "id": "world-20261219-1322-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "The Hindu",
-      "European Western Balkans",
-      "Kyiv Independent"
-    ],
-    "published_ist": "2026-12-18T22:26:00+05:30",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece"
-  },
-  {
-    "category": "World",
-    "detail": "Teen alag viraam ki jagah ek lamba viraam America ko sujhaya; Russia se sakaratmak sanket nahi mila.",
-    "exam_angle": "Ukraine; Russia; Zelensky; Steve Witkoff.",
-    "genuineness": "verified",
-    "headline": "Zelensky: 24 Dec-8 Jan lagataar yuddhviraam prastaav",
-    "id": "world-20261219-1322-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Ukrinform",
-      "NHK",
-      "Hromadske"
-    ],
-    "published_ist": "2026-12-18T21:51:00+05:30",
-    "source": "Ukrinform",
-    "source_url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html"
-  },
-  {
-    "category": "World",
-    "detail": "Bundesrat mein 12 rajyon ne samarthan kiya; report 1 Nov 2027 tak aayegi, pratibandh abhi shuru nahi.",
-    "exam_angle": "Germany; AfD; Bundesrat; Article 21 Basic Law.",
-    "genuineness": "verified",
-    "headline": "Germany: AfD pratibandh jaanch samiti bane",
-    "id": "world-20261219-1322-05",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Bluewin",
-      "The Week",
-      "Le Temps"
-    ],
-    "published_ist": "2026-12-18T17:48:10+05:30",
-    "source": "Bluewin",
-    "source_url": "https://www.bluewin.ch/en/news/germany-bundesrat-decides-to-review-a-motion-to-ban-the-afd-li.3719205"
-  },
-  {
-    "category": "World",
-    "detail": "Russia ke anusaar 180 Ukrainian drone giraaye gaye; Krasnodar mein ek enterprise mein aag lagi.",
-    "exam_angle": "Russia-Ukraine war; Rostov; Krasnodar.",
-    "genuineness": "verified",
-    "headline": "Rostov drone hamla: 3 ghayal, 350 nikale",
-    "id": "world-20261219-1422-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "AzerNews",
-      "Zamin.uz"
-    ],
-    "published_ist": "2026-12-19T13:53:00+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/"
-  },
-  {
-    "category": "World",
-    "detail": "PM Ramgoolam ke anusaar do mahine mein samadhaan hoga; Diego Garcia base 99 saal lease par rahega.",
-    "exam_angle": "Chagos Islands; Diego Garcia; Mauritius; Indian Ocean.",
-    "genuineness": "verified",
-    "headline": "Chagos: Mauritius-Britain roadmap par sahmat",
-    "id": "world-20261219-1422-02",
-    "image": "../images/world/world-20261219-1422-02.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "Reuters",
-      "Al Jazeera",
-      "South China Morning Post"
-    ],
-    "published_ist": "2026-12-19T00:20:52+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm"
-  },
-  {
-    "category": "World",
-    "detail": "UNICEF ke anusaar funding kami se 1.5 lakh se zyada bachche ilaaj se chook sakte hain.",
-    "exam_angle": "UNICEF; Afghanistan; malnutrition.",
-    "genuineness": "verified",
-    "headline": "Afghanistan: 300 poshan kendra band",
-    "id": "world-20261219-1422-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "UN News",
-      "Khaama Press",
-      "ReliefWeb"
-    ],
-    "published_ist": "2026-12-18T21:44:46+05:30",
-    "source": "UN News",
-    "source_url": "https://news.un.org/en/story/2026/12/1169027"
-  },
-  {
-    "category": "World",
-    "detail": "13,000 se zyada sankramit aur 6,600 se zyada maut; swasthya kendron par 130 se zyada hamle hue.",
-    "exam_angle": "WHO; Ebola; DR Congo; Bundibugyo virus.",
-    "genuineness": "verified",
-    "headline": "Congo Ebola: WHO ne yuddhviraam maanga",
-    "id": "world-20261219-1422-04",
-    "image": "../images/world/world-20261219-1422-04.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "Al Jazeera",
-      "Anadolu Agency",
-      "The Hindu"
-    ],
-    "published_ist": "2026-12-18T21:03:47+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
-  },
-  {
-    "category": "World",
-    "detail": "El Niño sookhe mein 44 jal sroton mein 29 critical hain; aapda sthiti 16 January tak badhaayi gayi.",
-    "exam_angle": "El Niño; Fiji; Pacific islands; drought.",
-    "genuineness": "verified",
-    "headline": "Fiji: sookhe par aapda 30 din badhi",
-    "id": "world-20261219-1522-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "AFP",
-      "The Fiji Times",
-      "Fiji Sun"
-    ],
-    "published_ist": "2026-12-19T11:25:00+05:30",
-    "source": "The Business Standard",
-    "source_url": "https://www.tbsnews.net/world/drought-hit-fiji-extends-state-disaster-30-days-1637091"
-  },
-  {
-    "category": "World",
-    "detail": "Gannon Van Dyke wire fraud mein doshi, chaar anya aaropon se bari; sazaa 25 June ko sunaayi jaayegi.",
-    "exam_angle": "Prediction markets; insider trading; Venezuela.",
-    "genuineness": "verified",
-    "headline": "Maduro bet par sainik doshi, $400,000 kamaaye",
-    "id": "world-20261219-1522-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "CNN",
-      "Reuters",
-      "Associated Press"
-    ],
-    "published_ist": "2026-12-19T07:01:00+05:30",
-    "source": "The Times of India",
-    "source_url": "https://timesofindia.indiatimes.com/world/us/us-soldier-who-helped-capture-maduro-convicted-over-400000-polymarket-bets/articleshow/136866598.cms"
-  },
-  {
-    "category": "World",
-    "detail": "Lecornu sarkaar chaar antim avishvaas prastaav jeeti; ghaata 2027 mein GDP ka 5.0% rakhne ka lakshya hai.",
-    "exam_angle": "France; Article 49.3; fiscal deficit.",
-    "genuineness": "corroborated",
-    "headline": "France: 2027 budget paas, sarkaar bachi",
-    "id": "world-20261219-1522-03",
-    "image": "../images/world/world-20261219-1522-03.jpg",
-    "image_credit": "The Straits Times",
-    "outlets": [
-      "Reuters",
-      "Xinhua"
-    ],
-    "published_ist": "2026-12-19T01:53:00+05:30",
-    "source": "The Straits Times",
-    "source_url": "https://www.straitstimes.com/world/europe/france-passes-2027-budget-macrons-last-ahead-of-presidential-vote"
-  },
-  {
-    "category": "World",
-    "detail": "Berlin mein Hormuz, Bab al-Mandab aur Black Sea mein surakshit aavaajaahi ki maang uthi.",
-    "exam_angle": "Strait of Hormuz; Bab al-Mandab; Black Sea; freedom of navigation.",
-    "genuineness": "verified",
-    "headline": "8 desh: jahazon par hamle band karo",
-    "id": "world-20261219-1522-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Associated Press",
-      "Arab News"
-    ],
-    "published_ist": "2026-12-19T01:09:34+05:30",
-    "source": "Arab News",
-    "source_url": "https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963"
-  },
-  {
-    "category": "World",
-    "detail": "Maghazi camp mein subah se pehle hamle mein 43 saal ki maa aur 14 saal ki beti mari; kai ghayal Al-Aqsa hospital le jaaye gaye.",
-    "exam_angle": "Gaza; Maghazi; Al-Aqsa Hospital; ceasefire.",
-    "genuineness": "verified",
-    "headline": "Gaza hamla: maa-beti ki maut",
-    "id": "world-20261219-1622-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "Associated Press",
-      "Anadolu Agency"
-    ],
-    "published_ist": "2026-12-19T16:05:14+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-  },
-  {
-    "category": "World",
-    "detail": "Dalai Lama se prerit poshaak par reported vivaad ke beech advance screening radd hui; 31 December release par sthiti saaf nahi.",
-    "exam_angle": "China; Dalai Lama; Tibet; Dune: Part Three.",
-    "genuineness": "verified",
-    "headline": "China: Dune 3 premiere radd",
-    "id": "world-20261219-1622-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "CNN",
-      "AFP"
-    ],
-    "published_ist": "2026-12-19T13:29:00+05:30",
-    "source": "Philstar",
-    "source_url": "https://www.philstar.com/entertainment/movies/2026/12/19/2577897/china-pulls-dune-screenings-reported-dalai-lama-furore"
-  },
-  {
-    "category": "World",
-    "detail": "Mar-a-Lago mein Trump ne kaha mulaqaat agle saal tay hogi; tareekh aur jagah abhi nahi batayi.",
-    "exam_angle": "North Korea; Kim Jong Un; Mar-a-Lago; South Korea.",
-    "genuineness": "verified",
-    "headline": "Trump: 2027 mein Kim se mulaqaat",
-    "id": "world-20261219-1622-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Nikkei Asia",
-      "Yonhap News Agency",
-      "Reuters"
-    ],
-    "published_ist": "2026-12-19T12:55:00+05:30",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece"
-  },
-  {
-    "category": "World",
-    "detail": "Ebola se ladne ke liye atirikt sahayta bhi mili; Bundibugyo prakop mein 6,000 se zyada mautein ho chuki hain.",
-    "exam_angle": "IMF; DR Congo; Ebola; Bundibugyo; SDR.",
-    "genuineness": "verified",
-    "headline": "IMF: Congo ko $755 million manzoor",
-    "id": "world-20261219-1622-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Anadolu Agency",
-      "CGTN"
-    ],
-    "published_ist": "2026-12-19T04:44:32+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/"
-  },
-  {
-    "category": "World",
-    "detail": "Pehle 15 laashen mili theen aur 32 bache the; nayi laashon mein ek bachcha hai, naav se sambandh ki pushti baaki hai.",
-    "exam_angle": null,
-    "genuineness": "corroborated",
-    "headline": "Lampedusa: 2 aur laashen mili, pushti baaki",
-    "id": "world-20261219-1722-01",
-    "image": "../images/world/world-20261219-1722-01.jpg",
-    "image_credit": "Daily Sabah",
-    "outlets": [
-      "Reuters",
-      "Daily Sabah"
-    ],
-    "published_ist": "2026-12-19T16:24:00+05:30",
-    "source": "Daily Sabah",
-    "source_url": "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck"
-  },
-  {
-    "category": "World",
-    "detail": "Ramallah, Nablus, Qalqilya, Salfit aur Tubas mein aavaajaahi roki gayi; sena ne suraksha khatre ka hawala diya.",
-    "exam_angle": null,
-    "genuineness": "verified",
-    "headline": "West Bank: Israel ne 50+ checkpoint band kiye",
-    "id": "world-20261219-1722-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "Anadolu Agency",
-      "Wafa"
-    ],
-    "published_ist": "2026-12-19T14:01:49+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
-  },
-  {
-    "category": "World",
-    "detail": "Jaipur baithak mein Iran ne paanch prastaav rakhe; vishesh tantra, banking sahyog aur rashtriya mudraon ka upyog shamil hai.",
-    "exam_angle": "BRICS; Jaipur; Iran; unilateral sanctions.",
-    "genuineness": "verified",
-    "headline": "Iran: BRICS pratibandhon par kadam uthaye",
-    "id": "world-20261219-1722-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "IRNA",
-      "Mehr News Agency",
-      "Press TV"
-    ],
-    "published_ist": "2026-12-19T13:45:36+05:30",
-    "source": "IRNA",
-    "source_url": "https://en.irna.ir/news/86353916/Iran-urges-BRICS-to-take-practical-action-against-unilateral"
-  },
-  {
-    "category": "World",
-    "detail": "American judge ne kaha ki Homeland Security ko videsh mein detention kendra chalane ka adhikaar nahi hai.",
-    "exam_angle": null,
-    "genuineness": "verified",
-    "headline": "Guantanamo mein pravasi detention par rok",
-    "id": "world-20261219-1722-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "Reuters",
-      "Anadolu Agency"
-    ],
-    "published_ist": "2026-12-19T10:24:24+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
-  },
-  {
-    "category": "World",
-    "detail": "Damascus mein dono videsh mantriyon ne 4 Nepali UNDOF sainikon ki maut par UN ki swatantra jaanch maangi.",
-    "exam_angle": "UNDOF; Golan Heights buffer zone; UN shanti sena.",
-    "genuineness": "verified",
-    "headline": "Nepal-Syria: shanti sainikon par jawabdehi maangi",
-    "id": "world-20261219-1822-01",
-    "image": "../images/world/world-20261219-1822-01.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "Al Jazeera",
-      "Arab News",
-      "Xinhua"
-    ],
-    "published_ist": "2026-12-19T17:57:30+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
-  },
-  {
-    "category": "World",
-    "detail": "UAE, Bahrain samet kai deshon ne Saudi ke Al Madaya station par hamle ki ninda ki; koi ghayal nahi, teen din mein dusra hamla.",
-    "exam_angle": "Yemen grih yuddh; Saudi-Houthi takraav; Laal Saagar kshetra.",
-    "genuineness": "verified",
-    "headline": "Jazan bijli station par Houthi hamla, ninda",
-    "id": "world-20261219-1822-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Gulf News",
-      "Khaleej Times",
-      "Arab News"
-    ],
-    "published_ist": "2026-12-19T17:35:20+05:30",
-    "source": "Gulf News",
-    "source_url": "https://gulfnews.com/uae/government/uae-strongly-condemns-houthi-attack-on-saudi-power-station-in-jazan-1.500789695"
-  },
-  {
-    "category": "World",
-    "detail": "Aldi ke aantarik aur supplier system prabhavit hue; company ne kaha graahak data aur supply chain surakshit hai.",
-    "exam_angle": null,
-    "genuineness": "verified",
-    "headline": "Australia: Aldi par cyber hamla, data surakshit",
-    "id": "world-20261219-1822-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Channel NewsAsia",
-      "The Economic Times"
-    ],
-    "published_ist": "2026-12-19T15:45:42+05:30",
-    "source": "The Economic Times",
-    "source_url": "https://economictimes.indiatimes.com/news/international/world-news/australian-retailers-kmart-aldi-disclose-cyberattacks/articleshow/136873814.cms"
-  },
-  {
-    "category": "World",
-    "detail": "IRGC ne kaha bina-ijazat raaste par mine se takraakar tanker jale; AFP jaanch mein mine ke saboot nahi mile.",
-    "exam_angle": "Strait of Hormuz; vaishvik tel aapoorti; samudri suraksha.",
-    "genuineness": "verified",
-    "headline": "Hormuz: Iran ka daawa, 2 tanker jale",
-    "id": "world-20261219-1822-04",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Al Jazeera",
-      "Anadolu Agency",
-      "Xinhua"
-    ],
-    "published_ist": "2026-12-19T13:08:00+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5259377"
-  },
-  {
-    "category": "World",
-    "detail": "16 Dec ke patra ke mutaabiq CEO Jensen Huang ki vaapsi se pehle board ko kaha gaya ve rashtriya suraksha ke liye khatra nahi.",
-    "exam_angle": "AI chip; export control; America-China takneek takraav.",
-    "genuineness": "verified",
-    "headline": "Nvidia board ne suraksha adhikariyon se salah li",
-    "id": "world-20261219-1822-05",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "CNN",
-      "The New York Times"
-    ],
-    "published_ist": "2026-12-19T10:50:00+05:30",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/sci-tech/technology/nvidia-board-consulted-us-national-security-officials-before-jensen-huangs-return/article71833963.ece"
-  },
-  {
-    "category": "World",
-    "detail": "Rashtrapati Dan ne kaha 3 jahaazon par drone Crimea se aaye, malbe se vaigyanik saboot mila; ek captain laapata hai.",
-    "exam_angle": "Black Sea; NATO; Sulina Canal; Ukraine anaaj niryat.",
-    "genuineness": "verified",
-    "headline": "Romania: jahaaz hamle ke peeche Russia",
-    "id": "world-20261219-1922-01",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Arab News",
-      "SeeNews"
-    ],
-    "published_ist": "2026-12-19T19:07:24+05:30",
-    "source": "Arab News",
-    "source_url": "https://www.arabnews.com/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships-3017074"
-  },
-  {
-    "category": "World",
-    "detail": "Houthiyon ne Saudi ke Jazan kshetra mein 3 bijli stationon par hamle ka daawa kiya; Saudi ki pushti abhi nahi hui.",
-    "exam_angle": "Houthi; Saudi Arabia; Jazan; Lal Sagar kshetra.",
-    "genuineness": "corroborated",
-    "headline": "Houthi daawa: Jazan mein 3 bijli station",
-    "id": "world-20261219-1922-02",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Reuters",
-      "Xinhua"
-    ],
-    "published_ist": "2026-12-19T19:00:00+05:30",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
-  },
-  {
-    "category": "World",
-    "detail": "38 deshon wala World AI Cooperation Organization aadhikarik roop se chalu hua; Wang Yi ne sadasyon ke liye 6 upaay rakhe.",
-    "exam_angle": "WAICO; AI governance; Shanghai; Global South.",
-    "genuineness": "verified",
-    "headline": "Shanghai mein WAICO ka kaam shuru",
-    "id": "world-20261219-1922-03",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Channel NewsAsia",
-      "Xinhua",
-      "Lianhe Zaobao"
-    ],
-    "published_ist": "2026-12-19T18:21:00+05:30",
-    "source": "Channel NewsAsia",
-    "source_url": "https://www.channelnewsasia.com/watch/global-ai-cooperation-china-led-waico-officially-begins-operations-in-shanghai-6727091"
-  },
-  {
-    "category": "World",
-    "detail": "San Vicente aur Manta mein El Nino baadh se 11 maut hui; 29 August se Ecuador mein 74 El Nino mautein ho chuki hain.",
-    "exam_angle": "El Nino; WMO; Ecuador; baadh aapda prabandhan.",
-    "genuineness": "corroborated",
-    "headline": "Ecuador baadh: 11 mare, 12 laapata",
-    "id": "world-20261219-1922-04",
-    "image": "../images/world/world-20261219-1922-04.jpg",
-    "image_credit": "Al Jazeera",
-    "outlets": [
-      "AFP",
-      "Xinhua"
-    ],
-    "published_ist": "2026-12-19T15:47:20+05:30",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
-  },
-  {
-    "category": "World",
-    "detail": "3 saal interpretability team chalaane wale Nanda ne kaha AI itni tez hai ki safety samay par sulajhna mushkil hai.",
-    "exam_angle": "AI safety; interpretability; Google DeepMind; METR.",
-    "genuineness": "verified",
-    "headline": "DeepMind ke Neel Nanda ne isteefa diya",
-    "id": "world-20261219-1922-05",
-    "image": null,
-    "image_credit": null,
-    "outlets": [
-      "Press Trust of India",
-      "The Economic Times",
-      "New Indian Express"
-    ],
-    "published_ist": "2026-12-19T15:43:00+05:30",
-    "source": "Deccan Herald",
-    "source_url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433"
-  },
-  {
-    "id": "world-20261219-2022-01",
-    "published_ist": "2026-12-19T19:00:00+05:30",
-    "headline": "Taiwan: America blacklist firms ki jaanch",
-    "detail": "America ki suchi mein aayi 10 Taiwan companiyon ke export record ki jaanch aur daura hoga, chip taskari rokna maksad hai.",
-    "category": "World",
-    "exam_angle": "Taiwan; America Entity List; semiconductor export control; China.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
-    "genuineness": "corroborated",
-    "outlets": [
-      "Reuters",
-      "Taiwan News"
-    ],
-    "image": null,
-    "image_credit": null
-  },
-  {
-    "id": "world-20261219-2022-02",
-    "published_ist": "2026-12-19T18:12:51+05:30",
-    "headline": "Lithuania: cigarette balloon Ryanair se takraaya",
-    "detail": "Kaunas airport par 3,000 packet taskari cigarette wale balloon khade jahaaz se takraaye; nuksaan nahi, ek udaan deri se utri.",
-    "category": "World",
-    "exam_angle": "Lithuania; Belarus seema; Kaunas airport; hybrid khatra.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/cigarette-smuggling-balloons-strike-parked-ryanair-jet-lithuania-2026-12-19/",
-    "genuineness": "corroborated",
-    "outlets": [
-      "Reuters",
-      "LRT"
-    ],
-    "image": null,
-    "image_credit": null
-  }
+ {
+  "category": "World",
+  "detail": "Security Council ne Resolution 2844 13-0 se paas kiya; China-Russia abstain rahe aur 2027 tak charanbaddh vaapsi hogi.",
+  "exam_angle": "UNIFIL; Lebanon; Resolution 2844; UN Security Council.",
+  "genuineness": "verified",
+  "headline": "UNIFIL vaapsi prastaav paas, mandate 31 Dec khatm",
+  "id": "world-20261219-0622-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "UN News",
+   "Reuters",
+   "The Times of Israel"
+  ],
+  "published_ist": "2026-12-19T02:43:36+05:30",
+  "source": "UN News",
+  "source_url": "https://news.un.org/en/story/2026/12/1169034"
+ },
+ {
+  "category": "World",
+  "detail": "Sulina paas GMA Sultan aur Queen B II bhi hit hue; pehle tanker ke captain laapata hain aur ek crew se sampark nahi ho raha.",
+  "exam_angle": "Romania; Black Sea; Sulina Canal; Danube.",
+  "genuineness": "corroborated",
+  "headline": "Romania paas 3 jahaazon par drone hamla",
+  "id": "world-20261219-0622-02",
+  "image": "../images/world/world-20261219-0622-02.jpg",
+  "image_credit": "Arab News",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera"
+  ],
+  "published_ist": "2026-12-19T00:36:02+05:30",
+  "source": "Arab News",
+  "source_url": "https://www.arabnews.com/world/three-black-sea-ships-struck-by-drones-romania-says-3017012"
+ },
+ {
+  "category": "World",
+  "detail": "Tsunami ka khatra nahi aur nuksaan ki khabar nahi; ek hafte tak 182 nagarpalikaon me savdhaani ki salah di gayi hai.",
+  "exam_angle": "Japan; Hokkaido; megaquake advisory; Kuril Trench.",
+  "genuineness": "corroborated",
+  "headline": "Hokkaido paas 7.2 bhookamp, megaquake chetaavni",
+  "id": "world-20261219-0622-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Associated Press",
+   "Jiji Press"
+  ],
+  "published_ist": "2026-12-19T00:04:04+05:30",
+  "source": "The Korea Times",
+  "source_url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido"
+ },
+ {
+  "category": "World",
+  "detail": "UnitedHealthcare CEO Brian Thompson ki hatya me federal saza mili; February me rajya hatya mukadma abhi baaki hai.",
+  "exam_angle": null,
+  "genuineness": "verified",
+  "headline": "Mangione ko 35 saal 5 mahine jail",
+  "id": "world-20261219-0622-04",
+  "image": "../images/world/world-20261219-0622-04.jpg",
+  "image_credit": "Channel News Asia",
+  "outlets": [
+   "Reuters",
+   "USA Today",
+   "New York Post"
+  ],
+  "published_ist": "2026-12-18T23:41:00+05:30",
+  "source": "Channel News Asia",
+  "source_url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111"
+ },
+ {
+  "category": "World",
+  "detail": "2024 Vina del Mar aag me 138 mare the; saat firefighters-forestry workers ko lambi saza mili.",
+  "exam_angle": "Chile; Vina del Mar; wildfire arson.",
+  "genuineness": "corroborated",
+  "headline": "Chile aag: 7 ko 38 saal tak jail",
+  "id": "world-20261219-0822-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "BBC News"
+  ],
+  "published_ist": "2026-12-19T06:13:17+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+ },
+ {
+  "category": "World",
+  "detail": "Trade deficit aur sena kharch par deal nahi hua to America ko jaana hoga, Trump ne Lee Jae Myung se mulaqaat me kaha.",
+  "exam_angle": "South Korea; US troops; Lee Jae Myung; trade deficit.",
+  "genuineness": "verified",
+  "headline": "Trump: South Korea se sena hata sakte",
+  "id": "world-20261219-0822-02",
+  "image": "../images/world/world-20261219-0822-02.jpg",
+  "image_credit": "The Korea Herald",
+  "outlets": [
+   "Reuters",
+   "Associated Press",
+   "The Korea Herald"
+  ],
+  "published_ist": "2026-12-19T04:11:55+05:30",
+  "source": "The Korea Herald",
+  "source_url": "https://m.koreaherald.com/article/10974551"
+ },
+ {
+  "category": "World",
+  "detail": "Supreme Court ne Quebec ka random traffic stop niyam radd kiya; court ne ise racial profiling aur adhikaar ullanghan maana.",
+  "exam_angle": "Canada; Supreme Court; Quebec; racial profiling; Charter.",
+  "genuineness": "verified",
+  "headline": "Canada: bina wajah police rok band",
+  "id": "world-20261219-0822-03",
+  "image": "../images/world/world-20261219-0822-03.jpg",
+  "image_credit": "Arab News",
+  "outlets": [
+   "Reuters",
+   "AFP",
+   "The Guardian"
+  ],
+  "published_ist": "2026-12-18T21:23:14+05:30",
+  "source": "Arab News",
+  "source_url": "https://www.arabnews.com/world/canadas-top-court-bans-random-traffic-stops-over-racial-profiling-3016984"
+ },
+ {
+  "category": "World",
+  "detail": "FAA ne partial radar outage par LAX-bound flights roki; kharabi ki wajah turant saaf nahi hui.",
+  "exam_angle": null,
+  "genuineness": "verified",
+  "headline": "Los Angeles airport par radar kharabi, ground stop",
+  "id": "world-20261219-0922-01",
+  "image": "../images/world/world-20261219-0922-01.jpg",
+  "image_credit": "New York Post",
+  "outlets": [
+   "Reuters",
+   "New York Post",
+   "ABC7 Los Angeles"
+  ],
+  "published_ist": "2026-12-19T08:04:38+05:30",
+  "source": "New York Post",
+  "source_url": "https://nypost.com/2026/12/18/us-news/lax-ground-stop-friday-evening-due-to-partial-radar-outage/"
+ },
+ {
+  "category": "World",
+  "detail": "Pyongyang me 2026 policy review aur 2027 disha, parmanu taakat badhane ke upaay par charcha hogi.",
+  "exam_angle": "North Korea; Workers' Party; Kim Jong Un; KCNA.",
+  "genuineness": "corroborated",
+  "headline": "Kim Jong Un ki party baithak shuru",
+  "id": "world-20261219-0922-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Yonhap"
+  ],
+  "published_ist": "2026-12-19T03:18:48+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/asia-pacific/north-korea-says-it-convened-key-party-plenary-meeting-2026-12-18/"
+ },
+ {
+  "category": "World",
+  "detail": "Baric ke Prva Iskra plant me 12 chain-reaction dhamaako ke baad 48 log malbe se bachaaye gaye.",
+  "exam_angle": "Serbia; Baric; Prva Iskra; Belgrade.",
+  "genuineness": "corroborated",
+  "headline": "Serbia visphot factory: marne wale 16",
+  "id": "world-20261219-0922-03",
+  "image": "../images/world/world-20261219-0922-03.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera"
+  ],
+  "published_ist": "2026-12-19T01:17:42+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people"
+ },
+ {
+  "category": "World",
+  "detail": "12 entities, 4 vyakti aur ek jahaaz nishaane par; Bharat samet saat desho ke network par karwai hui.",
+  "exam_angle": "Iran sanctions; Operation Economic Outcast; Executive Order 13846.",
+  "genuineness": "verified",
+  "headline": "America: Iran tel vyapaar par naye pratibandh",
+  "id": "world-20261219-0922-04",
+  "image": "../images/world/world-20261219-0922-04.jpg",
+  "image_credit": "The Hindu",
+  "outlets": [
+   "Reuters",
+   "The Hindu",
+   "US Department of State"
+  ],
+  "published_ist": "2026-12-18T23:34:11+05:30",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece"
+ },
+ {
+  "category": "World",
+  "detail": "Rubio ke faisle se green card bina wale Somali sharanarthiyon par removal proceedings shuru ho sakengi.",
+  "exam_angle": "Somalia; Marco Rubio; green card; refugee.",
+  "genuineness": "verified",
+  "headline": "America: 4,400 Somali sharanarthi nikaale jaayenge",
+  "id": "world-20261219-1022-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "CNN",
+   "Associated Press"
+  ],
+  "published_ist": "2026-12-19T09:18:00+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/"
+ },
+ {
+  "category": "World",
+  "detail": "Crimea-Russia pul par rail traffic kuch ghante ruka, baad me phir shuru hua; nuksaan saaf nahi.",
+  "exam_angle": "Kerch Bridge; Crimea; Ukraine; Russia.",
+  "genuineness": "corroborated",
+  "headline": "Ukraine drone hamla: Kerch pul phir band",
+  "id": "world-20261219-1022-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Channel NewsAsia",
+   "Al Jazeera"
+  ],
+  "published_ist": "2026-12-19T01:47:00+05:30",
+  "source": "Channel NewsAsia",
+  "source_url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281"
+ },
+ {
+  "category": "World",
+  "detail": "Libya se aayi dinghy chattanon se takraayi; 32 bachaaye gaye, 2 laapata hain.",
+  "exam_angle": "Lampedusa; Italy; Libya; Mediterranean migration.",
+  "genuineness": "verified",
+  "headline": "Lampedusa paas naav doobi, 15 mare",
+  "id": "world-20261219-1022-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "CNN",
+   "Dawn"
+  ],
+  "published_ist": "2026-12-18T20:25:45+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+ },
+ {
+  "category": "World",
+  "detail": "Huancavelica mein baarish ke baad mudslide se lagbhag 40 ghar tabah hue, 350 log shiviron mein hain.",
+  "exam_angle": "Peru; Andes; El Nino; Huancavelica.",
+  "genuineness": "verified",
+  "headline": "Peru bhooskhalan: 21 mare, 11 laapata",
+  "id": "world-20261219-1122-01",
+  "image": "../images/world/world-20261219-1122-01.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "Al Jazeera",
+   "Reuters",
+   "AFP"
+  ],
+  "published_ist": "2026-12-19T06:38:07+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+ },
+ {
+  "category": "World",
+  "detail": "Paanch saal ka bill Trump ke hastakshar ke liye gaya; khaadya sahayata badlav do saal tale.",
+  "exam_angle": "America; Senate; farm bill; SNAP.",
+  "genuineness": "verified",
+  "headline": "America Senate: farm bill 88-9 paas",
+  "id": "world-20261219-1122-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Economic Times",
+   "Reuters",
+   "Associated Press"
+  ],
+  "published_ist": "2026-12-18T22:34:23+05:30",
+  "source": "Economic Times",
+  "source_url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-passes-farm-bill-88-9-donald-trump-hails-strong-bipartisan-victory-set-to-sign/articleshow/136859073.cms"
+ },
+ {
+  "category": "World",
+  "detail": "11 sansthaon aur 5 vyaktiyon par vitt, nirman aur urja kshetra ko lekar pratibandh lage.",
+  "exam_angle": "Cuba; America; sanctions; Havin Bank.",
+  "genuineness": "verified",
+  "headline": "America: Cuba par naye pratibandh lage",
+  "id": "world-20261219-1122-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "US State Department",
+   "Central Florida Herald"
+  ],
+  "published_ist": "2026-12-18T19:47:00+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
+ },
+ {
+  "category": "World",
+  "detail": "Cabinet ne paanch saal mein 66.3 trillion yen raksha kharch wali nayi suraksha ranneeti manzoor ki.",
+  "exam_angle": "Japan; Sanae Takaichi; defence spending; China.",
+  "genuineness": "verified",
+  "headline": "Japan: $410 arab raksha kharch yojna",
+  "id": "world-20261219-1122-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "New Indian Express",
+   "Al Jazeera",
+   "Asahi Shimbun"
+  ],
+  "published_ist": "2026-12-18T13:37:00+05:30",
+  "source": "New Indian Express",
+  "source_url": "https://www.newindianexpress.com/world/2026/Dec/18/japan-adopts-security-strategy-calling-for-record-spending-and-more-military-buildup"
+ },
+ {
+  "category": "World",
+  "detail": "Christmas shopping ke aakhiri weekend par shehar-kendra aur mall ke paas pradarshan par rok lagi hai.",
+  "exam_angle": "France; Yellow Vests; Laurent Nunez; Paris.",
+  "genuineness": "corroborated",
+  "headline": "France virodh: 70,000 suraksha karmi tainaat",
+  "id": "world-20261219-1222-01",
+  "image": "../images/world/world-20261219-1222-01.jpg",
+  "image_credit": "The Economic Times",
+  "outlets": [
+   "Reuters",
+   "AFP"
+  ],
+  "published_ist": "2026-12-19T09:35:37+05:30",
+  "source": "The Economic Times",
+  "source_url": "https://economictimes.indiatimes.com/news/international/world-news/france-deploys-70000-officers-as-fresh-protests-raise-fears-of-christmas-shopping-disruption/articleshow/136868332.cms"
+ },
+ {
+  "category": "World",
+  "detail": "Congress ki manzoori bypass karke sauda aage badha; kul 13 saudon mein 4 deshon ko $7.75 arab ke hathiyaar hain.",
+  "exam_angle": "Israel; arms sale; Jeanne Shaheen; Gadi Eisenkot.",
+  "genuineness": "verified",
+  "headline": "America: Israel ko $6 arab hathiyaar manzoor",
+  "id": "world-20261219-1222-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "AFP",
+   "The New York Times",
+   "US Department of State"
+  ],
+  "published_ist": "2026-12-19T09:07:00+05:30",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece"
+ },
+ {
+  "category": "World",
+  "detail": "Guterres ka karyakaal 31 December khatm; Catherine Pollard do mahine ke caretaker ke liye aage ki gayi hain.",
+  "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Antonio Guterres; Security Council.",
+  "genuineness": "verified",
+  "headline": "UN mahasachiv na mila, caretaker aayega",
+  "id": "world-20261219-1222-03",
+  "image": "../images/world/world-20261219-1222-03.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "Al Jazeera",
+   "Reuters",
+   "Associated Press"
+  ],
+  "published_ist": "2026-12-19T08:58:14+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+ },
+ {
+  "category": "World",
+  "detail": "Megaspeed Indonesia samet sansthaon par unnat chip tak pahunch ki rok lagi, China diversion ki chinta hai.",
+  "exam_angle": "Entity List; Bureau of Industry and Security; Megaspeed; Nvidia; export controls.",
+  "genuineness": "verified",
+  "headline": "America blacklist mein 47 nayi sansthaayein",
+  "id": "world-20261219-1222-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "Reuters",
+   "Bloomberg"
+  ],
+  "published_ist": "2026-12-19T02:23:31+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+ },
+ {
+  "category": "World",
+  "detail": "Ukraine ke poorva sena pramukh ka isteefa Zelensky ki manzoori ke baad hi laagu hoga.",
+  "exam_angle": "Ukraine; Valerii Zaluzhnyi; Volodymyr Zelensky; United Kingdom.",
+  "genuineness": "verified",
+  "headline": "Zaluzhnyi ka rajdoot pad se isteefa",
+  "id": "world-20261219-1222-05",
+  "image": "../images/world/world-20261219-1222-05.jpg",
+  "image_credit": "Kyiv Independent",
+  "outlets": [
+   "Kyiv Independent",
+   "Reuters",
+   "AFP"
+  ],
+  "published_ist": "2026-12-18T23:37:00+05:30",
+  "source": "Kyiv Independent",
+  "source_url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
+ },
+ {
+  "category": "World",
+  "detail": "Harbin adhikaariyon ko kendra ne bulaya; The Paper ke anusaar 917.4 tonne maans bheja gaya tha.",
+  "exam_angle": "China; Harbin; Heilongjiang; food safety.",
+  "genuineness": "verified",
+  "headline": "China: bimaar suar maans jaanch tez",
+  "id": "world-20261219-1322-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Xinhua",
+   "The Straits Times"
+  ],
+  "published_ist": "2026-12-19T11:47:27+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/markets/commodities/china-summons-city-officials-over-alleged-sale-sick-pig-meat-2026-12-19/"
+ },
+ {
+  "category": "World",
+  "detail": "Yotpo platform se naam, email aur order jaankari nikli; password ya payment data surakshit bataya gaya.",
+  "exam_angle": "Australia; Kmart; Yotpo; cyberattack.",
+  "genuineness": "corroborated",
+  "headline": "Australia Kmart cyber hamla, graahak data leak",
+  "id": "world-20261219-1322-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "news.com.au"
+  ],
+  "published_ist": "2026-12-19T08:36:00+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/"
+ },
+ {
+  "category": "World",
+  "detail": "Ab chhah cluster, 33 chapter par baatcheet hogi; sadasyata ke liye sudhaar aur benchmark baaki hain.",
+  "exam_angle": "EU enlargement; Ukraine; Moldova; Marta Kos.",
+  "genuineness": "verified",
+  "headline": "EU: Ukraine-Moldova ke saare cluster khule",
+  "id": "world-20261219-1322-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "The Hindu",
+   "European Western Balkans",
+   "Kyiv Independent"
+  ],
+  "published_ist": "2026-12-18T22:26:00+05:30",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece"
+ },
+ {
+  "category": "World",
+  "detail": "Teen alag viraam ki jagah ek lamba viraam America ko sujhaya; Russia se sakaratmak sanket nahi mila.",
+  "exam_angle": "Ukraine; Russia; Zelensky; Steve Witkoff.",
+  "genuineness": "verified",
+  "headline": "Zelensky: 24 Dec-8 Jan lagataar yuddhviraam prastaav",
+  "id": "world-20261219-1322-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Ukrinform",
+   "NHK",
+   "Hromadske"
+  ],
+  "published_ist": "2026-12-18T21:51:00+05:30",
+  "source": "Ukrinform",
+  "source_url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html"
+ },
+ {
+  "category": "World",
+  "detail": "Bundesrat mein 12 rajyon ne samarthan kiya; report 1 Nov 2027 tak aayegi, pratibandh abhi shuru nahi.",
+  "exam_angle": "Germany; AfD; Bundesrat; Article 21 Basic Law.",
+  "genuineness": "verified",
+  "headline": "Germany: AfD pratibandh jaanch samiti bane",
+  "id": "world-20261219-1322-05",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Bluewin",
+   "The Week",
+   "Le Temps"
+  ],
+  "published_ist": "2026-12-18T17:48:10+05:30",
+  "source": "Bluewin",
+  "source_url": "https://www.bluewin.ch/en/news/germany-bundesrat-decides-to-review-a-motion-to-ban-the-afd-li.3719205"
+ },
+ {
+  "category": "World",
+  "detail": "Russia ke anusaar 180 Ukrainian drone giraaye gaye; Krasnodar mein ek enterprise mein aag lagi.",
+  "exam_angle": "Russia-Ukraine war; Rostov; Krasnodar.",
+  "genuineness": "verified",
+  "headline": "Rostov drone hamla: 3 ghayal, 350 nikale",
+  "id": "world-20261219-1422-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "AzerNews",
+   "Zamin.uz"
+  ],
+  "published_ist": "2026-12-19T13:53:00+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/"
+ },
+ {
+  "category": "World",
+  "detail": "PM Ramgoolam ke anusaar do mahine mein samadhaan hoga; Diego Garcia base 99 saal lease par rahega.",
+  "exam_angle": "Chagos Islands; Diego Garcia; Mauritius; Indian Ocean.",
+  "genuineness": "verified",
+  "headline": "Chagos: Mauritius-Britain roadmap par sahmat",
+  "id": "world-20261219-1422-02",
+  "image": "../images/world/world-20261219-1422-02.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "Reuters",
+   "Al Jazeera",
+   "South China Morning Post"
+  ],
+  "published_ist": "2026-12-19T00:20:52+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm"
+ },
+ {
+  "category": "World",
+  "detail": "UNICEF ke anusaar funding kami se 1.5 lakh se zyada bachche ilaaj se chook sakte hain.",
+  "exam_angle": "UNICEF; Afghanistan; malnutrition.",
+  "genuineness": "verified",
+  "headline": "Afghanistan: 300 poshan kendra band",
+  "id": "world-20261219-1422-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "UN News",
+   "Khaama Press",
+   "ReliefWeb"
+  ],
+  "published_ist": "2026-12-18T21:44:46+05:30",
+  "source": "UN News",
+  "source_url": "https://news.un.org/en/story/2026/12/1169027"
+ },
+ {
+  "category": "World",
+  "detail": "13,000 se zyada sankramit aur 6,600 se zyada maut; swasthya kendron par 130 se zyada hamle hue.",
+  "exam_angle": "WHO; Ebola; DR Congo; Bundibugyo virus.",
+  "genuineness": "verified",
+  "headline": "Congo Ebola: WHO ne yuddhviraam maanga",
+  "id": "world-20261219-1422-04",
+  "image": "../images/world/world-20261219-1422-04.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "Al Jazeera",
+   "Anadolu Agency",
+   "The Hindu"
+  ],
+  "published_ist": "2026-12-18T21:03:47+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+ },
+ {
+  "category": "World",
+  "detail": "El Niño sookhe mein 44 jal sroton mein 29 critical hain; aapda sthiti 16 January tak badhaayi gayi.",
+  "exam_angle": "El Niño; Fiji; Pacific islands; drought.",
+  "genuineness": "verified",
+  "headline": "Fiji: sookhe par aapda 30 din badhi",
+  "id": "world-20261219-1522-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "AFP",
+   "The Fiji Times",
+   "Fiji Sun"
+  ],
+  "published_ist": "2026-12-19T11:25:00+05:30",
+  "source": "The Business Standard",
+  "source_url": "https://www.tbsnews.net/world/drought-hit-fiji-extends-state-disaster-30-days-1637091"
+ },
+ {
+  "category": "World",
+  "detail": "Gannon Van Dyke wire fraud mein doshi, chaar anya aaropon se bari; sazaa 25 June ko sunaayi jaayegi.",
+  "exam_angle": "Prediction markets; insider trading; Venezuela.",
+  "genuineness": "verified",
+  "headline": "Maduro bet par sainik doshi, $400,000 kamaaye",
+  "id": "world-20261219-1522-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "CNN",
+   "Reuters",
+   "Associated Press"
+  ],
+  "published_ist": "2026-12-19T07:01:00+05:30",
+  "source": "The Times of India",
+  "source_url": "https://timesofindia.indiatimes.com/world/us/us-soldier-who-helped-capture-maduro-convicted-over-400000-polymarket-bets/articleshow/136866598.cms"
+ },
+ {
+  "category": "World",
+  "detail": "Lecornu sarkaar chaar antim avishvaas prastaav jeeti; ghaata 2027 mein GDP ka 5.0% rakhne ka lakshya hai.",
+  "exam_angle": "France; Article 49.3; fiscal deficit.",
+  "genuineness": "corroborated",
+  "headline": "France: 2027 budget paas, sarkaar bachi",
+  "id": "world-20261219-1522-03",
+  "image": "../images/world/world-20261219-1522-03.jpg",
+  "image_credit": "The Straits Times",
+  "outlets": [
+   "Reuters",
+   "Xinhua"
+  ],
+  "published_ist": "2026-12-19T01:53:00+05:30",
+  "source": "The Straits Times",
+  "source_url": "https://www.straitstimes.com/world/europe/france-passes-2027-budget-macrons-last-ahead-of-presidential-vote"
+ },
+ {
+  "category": "World",
+  "detail": "Berlin mein Hormuz, Bab al-Mandab aur Black Sea mein surakshit aavaajaahi ki maang uthi.",
+  "exam_angle": "Strait of Hormuz; Bab al-Mandab; Black Sea; freedom of navigation.",
+  "genuineness": "verified",
+  "headline": "8 desh: jahazon par hamle band karo",
+  "id": "world-20261219-1522-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Associated Press",
+   "Arab News"
+  ],
+  "published_ist": "2026-12-19T01:09:34+05:30",
+  "source": "Arab News",
+  "source_url": "https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963"
+ },
+ {
+  "category": "World",
+  "detail": "Maghazi camp mein subah se pehle hamle mein 43 saal ki maa aur 14 saal ki beti mari; kai ghayal Al-Aqsa hospital le jaaye gaye.",
+  "exam_angle": "Gaza; Maghazi; Al-Aqsa Hospital; ceasefire.",
+  "genuineness": "verified",
+  "headline": "Gaza hamla: maa-beti ki maut",
+  "id": "world-20261219-1622-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "Associated Press",
+   "Anadolu Agency"
+  ],
+  "published_ist": "2026-12-19T16:05:14+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+ },
+ {
+  "category": "World",
+  "detail": "Dalai Lama se prerit poshaak par reported vivaad ke beech advance screening radd hui; 31 December release par sthiti saaf nahi.",
+  "exam_angle": "China; Dalai Lama; Tibet; Dune: Part Three.",
+  "genuineness": "verified",
+  "headline": "China: Dune 3 premiere radd",
+  "id": "world-20261219-1622-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "CNN",
+   "AFP"
+  ],
+  "published_ist": "2026-12-19T13:29:00+05:30",
+  "source": "Philstar",
+  "source_url": "https://www.philstar.com/entertainment/movies/2026/12/19/2577897/china-pulls-dune-screenings-reported-dalai-lama-furore"
+ },
+ {
+  "category": "World",
+  "detail": "Mar-a-Lago mein Trump ne kaha mulaqaat agle saal tay hogi; tareekh aur jagah abhi nahi batayi.",
+  "exam_angle": "North Korea; Kim Jong Un; Mar-a-Lago; South Korea.",
+  "genuineness": "verified",
+  "headline": "Trump: 2027 mein Kim se mulaqaat",
+  "id": "world-20261219-1622-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Nikkei Asia",
+   "Yonhap News Agency",
+   "Reuters"
+  ],
+  "published_ist": "2026-12-19T12:55:00+05:30",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece"
+ },
+ {
+  "category": "World",
+  "detail": "Ebola se ladne ke liye atirikt sahayta bhi mili; Bundibugyo prakop mein 6,000 se zyada mautein ho chuki hain.",
+  "exam_angle": "IMF; DR Congo; Ebola; Bundibugyo; SDR.",
+  "genuineness": "verified",
+  "headline": "IMF: Congo ko $755 million manzoor",
+  "id": "world-20261219-1622-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Anadolu Agency",
+   "CGTN"
+  ],
+  "published_ist": "2026-12-19T04:44:32+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/"
+ },
+ {
+  "category": "World",
+  "detail": "Pehle 15 laashen mili theen aur 32 bache the; nayi laashon mein ek bachcha hai, naav se sambandh ki pushti baaki hai.",
+  "exam_angle": null,
+  "genuineness": "corroborated",
+  "headline": "Lampedusa: 2 aur laashen mili, pushti baaki",
+  "id": "world-20261219-1722-01",
+  "image": "../images/world/world-20261219-1722-01.jpg",
+  "image_credit": "Daily Sabah",
+  "outlets": [
+   "Reuters",
+   "Daily Sabah"
+  ],
+  "published_ist": "2026-12-19T16:24:00+05:30",
+  "source": "Daily Sabah",
+  "source_url": "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck"
+ },
+ {
+  "category": "World",
+  "detail": "Ramallah, Nablus, Qalqilya, Salfit aur Tubas mein aavaajaahi roki gayi; sena ne suraksha khatre ka hawala diya.",
+  "exam_angle": null,
+  "genuineness": "verified",
+  "headline": "West Bank: Israel ne 50+ checkpoint band kiye",
+  "id": "world-20261219-1722-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "Anadolu Agency",
+   "Wafa"
+  ],
+  "published_ist": "2026-12-19T14:01:49+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+ },
+ {
+  "category": "World",
+  "detail": "Jaipur baithak mein Iran ne paanch prastaav rakhe; vishesh tantra, banking sahyog aur rashtriya mudraon ka upyog shamil hai.",
+  "exam_angle": "BRICS; Jaipur; Iran; unilateral sanctions.",
+  "genuineness": "verified",
+  "headline": "Iran: BRICS pratibandhon par kadam uthaye",
+  "id": "world-20261219-1722-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "IRNA",
+   "Mehr News Agency",
+   "Press TV"
+  ],
+  "published_ist": "2026-12-19T13:45:36+05:30",
+  "source": "IRNA",
+  "source_url": "https://en.irna.ir/news/86353916/Iran-urges-BRICS-to-take-practical-action-against-unilateral"
+ },
+ {
+  "category": "World",
+  "detail": "American judge ne kaha ki Homeland Security ko videsh mein detention kendra chalane ka adhikaar nahi hai.",
+  "exam_angle": null,
+  "genuineness": "verified",
+  "headline": "Guantanamo mein pravasi detention par rok",
+  "id": "world-20261219-1722-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "Reuters",
+   "Anadolu Agency"
+  ],
+  "published_ist": "2026-12-19T10:24:24+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+ },
+ {
+  "category": "World",
+  "detail": "Damascus mein dono videsh mantriyon ne 4 Nepali UNDOF sainikon ki maut par UN ki swatantra jaanch maangi.",
+  "exam_angle": "UNDOF; Golan Heights buffer zone; UN shanti sena.",
+  "genuineness": "verified",
+  "headline": "Nepal-Syria: shanti sainikon par jawabdehi maangi",
+  "id": "world-20261219-1822-01",
+  "image": "../images/world/world-20261219-1822-01.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "Al Jazeera",
+   "Arab News",
+   "Xinhua"
+  ],
+  "published_ist": "2026-12-19T17:57:30+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
+ },
+ {
+  "category": "World",
+  "detail": "UAE, Bahrain samet kai deshon ne Saudi ke Al Madaya station par hamle ki ninda ki; koi ghayal nahi, teen din mein dusra hamla.",
+  "exam_angle": "Yemen grih yuddh; Saudi-Houthi takraav; Laal Saagar kshetra.",
+  "genuineness": "verified",
+  "headline": "Jazan bijli station par Houthi hamla, ninda",
+  "id": "world-20261219-1822-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Gulf News",
+   "Khaleej Times",
+   "Arab News"
+  ],
+  "published_ist": "2026-12-19T17:35:20+05:30",
+  "source": "Gulf News",
+  "source_url": "https://gulfnews.com/uae/government/uae-strongly-condemns-houthi-attack-on-saudi-power-station-in-jazan-1.500789695"
+ },
+ {
+  "category": "World",
+  "detail": "Aldi ke aantarik aur supplier system prabhavit hue; company ne kaha graahak data aur supply chain surakshit hai.",
+  "exam_angle": null,
+  "genuineness": "verified",
+  "headline": "Australia: Aldi par cyber hamla, data surakshit",
+  "id": "world-20261219-1822-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Channel NewsAsia",
+   "The Economic Times"
+  ],
+  "published_ist": "2026-12-19T15:45:42+05:30",
+  "source": "The Economic Times",
+  "source_url": "https://economictimes.indiatimes.com/news/international/world-news/australian-retailers-kmart-aldi-disclose-cyberattacks/articleshow/136873814.cms"
+ },
+ {
+  "category": "World",
+  "detail": "IRGC ne kaha bina-ijazat raaste par mine se takraakar tanker jale; AFP jaanch mein mine ke saboot nahi mile.",
+  "exam_angle": "Strait of Hormuz; vaishvik tel aapoorti; samudri suraksha.",
+  "genuineness": "verified",
+  "headline": "Hormuz: Iran ka daawa, 2 tanker jale",
+  "id": "world-20261219-1822-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Al Jazeera",
+   "Anadolu Agency",
+   "Xinhua"
+  ],
+  "published_ist": "2026-12-19T13:08:00+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5259377"
+ },
+ {
+  "category": "World",
+  "detail": "16 Dec ke patra ke mutaabiq CEO Jensen Huang ki vaapsi se pehle board ko kaha gaya ve rashtriya suraksha ke liye khatra nahi.",
+  "exam_angle": "AI chip; export control; America-China takneek takraav.",
+  "genuineness": "verified",
+  "headline": "Nvidia board ne suraksha adhikariyon se salah li",
+  "id": "world-20261219-1822-05",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "CNN",
+   "The New York Times"
+  ],
+  "published_ist": "2026-12-19T10:50:00+05:30",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/sci-tech/technology/nvidia-board-consulted-us-national-security-officials-before-jensen-huangs-return/article71833963.ece"
+ },
+ {
+  "category": "World",
+  "detail": "Rashtrapati Dan ne kaha 3 jahaazon par drone Crimea se aaye, malbe se vaigyanik saboot mila; ek captain laapata hai.",
+  "exam_angle": "Black Sea; NATO; Sulina Canal; Ukraine anaaj niryat.",
+  "genuineness": "verified",
+  "headline": "Romania: jahaaz hamle ke peeche Russia",
+  "id": "world-20261219-1922-01",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Arab News",
+   "SeeNews"
+  ],
+  "published_ist": "2026-12-19T19:07:24+05:30",
+  "source": "Arab News",
+  "source_url": "https://www.arabnews.com/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships-3017074"
+ },
+ {
+  "category": "World",
+  "detail": "Houthiyon ne Saudi ke Jazan kshetra mein 3 bijli stationon par hamle ka daawa kiya; Saudi ki pushti abhi nahi hui.",
+  "exam_angle": "Houthi; Saudi Arabia; Jazan; Lal Sagar kshetra.",
+  "genuineness": "corroborated",
+  "headline": "Houthi daawa: Jazan mein 3 bijli station",
+  "id": "world-20261219-1922-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Xinhua"
+  ],
+  "published_ist": "2026-12-19T19:00:00+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
+ },
+ {
+  "category": "World",
+  "detail": "38 deshon wala World AI Cooperation Organization aadhikarik roop se chalu hua; Wang Yi ne sadasyon ke liye 6 upaay rakhe.",
+  "exam_angle": "WAICO; AI governance; Shanghai; Global South.",
+  "genuineness": "verified",
+  "headline": "Shanghai mein WAICO ka kaam shuru",
+  "id": "world-20261219-1922-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Channel NewsAsia",
+   "Xinhua",
+   "Lianhe Zaobao"
+  ],
+  "published_ist": "2026-12-19T18:21:00+05:30",
+  "source": "Channel NewsAsia",
+  "source_url": "https://www.channelnewsasia.com/watch/global-ai-cooperation-china-led-waico-officially-begins-operations-in-shanghai-6727091"
+ },
+ {
+  "category": "World",
+  "detail": "San Vicente aur Manta mein El Nino baadh se 11 maut hui; 29 August se Ecuador mein 74 El Nino mautein ho chuki hain.",
+  "exam_angle": "El Nino; WMO; Ecuador; baadh aapda prabandhan.",
+  "genuineness": "corroborated",
+  "headline": "Ecuador baadh: 11 mare, 12 laapata",
+  "id": "world-20261219-1922-04",
+  "image": "../images/world/world-20261219-1922-04.jpg",
+  "image_credit": "Al Jazeera",
+  "outlets": [
+   "AFP",
+   "Xinhua"
+  ],
+  "published_ist": "2026-12-19T15:47:20+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+ },
+ {
+  "category": "World",
+  "detail": "3 saal interpretability team chalaane wale Nanda ne kaha AI itni tez hai ki safety samay par sulajhna mushkil hai.",
+  "exam_angle": "AI safety; interpretability; Google DeepMind; METR.",
+  "genuineness": "verified",
+  "headline": "DeepMind ke Neel Nanda ne isteefa diya",
+  "id": "world-20261219-1922-05",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Press Trust of India",
+   "The Economic Times",
+   "New Indian Express"
+  ],
+  "published_ist": "2026-12-19T15:43:00+05:30",
+  "source": "Deccan Herald",
+  "source_url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433"
+ },
+ {
+  "id": "world-20261219-2022-01",
+  "published_ist": "2026-12-19T19:00:00+05:30",
+  "headline": "Taiwan: America blacklist firms ki jaanch",
+  "detail": "America ki suchi mein aayi 10 Taiwan companiyon ke export record ki jaanch aur daura hoga, chip taskari rokna maksad hai.",
+  "category": "World",
+  "exam_angle": "Taiwan; America Entity List; semiconductor export control; China.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "Taiwan News"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261219-2022-02",
+  "published_ist": "2026-12-19T18:12:51+05:30",
+  "headline": "Lithuania: cigarette balloon Ryanair se takraaya",
+  "detail": "Kaunas airport par 3,000 packet taskari cigarette wale balloon khade jahaaz se takraaye; nuksaan nahi, ek udaan deri se utri.",
+  "category": "World",
+  "exam_angle": "Lithuania; Belarus seema; Kaunas airport; hybrid khatra.",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/cigarette-smuggling-balloons-strike-parked-ryanair-jet-lithuania-2026-12-19/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "LRT"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261219-2122-01",
+  "published_ist": "2026-12-19T20:30:00+05:30",
+  "headline": "Costa Rica: cocaine network saragana America bheja",
+  "detail": "Guobin Tam Zhang ko America pratyarpit kiya gaya; Mexican cartel se jude cocaine aur money-laundering network ka aarop hai.",
+  "category": "World",
+  "exam_angle": null,
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/americas/costa-rica-extradites-suspected-drug-trafficking-ringleader-us-2026-12-19/",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Reuters",
+   "Costa Rica Update"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261219-2122-02",
+  "published_ist": "2026-12-19T20:10:00+05:30",
+  "headline": "Hormuz: mausam ke kaaran jahaz band Ravivaar tak",
+  "detail": "Tez hawa aur toofani samundar ke kaaran Iran ne Ravivaar subah tak Hormuz mein sabhi jahazon ki aavaajaahi roki.",
+  "category": "World",
+  "exam_angle": "Strait of Hormuz; Iran; vaishvik tel aapoorti.",
+  "source": "Anadolu Agency",
+  "source_url": "https://www.aa.com.tr/en/middle-east/iran-temporarily-closes-strait-of-hormuz-to-maritime-traffic-over-severe-weather/4164637",
+  "genuineness": "corroborated",
+  "outlets": [
+   "Anadolu Agency",
+   "Reuters"
+  ],
+  "image": null,
+  "image_credit": null
+ },
+ {
+  "id": "world-20261219-2122-03",
+  "published_ist": "2026-12-19T19:37:16+05:30",
+  "headline": "Sanaa hamla: Houthi daawa, 7 mare",
+  "detail": "Houthi media ne Saudi hawai hamle mein 2 mahilaon samet 7 maut aur 20 ghayal ka praarambhik aankda diya.",
+  "category": "World",
+  "exam_angle": "Yemen grih yuddh; Houthi; Saudi Arabia.",
+  "source": "Dawn",
+  "source_url": "https://www.dawn.com/news/2052365/yemens-houthis-say-saudi-strikes-kill-seven-in-sanaa",
+  "genuineness": "verified",
+  "outlets": [
+   "AFP",
+   "AP",
+   "Xinhua"
+  ],
+  "image": null,
+  "image_credit": null
+ }
 ]
