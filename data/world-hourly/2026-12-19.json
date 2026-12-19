@@ -566,5 +566,76 @@
     "published_ist": "2026-12-18T21:03:47+05:30",
     "source": "Al Jazeera",
     "source_url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+  },
+  {
+    "id": "world-20261219-1522-01",
+    "published_ist": "2026-12-19T11:25:00+05:30",
+    "headline": "Fiji: sookhe par aapda 30 din badhi",
+    "detail": "El Niño sookhe mein 44 jal sroton mein 29 critical hain; aapda sthiti 16 January tak badhaayi gayi.",
+    "category": "World",
+    "exam_angle": "El Niño; Fiji; Pacific islands; drought.",
+    "source": "The Business Standard",
+    "source_url": "https://www.tbsnews.net/world/drought-hit-fiji-extends-state-disaster-30-days-1637091",
+    "genuineness": "verified",
+    "outlets": [
+      "AFP",
+      "The Fiji Times",
+      "Fiji Sun"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261219-1522-02",
+    "published_ist": "2026-12-19T07:01:00+05:30",
+    "headline": "Maduro bet par sainik doshi, $400,000 kamaaye",
+    "detail": "Gannon Van Dyke wire fraud mein doshi, chaar anya aaropon se bari; sazaa 25 June ko sunaayi jaayegi.",
+    "category": "World",
+    "exam_angle": "Prediction markets; insider trading; Venezuela.",
+    "source": "The Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/world/us/us-soldier-who-helped-capture-maduro-convicted-over-400000-polymarket-bets/articleshow/136866598.cms",
+    "genuineness": "verified",
+    "outlets": [
+      "CNN",
+      "Reuters",
+      "Associated Press"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261219-1522-03",
+    "published_ist": "2026-12-19T01:53:00+05:30",
+    "headline": "France: 2027 budget paas, sarkaar bachi",
+    "detail": "Lecornu sarkaar chaar antim avishvaas prastaav jeeti; ghaata 2027 mein GDP ka 5.0% rakhne ka lakshya hai.",
+    "category": "World",
+    "exam_angle": "France; Article 49.3; fiscal deficit.",
+    "source": "The Straits Times",
+    "source_url": "https://www.straitstimes.com/world/europe/france-passes-2027-budget-macrons-last-ahead-of-presidential-vote",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Xinhua"
+    ],
+    "image": "../images/world/world-20261219-1522-03.jpg",
+    "image_credit": "The Straits Times"
+  },
+  {
+    "id": "world-20261219-1522-04",
+    "published_ist": "2026-12-19T01:09:34+05:30",
+    "headline": "8 desh: jahazon par hamle band karo",
+    "detail": "Berlin mein Hormuz, Bab al-Mandab aur Black Sea mein surakshit aavaajaahi ki maang uthi.",
+    "category": "World",
+    "exam_angle": "Strait of Hormuz; Bab al-Mandab; Black Sea; freedom of navigation.",
+    "source": "Arab News",
+    "source_url": "https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Associated Press",
+      "Arab News"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
