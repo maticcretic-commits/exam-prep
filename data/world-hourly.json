@@ -36,6 +36,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-2022-01",
+      "published_ist": "2026-12-19T19:00:00+05:30",
+      "headline": "Taiwan: America blacklist firms ki jaanch",
+      "detail": "America ki suchi mein aayi 10 Taiwan companiyon ke export record ki jaanch aur daura hoga, chip taskari rokna maksad hai.",
+      "category": "World",
+      "exam_angle": "Taiwan; America Entity List; semiconductor export control; China.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Taiwan News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1922-03",
       "published_ist": "2026-12-19T18:21:00+05:30",
       "headline": "Shanghai mein WAICO ka kaam shuru",
@@ -49,6 +66,23 @@
         "Channel NewsAsia",
         "Xinhua",
         "Lianhe Zaobao"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-2022-02",
+      "published_ist": "2026-12-19T18:12:51+05:30",
+      "headline": "Lithuania: cigarette balloon Ryanair se takraaya",
+      "detail": "Kaunas airport par 3,000 packet taskari cigarette wale balloon khade jahaaz se takraaye; nuksaan nahi, ek udaan deri se utri.",
+      "category": "World",
+      "exam_angle": "Lithuania; Belarus seema; Kaunas airport; hybrid khatra.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/cigarette-smuggling-balloons-strike-parked-ryanair-jet-lithuania-2026-12-19/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "LRT"
       ],
       "image": null,
       "image_credit": null
@@ -391,43 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-1222-02",
-      "published_ist": "2026-12-19T09:07:00+05:30",
-      "headline": "America: Israel ko $6 arab hathiyaar manzoor",
-      "detail": "Congress ki manzoori bypass karke sauda aage badha; kul 13 saudon mein 4 deshon ko $7.75 arab ke hathiyaar hain.",
-      "category": "World",
-      "exam_angle": "Israel; arms sale; Jeanne Shaheen; Gadi Eisenkot.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "The New York Times",
-        "US Department of State"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-1222-03",
-      "published_ist": "2026-12-19T08:58:14+05:30",
-      "headline": "UN mahasachiv na mila, caretaker aayega",
-      "detail": "Guterres ka karyakaal 31 December khatm; Catherine Pollard do mahine ke caretaker ke liye aage ki gayi hain.",
-      "category": "World",
-      "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Antonio Guterres; Security Council.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Associated Press"
-      ],
-      "image": "../images/world/world-20261219-1222-03.jpg",
-      "image_credit": "Al Jazeera"
     }
   ],
-  "updated_ist": "2026-12-19T19:25:33+05:30"
+  "updated_ist": "2026-12-19T20:24:01+05:30"
 }
