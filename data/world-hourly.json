@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "world-20261219-0822-01",
+   "published_ist": "2026-12-19T06:13:17+05:30",
+   "headline": "Chile aag: 7 ko 38 saal tak jail",
+   "detail": "2024 Vina del Mar aag me 138 mare the; saat firefighters-forestry workers ko lambi saza mili.",
+   "category": "World",
+   "exam_angle": "Chile; Vina del Mar; wildfire arson.",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson",
+   "genuineness": "corroborated",
+   "outlets": [
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "world-20261219-0822-02",
+   "published_ist": "2026-12-19T04:11:55+05:30",
+   "headline": "Trump: South Korea se sena hata sakte",
+   "detail": "Trade deficit aur sena kharch par deal nahi hua to America ko jaana hoga, Trump ne Lee Jae Myung se mulaqaat me kaha.",
+   "category": "World",
+   "exam_angle": "South Korea; US troops; Lee Jae Myung; trade deficit.",
+   "source": "The Korea Herald",
+   "source_url": "https://m.koreaherald.com/article/10974551",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "The Korea Herald"
+   ],
+   "image": "../images/world/world-20261219-0822-02.jpg",
+   "image_credit": "The Korea Herald"
+  },
+  {
    "id": "world-20261219-0622-01",
    "published_ist": "2026-12-19T02:43:36+05:30",
    "headline": "UNIFIL vaapsi prastaav paas, mandate 31 Dec khatm",
@@ -86,6 +121,24 @@
    ],
    "image": null,
    "image_credit": null
+  },
+  {
+   "id": "world-20261219-0822-03",
+   "published_ist": "2026-12-18T21:23:14+05:30",
+   "headline": "Canada: bina wajah police rok band",
+   "detail": "Supreme Court ne Quebec ka random traffic stop niyam radd kiya; court ne ise racial profiling aur adhikaar ullanghan maana.",
+   "category": "World",
+   "exam_angle": "Canada; Supreme Court; Quebec; racial profiling; Charter.",
+   "source": "Arab News",
+   "source_url": "https://www.arabnews.com/world/canadas-top-court-bans-random-traffic-stops-over-racial-profiling-3016984",
+   "genuineness": "verified",
+   "outlets": [
+    "Reuters",
+    "AFP",
+    "The Guardian"
+   ],
+   "image": "../images/world/world-20261219-0822-03.jpg",
+   "image_credit": "Arab News"
   },
   {
    "id": "world-20261218-2222-02",
@@ -369,59 +422,7 @@
    ],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "world-20261218-1622-02",
-   "published_ist": "2026-12-18T14:42:27+05:30",
-   "headline": "Ukraine hamle: Luhansk-Zaporizhzhia me 4 mare",
-   "detail": "Moscow-niyukt rajyapalon ke anusaar Ukraine ke kai hamlo me 4 log mare aur 11 ghayal hue; Luhansk me rush hour me minibus nishana bani.",
-   "category": "World",
-   "exam_angle": "Russia-Ukraine yuddh; Luhansk; Zaporizhzhia.",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/ukrainian-attacks-kill-four-russian-controlled-luhansk-zaporizhzhia-regions-2026-12-18/",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Reuters",
-    "Al Jazeera"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-1922-03",
-   "published_ist": "2026-12-18T14:31:00+05:30",
-   "headline": "Eisenkot: Israel sena Gaza me lambe samay rahegi",
-   "detail": "PM Gadi Eisenkot ne Hamas ko 18 mahine me nihattha karne ka sankalp dohraaya aur kaha sena Yellow Line se peeche nahi hategi.",
-   "category": "World",
-   "exam_angle": "Israel; Gadi Eisenkot; Gaza; Hamas.",
-   "source": "Haaretz",
-   "source_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/eisenkot-vows-to-disarm-hamas-within-18-months-condemns-violence-against-arabs/000001a2-8918-deb3-adbe-cddd2e840000",
-   "genuineness": "verified",
-   "outlets": [
-    "Haaretz",
-    "The Times of Israel",
-    "Arab News"
-   ],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "world-20261218-2222-04",
-   "published_ist": "2026-12-18T13:17:01+05:30",
-   "headline": "Tanzania baadh: Dar es Salaam me 8 mare",
-   "detail": "Bhaari baarish aur baadh se Dar es Salaam me marne walon ki sankhya aath ho gayi; sadken band hain aur gharon me paani bhara hai.",
-   "category": "World",
-   "exam_angle": "Tanzania; Dar es Salaam; El Nino; baadh.",
-   "source": "Garowe Online",
-   "source_url": "https://www.garoweonline.com/en/environment/droughts-floods/dar-es-salaam-rain-deaths-rise-to-eight-as-floods-hit-city",
-   "genuineness": "corroborated",
-   "outlets": [
-    "Garowe Online",
-    "BBC"
-   ],
-   "image": "../images/world/world-20261218-2222-04.jpg",
-   "image_credit": "Garowe Online"
   }
  ],
- "updated_ist": "2026-12-19T06:24:20+05:30"
+ "updated_ist": "2026-12-19T08:23:50+05:30"
 }
