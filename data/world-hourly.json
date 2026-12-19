@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "world-20261219-1822-01",
+      "published_ist": "2026-12-19T17:57:30+05:30",
+      "headline": "Nepal-Syria: shanti sainikon par jawabdehi maangi",
+      "detail": "Damascus mein dono videsh mantriyon ne 4 Nepali UNDOF sainikon ki maut par UN ki swatantra jaanch maangi.",
+      "category": "World",
+      "exam_angle": "UNDOF; Golan Heights buffer zone; UN shanti sena.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Arab News",
+        "Xinhua"
+      ],
+      "image": "../images/world/world-20261219-1822-01.jpg",
+      "image_credit": "Al Jazeera"
+    },
+    {
+      "id": "world-20261219-1822-02",
+      "published_ist": "2026-12-19T17:35:20+05:30",
+      "headline": "Jazan bijli station par Houthi hamla, ninda",
+      "detail": "UAE, Bahrain samet kai deshon ne Saudi ke Al Madaya station par hamle ki ninda ki; koi ghayal nahi, teen din mein dusra hamla.",
+      "category": "World",
+      "exam_angle": "Yemen grih yuddh; Saudi-Houthi takraav; Laal Saagar kshetra.",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/government/uae-strongly-condemns-houthi-attack-on-saudi-power-station-in-jazan-1.500789695",
+      "genuineness": "verified",
+      "outlets": [
+        "Gulf News",
+        "Khaleej Times",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1722-01",
       "published_ist": "2026-12-19T16:24:00+05:30",
       "headline": "Lampedusa: 2 aur laashen mili, pushti baaki",
@@ -31,6 +67,24 @@
         "Al Jazeera",
         "Associated Press",
         "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1822-03",
+      "published_ist": "2026-12-19T15:45:42+05:30",
+      "headline": "Australia: Aldi par cyber hamla, data surakshit",
+      "detail": "Aldi ke aantarik aur supplier system prabhavit hue; company ne kaha graahak data aur supply chain surakshit hai.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "The Economic Times",
+      "source_url": "https://economictimes.indiatimes.com/news/international/world-news/australian-retailers-kmart-aldi-disclose-cyberattacks/articleshow/136873814.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Channel NewsAsia",
+        "The Economic Times"
       ],
       "image": null,
       "image_credit": null
@@ -108,6 +162,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-1822-04",
+      "published_ist": "2026-12-19T13:08:00+05:30",
+      "headline": "Hormuz: Iran ka daawa, 2 tanker jale",
+      "detail": "IRGC ne kaha bina-ijazat raaste par mine se takraakar tanker jale; AFP jaanch mein mine ke saboot nahi mile.",
+      "category": "World",
+      "exam_angle": "Strait of Hormuz; vaishvik tel aapoorti; samudri suraksha.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?update=5259377",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Anadolu Agency",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1622-03",
       "published_ist": "2026-12-19T12:55:00+05:30",
       "headline": "Trump: 2027 mein Kim se mulaqaat",
@@ -157,6 +229,24 @@
         "AFP",
         "The Fiji Times",
         "Fiji Sun"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1822-05",
+      "published_ist": "2026-12-19T10:50:00+05:30",
+      "headline": "Nvidia board ne suraksha adhikariyon se salah li",
+      "detail": "16 Dec ke patra ke mutaabiq CEO Jensen Huang ki vaapsi se pehle board ko kaha gaya ve rashtriya suraksha ke liye khatra nahi.",
+      "category": "World",
+      "exam_angle": "AI chip; export control; America-China takneek takraav.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/nvidia-board-consulted-us-national-security-officials-before-jensen-huangs-return/article71833963.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "The New York Times"
       ],
       "image": null,
       "image_credit": null
@@ -337,96 +427,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-1622-04",
-      "published_ist": "2026-12-19T04:44:32+05:30",
-      "headline": "IMF: Congo ko $755 million manzoor",
-      "detail": "Ebola se ladne ke liye atirikt sahayta bhi mili; Bundibugyo prakop mein 6,000 se zyada mautein ho chuki hain.",
-      "category": "World",
-      "exam_angle": "IMF; DR Congo; Ebola; Bundibugyo; SDR.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency",
-        "CGTN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-0822-02",
-      "published_ist": "2026-12-19T04:11:55+05:30",
-      "headline": "Trump: South Korea se sena hata sakte",
-      "detail": "Trade deficit aur sena kharch par deal nahi hua to America ko jaana hoga, Trump ne Lee Jae Myung se mulaqaat me kaha.",
-      "category": "World",
-      "exam_angle": "South Korea; US troops; Lee Jae Myung; trade deficit.",
-      "source": "The Korea Herald",
-      "source_url": "https://m.koreaherald.com/article/10974551",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "The Korea Herald"
-      ],
-      "image": "../images/world/world-20261219-0822-02.jpg",
-      "image_credit": "The Korea Herald"
-    },
-    {
-      "id": "world-20261219-0922-02",
-      "published_ist": "2026-12-19T03:18:48+05:30",
-      "headline": "Kim Jong Un ki party baithak shuru",
-      "detail": "Pyongyang me 2026 policy review aur 2027 disha, parmanu taakat badhane ke upaay par charcha hogi.",
-      "category": "World",
-      "exam_angle": "North Korea; Workers' Party; Kim Jong Un; KCNA.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/north-korea-says-it-convened-key-party-plenary-meeting-2026-12-18/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Yonhap"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-0622-01",
-      "published_ist": "2026-12-19T02:43:36+05:30",
-      "headline": "UNIFIL vaapsi prastaav paas, mandate 31 Dec khatm",
-      "detail": "Security Council ne Resolution 2844 13-0 se paas kiya; China-Russia abstain rahe aur 2027 tak charanbaddh vaapsi hogi.",
-      "category": "World",
-      "exam_angle": "UNIFIL; Lebanon; Resolution 2844; UN Security Council.",
-      "source": "UN News",
-      "source_url": "https://news.un.org/en/story/2026/12/1169034",
-      "genuineness": "verified",
-      "outlets": [
-        "UN News",
-        "Reuters",
-        "The Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-1222-04",
-      "published_ist": "2026-12-19T02:23:31+05:30",
-      "headline": "America blacklist mein 47 nayi sansthaayein",
-      "detail": "Megaspeed Indonesia samet sansthaon par unnat chip tak pahunch ki rok lagi, China diversion ki chinta hai.",
-      "category": "World",
-      "exam_angle": "Entity List; Bureau of Industry and Security; Megaspeed; Nvidia; export controls.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Bloomberg"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-19T17:25:10+05:30"
+  "updated_ist": "2026-12-19T18:24:19+05:30"
 }
