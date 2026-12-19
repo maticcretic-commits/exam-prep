@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261219-1422-01",
+      "published_ist": "2026-12-19T13:53:00+05:30",
+      "headline": "Rostov drone hamla: 3 ghayal, 350 nikale",
+      "detail": "Russia ke anusaar 180 Ukrainian drone giraaye gaye; Krasnodar mein ek enterprise mein aag lagi.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine war; Rostov; Krasnodar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AzerNews",
+        "Zamin.uz"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1322-01",
       "published_ist": "2026-12-19T11:47:27+05:30",
       "headline": "China: bimaar suar maans jaanch tez",
@@ -282,6 +300,24 @@
       "image_credit": "Arab News"
     },
     {
+      "id": "world-20261219-1422-02",
+      "published_ist": "2026-12-19T00:20:52+05:30",
+      "headline": "Chagos: Mauritius-Britain roadmap par sahmat",
+      "detail": "PM Ramgoolam ke anusaar do mahine mein samadhaan hoga; Diego Garcia base 99 saal lease par rahega.",
+      "category": "World",
+      "exam_angle": "Chagos Islands; Diego Garcia; Mauritius; Indian Ocean.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "South China Morning Post"
+      ],
+      "image": "../images/world/world-20261219-1422-02.jpg",
+      "image_credit": "Al Jazeera"
+    },
+    {
       "id": "world-20261219-0622-03",
       "published_ist": "2026-12-19T00:04:04+05:30",
       "headline": "Hokkaido paas 7.2 bhookamp, megaquake chetaavni",
@@ -387,42 +423,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261219-1322-04",
-      "published_ist": "2026-12-18T21:51:00+05:30",
-      "headline": "Zelensky: 24 Dec-8 Jan lagataar yuddhviraam prastaav",
-      "detail": "Teen alag viraam ki jagah ek lamba viraam America ko sujhaya; Russia se sakaratmak sanket nahi mila.",
-      "category": "World",
-      "exam_angle": "Ukraine; Russia; Zelensky; Steve Witkoff.",
-      "source": "Ukrinform",
-      "source_url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Ukrinform",
-        "NHK",
-        "Hromadske"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261218-2222-01",
-      "published_ist": "2026-12-18T21:35:00+05:30",
-      "headline": "Gaza Shujayea drone hamla: 2 kishore mare",
-      "detail": "Gaza City ke Shujayea ilaake me Israeli drone hamle me do Palestinian kishore mare aur kuchh log ghayal hue, Al-Shifa Hospital ke sootra ne bataya.",
-      "category": "World",
-      "exam_angle": "Gaza; Shujayea; Israel; Palestine.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?update=5258080",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Al Jazeera",
-        "Khabarna"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-19T13:24:27+05:30"
+  "updated_ist": "2026-12-19T14:23:11+05:30"
 }
