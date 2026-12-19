@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "world-20261219-1922-01",
+      "published_ist": "2026-12-19T19:07:24+05:30",
+      "headline": "Romania: jahaaz hamle ke peeche Russia",
+      "detail": "Rashtrapati Dan ne kaha 3 jahaazon par drone Crimea se aaye, malbe se vaigyanik saboot mila; ek captain laapata hai.",
+      "category": "World",
+      "exam_angle": "Black Sea; NATO; Sulina Canal; Ukraine anaaj niryat.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships-3017074",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Arab News",
+        "SeeNews"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1922-02",
+      "published_ist": "2026-12-19T19:00:00+05:30",
+      "headline": "Houthi daawa: Jazan mein 3 bijli station",
+      "detail": "Houthiyon ne Saudi ke Jazan kshetra mein 3 bijli stationon par hamle ka daawa kiya; Saudi ki pushti abhi nahi hui.",
+      "category": "World",
+      "exam_angle": "Houthi; Saudi Arabia; Jazan; Lal Sagar kshetra.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1922-03",
+      "published_ist": "2026-12-19T18:21:00+05:30",
+      "headline": "Shanghai mein WAICO ka kaam shuru",
+      "detail": "38 deshon wala World AI Cooperation Organization aadhikarik roop se chalu hua; Wang Yi ne sadasyon ke liye 6 upaay rakhe.",
+      "category": "World",
+      "exam_angle": "WAICO; AI governance; Shanghai; Global South.",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/watch/global-ai-cooperation-china-led-waico-officially-begins-operations-in-shanghai-6727091",
+      "genuineness": "verified",
+      "outlets": [
+        "Channel NewsAsia",
+        "Xinhua",
+        "Lianhe Zaobao"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261219-1822-01",
       "published_ist": "2026-12-19T17:57:30+05:30",
       "headline": "Nepal-Syria: shanti sainikon par jawabdehi maangi",
@@ -72,6 +125,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261219-1922-04",
+      "published_ist": "2026-12-19T15:47:20+05:30",
+      "headline": "Ecuador baadh: 11 mare, 12 laapata",
+      "detail": "San Vicente aur Manta mein El Nino baadh se 11 maut hui; 29 August se Ecuador mein 74 El Nino mautein ho chuki hain.",
+      "category": "World",
+      "exam_angle": "El Nino; WMO; Ecuador; baadh aapda prabandhan.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Xinhua"
+      ],
+      "image": "../images/world/world-20261219-1922-04.jpg",
+      "image_credit": "Al Jazeera"
+    },
+    {
       "id": "world-20261219-1822-03",
       "published_ist": "2026-12-19T15:45:42+05:30",
       "headline": "Australia: Aldi par cyber hamla, data surakshit",
@@ -85,6 +155,24 @@
         "Reuters",
         "Channel NewsAsia",
         "The Economic Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261219-1922-05",
+      "published_ist": "2026-12-19T15:43:00+05:30",
+      "headline": "DeepMind ke Neel Nanda ne isteefa diya",
+      "detail": "3 saal interpretability team chalaane wale Nanda ne kaha AI itni tez hai ki safety samay par sulajhna mushkil hai.",
+      "category": "World",
+      "exam_angle": "AI safety; interpretability; Google DeepMind; METR.",
+      "source": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433",
+      "genuineness": "verified",
+      "outlets": [
+        "Press Trust of India",
+        "The Economic Times",
+        "New Indian Express"
       ],
       "image": null,
       "image_credit": null
@@ -339,95 +427,7 @@
       ],
       "image": "../images/world/world-20261219-1222-03.jpg",
       "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261219-1322-02",
-      "published_ist": "2026-12-19T08:36:00+05:30",
-      "headline": "Australia Kmart cyber hamla, graahak data leak",
-      "detail": "Yotpo platform se naam, email aur order jaankari nikli; password ya payment data surakshit bataya gaya.",
-      "category": "World",
-      "exam_angle": "Australia; Kmart; Yotpo; cyberattack.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "news.com.au"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-0922-01",
-      "published_ist": "2026-12-19T08:04:38+05:30",
-      "headline": "Los Angeles airport par radar kharabi, ground stop",
-      "detail": "FAA ne partial radar outage par LAX-bound flights roki; kharabi ki wajah turant saaf nahi hui.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "New York Post",
-      "source_url": "https://nypost.com/2026/12/18/us-news/lax-ground-stop-friday-evening-due-to-partial-radar-outage/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "New York Post",
-        "ABC7 Los Angeles"
-      ],
-      "image": "../images/world/world-20261219-0922-01.jpg",
-      "image_credit": "New York Post"
-    },
-    {
-      "id": "world-20261219-1522-02",
-      "published_ist": "2026-12-19T07:01:00+05:30",
-      "headline": "Maduro bet par sainik doshi, $400,000 kamaaye",
-      "detail": "Gannon Van Dyke wire fraud mein doshi, chaar anya aaropon se bari; sazaa 25 June ko sunaayi jaayegi.",
-      "category": "World",
-      "exam_angle": "Prediction markets; insider trading; Venezuela.",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/us/us-soldier-who-helped-capture-maduro-convicted-over-400000-polymarket-bets/articleshow/136866598.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "CNN",
-        "Reuters",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261219-1122-01",
-      "published_ist": "2026-12-19T06:38:07+05:30",
-      "headline": "Peru bhooskhalan: 21 mare, 11 laapata",
-      "detail": "Huancavelica mein baarish ke baad mudslide se lagbhag 40 ghar tabah hue, 350 log shiviron mein hain.",
-      "category": "World",
-      "exam_angle": "Peru; Andes; El Nino; Huancavelica.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "AFP"
-      ],
-      "image": "../images/world/world-20261219-1122-01.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261219-0822-01",
-      "published_ist": "2026-12-19T06:13:17+05:30",
-      "headline": "Chile aag: 7 ko 38 saal tak jail",
-      "detail": "2024 Vina del Mar aag me 138 mare the; saat firefighters-forestry workers ko lambi saza mili.",
-      "category": "World",
-      "exam_angle": "Chile; Vina del Mar; wildfire arson.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Al Jazeera",
-        "BBC News"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-19T18:24:19+05:30"
+  "updated_ist": "2026-12-19T19:25:33+05:30"
 }
