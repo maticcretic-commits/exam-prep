@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261220-1722-01",
+      "published_ist": "2026-12-20T17:16:00+05:30",
+      "headline": "Israel: sainya seva 36 mahine hogi",
+      "detail": "Cabinet ne Haredi chhoot framework manzoor kiya; Liberman ne anivarya seva badhaane ka elaan kiya.",
+      "category": "World",
+      "exam_angle": "Israel; IDF; Haredi bharti vivaad.",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/israel-news/defense-news/article-918760",
+      "genuineness": "verified",
+      "outlets": [
+        "The Jerusalem Post",
+        "The Times of Israel",
+        "Ynet News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1622-01",
       "published_ist": "2026-12-20T15:46:00+05:30",
       "headline": "Zaporizhzhia hamle: 4 mare, 65 ghayal",
@@ -87,6 +105,25 @@
         "Reuters",
         "CNN",
         "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1722-02",
+      "published_ist": "2026-12-20T13:34:57+05:30",
+      "headline": "Rubio: Hormuz pravah 80% bahaal",
+      "detail": "Rubio ke mutabik sirf Iran ka tel ruka hai; har raat 20-30 jahaaz Hormuz se guzar rahe hain.",
+      "category": "World",
+      "exam_angle": "Strait of Hormuz; Iran; urja suraksha.",
+      "source": "BusinessToday",
+      "source_url": "https://www.businesstoday.in/amp/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
+      "genuineness": "verified",
+      "outlets": [
+        "BusinessToday",
+        "Al Jazeera",
+        "The Hindu BusinessLine",
+        "The Times of India"
       ],
       "image": null,
       "image_credit": null
@@ -386,43 +423,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "category": "World",
-      "detail": "Eisenkot ne suraksha, nivesh, oorja, paani aur technology mein sahyog badhaane ki baat kahi.",
-      "exam_angle": "Abraham Accords; UAE; Israel.",
-      "genuineness": "verified",
-      "headline": "UAE-Israel netaon ki pehli phone baat",
-      "id": "world-20261220-0722-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Times of Israel",
-        "Reuters",
-        "Ynet"
-      ],
-      "published_ist": "2026-12-20T05:56:23+05:30",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/eisenkot-speaks-with-uae-president-mbz-as-ties-between-nations-continue-to-warm/"
-    },
-    {
-      "category": "World",
-      "detail": "Netanyahu samarthakon ke pradarshan mein 20 se zyada giraftaar hue; Eisenkot sarkar giraane ki maang tez hui.",
-      "exam_angle": "Israel rajneeti; Knesset; Gadi Eisenkot.",
-      "genuineness": "verified",
-      "headline": "Tel Aviv danga: 29 police ghayal",
-      "id": "world-20261220-0622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Times of Israel",
-        "AFP",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-20T05:35:27+05:30",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
     }
   ],
-  "updated_ist": "2026-12-20T16:23:26+05:30"
+  "updated_ist": "2026-12-20T17:26:51+05:30"
 }
