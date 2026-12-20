@@ -1006,5 +1006,76 @@
     "published_ist": "2026-12-20T20:00:00+05:30",
     "source": "The Straits Times",
     "source_url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut"
+  },
+  {
+    "id": "world-20261220-2222-01",
+    "published_ist": "2026-12-20T21:48:00+05:30",
+    "headline": "Iran hamle mein 4 Pakistani mare",
+    "detail": "Sistan-Baluchestan mein 19 December ke hamle mein 2 Pakistani gambhir ghayal hue; Pakistan ne poori jaanch aur Iran ka sahyog maanga.",
+    "category": "World",
+    "exam_angle": "Iran; Pakistan; Sistan-Baluchestan; seema suraksha.",
+    "source": "The Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/world/middle-east/4-pakistanis-killed-after-attack-in-irans-sistan-balochistan-province-2-injured/articleshow/136899924.cms",
+    "genuineness": "verified",
+    "outlets": [
+      "Dawn",
+      "Reuters",
+      "Arab News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-2222-02",
+    "published_ist": "2026-12-20T18:11:10+05:30",
+    "headline": "BRICS adhyakshta Bharat se China ko",
+    "detail": "Jaipur mein Sherpa baithak ke antim din Bharat ne 2027 ke liye BRICS adhyakshta ka gavel China ko saunpa.",
+    "category": "World",
+    "exam_angle": "BRICS; Bharat-China; Global South; Jaipur Sherpa baithak.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+    "genuineness": "verified",
+    "outlets": [
+      "The Hindu",
+      "The Tribune",
+      "Business Standard"
+    ],
+    "image": "../images/world/world-20261220-2222-02.jpg",
+    "image_credit": "The Hindu"
+  },
+  {
+    "id": "world-20261220-2222-03",
+    "published_ist": "2026-12-20T15:58:00+05:30",
+    "headline": "Gaza mein Ravivaar hamlo mein 3 mare",
+    "detail": "Medical sources ke anusaar Deir al-Balah ke paas 2 mare aur ek purane ghaav se mara; weekend mein kul 14 maut batayi gayi.",
+    "category": "World",
+    "exam_angle": "Gaza; Israel-Hamas yuddhviraam; Deir al-Balah.",
+    "source": "Daily Sabah",
+    "source_url": "https://www.dailysabah.com/world/mid-east/hamas-slams-eisenkot-after-israel-kills-14-in-gaza-over-weekend",
+    "genuineness": "verified",
+    "outlets": [
+      "Daily Sabah",
+      "Anadolu Agency",
+      "Associated Press"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-2222-04",
+    "published_ist": "2026-12-20T13:13:29+05:30",
+    "headline": "China 2027 mein sakriya vitt neeti",
+    "detail": "Han Wenxiu ne kaha China 2027 mein zyada sakriya vitt neeti rakhega, sthaniya chhupa karz 2028 ant tak saaf hoga.",
+    "category": "World",
+    "exam_angle": "China arthvyavastha; vitt neeti; sthaniya karz.",
+    "source": "The Standard",
+    "source_url": "https://www.thestandard.com.hk/finance/article/351871/China-to-strengthen-economic-quality-and-quantity-in-2027-with-strong-fiscal-policy",
+    "genuineness": "corroborated",
+    "outlets": [
+      "CCTV",
+      "The Standard"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
