@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "world-20261220-1522-01",
+      "published_ist": "2026-12-20T14:27:33+05:30",
+      "headline": "Bharat-Pakistan ne ek-doosre ke rajdoot bulaye",
+      "detail": "Dono ne 17 December seema ghatna par virodh jataaya; Bharat ne ghuspaith aur Pakistan ne kisaan ki hatya ka daawa kiya.",
+      "category": "World",
+      "exam_angle": "Bharat-Pakistan sambandh; International Border; MEA.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Tribune",
+        "Dawn",
+        "Firstpost"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1422-01",
       "published_ist": "2026-12-20T14:15:00+05:30",
       "headline": "Beirut mein Hezbollah samarthakon ka pradarshan",
@@ -12,6 +31,24 @@
       "genuineness": "corroborated",
       "outlets": [
         "L'Orient Today",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1522-02",
+      "published_ist": "2026-12-20T14:10:48+05:30",
+      "headline": "Iran ke naye tel mantri Hamid Bovard",
+      "detail": "Sansad ne 246 vote se Bovard ko manzoori di; October se woh karyavaahak tel mantri the.",
+      "category": "World",
+      "exam_angle": "Iran; OPEC; tel raajneeti.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "IRNA",
         "AFP"
       ],
       "image": null,
@@ -297,6 +334,24 @@
       "source_url": "https://www.aapnews.com.au:443/news/federal-department-and-aldi-on-hackers-weekend-hitlist"
     },
     {
+      "id": "world-20261220-1522-03",
+      "published_ist": "2026-12-20T06:05:00+05:30",
+      "headline": "Serbia factory visphot: antarrashtriya madad maangi",
+      "detail": "Karyavaahak rashtrapati ne jaanch antarrashtriya karne ko kaha; Eurojust team Somvaar aayegi, Britain-America ne madad pesh ki.",
+      "category": "World",
+      "exam_angle": "Serbia; Eurojust; European Union.",
+      "source": "The New Indian Express",
+      "source_url": "https://www.newindianexpress.com/world/2026/Dec/20/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times",
+      "genuineness": "verified",
+      "outlets": [
+        "BBC",
+        "AFP",
+        "The Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "category": "World",
       "detail": "Eisenkot ne suraksha, nivesh, oorja, paani aur technology mein sahyog badhaane ki baat kahi.",
       "exam_angle": "Abraham Accords; UAE; Israel.",
@@ -367,61 +422,7 @@
       "published_ist": "2026-12-20T04:37:00+05:30",
       "source": "Nikkei Asia",
       "source_url": "https://asia.nikkei.com/politics/7-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters"
-    },
-    {
-      "category": "World",
-      "detail": "Star of David mural par rang phenka gaya; smaarak prashaasan ne kalakaar ke saath bahaali ka vaada kiya.",
-      "exam_angle": "Babyn Yar; Holocaust smaarak; Ukraine.",
-      "genuineness": "verified",
-      "headline": "Kyiv Babyn Yar mural par rang phenka",
-      "id": "world-20261220-0822-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "UNN",
-        "Jewish News"
-      ],
-      "published_ist": "2026-12-20T03:24:36+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/vandals-daub-paint-mural-ukraines-babyn-yar-site-mass-nazi-killings-2026-12-19/"
-    },
-    {
-      "category": "World",
-      "detail": "Party baithak mein parmaanu ya videsh neeti par abhi koi zikr saamne nahi aaya.",
-      "exam_angle": "North Korea; Workers' Party; KCNA.",
-      "genuineness": "verified",
-      "headline": "Kim Jong Un ka 2027 bhashan",
-      "id": "world-20261220-0722-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Yonhap News Agency",
-        "Reuters",
-        "AFP"
-      ],
-      "published_ist": "2026-12-20T03:22:03+05:30",
-      "source": "Yonhap News Agency",
-      "source_url": "https://en.yna.co.kr/view/AEN20261220000400315?section=nk/nk"
-    },
-    {
-      "category": "World",
-      "detail": "Epstein files par bina saboot ke daave ko Melania ne jhooth kaha.",
-      "exam_angle": "America; Epstein files; Congress.",
-      "genuineness": "verified",
-      "headline": "Melania ne Massie se maafi maangi",
-      "id": "world-20261220-0722-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "The Times"
-      ],
-      "published_ist": "2026-12-20T03:05:00+05:30",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511"
     }
   ],
-  "updated_ist": "2026-12-20T14:23:27+05:30"
+  "updated_ist": "2026-12-20T15:23:33+05:30"
 }
