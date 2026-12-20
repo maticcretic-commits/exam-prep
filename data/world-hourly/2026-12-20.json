@@ -901,5 +901,76 @@
     "published_ist": "2026-12-20T04:13:00+05:30",
     "source": "Reuters",
     "source_url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
+  },
+  {
+    "id": "world-20261220-2022-01",
+    "published_ist": "2026-12-20T19:19:12+05:30",
+    "headline": "Iraq-Kurd seema suraksha par samjhauta",
+    "detail": "Baghdad aur Kurd adhikaariyon ne antarrashtriya seemaon par sena ke netritva mein sanyukt command banane par sahmati di.",
+    "category": "World",
+    "exam_angle": "Iraq; Kurdistan; Baghdad-Erbil sambandh.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/iraqi-kurdish-authorities-agree-coordinate-international-border-security-2026-12-20/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Rudaw",
+      "The National"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-2022-02",
+    "published_ist": "2026-12-20T19:00:00+05:30",
+    "headline": "Crimea pul: saara parivahan band",
+    "detail": "Kyiv ke mutaabiq rail hisse par 20 se zyada hamlo se arch aur patri kshatigrast hue, Crimea se sampark poori tarah ruka.",
+    "category": "World",
+    "exam_angle": "Kerch pul; Crimea; Russia-Ukraine yuddh.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "LIGA.net",
+      "The Hindu"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-2022-03",
+    "published_ist": "2026-12-20T14:50:49+05:30",
+    "headline": "France bank cyber chori 220 million euro",
+    "detail": "Paris abhiyojakon ke prarambhik anumaan mein Credit Mutuel Arkea se chori pehle ke 100 million euro se dugni nikli; 9 log jaanch mein hain.",
+    "category": "World",
+    "exam_angle": null,
+    "source": "Channel NewsAsia",
+    "source_url": "https://www.channelnewsasia.com/business/french-prosecutors-say-eur220-million-estimate-credit-mutuel-arkea-cyber-heist-not-final-6727856",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "Les Echos"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-2022-04",
+    "published_ist": "2026-12-20T10:10:23+05:30",
+    "headline": "Maldives ka Chagos par aitihasik daawa",
+    "detail": "Maldives ne 1560 ke Sultan Hassan ke patra samet puraane dastavej jaari karke Britain se Mauritius ko hastantaran se pehle sunwaai maangi.",
+    "category": "World",
+    "exam_angle": "Chagos dweep; Diego Garcia; ICJ 2019 raay.",
+    "source": "The Edition",
+    "source_url": "https://edition.mv/news/56725",
+    "genuineness": "verified",
+    "outlets": [
+      "The Edition",
+      "BBC",
+      "The Telegraph"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
