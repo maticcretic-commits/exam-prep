@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 261,
+   "video_hi": "Sjl23pVPIAE",
+   "video_hinglish": "Sjl23pVPIAE",
+   "capsules": [
+    {
+     "id": "ca-ep261-s1",
+     "headline_hi": "Bengal draft voter list 6.85 crore",
+     "headline_hinglish": "Bengal draft voter list 6.85 crore",
+     "detail_hi": "South 24 Parganas mein sabse zyada matdata hain.",
+     "detail_hinglish": "South 24 Parganas mein sabse zyada matdata hain.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep261-s2",
+     "headline_hi": "Bank of Maharashtra se 92 crore cyber fraud",
+     "headline_hinglish": "Bank of Maharashtra se 92 crore cyber fraud",
+     "detail_hi": "BCCI aur rajya yojana ke khate nishana bane.",
+     "detail_hinglish": "BCCI aur rajya yojana ke khate nishana bane.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep261-s3",
+     "headline_hi": "Essar ko Dadri logistics hub 8,000 crore",
+     "headline_hinglish": "Essar ko Dadri logistics hub 8,000 crore",
+     "detail_hi": "Dadri hub se lagbhag 20,000 naukriyaan milengi.",
+     "detail_hinglish": "Dadri hub se lagbhag 20,000 naukriyaan milengi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep261-s4",
+     "headline_hi": "Navy ne 360 kilo nasha pakda",
+     "headline_hinglish": "Navy ne 360 kilo nasha pakda",
+     "detail_hi": "Mauritius Coast Guard ke saath joint operation hua.",
+     "detail_hinglish": "Mauritius Coast Guard ke saath joint operation hua.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep261-s5",
+     "headline_hi": "Pant ke 112 run, Delhi ki jeet",
+     "headline_hinglish": "Pant ke 112 run, Delhi ki jeet",
+     "detail_hi": "Delhi ne Rajasthan ko 66 run se haraya.",
+     "detail_hinglish": "Delhi ne Rajasthan ko 66 run se haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep261-mcq",
+    "q_hi": "Bengal ki draft voter list mein kitne matdata hain?",
+    "q_hinglish": "Bengal ki draft voter list mein kitne matdata hain?",
+    "options_hi": [
+     "5.85 crore",
+     "7.85 crore",
+     "6.85 crore",
+     "6.25 crore"
+    ],
+    "options_hinglish": [
+     "5.85 crore",
+     "7.85 crore",
+     "6.85 crore",
+     "6.25 crore"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
