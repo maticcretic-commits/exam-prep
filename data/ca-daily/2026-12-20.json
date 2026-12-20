@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 262,
+   "video_hi": "L83zYrxtU34",
+   "video_hinglish": "L83zYrxtU34",
+   "capsules": [
+    {
+     "id": "ca-ep262-s1",
+     "headline_hi": "Adani-Bengal 2.5 gigawatt bijli samjhauta",
+     "headline_hinglish": "Adani-Bengal 2.5 gigawatt bijli samjhauta",
+     "detail_hi": "Bengal mein 50,000 crore nivesh ki yojana hai.",
+     "detail_hinglish": "Bengal mein 50,000 crore nivesh ki yojana hai.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep262-s2",
+     "headline_hi": "HTT-40 Ankur trainer jet taiyaar",
+     "headline_hinglish": "HTT-40 Ankur trainer jet taiyaar",
+     "detail_hi": "22 December ko vayu sena mein shaamil hoga.",
+     "detail_hinglish": "22 December ko vayu sena mein shaamil hoga.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep262-s3",
+     "headline_hi": "Mehul Choksi bhagoda aarthik apradhi ghoshit",
+     "headline_hinglish": "Mehul Choksi bhagoda aarthik apradhi ghoshit",
+     "detail_hi": "Mumbai court ne sampatti zabt ka rasta khola.",
+     "detail_hinglish": "Mumbai court ne sampatti zabt ka rasta khola.",
+     "category_hi": "Law",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep262-s4",
+     "headline_hi": "Ilamparthi, Shubhi junior chess champion",
+     "headline_hinglish": "Ilamparthi, Shubhi junior chess champion",
+     "detail_hi": "Kolkata mein dono ne rashtriya khitab jeeta.",
+     "detail_hinglish": "Kolkata mein dono ne rashtriya khitab jeeta.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep262-s5",
+     "headline_hi": "CJI ne sunvai taalna mushkil kiya",
+     "headline_hinglish": "CJI ne sunvai taalna mushkil kiya",
+     "detail_hi": "Ab adjournment ke liye bench ke saamne aana hoga.",
+     "detail_hinglish": "Ab adjournment ke liye bench ke saamne aana hoga.",
+     "category_hi": "Judiciary",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep262-mcq",
+    "q_hi": "HTT-40 trainer vimaan ko kya naam diya gaya hai?",
+    "q_hinglish": "HTT-40 trainer vimaan ko kya naam diya gaya hai?",
+    "options_hi": [
+     "Tejas",
+     "Rudra",
+     "Dhruv",
+     "Ankur"
+    ],
+    "options_hinglish": [
+     "Tejas",
+     "Rudra",
+     "Dhruv",
+     "Ankur"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
