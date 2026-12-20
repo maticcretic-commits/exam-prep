@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261220-1822-01",
+      "published_ist": "2026-12-20T17:46:31+05:30",
+      "headline": "Libya sarkari websites par cyber hamla",
+      "detail": "Shanivaar ko LTT servers par hamle se kai sarkari websites bandh hue; NISSA ne emergency plan shuru kiya, hamlaawar ka pata nahi.",
+      "category": "World",
+      "exam_angle": "Libya; cyber suraksha; NISSA; LTT.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "NISSA"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1722-01",
       "published_ist": "2026-12-20T17:16:00+05:30",
       "headline": "Israel: sainya seva 36 mahine hogi",
@@ -17,6 +34,24 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261220-1822-02",
+      "published_ist": "2026-12-20T16:30:00+05:30",
+      "headline": "Pope: Ukraine yuddhviraam se shaanti ki ummeed",
+      "detail": "Pope Leo ne kaha 24 December se 8 January tak ke teen 48-ghante yuddhviraam sthaayi shaanti ka raasta kholein.",
+      "category": "World",
+      "exam_angle": "Vatican; Pope Leo XIV; Russia-Ukraine yuddh.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Vatican"
+      ],
+      "image": "../images/world/world-20261220-1822-02.jpg",
+      "image_credit": "Associated Press"
     },
     {
       "id": "world-20261220-1622-01",
@@ -36,6 +71,23 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261220-1822-03",
+      "published_ist": "2026-12-20T14:55:15+05:30",
+      "headline": "2023 baad China ka America ko gallium",
+      "detail": "November mein 505 kilo gallium bheja gaya; kul niryat 783% badhkar 7.509 tonne hua, customs aankde bole.",
+      "category": "World",
+      "exam_angle": "Gallium; critical minerals; semiconductor; China-America vyapaar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/markets/commodities/china-records-first-shipment-gallium-us-since-2023-2026-12-20/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "GazeWire"
+      ],
+      "image": "../images/world/world-20261220-1822-03.jpg",
+      "image_credit": "The Business Times"
     },
     {
       "id": "world-20261220-1522-01",
@@ -370,60 +422,7 @@
       "published_ist": "2026-12-20T07:07:21+05:30",
       "source": "Bluewin",
       "source_url": "https://www.bluewin.ch/en/news/further-delays-in-train-service-following-fatal-ice-accident-li.3720803"
-    },
-    {
-      "category": "World",
-      "detail": "Van ke Muradiye ilaake mein Ravivaar taadke 5.7 tivrata ke bhukamp mein paanch log ghayal hue, kisi ki maut ki khabar nahi aur darjanon baad-ke-jhatke darj hue.",
-      "exam_angle": "Turkey; AFAD; bhukamp tivrata.",
-      "genuineness": "corroborated",
-      "headline": "Turkey ke Van mein 5.7 bhukamp",
-      "id": "world-20261220-1022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Anadolu Agency",
-        "Roya News"
-      ],
-      "published_ist": "2026-12-20T07:04:57+05:30",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/49428759e23f"
-    },
-    {
-      "category": "World",
-      "detail": "Kuch non-core online sevaayein band ki gayin; jaanch jaari hai aur vaikalpik vyavastha ki gayi.",
-      "exam_angle": "Australia; cyber suraksha; Home Affairs.",
-      "genuineness": "verified",
-      "headline": "Australia grih vibhaag par cyber hamla",
-      "id": "world-20261220-0722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Australian Associated Press",
-        "The Guardian"
-      ],
-      "published_ist": "2026-12-20T06:58:43+05:30",
-      "source": "Australian Associated Press",
-      "source_url": "https://www.aapnews.com.au:443/news/federal-department-and-aldi-on-hackers-weekend-hitlist"
-    },
-    {
-      "id": "world-20261220-1522-03",
-      "published_ist": "2026-12-20T06:05:00+05:30",
-      "headline": "Serbia factory visphot: antarrashtriya madad maangi",
-      "detail": "Karyavaahak rashtrapati ne jaanch antarrashtriya karne ko kaha; Eurojust team Somvaar aayegi, Britain-America ne madad pesh ki.",
-      "category": "World",
-      "exam_angle": "Serbia; Eurojust; European Union.",
-      "source": "The New Indian Express",
-      "source_url": "https://www.newindianexpress.com/world/2026/Dec/20/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times",
-      "genuineness": "verified",
-      "outlets": [
-        "BBC",
-        "AFP",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-20T17:26:51+05:30"
+  "updated_ist": "2026-12-20T18:24:57+05:30"
 }
