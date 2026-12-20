@@ -212,6 +212,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 263,
+   "video_hi": "f8JFRQeTsx0",
+   "video_hinglish": "f8JFRQeTsx0",
+   "capsules": [
+    {
+     "id": "ca-ep263-s1",
+     "headline_hi": "Bharat ne Pakistan rajnaik ko talab kiya",
+     "headline_hinglish": "Bharat ne Pakistan rajnaik ko talab kiya",
+     "detail_hi": "Ferozepur seema par ghuspaith par sakht virodh jataya.",
+     "detail_hinglish": "Ferozepur seema par ghuspaith par sakht virodh jataya.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep263-s2",
+     "headline_hi": "Rajnath-Misr raksha mantri vaarta kal",
+     "headline_hinglish": "Rajnath-Misr raksha mantri vaarta kal",
+     "detail_hi": "Do din ki yatra mein raksha sahyog par charcha hogi.",
+     "detail_hinglish": "Do din ki yatra mein raksha sahyog par charcha hogi.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep263-s3",
+     "headline_hi": "Surat godam aag, nau mazdooron ki maut",
+     "headline_hinglish": "Surat godam aag, nau mazdooron ki maut",
+     "detail_hi": "Furniture godam mein dam ghutne se nau mautein hui.",
+     "detail_hinglish": "Furniture godam mein dam ghutne se nau mautein hui.",
+     "category_hi": "Safety",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep263-s4",
+     "headline_hi": "Bharat-Morocco vyapaar dugna karne ka lakshya",
+     "headline_hinglish": "Bharat-Morocco vyapaar dugna karne ka lakshya",
+     "detail_hi": "Paanch saal mein dwipakshiya vyapaar dugna hoga.",
+     "detail_hinglish": "Paanch saal mein dwipakshiya vyapaar dugna hoga.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep263-s5",
+     "headline_hi": "ISRO ka naya rocket propulsion test safal",
+     "headline_hinglish": "ISRO ka naya rocket propulsion test safal",
+     "detail_hi": "Do sau tonne semi-cryogenic power head test hua.",
+     "detail_hinglish": "Do sau tonne semi-cryogenic power head test hua.",
+     "category_hi": "Science",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep263-mcq",
+    "q_hi": "CE20 cryogenic engine kis launch vehicle ka upper stage hai?",
+    "q_hinglish": "CE20 cryogenic engine kis launch vehicle ka upper stage hai?",
+    "options_hi": [
+     "PSLV",
+     "LVM3",
+     "GSLV Mk II",
+     "SSLV"
+    ],
+    "options_hinglish": [
+     "PSLV",
+     "LVM3",
+     "GSLV Mk II",
+     "SSLV"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
