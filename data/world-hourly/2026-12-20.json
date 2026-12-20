@@ -903,74 +903,108 @@
     "source_url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
   },
   {
-    "id": "world-20261220-2022-01",
-    "published_ist": "2026-12-20T19:19:12+05:30",
-    "headline": "Iraq-Kurd seema suraksha par samjhauta",
-    "detail": "Baghdad aur Kurd adhikaariyon ne antarrashtriya seemaon par sena ke netritva mein sanyukt command banane par sahmati di.",
     "category": "World",
+    "detail": "Baghdad aur Kurd adhikaariyon ne antarrashtriya seemaon par sena ke netritva mein sanyukt command banane par sahmati di.",
     "exam_angle": "Iraq; Kurdistan; Baghdad-Erbil sambandh.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/middle-east/iraqi-kurdish-authorities-agree-coordinate-international-border-security-2026-12-20/",
     "genuineness": "verified",
+    "headline": "Iraq-Kurd seema suraksha par samjhauta",
+    "id": "world-20261220-2022-01",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Reuters",
       "Rudaw",
       "The National"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-20T19:19:12+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/iraqi-kurdish-authorities-agree-coordinate-international-border-security-2026-12-20/"
   },
   {
-    "id": "world-20261220-2022-02",
-    "published_ist": "2026-12-20T19:00:00+05:30",
-    "headline": "Crimea pul: saara parivahan band",
-    "detail": "Kyiv ke mutaabiq rail hisse par 20 se zyada hamlo se arch aur patri kshatigrast hue, Crimea se sampark poori tarah ruka.",
     "category": "World",
+    "detail": "Kyiv ke mutaabiq rail hisse par 20 se zyada hamlo se arch aur patri kshatigrast hue, Crimea se sampark poori tarah ruka.",
     "exam_angle": "Kerch pul; Crimea; Russia-Ukraine yuddh.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
     "genuineness": "verified",
+    "headline": "Crimea pul: saara parivahan band",
+    "id": "world-20261220-2022-02",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Reuters",
       "LIGA.net",
       "The Hindu"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-20T19:00:00+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
   },
   {
-    "id": "world-20261220-2022-03",
-    "published_ist": "2026-12-20T14:50:49+05:30",
-    "headline": "France bank cyber chori 220 million euro",
-    "detail": "Paris abhiyojakon ke prarambhik anumaan mein Credit Mutuel Arkea se chori pehle ke 100 million euro se dugni nikli; 9 log jaanch mein hain.",
     "category": "World",
+    "detail": "Paris abhiyojakon ke prarambhik anumaan mein Credit Mutuel Arkea se chori pehle ke 100 million euro se dugni nikli; 9 log jaanch mein hain.",
     "exam_angle": null,
-    "source": "Channel NewsAsia",
-    "source_url": "https://www.channelnewsasia.com/business/french-prosecutors-say-eur220-million-estimate-credit-mutuel-arkea-cyber-heist-not-final-6727856",
     "genuineness": "corroborated",
+    "headline": "France bank cyber chori 220 million euro",
+    "id": "world-20261220-2022-03",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Reuters",
       "Les Echos"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-20T14:50:49+05:30",
+    "source": "Channel NewsAsia",
+    "source_url": "https://www.channelnewsasia.com/business/french-prosecutors-say-eur220-million-estimate-credit-mutuel-arkea-cyber-heist-not-final-6727856"
   },
   {
-    "id": "world-20261220-2022-04",
-    "published_ist": "2026-12-20T10:10:23+05:30",
-    "headline": "Maldives ka Chagos par aitihasik daawa",
-    "detail": "Maldives ne 1560 ke Sultan Hassan ke patra samet puraane dastavej jaari karke Britain se Mauritius ko hastantaran se pehle sunwaai maangi.",
     "category": "World",
+    "detail": "Maldives ne 1560 ke Sultan Hassan ke patra samet puraane dastavej jaari karke Britain se Mauritius ko hastantaran se pehle sunwaai maangi.",
     "exam_angle": "Chagos dweep; Diego Garcia; ICJ 2019 raay.",
-    "source": "The Edition",
-    "source_url": "https://edition.mv/news/56725",
     "genuineness": "verified",
+    "headline": "Maldives ka Chagos par aitihasik daawa",
+    "id": "world-20261220-2022-04",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "The Edition",
       "BBC",
       "The Telegraph"
     ],
+    "published_ist": "2026-12-20T10:10:23+05:30",
+    "source": "The Edition",
+    "source_url": "https://edition.mv/news/56725"
+  },
+  {
+    "category": "World",
+    "detail": "Iraq ke Basra bandargah ke paas drone SHT2 tanker se takraya, malba OPHELIA1 par gira; koi hataahat nahi.",
+    "exam_angle": "Iraq; Basra; samudri suraksha; tel parivahan.",
+    "genuineness": "corroborated",
+    "headline": "Basra mein do tel tankeron par drone",
+    "id": "world-20261220-2122-01",
     "image": null,
-    "image_credit": null
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "Shafaq News"
+    ],
+    "published_ist": "2026-12-20T20:32:40+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/"
+  },
+  {
+    "category": "World",
+    "detail": "Hezbollah rally khatm hone par golibaari mein 5 ghayal hue; sena ne sandigdh hamlaawar giraftaar kiya.",
+    "exam_angle": "Lebanon; Hezbollah; Beirut.",
+    "genuineness": "corroborated",
+    "headline": "Beirut rally baad golibaari, 2 mare",
+    "id": "world-20261220-2122-02",
+    "image": "../images/world/world-20261220-2122-02.jpg",
+    "image_credit": "The Straits Times",
+    "outlets": [
+      "Reuters",
+      "Al Jazeera"
+    ],
+    "published_ist": "2026-12-20T20:00:00+05:30",
+    "source": "The Straits Times",
+    "source_url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut"
   }
 ]
