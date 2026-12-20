@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-21",
+ "date_hi": "21 December 2026",
+ "date_en": "21 December 2026",
+ "episodes": [
+  {
+   "episode": 264,
+   "video_hi": "7MVgF5y8t3U",
+   "video_hinglish": "7MVgF5y8t3U",
+   "capsules": [
+    {
+     "id": "ca-ep264-s1",
+     "headline_hi": "Sansad ka Sheetkaleen satra aaj se shuru",
+     "headline_hinglish": "Sansad ka Sheetkaleen satra aaj se shuru",
+     "detail_hi": "Do dashak ka sabse chhota satra, sirf saat baithakein hongi.",
+     "detail_hinglish": "Do dashak ka sabse chhota satra, sirf saat baithakein hongi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep264-s2",
+     "headline_hi": "Vyapaar samjhauton se 45% duniya khuli",
+     "headline_hinglish": "Vyapaar samjhauton se 45% duniya khuli",
+     "detail_hi": "Isse rozgaar aur aapke kharche par seedha asar padega.",
+     "detail_hinglish": "Isse rozgaar aur aapke kharche par seedha asar padega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep264-s3",
+     "headline_hi": "Direct tax vasuli 12% badhi",
+     "headline_hinglish": "Direct tax vasuli 12% badhi",
+     "detail_hi": "Shuddh vasuli unnees lakh crore ke paar pahunchi.",
+     "detail_hinglish": "Shuddh vasuli unnees lakh crore ke paar pahunchi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep264-s4",
+     "headline_hi": "INS Amini Visakhapatnam mein commission hua",
+     "headline_hinglish": "INS Amini Visakhapatnam mein commission hua",
+     "detail_hi": "Nau sena ko naya yuddhpot aur diving craft mila.",
+     "detail_hinglish": "Nau sena ko naya yuddhpot aur diving craft mila.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep264-s5",
+     "headline_hi": "Bharat ne Sri Lanka se ODI series jeeti",
+     "headline_hinglish": "Bharat ne Sri Lanka se ODI series jeeti",
+     "detail_hi": "Nau wicket ki jeet se series do-ek se apne naam.",
+     "detail_hinglish": "Nau wicket ki jeet se series do-ek se apne naam.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep264-mcq",
+    "q_hi": "INS Amini kahan commission kiya gaya?",
+    "q_hinglish": "INS Amini kahan commission kiya gaya?",
+    "options_hi": [
+     "Mumbai",
+     "Kochi",
+     "Visakhapatnam",
+     "Chennai"
+    ],
+    "options_hinglish": [
+     "Mumbai",
+     "Kochi",
+     "Visakhapatnam",
+     "Chennai"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
