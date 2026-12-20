@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "world-20261220-1622-01",
+      "published_ist": "2026-12-20T15:46:00+05:30",
+      "headline": "Zaporizhzhia hamle: 4 mare, 65 ghayal",
+      "detail": "Zelensky ke mutabik substation kharab hua; 40,000 se zyada parivaar bina bijli ke hain.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia.",
+      "source": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/europe/4-dead-65-injured-as-russia-unleashes-fresh-strikes-across-7-ukrainian-regions/articleshow/136893251.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "The Times of India",
+        "Kyiv Post",
+        "Ukrinform",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1522-01",
       "published_ist": "2026-12-20T14:27:33+05:30",
       "headline": "Bharat-Pakistan ne ek-doosre ke rajdoot bulaye",
@@ -103,6 +122,23 @@
       "outlets": [
         "Reuters",
         "CNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1622-02",
+      "published_ist": "2026-12-20T12:44:11+05:30",
+      "headline": "Bangladesh jhadap: 8 mare, suraksha taiyaar",
+      "detail": "Hasina samarthakon se jhadap mein 50 se zyada ghayal; hazaaron suraksha karmi taiyaar kiye gaye.",
+      "category": "World",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League.",
+      "source": "Khaleej Times",
+      "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-step-up-security-deadly-clashes-ex-pm-hasina-supporters",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Associated Press"
       ],
       "image": null,
       "image_credit": null
@@ -386,43 +422,7 @@
       "published_ist": "2026-12-20T05:35:27+05:30",
       "source": "The Times of Israel",
       "source_url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
-    },
-    {
-      "category": "World",
-      "detail": "Mapocho ki sahayak nadi mein discharge ke baad paryaavaran niyamak ne taamba khaan roki; company ne turant paalan kaha.",
-      "exam_angle": "Chile; taamba; paryaavaran niyaman.",
-      "genuineness": "verified",
-      "headline": "Chile: Los Bronces khaan 10 din band",
-      "id": "world-20261220-0822-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "EFE",
-        "Emol"
-      ],
-      "published_ist": "2026-12-20T05:31:24+05:30",
-      "source": "Mining.com.au",
-      "source_url": "https://mining.com.au/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine/"
-    },
-    {
-      "category": "World",
-      "detail": "Hasina ki sambhaavit vaapsi se pehle Gopalganj-Madaripur mein suraksha balon se jhadap mein kam se kam 7 mare aur 61 ghayal hue.",
-      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League.",
-      "genuineness": "verified",
-      "headline": "Bangladesh jhadap: marne wale 7 hue",
-      "id": "world-20261220-1122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "Anadolu Agency",
-        "Prothom Alo"
-      ],
-      "published_ist": "2026-12-20T04:37:00+05:30",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/politics/7-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters"
     }
   ],
-  "updated_ist": "2026-12-20T15:23:33+05:30"
+  "updated_ist": "2026-12-20T16:23:26+05:30"
 }
