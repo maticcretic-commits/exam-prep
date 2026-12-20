@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261220-2222-01",
+      "published_ist": "2026-12-20T21:48:00+05:30",
+      "headline": "Iran hamle mein 4 Pakistani mare",
+      "detail": "Sistan-Baluchestan mein 19 December ke hamle mein 2 Pakistani gambhir ghayal hue; Pakistan ne poori jaanch aur Iran ka sahyog maanga.",
+      "category": "World",
+      "exam_angle": "Iran; Pakistan; Sistan-Baluchestan; seema suraksha.",
+      "source": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/middle-east/4-pakistanis-killed-after-attack-in-irans-sistan-balochistan-province-2-injured/articleshow/136899924.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Dawn",
+        "Reuters",
+        "Arab News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-2122-01",
       "published_ist": "2026-12-20T20:32:40+05:30",
       "headline": "Basra mein do tel tankeron par drone",
@@ -89,6 +107,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261220-2222-02",
+      "published_ist": "2026-12-20T18:11:10+05:30",
+      "headline": "BRICS adhyakshta Bharat se China ko",
+      "detail": "Jaipur mein Sherpa baithak ke antim din Bharat ne 2027 ke liye BRICS adhyakshta ka gavel China ko saunpa.",
+      "category": "World",
+      "exam_angle": "BRICS; Bharat-China; Global South; Jaipur Sherpa baithak.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "The Tribune",
+        "Business Standard"
+      ],
+      "image": "../images/world/world-20261220-2222-02.jpg",
+      "image_credit": "The Hindu"
+    },
+    {
       "id": "world-20261220-1822-01",
       "published_ist": "2026-12-20T17:46:31+05:30",
       "headline": "Libya sarkari websites par cyber hamla",
@@ -140,6 +176,24 @@
       ],
       "image": "../images/world/world-20261220-1822-02.jpg",
       "image_credit": "Associated Press"
+    },
+    {
+      "id": "world-20261220-2222-03",
+      "published_ist": "2026-12-20T15:58:00+05:30",
+      "headline": "Gaza mein Ravivaar hamlo mein 3 mare",
+      "detail": "Medical sources ke anusaar Deir al-Balah ke paas 2 mare aur ek purane ghaav se mara; weekend mein kul 14 maut batayi gayi.",
+      "category": "World",
+      "exam_angle": "Gaza; Israel-Hamas yuddhviraam; Deir al-Balah.",
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/world/mid-east/hamas-slams-eisenkot-after-israel-kills-14-in-gaza-over-weekend",
+      "genuineness": "verified",
+      "outlets": [
+        "Daily Sabah",
+        "Anadolu Agency",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "id": "world-20261220-1622-01",
@@ -304,6 +358,23 @@
       "image_credit": null
     },
     {
+      "id": "world-20261220-2222-04",
+      "published_ist": "2026-12-20T13:13:29+05:30",
+      "headline": "China 2027 mein sakriya vitt neeti",
+      "detail": "Han Wenxiu ne kaha China 2027 mein zyada sakriya vitt neeti rakhega, sthaniya chhupa karz 2028 ant tak saaf hoga.",
+      "category": "World",
+      "exam_angle": "China arthvyavastha; vitt neeti; sthaniya karz.",
+      "source": "The Standard",
+      "source_url": "https://www.thestandard.com.hk/finance/article/351871/China-to-strengthen-economic-quality-and-quantity-in-2027-with-strong-fiscal-policy",
+      "genuineness": "corroborated",
+      "outlets": [
+        "CCTV",
+        "The Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1322-01",
       "published_ist": "2026-12-20T12:59:00+05:30",
       "headline": "Crimea pul par Ukraine ka phir hamla",
@@ -354,77 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261220-1322-02",
-      "published_ist": "2026-12-20T12:41:15+05:30",
-      "headline": "Jeddah gas company par Houthi drone hamla",
-      "detail": "Saudi-led coalition ke mutabik Khazeen Gas par hamla hua; adhikari jagah jaanch rahe, sakht jawab ki chetaavni di gayi.",
-      "category": "World",
-      "exam_angle": "Yemen ke Houthi; Saudi Arabia; Red Sea.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2052552",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1222-01",
-      "published_ist": "2026-12-20T12:19:47+05:30",
-      "headline": "America college sports bill Senate se pass",
-      "detail": "Senate ne 71-27 se Protect College Sports Act pass karke Trump ke paas bheja; videshi khiladiyon par 20% cap 2029 se lagega.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/us-senate-sends-college-sports-overhaul-trump-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "TigerNet",
-        "247Sports"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1222-02",
-      "published_ist": "2026-12-20T12:06:00+05:30",
-      "headline": "Trump ke 103 naam Senate se manzoor",
-      "detail": "Senate ne 50-47 vote se 103 nominees manzoor kiye, jinmein CFPB ke naye pramukh Brian Johnson bhi hain.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Millennium Post",
-      "source_url": "https://www.millenniumpost.in/world/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts-687627",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1322-03",
-      "published_ist": "2026-12-20T11:02:00+05:30",
-      "headline": "China-Japan-Korea paryavaran sahyog badhaayenge",
-      "detail": "Yokohama mein 27vi mantri baithak mein jalvayu, hawa aur plastic pradooshan par sahyog badhaane ka sanyukt bayan apnaaya gaya.",
-      "category": "World",
-      "exam_angle": "Jalvayu parivartan; TEMM; poorvi Asia sahyog.",
-      "source": "Aju Press",
-      "source_url": "https://www.ajupress.com/view/20261220143270204",
-      "genuineness": "verified",
-      "outlets": [
-        "Aju Press",
-        "Maeil Business Newspaper",
-        "Chosun Biz"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-20T21:23:25+05:30"
+  "updated_ist": "2026-12-20T22:24:40+05:30"
 }
