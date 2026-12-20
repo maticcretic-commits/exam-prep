@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261220-1922-01",
+      "published_ist": "2026-12-20T18:36:00+05:30",
+      "headline": "Tehran ke paas gaadi visphot, 2 mare",
+      "detail": "Safadasht mein pickup truck phatne se ek company manager aur unke driver mare; adhikaariyon ne jaanch ke aadesh diye.",
+      "category": "World",
+      "exam_angle": "Iran; Tehran; Safadasht.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/two-killed-vehicle-explosion-near-irans-capital-2026-12-20/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "The Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1822-01",
       "published_ist": "2026-12-20T17:46:31+05:30",
       "headline": "Libya sarkari websites par cyber hamla",
@@ -68,6 +86,24 @@
         "Kyiv Post",
         "Ukrinform",
         "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1922-02",
+      "published_ist": "2026-12-20T15:03:00+05:30",
+      "headline": "Romania: Russia drones ne 3 jahaaz maare",
+      "detail": "Rashtrapati Dan ne Black Sea mein teen commercial jahaazon par hamlo ke liye Russia ko zimmedaar thahraaya; F-16 ne ek drone giraaya.",
+      "category": "World",
+      "exam_angle": "Romania; Black Sea; NATO; Russia-Ukraine yuddh.",
+      "source": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/europe/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/articleshow/136893056.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Al Jazeera",
+        "Reuters"
       ],
       "image": null,
       "image_credit": null
@@ -386,43 +422,7 @@
       "published_ist": "2026-12-20T08:44:20+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/amp/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters"
-    },
-    {
-      "category": "World",
-      "detail": "Faansi paane walon mein October ke Karak church hamle ke teen gunmen bhi shaamil the, jismein 9 mare the.",
-      "exam_angle": "Jordan; Karak; aatankvaad.",
-      "genuineness": "verified",
-      "headline": "Jordan mein 9 aatankiyon ko faansi",
-      "id": "world-20261220-0922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Roya News",
-        "Khaleej Times",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-20T08:24:09+05:30",
-      "source": "Roya News",
-      "source_url": "https://en.royanews.tv/news/77433/Jordan-hangs-to-death-nine-men-convicted-in-terror-cases%2C-including-Karak-church-attack"
-    },
-    {
-      "category": "World",
-      "detail": "Potsdam ke paas takkar mein car ke dono log mare, lagbhag 120 train yaatri surakshit rahe; ek track phir khula.",
-      "exam_angle": "Germany; Deutsche Bahn; rail suraksha.",
-      "genuineness": "verified",
-      "headline": "Germany ICE-car takkar: 2 mare",
-      "id": "world-20261220-0922-03",
-      "image": "../images/world/world-20261220-0922-03.jpg",
-      "image_credit": "Bluewin",
-      "outlets": [
-        "Bluewin",
-        "Anadolu Agency",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-20T07:07:21+05:30",
-      "source": "Bluewin",
-      "source_url": "https://www.bluewin.ch/en/news/further-delays-in-train-service-following-fatal-ice-accident-li.3720803"
     }
   ],
-  "updated_ist": "2026-12-20T18:24:57+05:30"
+  "updated_ist": "2026-12-20T19:23:51+05:30"
 }
