@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "world-20261220-2122-01",
+      "published_ist": "2026-12-20T20:32:40+05:30",
+      "headline": "Basra mein do tel tankeron par drone",
+      "detail": "Iraq ke Basra bandargah ke paas drone SHT2 tanker se takraya, malba OPHELIA1 par gira; koi hataahat nahi.",
+      "category": "World",
+      "exam_angle": "Iraq; Basra; samudri suraksha; tel parivahan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Shafaq News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-2122-02",
+      "published_ist": "2026-12-20T20:00:00+05:30",
+      "headline": "Beirut rally baad golibaari, 2 mare",
+      "detail": "Hezbollah rally khatm hone par golibaari mein 5 ghayal hue; sena ne sandigdh hamlaawar giraftaar kiya.",
+      "category": "World",
+      "exam_angle": "Lebanon; Hezbollah; Beirut.",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": "../images/world/world-20261220-2122-02.jpg",
+      "image_credit": "The Straits Times"
+    },
+    {
       "id": "world-20261220-2022-01",
       "published_ist": "2026-12-20T19:19:12+05:30",
       "headline": "Iraq-Kurd seema suraksha par samjhauta",
@@ -390,42 +424,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261220-1222-03",
-      "published_ist": "2026-12-20T10:52:00+05:30",
-      "headline": "Gaza hamlo mein marne wale 11 hue",
-      "detail": "Palestini adhikariyon ke mutabik Shanivaar ke hamlo mein 11 mare; 33 din ki bacchi ki thand se maut bhi hui.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/israeli-forces-kill-11-in-gaza-winter-cold-related-death-toll-increases/article71837458.ece",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Deccan Chronicle"
-      ],
-      "image": "../images/world/world-20261220-1222-03.jpg",
-      "image_credit": "The Hindu"
-    },
-    {
-      "id": "world-20261220-2022-04",
-      "published_ist": "2026-12-20T10:10:23+05:30",
-      "headline": "Maldives ka Chagos par aitihasik daawa",
-      "detail": "Maldives ne 1560 ke Sultan Hassan ke patra samet puraane dastavej jaari karke Britain se Mauritius ko hastantaran se pehle sunwaai maangi.",
-      "category": "World",
-      "exam_angle": "Chagos dweep; Diego Garcia; ICJ 2019 raay.",
-      "source": "The Edition",
-      "source_url": "https://edition.mv/news/56725",
-      "genuineness": "verified",
-      "outlets": [
-        "The Edition",
-        "BBC",
-        "The Telegraph"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-20T20:24:21+05:30"
+  "updated_ist": "2026-12-20T21:23:25+05:30"
 }
