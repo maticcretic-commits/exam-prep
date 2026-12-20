@@ -598,5 +598,74 @@
     ],
     "image": null,
     "image_credit": null
+  },
+  {
+    "id": "world-20261220-1422-01",
+    "published_ist": "2026-12-20T14:15:00+05:30",
+    "headline": "Beirut mein Hezbollah samarthakon ka pradarshan",
+    "detail": "Hazaaron samarthak sarkari mukhyalay ke paas jama hue; nihshastrikaran ke faisle ka virodh ho raha hai.",
+    "category": "World",
+    "exam_angle": "Lebanon; Hezbollah; UNIFIL.",
+    "source": "L'Orient Today",
+    "source_url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html",
+    "genuineness": "corroborated",
+    "outlets": [
+      "L'Orient Today",
+      "AFP"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-1422-02",
+    "published_ist": "2026-12-20T13:45:00+05:30",
+    "headline": "America raksha bill Senate mein atka",
+    "detail": "NDAA 56-42 se aage nahi badha, 60 vote chahiye the; FISA nigrani adhikaar 73-25 se asthaayi badha.",
+    "category": "World",
+    "exam_angle": "America Congress; NDAA; FISA Section 702.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "CNN",
+      "Associated Press"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-1422-03",
+    "published_ist": "2026-12-20T12:53:00+05:30",
+    "headline": "Trump ke FTC naam ko Senate ne roka",
+    "detail": "Christopher Mufarrige ka naam 51-47 se gira; chaar Republican senators ne bhi virodh mein vote diya.",
+    "category": "World",
+    "exam_angle": "America FTC; Senate niyuktiyaan.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/legal/government/us-senate-defeats-mufarrige-serve-federal-trade-commission-2026-12-20/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "CNN"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261220-1422-04",
+    "published_ist": "2026-12-20T09:33:11+05:30",
+    "headline": "Taiwan ke paas 5 Cheeni yuddhpot dikhe",
+    "detail": "Taiwan raksha mantralaya ke mutabik ek sarkari jahaz bhi tha; koi Cheeni vimaan nahi dikha.",
+    "category": "World",
+    "exam_angle": "Taiwan Strait; China ki PLA Navy.",
+    "source": "The Tribune",
+    "source_url": "https://www.tribuneindia.com/news/world/taiwan-detects-five-plan-vessels-one-official-ship-around-its-territory/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "ANI",
+      "Taiwan Ministry of National Defense"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
