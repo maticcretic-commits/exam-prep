@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "world-20261220-1422-01",
+      "published_ist": "2026-12-20T14:15:00+05:30",
+      "headline": "Beirut mein Hezbollah samarthakon ka pradarshan",
+      "detail": "Hazaaron samarthak sarkari mukhyalay ke paas jama hue; nihshastrikaran ke faisle ka virodh ho raha hai.",
+      "category": "World",
+      "exam_angle": "Lebanon; Hezbollah; UNIFIL.",
+      "source": "L'Orient Today",
+      "source_url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html",
+      "genuineness": "corroborated",
+      "outlets": [
+        "L'Orient Today",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1422-02",
+      "published_ist": "2026-12-20T13:45:00+05:30",
+      "headline": "America raksha bill Senate mein atka",
+      "detail": "NDAA 56-42 se aage nahi badha, 60 vote chahiye the; FISA nigrani adhikaar 73-25 se asthaayi badha.",
+      "category": "World",
+      "exam_angle": "America Congress; NDAA; FISA Section 702.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1322-01",
       "published_ist": "2026-12-20T12:59:00+05:30",
       "headline": "Crimea pul par Ukraine ka phir hamla",
@@ -14,6 +49,23 @@
         "AFP",
         "Kyiv Post",
         "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1422-03",
+      "published_ist": "2026-12-20T12:53:00+05:30",
+      "headline": "Trump ke FTC naam ko Senate ne roka",
+      "detail": "Christopher Mufarrige ka naam 51-47 se gira; chaar Republican senators ne bhi virodh mein vote diya.",
+      "category": "World",
+      "exam_angle": "America FTC; Senate niyuktiyaan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/us-senate-defeats-mufarrige-serve-federal-trade-commission-2026-12-20/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "CNN"
       ],
       "image": null,
       "image_credit": null
@@ -104,6 +156,23 @@
       ],
       "image": "../images/world/world-20261220-1222-03.jpg",
       "image_credit": "The Hindu"
+    },
+    {
+      "id": "world-20261220-1422-04",
+      "published_ist": "2026-12-20T09:33:11+05:30",
+      "headline": "Taiwan ke paas 5 Cheeni yuddhpot dikhe",
+      "detail": "Taiwan raksha mantralaya ke mutabik ek sarkari jahaz bhi tha; koi Cheeni vimaan nahi dikha.",
+      "category": "World",
+      "exam_angle": "Taiwan Strait; China ki PLA Navy.",
+      "source": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/world/taiwan-detects-five-plan-vessels-one-official-ship-around-its-territory/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "ANI",
+        "Taiwan Ministry of National Defense"
+      ],
+      "image": null,
+      "image_credit": null
     },
     {
       "category": "World",
@@ -352,76 +421,7 @@
       "published_ist": "2026-12-20T03:05:00+05:30",
       "source": "Channel NewsAsia",
       "source_url": "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511"
-    },
-    {
-      "category": "World",
-      "detail": "Governor ke mutaabiq Shanivaar do alag hamlo mein mautein huin; Ukrinform ne 8 ghayal bataye.",
-      "exam_angle": "Ukraine yuddh; Zaporizhzhia.",
-      "genuineness": "corroborated",
-      "headline": "Zaporizhzhia golabaari: 2 mare, 8 ghayal",
-      "id": "world-20261220-0822-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Ukrinform"
-      ],
-      "published_ist": "2026-12-20T03:01:46+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/russian-shelling-kills-two-ukraines-zaporizhzhia-governor-says-2026-12-19/"
-    },
-    {
-      "category": "World",
-      "detail": "White House task force ko 2020 chunav mein China hastakshep ki jaanch jaari rakhne ko kaha; samvedansheel dastavej mile, Trump ne kaha.",
-      "exam_angle": "America; China; chunav suraksha.",
-      "genuineness": "corroborated",
-      "headline": "Trump: China jaanch 28 January tak",
-      "id": "world-20261220-0822-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Truth Social"
-      ],
-      "published_ist": "2026-12-20T02:24:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/trump-says-he-wants-group-probing-alleged-china-interference-work-longer-2026-12-19/"
-    },
-    {
-      "category": "World",
-      "detail": "Mehengai ke khilaaf desh bhar ke pradarshanon mein Paris mein 5,500 log shaamil hue, grih mantraalaya ne kaha.",
-      "exam_angle": "France; mehengai; shram sangh.",
-      "genuineness": "verified",
-      "headline": "France pradarshan: 662 giraftaar, 73,000 sadkon par",
-      "id": "world-20261220-0622-02",
-      "image": "../images/world/world-20261220-0622-02.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-20T02:06:13+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
-    },
-    {
-      "category": "World",
-      "detail": "State media ne Shanivaar raat kaha ki October ke Karak church hamle ke doshiyon ko faansi di jaayegi; hamle mein 9 mare the.",
-      "exam_angle": "Jordan; Karak; aatankvaad.",
-      "genuineness": "corroborated",
-      "headline": "Jordan: church hamle ke 3 doshi faansi par",
-      "id": "world-20261220-0622-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-20T01:48:03+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/"
     }
   ],
-  "updated_ist": "2026-12-20T13:24:01+05:30"
+  "updated_ist": "2026-12-20T14:23:27+05:30"
 }
