@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "world-20261220-1322-01",
+      "published_ist": "2026-12-20T12:59:00+05:30",
+      "headline": "Crimea pul par Ukraine ka phir hamla",
+      "detail": "Russia ke adhikari ke mutabik 200 se zyada drone-missile aaye; rail traffic do din mein dusri baar band hua.",
+      "category": "World",
+      "exam_angle": "Russia-Ukraine yuddh; Crimea (Kerch) pul.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Kyiv Post",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1322-02",
+      "published_ist": "2026-12-20T12:41:15+05:30",
+      "headline": "Jeddah gas company par Houthi drone hamla",
+      "detail": "Saudi-led coalition ke mutabik Khazeen Gas par hamla hua; adhikari jagah jaanch rahe, sakht jawab ki chetaavni di gayi.",
+      "category": "World",
+      "exam_angle": "Yemen ke Houthi; Saudi Arabia; Red Sea.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2052552",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Reuters"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-1222-01",
       "published_ist": "2026-12-20T12:19:47+05:30",
       "headline": "America college sports bill Senate se pass",
@@ -31,6 +66,24 @@
       "outlets": [
         "Reuters",
         "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261220-1322-03",
+      "published_ist": "2026-12-20T11:02:00+05:30",
+      "headline": "China-Japan-Korea paryavaran sahyog badhaayenge",
+      "detail": "Yokohama mein 27vi mantri baithak mein jalvayu, hawa aur plastic pradooshan par sahyog badhaane ka sanyukt bayan apnaaya gaya.",
+      "category": "World",
+      "exam_angle": "Jalvayu parivartan; TEMM; poorvi Asia sahyog.",
+      "source": "Aju Press",
+      "source_url": "https://www.ajupress.com/view/20261220143270204",
+      "genuineness": "verified",
+      "outlets": [
+        "Aju Press",
+        "Maeil Business Newspaper",
+        "Chosun Biz"
       ],
       "image": null,
       "image_credit": null
@@ -368,61 +421,7 @@
       "published_ist": "2026-12-20T01:48:03+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/"
-    },
-    {
-      "category": "World",
-      "detail": "Ras Isa par Saudi gathbandhan ki kaarravaai ke baad Houthiyon ne Red Sea bandargahon ko nishaana banaane ki chetaavni di.",
-      "exam_angle": "Yemen; Houthi; Red Sea; Bab el-Mandeb.",
-      "genuineness": "verified",
-      "headline": "Houthi dhamki: Saudi bandargah khaali karo",
-      "id": "world-20261220-0622-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Geo TV"
-      ],
-      "published_ist": "2026-12-20T01:13:00+05:30",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426"
-    },
-    {
-      "category": "World",
-      "detail": "Yuva roodhivaadi sammelan mein kuch logon ne boo kiya; Vance ne virodhiyon ko manch par bulaaya.",
-      "exam_angle": "America; JD Vance; Republican Party.",
-      "genuineness": "verified",
-      "headline": "Vance ko Phoenix mein virodh jhelna pada",
-      "id": "world-20261220-0722-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "USA Today",
-        "Reuters",
-        "CNN"
-      ],
-      "published_ist": "2026-12-20T01:09:00+05:30",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/19/vance-booed-while-speaking-at-americafest/93312224007/"
-    },
-    {
-      "category": "World",
-      "detail": "Rashtrapati Diaz-Canel ne kaha ki hamla hua to Cuba har hamlaawar ke liye narak ban jaayega, lekin baatcheet ko taiyaar hain.",
-      "exam_angle": "Cuba; America; Diaz-Canel.",
-      "genuineness": "verified",
-      "headline": "Cuba ki America ko sakht chetaavni",
-      "id": "world-20261220-0922-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "Al Jazeera",
-        "Times Now"
-      ],
-      "published_ist": "2026-12-20T00:57:00+05:30",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406"
     }
   ],
-  "updated_ist": "2026-12-20T12:26:31+05:30"
+  "updated_ist": "2026-12-20T13:24:01+05:30"
 }
