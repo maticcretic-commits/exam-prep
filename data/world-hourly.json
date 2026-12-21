@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "world-20261221-0922-01",
+      "published_ist": "2026-12-21T08:22:00+05:30",
+      "headline": "Philippines: Sotto up-rashtrapati namit",
+      "detail": "Marcos ne Sara Duterte ke hatne ke baad Senator Vicente Sotto ko chuna; Congress ke dono sadanon ki alag manjuri zaroori hai.",
+      "category": "World",
+      "exam_angle": "Philippines; Sara Duterte; Vicente Sotto; mahabhiyog.",
+      "source": "GMA News Online",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013259/tito-sotto-nominated-by-marcos-as-ph-s-next-vice-president/story/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "GMA News Online",
+        "Philippine News Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0922-02",
+      "published_ist": "2026-12-21T07:54:56+05:30",
+      "headline": "Hormuz mein do jahaazon par hamla",
+      "detail": "Bulk carrier aur tanker par agyaat projectile lage aur dono mein aag lagi; UKMTO ke mutabik jaan ya paryavaran nuksan ki khabar nahi.",
+      "category": "World",
+      "exam_angle": "Hormuz; UKMTO; samudri suraksha; tel aapoorti.",
+      "source": "Business Standard",
+      "source_url": "https://www.business-standard.com/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-0822-01",
       "published_ist": "2026-12-21T07:46:55+05:30",
       "headline": "OpenAI ne EIM1 prayog roka",
@@ -91,6 +127,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261221-0922-03",
+      "published_ist": "2026-12-21T05:41:00+05:30",
+      "headline": "France: Israel Lebanon se sena hataye",
+      "detail": "Videsh mantri Barrot ne Jerusalem mein dakshin Lebanon se vaapsi aur West Bank basti vistaar rokne ki maang ki.",
+      "category": "World",
+      "exam_angle": "France; Israel; Lebanon; West Bank; UNIFIL.",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/world/french-foreign-minister-urges-israel-to-withdraw-troops-from-lebanon-slams-unrelenting-expansion-14067956.html",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Arab News",
+        "The Times of Israel"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-0622-01",
       "published_ist": "2026-12-21T05:40:00+05:30",
       "headline": "America Senate ne chip niryat niyam pass kiye",
@@ -104,6 +158,24 @@
         "Reuters",
         "South China Morning Post",
         "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0922-04",
+      "published_ist": "2026-12-21T05:08:47+05:30",
+      "headline": "Jazan ghaat par Houthi hamla: gathbandhan",
+      "detail": "Saudi-led gathbandhan ne kaha nagrik thikaanon par hamlo ka jawab diya jayega; nuksan ya jaan-haani ki jaankari nahi di gayi.",
+      "category": "World",
+      "exam_angle": "Houthi; Saudi Arabia; Jazan; Laal Saagar.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Anadolu Agency",
+        "Arab News"
       ],
       "image": null,
       "image_credit": null
@@ -194,6 +266,24 @@
         "Reuters",
         "Kyiv Independent",
         "Ukrinform"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0922-05",
+      "published_ist": "2026-12-21T00:00:00+05:30",
+      "headline": "Colombia golibaari mein 8 mare",
+      "detail": "Quinchia mein agyaat bandukdhaariyon ne bheed par goliyaan chalaayin; mare gaye logon mein 2 nabalig the aur inaam ghoshit hua.",
+      "category": "World",
+      "exam_angle": "Colombia; Risaralda; sangathit hinsa.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/americas/8-killed-7-injured-in-armed-attack-in-colombia-s-risaralda-department/4165474",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "Xinhua",
+        "El Tiempo"
       ],
       "image": null,
       "image_credit": null
@@ -339,97 +429,7 @@
       ],
       "image": "../images/world/world-20261220-2222-02.jpg",
       "image_credit": "The Hindu"
-    },
-    {
-      "id": "world-20261220-1822-01",
-      "published_ist": "2026-12-20T17:46:31+05:30",
-      "headline": "Libya sarkari websites par cyber hamla",
-      "detail": "Shanivaar ko LTT servers par hamle se kai sarkari websites bandh hue; NISSA ne emergency plan shuru kiya, hamlaawar ka pata nahi.",
-      "category": "World",
-      "exam_angle": "Libya; cyber suraksha; NISSA; LTT.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "NISSA"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1722-01",
-      "published_ist": "2026-12-20T17:16:00+05:30",
-      "headline": "Israel: sainya seva 36 mahine hogi",
-      "detail": "Cabinet ne Haredi chhoot framework manzoor kiya; Liberman ne anivarya seva badhaane ka elaan kiya.",
-      "category": "World",
-      "exam_angle": "Israel; IDF; Haredi bharti vivaad.",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com/israel-news/defense-news/article-918760",
-      "genuineness": "verified",
-      "outlets": [
-        "The Jerusalem Post",
-        "The Times of Israel",
-        "Ynet News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1822-02",
-      "published_ist": "2026-12-20T16:30:00+05:30",
-      "headline": "Pope: Ukraine yuddhviraam se shaanti ki ummeed",
-      "detail": "Pope Leo ne kaha 24 December se 8 January tak ke teen 48-ghante yuddhviraam sthaayi shaanti ka raasta kholein.",
-      "category": "World",
-      "exam_angle": "Vatican; Pope Leo XIV; Russia-Ukraine yuddh.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Vatican"
-      ],
-      "image": "../images/world/world-20261220-1822-02.jpg",
-      "image_credit": "Associated Press"
-    },
-    {
-      "id": "world-20261220-2222-03",
-      "published_ist": "2026-12-20T15:58:00+05:30",
-      "headline": "Gaza mein Ravivaar hamlo mein 3 mare",
-      "detail": "Medical sources ke anusaar Deir al-Balah ke paas 2 mare aur ek purane ghaav se mara; weekend mein kul 14 maut batayi gayi.",
-      "category": "World",
-      "exam_angle": "Gaza; Israel-Hamas yuddhviraam; Deir al-Balah.",
-      "source": "Daily Sabah",
-      "source_url": "https://www.dailysabah.com/world/mid-east/hamas-slams-eisenkot-after-israel-kills-14-in-gaza-over-weekend",
-      "genuineness": "verified",
-      "outlets": [
-        "Daily Sabah",
-        "Anadolu Agency",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1622-01",
-      "published_ist": "2026-12-20T15:46:00+05:30",
-      "headline": "Zaporizhzhia hamle: 4 mare, 65 ghayal",
-      "detail": "Zelensky ke mutabik substation kharab hua; 40,000 se zyada parivaar bina bijli ke hain.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; Zaporizhzhia.",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/europe/4-dead-65-injured-as-russia-unleashes-fresh-strikes-across-7-ukrainian-regions/articleshow/136893251.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "The Times of India",
-        "Kyiv Post",
-        "Ukrinform",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T08:23:07+05:30"
+  "updated_ist": "2026-12-21T09:25:06+05:30"
 }
