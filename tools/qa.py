@@ -40,7 +40,7 @@ EXPECTED = {
         "listings": 0
     },
     "gre": {
-        "questions": 1124,
+        "questions": 1125,
         "oneliners": 326,
         "capsules": 195,
         "listings": 0
@@ -52,7 +52,7 @@ EXPECTED = {
         "listings": 0
     },
     "sat": {
-        "questions": 1075,
+        "questions": 1076,
         "oneliners": 317,
         "capsules": 191,
         "listings": 0
