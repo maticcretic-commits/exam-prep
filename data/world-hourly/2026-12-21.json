@@ -1051,5 +1051,75 @@
     "published_ist": "2026-12-21T18:31:30+05:30",
     "source": "The Times of Israel",
     "source_url": "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/"
+  },
+  {
+    "id": "world-20261221-2222-01",
+    "published_ist": "2026-12-21T21:15:24+05:30",
+    "headline": "Yemen sena: 719 hamlo mein 604 Houthi beasar",
+    "detail": "Yemen sena ke daave ke mutaabiq Taiz samet kai morchon par 84 hawaai aur 41 drone hamle hue, 91 upkaran nasht ya beasar hue.",
+    "category": "World",
+    "exam_angle": "Yemen; Houthi; Taiz.",
+    "source": "Arab News",
+    "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-they-repelled-houthi-attacks-on-taiz-3017301",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Arab News",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261221-2222-02",
+    "published_ist": "2026-12-21T21:10:33+05:30",
+    "headline": "America tel bhandaar record nichle star par",
+    "detail": "Strategic Petroleum Reserve 37 lakh barrel ghatkar 25.94 crore barrel reh gaya, 1982 ke baad sabse kam.",
+    "category": "World",
+    "exam_angle": "Strategic Petroleum Reserve; urja suraksha.",
+    "source": "Reuters via TradingView",
+    "source_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45L05Q:0-oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record/",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Reuters",
+      "U.S. Department of Energy"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261221-2222-03",
+    "published_ist": "2026-12-21T17:02:27+05:30",
+    "headline": "Zambia lead case mein Anglo American jeeta",
+    "detail": "Dakshin Africa ki adalat ne 3-2 se Kabwe lead pradushan par samoohik mukadma chalaane ki appeal khaarij kar di.",
+    "category": "World",
+    "exam_angle": "Zambia; Kabwe; lead pradushan.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/africa/anglo-american-wins-appeal-ruling-zambia-lead-poisoning-lawsuit-2026-12-21/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Bloomberg",
+      "Business Day"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261221-2222-04",
+    "published_ist": "2026-12-21T15:32:45+05:30",
+    "headline": "France mantri Barrot kuch der Gaza ghuse",
+    "detail": "Jean-Noel Barrot tent le jaane wale saat truckon ke saath Kerem Shalom se ghuse; yuddh ke baad kisi videsh mantri ki pehli aisi entry thi.",
+    "category": "World",
+    "exam_angle": "Gaza; Kerem Shalom crossing.",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/2052794",
+    "genuineness": "verified",
+    "outlets": [
+      "AFP",
+      "Al Jazeera",
+      "The Times of Israel"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
