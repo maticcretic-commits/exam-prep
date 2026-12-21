@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261221-2122-01",
+      "published_ist": "2026-12-21T20:20:27+05:30",
+      "headline": "Taiz mein Houthi hamlo mein chaar mare",
+      "detail": "Yemen sarkar ne kaha mare gaye chaar nagrikon mein ek bachcha bhi tha; teen anya ghaayal hue.",
+      "category": "World",
+      "exam_angle": "Yemen; Houthi; Taiz.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2052825/houthis-kill-four-civilians-around-taiz-in-attacks-and-execution-yemeni-government",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Al Jazeera",
+        "Yemeni Interior Ministry"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-2022-02",
       "published_ist": "2026-12-21T19:36:37+05:30",
       "headline": "Beirut visphot: poorv PM Diab par warrant",
@@ -51,6 +68,42 @@
         "Haaretz",
         "Ynet",
         "The Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-2122-02",
+      "published_ist": "2026-12-21T18:52:00+05:30",
+      "headline": "Saddam Haftar poorvi Libya sena pramukh bane",
+      "detail": "Poorvi sansad ne unhe pita Khalifa Haftar ki jagah Libyan National Army ka commander-in-chief niyukt kiya; shapath 28 December ko hogi.",
+      "category": "World",
+      "exam_angle": "Libya; Libyan National Army; Khalifa Haftar.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-lawmakers-local-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "The National"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-2122-03",
+      "published_ist": "2026-12-21T18:31:30+05:30",
+      "headline": "Israel: UNIFIL Syria seema par tainaat ho",
+      "detail": "Raksha mantri Liberman ne UNIFIL par Hezbollah se sahyog ka aarop lagaya aur nayi antarrashtriya sena Lebanon-Syria seema par rakhne ko kaha.",
+      "category": "World",
+      "exam_angle": "UNIFIL; Lebanon; Hezbollah; Syria seema.",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "The Times of Israel",
+        "Annahar"
       ],
       "image": null,
       "image_credit": null
@@ -374,60 +427,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-1322-01",
-      "published_ist": "2026-12-21T12:33:59+05:30",
-      "headline": "Korea: chhatra mukhya nyayadhish mahaabhiyog virodh mein",
-      "detail": "30 se adhik vishvavidyalayon ke chhatra parishad Budhvaar ko National Assembly tak march karenge; lagbhag 5,000 chhatron ke aane ka anumaan hai.",
-      "category": "World",
-      "exam_angle": "South Korea; Supreme Court; mahaabhiyog; shakti prithakkaran.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/south-korean-university-students-plan-march-against-impeachment-top-judge-2026-12-21/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Korea JoongAng Daily"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1222-01",
-      "published_ist": "2026-12-21T10:44:00+05:30",
-      "headline": "Thailand: 240 pravasi trafficking camp se bachaaye",
-      "detail": "Krabi ke teen dweepon par Bangladesh-Myanmar ke log mile; Malaysia naukri ka laalach dekar firauti maangi gayi, teen Thai nagrikon par warrant.",
-      "category": "World",
-      "exam_angle": "Thailand; Rohingya; human trafficking; Krabi.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/thailand-rescues-240-migrants-island-camps-probes-human-trafficking-ring-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "BBC",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1022-01",
-      "published_ist": "2026-12-21T09:54:56+05:30",
-      "headline": "Bangladesh: BGB adhikariyon ko magistrate shakti",
-      "detail": "Captain ya usse oopar ke sena adhikari 19 June 2027 tak ye shakti istemal karenge; 135 platoon 11 jilon mein tainaat hain.",
-      "category": "World",
-      "exam_angle": "Bangladesh; BGB; Sheikh Hasina; Awami League.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "The Hindu",
-        "The Bangladesh Standard",
-        "Sarabangla"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T20:23:25+05:30"
+  "updated_ist": "2026-12-21T21:23:51+05:30"
 }
