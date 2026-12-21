@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261221-1222-01",
+      "published_ist": "2026-12-21T10:44:00+05:30",
+      "headline": "Thailand: 240 pravasi trafficking camp se bachaaye",
+      "detail": "Krabi ke teen dweepon par Bangladesh-Myanmar ke log mile; Malaysia naukri ka laalach dekar firauti maangi gayi, teen Thai nagrikon par warrant.",
+      "category": "World",
+      "exam_angle": "Thailand; Rohingya; human trafficking; Krabi.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/thailand-rescues-240-migrants-island-camps-probes-human-trafficking-ring-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "BBC",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1022-01",
       "published_ist": "2026-12-21T09:54:56+05:30",
       "headline": "Bangladesh: BGB adhikariyon ko magistrate shakti",
@@ -412,24 +430,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-1122-04",
-      "published_ist": "2026-12-20T22:28:00+05:30",
-      "headline": "Gaza mein thand se chauthi shishu maut",
-      "detail": "Swasthya mantralaya ke mutabik 38 din ki bachchi ki hypothermia se maut hui; November se ab tak chaar shishu mare hain.",
-      "category": "World",
-      "exam_angle": "Gaza; maanavta sankat; visthaapit parivaar.",
-      "source": "Haaretz",
-      "source_url": "https://www.haaretz.com/gaza/2026-12-20/ty-article/.premium/gaza-health-ministry-fourth-baby-dies-of-cold-in-gaza-since-start-of-winter/000001a2-9506-d5b3-a5af-955721d40000",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T11:24:35+05:30"
+  "updated_ist": "2026-12-21T12:24:20+05:30"
 }
