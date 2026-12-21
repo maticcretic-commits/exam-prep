@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-22",
+ "date_hi": "22 December 2026",
+ "date_en": "22 December 2026",
+ "episodes": [
+  {
+   "episode": 268,
+   "video_hi": "_Jt8mEanbfc",
+   "video_hinglish": "_Jt8mEanbfc",
+   "capsules": [
+    {
+     "id": "ca-ep268-s1",
+     "headline_hi": "Bank of Maharashtra se 92.54 crore cyber thagi",
+     "headline_hinglish": "Bank of Maharashtra se 92.54 crore cyber thagi",
+     "detail_hi": "Chhah log hirasat mein, aapki bachat par seedha khatra.",
+     "detail_hinglish": "Chhah log hirasat mein, aapki bachat par seedha khatra.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep268-s2",
+     "headline_hi": "Asansol khadan bachaav mein 200 sainik tainaat",
+     "headline_hinglish": "Asansol khadan bachaav mein 200 sainik tainaat",
+     "detail_hi": "Chhattees shav mile, bees mazdoor abhi phanse hain.",
+     "detail_hinglish": "Chhattees shav mile, bees mazdoor abhi phanse hain.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep268-s3",
+     "headline_hi": "IIT Guwahati ka naya jal framework",
+     "headline_hinglish": "IIT Guwahati ka naya jal framework",
+     "detail_hi": "Brahmaputra samet aath nadi ghaatiyon par parikshan hua.",
+     "detail_hinglish": "Brahmaputra samet aath nadi ghaatiyon par parikshan hua.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep268-s4",
+     "headline_hi": "58 pratishat Bharatiya doosri naukri khoj rahe",
+     "headline_hinglish": "58 pratishat Bharatiya doosri naukri khoj rahe",
+     "detail_hi": "35 deshon mein Bharat aage, global average 40 pratishat.",
+     "detail_hinglish": "35 deshon mein Bharat aage, global average 40 pratishat.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep268-s5",
+     "headline_hi": "Fragile Five se Top Five: Jaishankar",
+     "headline_hinglish": "Fragile Five se Top Five: Jaishankar",
+     "detail_hi": "Canada, America, EU se teen FTA hat-trick hua.",
+     "detail_hinglish": "Canada, America, EU se teen FTA hat-trick hua.",
+     "category_hi": "World",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep268-mcq",
+    "q_hi": "Bank of Maharashtra cyber thagi mein kul kitni raashi gayi?",
+    "q_hinglish": "Bank of Maharashtra cyber thagi mein kul kitni raashi gayi?",
+    "options_hi": [
+     "72.54 crore rupaye",
+     "92.54 crore rupaye",
+     "82.54 crore rupaye",
+     "102.54 crore rupaye"
+    ],
+    "options_hinglish": [
+     "72.54 crore rupaye",
+     "92.54 crore rupaye",
+     "82.54 crore rupaye",
+     "102.54 crore rupaye"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
