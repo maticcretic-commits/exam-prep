@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "world-20261221-1722-01",
+      "published_ist": "2026-12-21T17:05:10+05:30",
+      "headline": "Gaza UN godam par Israeli gole, teen mare",
+      "detail": "Gaza City ke Tuffah ilaake mein band UNRWA kendra par do gole gire; marne walon mein ek bachcha bhi hai, Israel ne kaha jaanch ho rahi hai.",
+      "category": "World",
+      "exam_angle": "Gaza; UNRWA; Israel.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Times of Israel",
+        "Anadolu Agency",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1722-02",
+      "published_ist": "2026-12-21T16:36:54+05:30",
+      "headline": "Serbia ke poorv PM Vucevic giraftaar",
+      "detail": "Milos Vucevic aur aath anya par bhrashtachar, pad ke durupyog aur money laundering ka shak hai; sabko 48 ghante hiraasat mein rakha gaya hai.",
+      "category": "World",
+      "exam_angle": "Serbia; Milos Vucevic; Novi Sad.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/serbias-former-pm-vucevic-arrested-corruption-investigation-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1622-01",
       "published_ist": "2026-12-21T15:53:12+05:30",
       "headline": "Cameroon: vipaksh neta Kamto chunaav se baahar",
@@ -13,6 +50,25 @@
       "outlets": [
         "Reuters",
         "Africanews"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1722-03",
+      "published_ist": "2026-12-21T15:52:00+05:30",
+      "headline": "Sisi-Eisenkot phone: Gaza yojana par baat",
+      "detail": "Misr ke Rashtrapati Sisi ne Trump ki Gaza yojana, yuddhviraam aur bina rukaavat madad par zor diya; Eisenkot ne Hamas ko nihattha karne ki baat kahi.",
+      "category": "World",
+      "exam_angle": "Misr; Israel; Gaza shaanti yojana.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/egypts-president-israeli-pm-discuss-gaza-phone-call-egyptian-presidency-says-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Arab News",
+        "i24NEWS",
+        "Xinhua"
       ],
       "image": null,
       "image_credit": null
@@ -372,61 +428,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-0822-02",
-      "published_ist": "2026-12-21T06:30:00+05:30",
-      "headline": "Dakshin Korea: America sena vaapsi par baat nahi",
-      "detail": "Raksha mantralaya ne kaha Trump ke sanket ke baad bhi America ke raksha adhikariyon se sena ghataane ya vaapsi par charcha nahi hui.",
-      "category": "World",
-      "exam_angle": "Dakshin Korea; USFK; Trump; raksha sahyog.",
-      "source": "Astro Awani",
-      "source_url": "https://international.astroawani.com/global-news/south-korea-says-it-held-no-talks-us-troop-withdrawal-or-cuts",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Asia Today",
-        "The Kukmin Daily"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0722-03",
-      "published_ist": "2026-12-21T06:30:00+05:30",
-      "headline": "China ne byaaj dar sthir rakhi",
-      "detail": "Ek-saala loan prime rate 3% aur paanch-saala dar 3.5% rahi; ye lagataar 19vaan mahina hai jab dar nahi badli.",
-      "category": "World",
-      "exam_angle": "China; PBOC; loan prime rate; maudrik neeti.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Xinhua",
-        "Morningstar"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0922-03",
-      "published_ist": "2026-12-21T05:41:00+05:30",
-      "headline": "France: Israel Lebanon se sena hataye",
-      "detail": "Videsh mantri Barrot ne Jerusalem mein dakshin Lebanon se vaapsi aur West Bank basti vistaar rokne ki maang ki.",
-      "category": "World",
-      "exam_angle": "France; Israel; Lebanon; West Bank; UNIFIL.",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/french-foreign-minister-urges-israel-to-withdraw-troops-from-lebanon-slams-unrelenting-expansion-14067956.html",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Arab News",
-        "The Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T16:23:45+05:30"
+  "updated_ist": "2026-12-21T17:23:02+05:30"
 }
