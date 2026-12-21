@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261221-1322-01",
+      "published_ist": "2026-12-21T12:33:59+05:30",
+      "headline": "Korea: chhatra mukhya nyayadhish mahaabhiyog virodh mein",
+      "detail": "30 se adhik vishvavidyalayon ke chhatra parishad Budhvaar ko National Assembly tak march karenge; lagbhag 5,000 chhatron ke aane ka anumaan hai.",
+      "category": "World",
+      "exam_angle": "South Korea; Supreme Court; mahaabhiyog; shakti prithakkaran.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/south-korean-university-students-plan-march-against-impeachment-top-judge-2026-12-21/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Korea JoongAng Daily"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1222-01",
       "published_ist": "2026-12-21T10:44:00+05:30",
       "headline": "Thailand: 240 pravasi trafficking camp se bachaaye",
@@ -35,6 +52,24 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261221-1322-02",
+      "published_ist": "2026-12-21T08:45:23+05:30",
+      "headline": "Chile taamba khaan se nadi pradooshit",
+      "detail": "Los Bronces khaan se Mapocho ki sahayak nadi mein pradooshit paani jaari hai; adhikariyon ne 10 din kaam band kiya aur Santiago kshetra mein swasthya chetaavni jaari ki.",
+      "category": "World",
+      "exam_angle": "Chile; Los Bronces; taamba; Mapocho nadi; paryavaran.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "The Wall Street Journal",
+        "AFP"
+      ],
+      "image": "../images/world/world-20261221-1322-02.jpg",
+      "image_credit": "Al Jazeera"
     },
     {
       "id": "world-20261221-1122-01",
@@ -139,6 +174,23 @@
         "Reuters",
         "CNBC TV18",
         "Deccan Chronicle"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1322-03",
+      "published_ist": "2026-12-21T07:21:25+05:30",
+      "headline": "Macron Lebanon mein French shaanti sainikon se milenge",
+      "detail": "AFP sootron ke mutabik Macron lagbhag 700 French UNIFIL sainikon ke saath Christmas bhoj karenge; yatra abhi aadhikarik roop se ghoshit nahi hai.",
+      "category": "World",
+      "exam_angle": "UNIFIL; Lebanon; UN Security Council; France.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/macron-to-visit-french-un-peacekeepers-in-lebanon-sources-3017223",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Le Monde"
       ],
       "image": null,
       "image_credit": null
@@ -252,6 +304,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261221-1322-04",
+      "published_ist": "2026-12-21T05:30:00+05:30",
+      "headline": "China mein MERS ke teen case, ek maut",
+      "detail": "Urumqi mein 2015 ke baad China ke pehle MERS case mile; WHO ke mutabik sankraman ka srot abhi agyaat hai aur koi secondary case nahi mila.",
+      "category": "World",
+      "exam_angle": "MERS-CoV; WHO; Xinjiang; zoonotic bimari.",
+      "source": "World Health Organization",
+      "source_url": "https://www.who.int/hongkongchina/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-(mers)-reported-in-urumqi",
+      "genuineness": "verified",
+      "outlets": [
+        "World Health Organization",
+        "The Hindu",
+        "Business Standard"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1122-03",
       "published_ist": "2026-12-21T05:27:00+05:30",
       "headline": "Zaporizhzhia hamlo mein 4 mare, 65 ghaayal",
@@ -358,79 +428,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-0622-05",
-      "published_ist": "2026-12-21T00:44:43+05:30",
-      "headline": "Canada se Ukraine ko 3.15 arab dollar",
-      "detail": "Zelenskyy ne kaha is faisle se Ukraine ke 2027 budget ke liye lagbhag 3.15 arab dollar sahayata milegi.",
-      "category": "World",
-      "exam_angle": "Ukraine; Canada; budget sahayata.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Kyiv Independent",
-        "Ukrinform"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1022-03",
-      "published_ist": "2026-12-21T00:38:00+05:30",
-      "headline": "Jeddah gas company par Houthi drone",
-      "detail": "Saudi gathbandhan ne kaha Khazeen Gas par drone hamla hua; Houthiyon ne zimmedari li, Saudi ne anya daavon ki pushti nahi ki.",
-      "category": "World",
-      "exam_angle": "Houthi; Saudi Arabia; Jeddah; Lal Sagar.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0922-05",
-      "published_ist": "2026-12-21T00:00:00+05:30",
-      "headline": "Colombia golibaari mein 8 mare",
-      "detail": "Quinchia mein agyaat bandukdhaariyon ne bheed par goliyaan chalaayin; mare gaye logon mein 2 nabalig the aur inaam ghoshit hua.",
-      "category": "World",
-      "exam_angle": "Colombia; Risaralda; sangathit hinsa.",
-      "source": "Anadolu Agency",
-      "source_url": "https://www.aa.com.tr/en/americas/8-killed-7-injured-in-armed-attack-in-colombia-s-risaralda-department/4165474",
-      "genuineness": "verified",
-      "outlets": [
-        "Anadolu Agency",
-        "Xinhua",
-        "El Tiempo"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0722-05",
-      "published_ist": "2026-12-20T23:45:00+05:30",
-      "headline": "Iran mein Mangalvaar sarkari daftar band",
-      "detail": "Gas ki kami ke beech oorja bachane ke liye 22 December ko daftar band rahenge; kuch bank khule aur university kakshaayein online hongi.",
-      "category": "World",
-      "exam_angle": "Iran; gas sankat; oorja suraksha.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/world/iran-shut-government-tuesday-conserve-fuel-6728246",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Iran International",
-        "Tasnim News Agency"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T12:24:20+05:30"
+  "updated_ist": "2026-12-21T13:24:41+05:30"
 }
