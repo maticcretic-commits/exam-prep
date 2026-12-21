@@ -142,6 +142,76 @@
     ],
     "answer_index": 0
    }
+  },
+  {
+   "episode": 266,
+   "video_hi": "AaP6XTfAi6w",
+   "video_hinglish": "AaP6XTfAi6w",
+   "capsules": [
+    {
+     "id": "ca-ep266-s1",
+     "headline_hi": "Sansad ka Sheetkaleen Satra shuru, 7 baithakein",
+     "headline_hinglish": "Sansad ka Sheetkaleen Satra shuru, 7 baithakein",
+     "detail_hi": "Ikkees se tees December tak chhe naye bill aayenge.",
+     "detail_hinglish": "Ikkees se tees December tak chhe naye bill aayenge.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep266-s2",
+     "headline_hi": "Bharat ne BRICS adhyakshta China ko saunpi",
+     "headline_hinglish": "Bharat ne BRICS adhyakshta China ko saunpi",
+     "detail_hi": "Jaipur mein do hazaar sattaais ki adhyakshta mili.",
+     "detail_hinglish": "Jaipur mein do hazaar sattaais ki adhyakshta mili.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep266-s3",
+     "headline_hi": "Videshi mudra bhandaar 702 billion dollar pahuncha",
+     "headline_hinglish": "Videshi mudra bhandaar 702 billion dollar pahuncha",
+     "detail_hi": "Ek hafte mein saade teen billion dollar badha.",
+     "detail_hinglish": "Ek hafte mein saade teen billion dollar badha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep266-s4",
+     "headline_hi": "Dawa niryat do lakh crore ke paar",
+     "headline_hinglish": "Dawa niryat do lakh crore ke paar",
+     "detail_hi": "Pachhattarvi Pharmaceutical Congress mein yeh jaankari mili.",
+     "detail_hinglish": "Pachhattarvi Pharmaceutical Congress mein yeh jaankari mili.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep266-s5",
+     "headline_hi": "Squash team ne pehla vishwa kansya jeeta",
+     "headline_hinglish": "Squash team ne pehla vishwa kansya jeeta",
+     "detail_hi": "Unsath saal mein Bharat ka pehla padak aaya.",
+     "detail_hinglish": "Unsath saal mein Bharat ka pehla padak aaya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep266-mcq",
+    "q_hi": "Bharat ka videshi mudra bhandaar kitna pahuncha?",
+    "q_hinglish": "Bharat ka videshi mudra bhandaar kitna pahuncha?",
+    "options_hi": [
+     "698 billion dollar",
+     "702 billion dollar",
+     "710 billion dollar",
+     "690 billion dollar"
+    ],
+    "options_hinglish": [
+     "698 billion dollar",
+     "702 billion dollar",
+     "710 billion dollar",
+     "690 billion dollar"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
