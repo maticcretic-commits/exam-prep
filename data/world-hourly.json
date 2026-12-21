@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "world-20261221-2022-02",
+      "published_ist": "2026-12-21T19:36:37+05:30",
+      "headline": "Beirut visphot: poorv PM Diab par warrant",
+      "detail": "Judge Tarek Bitar ne poorv pradhaanmantri Hassan Diab ke khilaaf giraftaari warrant jaari kiya; isse pehle nau varishth adhikaari giraftaar hue.",
+      "category": "World",
+      "exam_angle": "Beirut bandargaah visphot 2020; ammonium nitrate.",
+      "source": "AFP via The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/arrest-warrant-issued-for-lebanese-ex-pm-over-2020-beirut-port-blast-judicial-source/",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-2022-01",
+      "published_ist": "2026-12-21T19:36:22+05:30",
+      "headline": "Sudan sone khaan girne se 30 se zyada mare",
+      "detail": "Do sarkari adhikaariyon ne Reuters ko 30 se zyada maut batayi, jabki AFP ke gawaahon ne 43 mare aur 47 ghaayal kahe.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-2022-03",
+      "published_ist": "2026-12-21T19:02:50+05:30",
+      "headline": "Netanyahu: Eisenkot ne Iran hamla roka",
+      "detail": "Netanyahu ne kaha unhone 9 December ko bade hamle ki taiyaari ka aadesh diya tha, lekin Eisenkot ki party ne hamla rokne ke daave se inkaar kiya.",
+      "category": "World",
+      "exam_angle": "Israel-Iran tanaav; Hormuz jalsandhi.",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
+      "genuineness": "verified",
+      "outlets": [
+        "The Times of Israel",
+        "Haaretz",
+        "Ynet",
+        "The Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1922-01",
       "published_ist": "2026-12-21T18:22:47+05:30",
       "headline": "China: Japan vyapaar ko raajnaitik neev chahiye",
@@ -120,6 +175,24 @@
         "Reuters",
         "Anadolu Agency",
         "Daily Sabah"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-2022-04",
+      "published_ist": "2026-12-21T16:51:00+05:30",
+      "headline": "China: America chip niyamon par sakht kadam",
+      "detail": "China ke videsh mantraalay ne America ke chip niryat vidheyakon ko rashtriya suraksha ka atiranjan bataakar apne hiton ki raksha ke kadam ki chetaavni di.",
+      "category": "World",
+      "exam_angle": "America-China takneek pratispardha; semiconductor niryat niyantran.",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
+      "genuineness": "verified",
+      "outlets": [
+        "Anadolu Agency",
+        "BBC",
+        "AFP"
       ],
       "image": null,
       "image_credit": null
@@ -354,79 +427,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-1422-02",
-      "published_ist": "2026-12-21T09:49:27+05:30",
-      "headline": "Gaayak Frankie Valli ka 92 saal mein nidhan",
-      "detail": "Four Seasons ke mukhya gaayak Ravivaar ko ghar par guzre; 'Sherry' aur 'Big Girls Don't Cry' unke mashhoor gaane rahe.",
-      "category": "World",
-      "exam_angle": "Four Seasons; Jersey Boys; Rock and Roll Hall of Fame.",
-      "source": "Associated Press",
-      "source_url": "https://www.wvlt.tv/2026/12/21/legendary-singer-frankie-valli-dies-92-reports-say/",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "CNN",
-        "People"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1322-02",
-      "published_ist": "2026-12-21T08:45:23+05:30",
-      "headline": "Chile taamba khaan se nadi pradooshit",
-      "detail": "Los Bronces khaan se Mapocho ki sahayak nadi mein pradooshit paani jaari hai; adhikariyon ne 10 din kaam band kiya aur Santiago kshetra mein swasthya chetaavni jaari ki.",
-      "category": "World",
-      "exam_angle": "Chile; Los Bronces; taamba; Mapocho nadi; paryavaran.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "The Wall Street Journal",
-        "AFP"
-      ],
-      "image": "../images/world/world-20261221-1322-02.jpg",
-      "image_credit": "Al Jazeera"
-    },
-    {
-      "id": "world-20261221-1122-01",
-      "published_ist": "2026-12-21T08:35:29+05:30",
-      "headline": "America ne Iran nakabandi mein 174 jahaaz mode",
-      "detail": "CENTCOM ke mutabik 7 jahaaz aksham kiye gaye, jabki 122 ko maanavta ke aadhaar par guzarne diya gaya.",
-      "category": "World",
-      "exam_angle": "Iran; Hormuz; CENTCOM; samudri nakabandi.",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/world/mena/174-ships-turned-back-us-tightens-naval-blockade-on-iran-as-uss-levin-patrols-arabian-sea-1.500790917",
-      "genuineness": "verified",
-      "outlets": [
-        "Gulf News",
-        "Al Jazeera",
-        "Fox News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0922-01",
-      "published_ist": "2026-12-21T08:22:00+05:30",
-      "headline": "Philippines: Sotto up-rashtrapati namit",
-      "detail": "Marcos ne Sara Duterte ke hatne ke baad Senator Vicente Sotto ko chuna; Congress ke dono sadanon ki alag manjuri zaroori hai.",
-      "category": "World",
-      "exam_angle": "Philippines; Sara Duterte; Vicente Sotto; mahabhiyog.",
-      "source": "GMA News Online",
-      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013259/tito-sotto-nominated-by-marcos-as-ph-s-next-vice-president/story/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "GMA News Online",
-        "Philippine News Agency"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T19:23:45+05:30"
+  "updated_ist": "2026-12-21T20:23:25+05:30"
 }
