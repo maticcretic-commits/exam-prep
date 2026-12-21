@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "world-20261221-1822-01",
+      "published_ist": "2026-12-21T17:29:41+05:30",
+      "headline": "Congo vidrohi Uvira ke 30 km paas",
+      "detail": "Rwanda-samarthit FRN ne Sange lene ka daava kiya, lekin prant adhikariyon ne kaha kasba ab bhi sena aur Wazalendo ke paas hai.",
+      "category": "World",
+      "exam_angle": "DR Congo; Uvira; M23/FRN.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "AP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1822-02",
+      "published_ist": "2026-12-21T17:17:12+05:30",
+      "headline": "Sudan Nyala drone hamle mein 43 mare",
+      "detail": "MSF ne kaha Shanivaar bazaar aur football maidan par hamle mein 10 bachchon samet kam se kam 43 mare, 150 se zyada ghaayal hue.",
+      "category": "World",
+      "exam_angle": "Sudan; Darfur; MSF.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "MSF"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1722-01",
       "published_ist": "2026-12-21T17:05:10+05:30",
       "headline": "Gaza UN godam par Israeli gole, teen mare",
@@ -15,6 +49,24 @@
         "The Times of Israel",
         "Anadolu Agency",
         "AFP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1822-03",
+      "published_ist": "2026-12-21T16:59:00+05:30",
+      "headline": "Crimea yaatri ab ferry se jaayenge",
+      "detail": "Pul ke rail hisse ki marammat tak Russia-Crimea train yaatriyon ko Kerch jalsandhi ferry se le jaaya jaayega, Russia sarkar ne kaha.",
+      "category": "World",
+      "exam_angle": "Crimea; Kerch Bridge; Russia-Ukraine.",
+      "source": "Kyiv Independent",
+      "source_url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "Kyiv Independent"
       ],
       "image": null,
       "image_credit": null
@@ -375,60 +427,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-1322-03",
-      "published_ist": "2026-12-21T07:21:25+05:30",
-      "headline": "Macron Lebanon mein French shaanti sainikon se milenge",
-      "detail": "AFP sootron ke mutabik Macron lagbhag 700 French UNIFIL sainikon ke saath Christmas bhoj karenge; yatra abhi aadhikarik roop se ghoshit nahi hai.",
-      "category": "World",
-      "exam_angle": "UNIFIL; Lebanon; UN Security Council; France.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/macron-to-visit-french-un-peacekeepers-in-lebanon-sources-3017223",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Le Monde"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0722-01",
-      "published_ist": "2026-12-21T06:48:28+05:30",
-      "headline": "Malaysia: BN ne Anwar sarkar chhodi",
-      "detail": "Zahid Hamidi ne kaha BN ke saare mantri aur up-mantri isteefa denge, kyunki gathbandhan ka PM Anwar Ibrahim par bharosa khatm ho gaya hai.",
-      "category": "World",
-      "exam_angle": "Malaysia; Anwar Ibrahim; Barisan Nasional; gathbandhan rajneeti.",
-      "source": "Malaysiakini",
-      "source_url": "https://www.malaysiakini.com/news/916889-bn-quits-govt-zahid-claims-anwar-tried-to-replace-him-as-dpm",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Malay Mail",
-        "The Straits Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0722-02",
-      "published_ist": "2026-12-21T06:46:00+05:30",
-      "headline": "Brent tel 90.50 dollar paar",
-      "detail": "Madhya Poorv mein tankeron aur tel thikaanon par hamlo ki chinta se Brent 0.53% badha; pichhle hafte ye 6% chadha tha.",
-      "category": "World",
-      "exam_angle": "Brent crude; Hormuz; tel keemat; oorja suraksha.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNBC-TV18",
-        "The Nation Thailand"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T17:23:02+05:30"
+  "updated_ist": "2026-12-21T18:23:16+05:30"
 }
