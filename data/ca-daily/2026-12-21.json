@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 265,
+   "video_hi": "M2M5SgW6q8c",
+   "video_hinglish": "M2M5SgW6q8c",
+   "capsules": [
+    {
+     "id": "ca-ep265-s1",
+     "headline_hi": "Lockheed 48 C-130J Bharat mein banayega",
+     "headline_hinglish": "Lockheed 48 C-130J Bharat mein banayega",
+     "detail_hi": "Saath jahaazon ka sauda ek lakh crore ka hai.",
+     "detail_hinglish": "Saath jahaazon ka sauda ek lakh crore ka hai.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep265-s2",
+     "headline_hi": "Bank of Maharashtra fraud: 9 crore freeze",
+     "headline_hinglish": "Bank of Maharashtra fraud: 9 crore freeze",
+     "detail_hi": "Baanve crore ke cyber fraud mein rakam trace hui.",
+     "detail_hinglish": "Baanve crore ke cyber fraud mein rakam trace hui.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep265-s3",
+     "headline_hi": "Nikhat Zareen ne rashtriya boxing khitaab jeeta",
+     "headline_hinglish": "Nikhat Zareen ne rashtriya boxing khitaab jeeta",
+     "detail_hi": "Chauvan kilo final mein Preeti Pawar ko teen-do se haraya.",
+     "detail_hinglish": "Chauvan kilo final mein Preeti Pawar ko teen-do se haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep265-s4",
+     "headline_hi": "China ne byaaj darein phir sthir rakhi",
+     "headline_hinglish": "China ne byaaj darein phir sthir rakhi",
+     "detail_hi": "Unneesvein mahine bhi ek saal ki dar teen pratishat rahi.",
+     "detail_hinglish": "Unneesvein mahine bhi ek saal ki dar teen pratishat rahi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep265-s5",
+     "headline_hi": "Karnataka delimitation ke khilaaf prastaav laayega",
+     "headline_hinglish": "Karnataka delimitation ke khilaaf prastaav laayega",
+     "detail_hi": "Do din ka vishesh satra Bengaluru mein shuru hua.",
+     "detail_hinglish": "Do din ka vishesh satra Bengaluru mein shuru hua.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep265-mcq",
+    "q_hi": "Lockheed kitne C-130J jahaaz Bharat mein banayega?",
+    "q_hinglish": "Lockheed kitne C-130J jahaaz Bharat mein banayega?",
+    "options_hi": [
+     "48",
+     "12",
+     "60",
+     "36"
+    ],
+    "options_hinglish": [
+     "48",
+     "12",
+     "60",
+     "36"
+    ],
+    "answer_index": 0
+   }
   }
  ]
 }
