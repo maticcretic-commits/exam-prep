@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 267,
+   "video_hi": "cj9FfbHlonQ",
+   "video_hinglish": "cj9FfbHlonQ",
+   "capsules": [
+    {
+     "id": "ca-ep267-s1",
+     "headline_hi": "Lok Sabha mein 3 GST sudhaar bill pesh",
+     "headline_hinglish": "Lok Sabha mein 3 GST sudhaar bill pesh",
+     "detail_hi": "Mukadme ki seema ek se paanch crore hogi.",
+     "detail_hinglish": "Mukadme ki seema ek se paanch crore hogi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep267-s2",
+     "headline_hi": "Sach ya Jhooth: Gaganyaan module khud seedha hoga",
+     "headline_hinglish": "Sach ya Jhooth: Gaganyaan module khud seedha hoga",
+     "detail_hi": "Sach hai, ISRO ka uprighting test safal raha.",
+     "detail_hinglish": "Sach hai, ISRO ka uprighting test safal raha.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep267-s3",
+     "headline_hi": "Sona girne par karzdaaron ko samay mile",
+     "headline_hinglish": "Sona girne par karzdaaron ko samay mile",
+     "detail_hi": "Sitharaman ne bankon se neelami rokne ko kaha.",
+     "detail_hinglish": "Sitharaman ne bankon se neelami rokne ko kaha.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep267-s4",
+     "headline_hi": "Jaiv-vividhata kosh se 13.97 crore baante",
+     "headline_hinglish": "Jaiv-vividhata kosh se 13.97 crore baante",
+     "detail_hi": "Atthais rajya, paanch UT ko hissa mila.",
+     "detail_hinglish": "Atthais rajya, paanch UT ko hissa mila.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep267-s5",
+     "headline_hi": "Bharat-America vyapaar 500 billion dollar lakshya",
+     "headline_hinglish": "Bharat-America vyapaar 500 billion dollar lakshya",
+     "detail_hi": "Do hazaar tees tak, poultry-tobacco samjhaute se bahar.",
+     "detail_hinglish": "Do hazaar tees tak, poultry-tobacco samjhaute se bahar.",
+     "category_hi": "World",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep267-mcq",
+    "q_hi": "GST mukadme ki nayi seema kitni hogi?",
+    "q_hinglish": "GST mukadme ki nayi seema kitni hogi?",
+    "options_hi": [
+     "2 crore rupaye",
+     "3 crore rupaye",
+     "5 crore rupaye",
+     "10 crore rupaye"
+    ],
+    "options_hinglish": [
+     "2 crore rupaye",
+     "3 crore rupaye",
+     "5 crore rupaye",
+     "10 crore rupaye"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
