@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "world-20261221-2222-01",
+      "published_ist": "2026-12-21T21:15:24+05:30",
+      "headline": "Yemen sena: 719 hamlo mein 604 Houthi beasar",
+      "detail": "Yemen sena ke daave ke mutaabiq Taiz samet kai morchon par 84 hawaai aur 41 drone hamle hue, 91 upkaran nasht ya beasar hue.",
+      "category": "World",
+      "exam_angle": "Yemen; Houthi; Taiz.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-they-repelled-houthi-attacks-on-taiz-3017301",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Arab News",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-2222-02",
+      "published_ist": "2026-12-21T21:10:33+05:30",
+      "headline": "America tel bhandaar record nichle star par",
+      "detail": "Strategic Petroleum Reserve 37 lakh barrel ghatkar 25.94 crore barrel reh gaya, 1982 ke baad sabse kam.",
+      "category": "World",
+      "exam_angle": "Strategic Petroleum Reserve; urja suraksha.",
+      "source": "Reuters via TradingView",
+      "source_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45L05Q:0-oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "U.S. Department of Energy"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-2122-01",
       "published_ist": "2026-12-21T20:20:27+05:30",
       "headline": "Taiz mein Houthi hamlo mein chaar mare",
@@ -197,6 +231,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261221-2222-03",
+      "published_ist": "2026-12-21T17:02:27+05:30",
+      "headline": "Zambia lead case mein Anglo American jeeta",
+      "detail": "Dakshin Africa ki adalat ne 3-2 se Kabwe lead pradushan par samoohik mukadma chalaane ki appeal khaarij kar di.",
+      "category": "World",
+      "exam_angle": "Zambia; Kabwe; lead pradushan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/anglo-american-wins-appeal-ruling-zambia-lead-poisoning-lawsuit-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Bloomberg",
+        "Business Day"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1822-03",
       "published_ist": "2026-12-21T16:59:00+05:30",
       "headline": "Crimea yaatri ab ferry se jaayenge",
@@ -322,6 +374,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261221-2222-04",
+      "published_ist": "2026-12-21T15:32:45+05:30",
+      "headline": "France mantri Barrot kuch der Gaza ghuse",
+      "detail": "Jean-Noel Barrot tent le jaane wale saat truckon ke saath Kerem Shalom se ghuse; yuddh ke baad kisi videsh mantri ki pehli aisi entry thi.",
+      "category": "World",
+      "exam_angle": "Gaza; Kerem Shalom crossing.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2052794",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Al Jazeera",
+        "The Times of Israel"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1622-02",
       "published_ist": "2026-12-21T15:31:00+05:30",
       "headline": "Serbia visphot jaanch mein EU jaanchkarta pahunche",
@@ -356,78 +426,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-1522-02",
-      "published_ist": "2026-12-21T14:28:50+05:30",
-      "headline": "Jazan bandargaah hamle mein ek mara, do ghaayal",
-      "detail": "Saudi Urja Mantralaya ke mutaabiq Ravivaar ko ghaat par projectile gira aur Filipino karmchaari mara; aag par kaabu paa liya gaya, bandargaah ka kaam prabhaavit nahi hua.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Jazan; Laal Saagar; Houthi.",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/amp/story/world%2Fgulf%2Fsaudi%2Ffilipino-worker-killed-two-injured-in-attack-on-saudi-arabias-jazan-port-1.500791234",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency",
-        "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1522-03",
-      "published_ist": "2026-12-21T13:57:50+05:30",
-      "headline": "EU: raksha pariyojnaon ke liye 61.2 million euro",
-      "detail": "European Commission ne 16 sadasya deshon, Norway aur OCCAR ke paanch prastaav chune; rakam golaabaarud, missile aur counter-drone khareed mein lagegi.",
-      "category": "World",
-      "exam_angle": "European Union; EDIP; saajha raksha khareed.",
-      "source": "European Commission",
-      "source_url": "https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en",
-      "genuineness": "corroborated",
-      "outlets": [
-        "European Commission",
-        "Reuters"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1422-01",
-      "published_ist": "2026-12-21T13:06:57+05:30",
-      "headline": "Poland: Russia ke kehne par aag saazish naakaam",
-      "detail": "Gdansk mein Ukraine sena ke tyre wale godam ko jalaane ki yojna thi; 19 November ko pakde chaar Poles par jaasoosi samet aarop, teen mahine hiraasat.",
-      "category": "World",
-      "exam_angle": "Poland; Russia GRU; Ukraine; hybrid warfare.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/poland-foils-russian-ordered-arson-plot-gdansk-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "TVP Info",
-        "Polsat News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1622-03",
-      "published_ist": "2026-12-21T12:58:45+05:30",
-      "headline": "Sharjah bus-truck takkar mein 12 mare",
-      "detail": "Emirates Road par truck ke bus se takraane se bus palat gayi; 31 log ghaayal hue, jinmein 11 gambhir hain, Sharjah Police ne kaha.",
-      "category": "World",
-      "exam_angle": "UAE; Sharjah; Dubai; Emirates Road.",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/uae/sharjah/12-dead-31-injured-in-sharjah-bus-truck-collision-1.500791143",
-      "genuineness": "verified",
-      "outlets": [
-        "Gulf News",
-        "Al Jazeera",
-        "Khaleej Times"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T21:23:51+05:30"
+  "updated_ist": "2026-12-21T22:23:14+05:30"
 }
