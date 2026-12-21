@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "world-20261221-0622-01",
+      "published_ist": "2026-12-21T05:40:00+05:30",
+      "headline": "America Senate ne chip niryat niyam pass kiye",
+      "detail": "Teen bill China ko unnat AI chip bikri par Congress ki nigrani aur chip tracking badhayenge; ab House ki baari hai.",
+      "category": "World",
+      "exam_angle": "America; China; semiconductor; niryat niyantran.",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/economy/trade-war/us-senate-passes-export-control-legislation-amid-nvidia-concerns",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "South China Morning Post",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0622-02",
+      "published_ist": "2026-12-21T03:24:43+05:30",
+      "headline": "SpaceX Starship udaan leak se tali",
+      "detail": "Texas mein indhan bharne wale system mein leak ke baad Flight 16 ruki; agla prayas agle din rakha gaya hai.",
+      "category": "World",
+      "exam_angle": "SpaceX; Starship; antariksh takneek.",
+      "source": "FlightGlobal",
+      "source_url": "https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/",
+      "genuineness": "verified",
+      "outlets": [
+        "Spaceflight Now",
+        "The Straits Times",
+        "FlightGlobal"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0622-03",
+      "published_ist": "2026-12-21T01:22:00+05:30",
+      "headline": "America jasoosi shakti June 2027 tak badhi",
+      "detail": "Senate ne FISA Section 702 vistar 73-25 se pass karke Trump ke paas bheja; naya warrant niyam nahi joda gaya.",
+      "category": "World",
+      "exam_angle": "FISA; America; nigrani kanoon.",
+      "source": "Times Now News",
+      "source_url": "https://www.timesnownews.com/world/us/us-news/us-senate-extends-fisa-spy-powers-for-six-months-with-warrantless-surveillance-intact-article-156704576",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "Al Jazeera",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0622-04",
+      "published_ist": "2026-12-21T01:01:28+05:30",
+      "headline": "Israel: Hamas ko hathiyar chhodne 3 mahine",
+      "detail": "Raksha mantri Liberman ne kaha, Board of Peace asafal raha to Israel har tareeke se Hamas ko nirastra karega.",
+      "category": "World",
+      "exam_angle": "Israel; Hamas; Gaza; Board of Peace.",
+      "source": "Ynet News",
+      "source_url": "https://www.ynetnews.com/article/jgij2x0s0",
+      "genuineness": "verified",
+      "outlets": [
+        "The Jerusalem Post",
+        "Haaretz",
+        "The Times of Israel"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0622-05",
+      "published_ist": "2026-12-21T00:44:43+05:30",
+      "headline": "Canada se Ukraine ko 3.15 arab dollar",
+      "detail": "Zelenskyy ne kaha is faisle se Ukraine ke 2027 budget ke liye lagbhag 3.15 arab dollar sahayata milegi.",
+      "category": "World",
+      "exam_angle": "Ukraine; Canada; budget sahayata.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Kyiv Independent",
+        "Ukrinform"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261220-2222-01",
       "published_ist": "2026-12-20T21:48:00+05:30",
       "headline": "Iran hamle mein 4 Pakistani mare",
@@ -337,95 +427,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261220-1722-02",
-      "published_ist": "2026-12-20T13:34:57+05:30",
-      "headline": "Rubio: Hormuz pravah 80% bahaal",
-      "detail": "Rubio ke mutabik sirf Iran ka tel ruka hai; har raat 20-30 jahaaz Hormuz se guzar rahe hain.",
-      "category": "World",
-      "exam_angle": "Strait of Hormuz; Iran; urja suraksha.",
-      "source": "BusinessToday",
-      "source_url": "https://www.businesstoday.in/amp/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
-      "genuineness": "verified",
-      "outlets": [
-        "BusinessToday",
-        "Al Jazeera",
-        "The Hindu BusinessLine",
-        "The Times of India"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-2222-04",
-      "published_ist": "2026-12-20T13:13:29+05:30",
-      "headline": "China 2027 mein sakriya vitt neeti",
-      "detail": "Han Wenxiu ne kaha China 2027 mein zyada sakriya vitt neeti rakhega, sthaniya chhupa karz 2028 ant tak saaf hoga.",
-      "category": "World",
-      "exam_angle": "China arthvyavastha; vitt neeti; sthaniya karz.",
-      "source": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/finance/article/351871/China-to-strengthen-economic-quality-and-quantity-in-2027-with-strong-fiscal-policy",
-      "genuineness": "corroborated",
-      "outlets": [
-        "CCTV",
-        "The Standard"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1322-01",
-      "published_ist": "2026-12-20T12:59:00+05:30",
-      "headline": "Crimea pul par Ukraine ka phir hamla",
-      "detail": "Russia ke adhikari ke mutabik 200 se zyada drone-missile aaye; rail traffic do din mein dusri baar band hua.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine yuddh; Crimea (Kerch) pul.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Kyiv Post",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1422-03",
-      "published_ist": "2026-12-20T12:53:00+05:30",
-      "headline": "Trump ke FTC naam ko Senate ne roka",
-      "detail": "Christopher Mufarrige ka naam 51-47 se gira; chaar Republican senators ne bhi virodh mein vote diya.",
-      "category": "World",
-      "exam_angle": "America FTC; Senate niyuktiyaan.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/legal/government/us-senate-defeats-mufarrige-serve-federal-trade-commission-2026-12-20/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "CNN"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1622-02",
-      "published_ist": "2026-12-20T12:44:11+05:30",
-      "headline": "Bangladesh jhadap: 8 mare, suraksha taiyaar",
-      "detail": "Hasina samarthakon se jhadap mein 50 se zyada ghayal; hazaaron suraksha karmi taiyaar kiye gaye.",
-      "category": "World",
-      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League.",
-      "source": "Khaleej Times",
-      "source_url": "https://www.khaleejtimes.com/world/asia/bangladesh-step-up-security-deadly-clashes-ex-pm-hasina-supporters",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-20T22:24:40+05:30"
+  "updated_ist": "2026-12-21T06:23:58+05:30"
 }
