@@ -925,5 +925,78 @@
     "published_ist": "2026-12-21T16:41:00+05:30",
     "source": "Bloomberg",
     "source_url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/"
+  },
+  {
+    "id": "world-20261221-2022-01",
+    "published_ist": "2026-12-21T19:36:22+05:30",
+    "headline": "Sudan sone khaan girne se 30 se zyada mare",
+    "detail": "Do sarkari adhikaariyon ne Reuters ko 30 se zyada maut batayi, jabki AFP ke gawaahon ne 43 mare aur 47 ghaayal kahe.",
+    "category": "World",
+    "exam_angle": null,
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "AFP",
+      "Anadolu Agency"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261221-2022-02",
+    "published_ist": "2026-12-21T19:36:37+05:30",
+    "headline": "Beirut visphot: poorv PM Diab par warrant",
+    "detail": "Judge Tarek Bitar ne poorv pradhaanmantri Hassan Diab ke khilaaf giraftaari warrant jaari kiya; isse pehle nau varishth adhikaari giraftaar hue.",
+    "category": "World",
+    "exam_angle": "Beirut bandargaah visphot 2020; ammonium nitrate.",
+    "source": "AFP via The Times of Israel",
+    "source_url": "https://www.timesofisrael.com/liveblog_entry/arrest-warrant-issued-for-lebanese-ex-pm-over-2020-beirut-port-blast-judicial-source/",
+    "genuineness": "verified",
+    "outlets": [
+      "AFP",
+      "Reuters",
+      "Al Jazeera"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261221-2022-03",
+    "published_ist": "2026-12-21T19:02:50+05:30",
+    "headline": "Netanyahu: Eisenkot ne Iran hamla roka",
+    "detail": "Netanyahu ne kaha unhone 9 December ko bade hamle ki taiyaari ka aadesh diya tha, lekin Eisenkot ki party ne hamla rokne ke daave se inkaar kiya.",
+    "category": "World",
+    "exam_angle": "Israel-Iran tanaav; Hormuz jalsandhi.",
+    "source": "The Times of Israel",
+    "source_url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
+    "genuineness": "verified",
+    "outlets": [
+      "The Times of Israel",
+      "Haaretz",
+      "Ynet",
+      "The Jerusalem Post"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261221-2022-04",
+    "published_ist": "2026-12-21T16:51:00+05:30",
+    "headline": "China: America chip niyamon par sakht kadam",
+    "detail": "China ke videsh mantraalay ne America ke chip niryat vidheyakon ko rashtriya suraksha ka atiranjan bataakar apne hiton ki raksha ke kadam ki chetaavni di.",
+    "category": "World",
+    "exam_angle": "America-China takneek pratispardha; semiconductor niryat niyantran.",
+    "source": "Anadolu Agency",
+    "source_url": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
+    "genuineness": "verified",
+    "outlets": [
+      "Anadolu Agency",
+      "BBC",
+      "AFP"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
