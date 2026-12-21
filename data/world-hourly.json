@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "world-20261221-0722-01",
+      "published_ist": "2026-12-21T06:48:28+05:30",
+      "headline": "Malaysia: BN ne Anwar sarkar chhodi",
+      "detail": "Zahid Hamidi ne kaha BN ke saare mantri aur up-mantri isteefa denge, kyunki gathbandhan ka PM Anwar Ibrahim par bharosa khatm ho gaya hai.",
+      "category": "World",
+      "exam_angle": "Malaysia; Anwar Ibrahim; Barisan Nasional; gathbandhan rajneeti.",
+      "source": "Malaysiakini",
+      "source_url": "https://www.malaysiakini.com/news/916889-bn-quits-govt-zahid-claims-anwar-tried-to-replace-him-as-dpm",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Malay Mail",
+        "The Straits Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0722-02",
+      "published_ist": "2026-12-21T06:46:00+05:30",
+      "headline": "Brent tel 90.50 dollar paar",
+      "detail": "Madhya Poorv mein tankeron aur tel thikaanon par hamlo ki chinta se Brent 0.53% badha; pichhle hafte ye 6% chadha tha.",
+      "category": "World",
+      "exam_angle": "Brent crude; Hormuz; tel keemat; oorja suraksha.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "CNBC-TV18",
+        "The Nation Thailand"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0722-03",
+      "published_ist": "2026-12-21T06:30:00+05:30",
+      "headline": "China ne byaaj dar sthir rakhi",
+      "detail": "Ek-saala loan prime rate 3% aur paanch-saala dar 3.5% rahi; ye lagataar 19vaan mahina hai jab dar nahi badli.",
+      "category": "World",
+      "exam_angle": "China; PBOC; loan prime rate; maudrik neeti.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Xinhua",
+        "Morningstar"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-0622-01",
       "published_ist": "2026-12-21T05:40:00+05:30",
       "headline": "America Senate ne chip niryat niyam pass kiye",
@@ -35,6 +89,24 @@
       ],
       "image": null,
       "image_credit": null
+    },
+    {
+      "id": "world-20261221-0722-04",
+      "published_ist": "2026-12-21T01:30:22+05:30",
+      "headline": "WHO: Congo Ebola rokne shaanti zaroori",
+      "detail": "Tedros ne poorvi Congo mein hinsa rokne aur chhah mahine ke maanaviya yuddhviraam ki appeal ki; 18 December tak 13,566 case aur 6,800 mautein darj hain.",
+      "category": "World",
+      "exam_angle": "WHO; Ebola; DR Congo; vaishvik swasthya.",
+      "source": "World Health Organization",
+      "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "genuineness": "verified",
+      "outlets": [
+        "World Health Organization",
+        "Associated Press",
+        "AFP"
+      ],
+      "image": "../images/world/world-20261221-0722-04.jpg",
+      "image_credit": "World Health Organization"
     },
     {
       "id": "world-20261221-0622-03",
@@ -86,6 +158,24 @@
         "Reuters",
         "Kyiv Independent",
         "Ukrinform"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-0722-05",
+      "published_ist": "2026-12-20T23:45:00+05:30",
+      "headline": "Iran mein Mangalvaar sarkari daftar band",
+      "detail": "Gas ki kami ke beech oorja bachane ke liye 22 December ko daftar band rahenge; kuch bank khule aur university kakshaayein online hongi.",
+      "category": "World",
+      "exam_angle": "Iran; gas sankat; oorja suraksha.",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/iran-shut-government-tuesday-conserve-fuel-6728246",
+      "genuineness": "verified",
+      "outlets": [
+        "AFP",
+        "Iran International",
+        "Tasnim News Agency"
       ],
       "image": null,
       "image_credit": null
@@ -338,96 +428,7 @@
       ],
       "image": "../images/world/world-20261220-1822-03.jpg",
       "image_credit": "The Business Times"
-    },
-    {
-      "id": "world-20261220-2022-03",
-      "published_ist": "2026-12-20T14:50:49+05:30",
-      "headline": "France bank cyber chori 220 million euro",
-      "detail": "Paris abhiyojakon ke prarambhik anumaan mein Credit Mutuel Arkea se chori pehle ke 100 million euro se dugni nikli; 9 log jaanch mein hain.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/business/french-prosecutors-say-eur220-million-estimate-credit-mutuel-arkea-cyber-heist-not-final-6727856",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Les Echos"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1522-01",
-      "published_ist": "2026-12-20T14:27:33+05:30",
-      "headline": "Bharat-Pakistan ne ek-doosre ke rajdoot bulaye",
-      "detail": "Dono ne 17 December seema ghatna par virodh jataaya; Bharat ne ghuspaith aur Pakistan ne kisaan ki hatya ka daawa kiya.",
-      "category": "World",
-      "exam_angle": "Bharat-Pakistan sambandh; International Border; MEA.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Tribune",
-        "Dawn",
-        "Firstpost"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1422-01",
-      "published_ist": "2026-12-20T14:15:00+05:30",
-      "headline": "Beirut mein Hezbollah samarthakon ka pradarshan",
-      "detail": "Hazaaron samarthak sarkari mukhyalay ke paas jama hue; nihshastrikaran ke faisle ka virodh ho raha hai.",
-      "category": "World",
-      "exam_angle": "Lebanon; Hezbollah; UNIFIL.",
-      "source": "L'Orient Today",
-      "source_url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html",
-      "genuineness": "corroborated",
-      "outlets": [
-        "L'Orient Today",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1522-02",
-      "published_ist": "2026-12-20T14:10:48+05:30",
-      "headline": "Iran ke naye tel mantri Hamid Bovard",
-      "detail": "Sansad ne 246 vote se Bovard ko manzoori di; October se woh karyavaahak tel mantri the.",
-      "category": "World",
-      "exam_angle": "Iran; OPEC; tel raajneeti.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/energy/irans-parliament-approves-hamid-bovard-oil-minister-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "IRNA",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-1422-02",
-      "published_ist": "2026-12-20T13:45:00+05:30",
-      "headline": "America raksha bill Senate mein atka",
-      "detail": "NDAA 56-42 se aage nahi badha, 60 vote chahiye the; FISA nigrani adhikaar 73-25 se asthaayi badha.",
-      "category": "World",
-      "exam_angle": "America Congress; NDAA; FISA Section 702.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "CNN",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T06:23:58+05:30"
+  "updated_ist": "2026-12-21T07:25:03+05:30"
 }
