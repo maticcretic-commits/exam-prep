@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261221-1022-01",
+      "published_ist": "2026-12-21T09:54:56+05:30",
+      "headline": "Bangladesh: BGB adhikariyon ko magistrate shakti",
+      "detail": "Captain ya usse oopar ke sena adhikari 19 June 2027 tak ye shakti istemal karenge; 135 platoon 11 jilon mein tainaat hain.",
+      "category": "World",
+      "exam_angle": "Bangladesh; BGB; Sheikh Hasina; Awami League.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
+      "genuineness": "verified",
+      "outlets": [
+        "The Hindu",
+        "The Bangladesh Standard",
+        "Sarabangla"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-0922-01",
       "published_ist": "2026-12-21T08:22:00+05:30",
       "headline": "Philippines: Sotto up-rashtrapati namit",
@@ -32,6 +50,23 @@
         "Reuters",
         "AFP",
         "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1022-02",
+      "published_ist": "2026-12-21T07:49:00+05:30",
+      "headline": "Ecuador baadh mein 19 mare",
+      "detail": "San Vicente mein ek laapata ki talaash jaari hai aur lagbhag 250 parivaar beghar hue; ye baadh El Nino se judi hai.",
+      "category": "World",
+      "exam_angle": "El Nino; Ecuador; baadh; jalvayu.",
+      "source": "Mathrubhumi English",
+      "source_url": "https://english.mathrubhumi.com/amp/news/world/ecuador-el-nino-floods-mudslides-san-vicente-pvlvz631",
+      "genuineness": "corroborated",
+      "outlets": [
+        "AFP",
+        "Associated Press"
       ],
       "image": null,
       "image_credit": null
@@ -271,6 +306,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261221-1022-03",
+      "published_ist": "2026-12-21T00:38:00+05:30",
+      "headline": "Jeddah gas company par Houthi drone",
+      "detail": "Saudi gathbandhan ne kaha Khazeen Gas par drone hamla hua; Houthiyon ne zimmedari li, Saudi ne anya daavon ki pushti nahi ki.",
+      "category": "World",
+      "exam_angle": "Houthi; Saudi Arabia; Jeddah; Lal Sagar.",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-0922-05",
       "published_ist": "2026-12-21T00:00:00+05:30",
       "headline": "Colombia golibaari mein 8 mare",
@@ -359,77 +412,23 @@
       "image_credit": "The Straits Times"
     },
     {
-      "id": "world-20261220-2022-01",
-      "published_ist": "2026-12-20T19:19:12+05:30",
-      "headline": "Iraq-Kurd seema suraksha par samjhauta",
-      "detail": "Baghdad aur Kurd adhikaariyon ne antarrashtriya seemaon par sena ke netritva mein sanyukt command banane par sahmati di.",
+      "id": "world-20261221-1022-04",
+      "published_ist": "2026-12-20T19:54:00+05:30",
+      "headline": "Ukraine ko Germany se IRIS-T mila",
+      "detail": "Zelenskyy ne kaha EU se is hafte 9.85 arab euro milne ki ummeed hai, jismein 8 arab se zyada raksha ke liye hoga.",
       "category": "World",
-      "exam_angle": "Iraq; Kurdistan; Baghdad-Erbil sambandh.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/iraqi-kurdish-authorities-agree-coordinate-international-border-security-2026-12-20/",
+      "exam_angle": "Ukraine; IRIS-T; Germany; EU sahayata.",
+      "source": "LIGA.net",
+      "source_url": "https://news.liga.net/en/war/news/zelenskyy-expects-985-billion-euros-from-the-eu-which-will-cover-the-defense-budget-for-2026",
       "genuineness": "verified",
       "outlets": [
-        "Reuters",
-        "Rudaw",
-        "The National"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-2022-02",
-      "published_ist": "2026-12-20T19:00:00+05:30",
-      "headline": "Crimea pul: saara parivahan band",
-      "detail": "Kyiv ke mutaabiq rail hisse par 20 se zyada hamlo se arch aur patri kshatigrast hue, Crimea se sampark poori tarah ruka.",
-      "category": "World",
-      "exam_angle": "Kerch pul; Crimea; Russia-Ukraine yuddh.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
         "LIGA.net",
-        "The Hindu"
+        "UNN",
+        "President of Ukraine"
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261220-1922-01",
-      "published_ist": "2026-12-20T18:36:00+05:30",
-      "headline": "Tehran ke paas gaadi visphot, 2 mare",
-      "detail": "Safadasht mein pickup truck phatne se ek company manager aur unke driver mare; adhikaariyon ne jaanch ke aadesh diye.",
-      "category": "World",
-      "exam_angle": "Iran; Tehran; Safadasht.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/two-killed-vehicle-explosion-near-irans-capital-2026-12-20/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "The Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261220-2222-02",
-      "published_ist": "2026-12-20T18:11:10+05:30",
-      "headline": "BRICS adhyakshta Bharat se China ko",
-      "detail": "Jaipur mein Sherpa baithak ke antim din Bharat ne 2027 ke liye BRICS adhyakshta ka gavel China ko saunpa.",
-      "category": "World",
-      "exam_angle": "BRICS; Bharat-China; Global South; Jaipur Sherpa baithak.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
-      "genuineness": "verified",
-      "outlets": [
-        "The Hindu",
-        "The Tribune",
-        "Business Standard"
-      ],
-      "image": "../images/world/world-20261220-2222-02.jpg",
-      "image_credit": "The Hindu"
     }
   ],
-  "updated_ist": "2026-12-21T09:25:06+05:30"
+  "updated_ist": "2026-12-21T10:24:15+05:30"
 }
