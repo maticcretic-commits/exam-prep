@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261221-1422-01",
+      "published_ist": "2026-12-21T13:06:57+05:30",
+      "headline": "Poland: Russia ke kehne par aag saazish naakaam",
+      "detail": "Gdansk mein Ukraine sena ke tyre wale godam ko jalaane ki yojna thi; 19 November ko pakde chaar Poles par jaasoosi samet aarop, teen mahine hiraasat.",
+      "category": "World",
+      "exam_angle": "Poland; Russia GRU; Ukraine; hybrid warfare.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/poland-foils-russian-ordered-arson-plot-gdansk-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "TVP Info",
+        "Polsat News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-1322-01",
       "published_ist": "2026-12-21T12:33:59+05:30",
       "headline": "Korea: chhatra mukhya nyayadhish mahaabhiyog virodh mein",
@@ -49,6 +67,24 @@
         "The Hindu",
         "The Bangladesh Standard",
         "Sarabangla"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261221-1422-02",
+      "published_ist": "2026-12-21T09:49:27+05:30",
+      "headline": "Gaayak Frankie Valli ka 92 saal mein nidhan",
+      "detail": "Four Seasons ke mukhya gaayak Ravivaar ko ghar par guzre; 'Sherry' aur 'Big Girls Don't Cry' unke mashhoor gaane rahe.",
+      "category": "World",
+      "exam_angle": "Four Seasons; Jersey Boys; Rock and Roll Hall of Fame.",
+      "source": "Associated Press",
+      "source_url": "https://www.wvlt.tv/2026/12/21/legendary-singer-frankie-valli-dies-92-reports-say/",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "CNN",
+        "People"
       ],
       "image": null,
       "image_credit": null
@@ -376,59 +412,22 @@
       "image_credit": null
     },
     {
-      "id": "world-20261221-0722-04",
-      "published_ist": "2026-12-21T01:30:22+05:30",
-      "headline": "WHO: Congo Ebola rokne shaanti zaroori",
-      "detail": "Tedros ne poorvi Congo mein hinsa rokne aur chhah mahine ke maanaviya yuddhviraam ki appeal ki; 18 December tak 13,566 case aur 6,800 mautein darj hain.",
+      "id": "world-20261221-1422-03",
+      "published_ist": "2026-12-21T02:34:59+05:30",
+      "headline": "Mali drone hamle mein 10 nagrik mare: parivaar",
+      "detail": "Mauritania seema ke paas Taoudenit mein gaadi par hamla hua, bachche bhi mare; sena ne jaanch kahi, nagrik mauton ki pushti nahi ki.",
       "category": "World",
-      "exam_angle": "WHO; Ebola; DR Congo; vaishvik swasthya.",
-      "source": "World Health Organization",
-      "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
-      "genuineness": "verified",
+      "exam_angle": "Mali; Taoudenit; Africa Corps; Sahel.",
+      "source": "AFP",
+      "source_url": "https://citizen.digital/article/mali-military-strike-kills-10-civilians-relatives-local-officials-n395928",
+      "genuineness": "corroborated",
       "outlets": [
-        "World Health Organization",
-        "Associated Press",
-        "AFP"
-      ],
-      "image": "../images/world/world-20261221-0722-04.jpg",
-      "image_credit": "World Health Organization"
-    },
-    {
-      "id": "world-20261221-0622-03",
-      "published_ist": "2026-12-21T01:22:00+05:30",
-      "headline": "America jasoosi shakti June 2027 tak badhi",
-      "detail": "Senate ne FISA Section 702 vistar 73-25 se pass karke Trump ke paas bheja; naya warrant niyam nahi joda gaya.",
-      "category": "World",
-      "exam_angle": "FISA; America; nigrani kanoon.",
-      "source": "Times Now News",
-      "source_url": "https://www.timesnownews.com/world/us/us-news/us-senate-extends-fisa-spy-powers-for-six-months-with-warrantless-surveillance-intact-article-156704576",
-      "genuineness": "verified",
-      "outlets": [
-        "Associated Press",
-        "Al Jazeera",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-0622-04",
-      "published_ist": "2026-12-21T01:01:28+05:30",
-      "headline": "Israel: Hamas ko hathiyar chhodne 3 mahine",
-      "detail": "Raksha mantri Liberman ne kaha, Board of Peace asafal raha to Israel har tareeke se Hamas ko nirastra karega.",
-      "category": "World",
-      "exam_angle": "Israel; Hamas; Gaza; Board of Peace.",
-      "source": "Ynet News",
-      "source_url": "https://www.ynetnews.com/article/jgij2x0s0",
-      "genuineness": "verified",
-      "outlets": [
-        "The Jerusalem Post",
-        "Haaretz",
-        "The Times of Israel"
+        "AFP",
+        "RFI"
       ],
       "image": null,
       "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T13:24:41+05:30"
+  "updated_ist": "2026-12-21T14:24:02+05:30"
 }
