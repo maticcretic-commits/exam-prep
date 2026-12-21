@@ -22,13 +22,13 @@ ROOT = Path(__file__).resolve().parent.parent
 # legacy counts established via the page's real parse path (node eval)
 EXPECTED = {
     "ssc": {
-        "questions": 1480,
+        "questions": 1482,
         "oneliners": 898,
         "capsules": 681,
         "listings": 0
     },
     "pte": {
-        "questions": 1141,
+        "questions": 1143,
         "oneliners": 327,
         "capsules": 190,
         "listings": 0
@@ -40,7 +40,7 @@ EXPECTED = {
         "listings": 0
     },
     "gre": {
-        "questions": 1123,
+        "questions": 1124,
         "oneliners": 326,
         "capsules": 195,
         "listings": 0
@@ -52,7 +52,7 @@ EXPECTED = {
         "listings": 0
     },
     "sat": {
-        "questions": 1074,
+        "questions": 1075,
         "oneliners": 317,
         "capsules": 191,
         "listings": 0
@@ -65,7 +65,7 @@ EXPECTED = {
         "listings": 0
     },
     "railways": {
-        "questions": 1534,
+        "questions": 1536,
         "capsules": 269,
         "oneliners": 433,
         "listings": 0
@@ -102,7 +102,7 @@ EXPECTED = {
         "listings": 0
     },
     "jee": {
-        "questions": 1744,
+        "questions": 1745,
         "oneliners": 749,
         "capsules": 254,
         "listings": 0
@@ -116,7 +116,7 @@ EXPECTED = {
     "defence": {
         "questions": 1635,
         "capsules": 307,
-        "oneliners": 459,
+        "oneliners": 460,
         "listings": 0
     },
     "current-affairs": {
