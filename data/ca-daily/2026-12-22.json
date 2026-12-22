@@ -212,6 +212,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 271,
+   "video_hi": "OfwwgpTRfRs",
+   "video_hinglish": "OfwwgpTRfRs",
+   "capsules": [
+    {
+     "id": "ca-ep271-s1",
+     "headline_hi": "Navy ko 440 crore Shakti system",
+     "headline_hinglish": "Navy ko 440 crore Shakti system",
+     "detail_hi": "BEL ke do desi system, 75 MSME judenge.",
+     "detail_hinglish": "BEL ke do desi system, 75 MSME judenge.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep271-s2",
+     "headline_hi": "PLI se 2.82 lakh crore nivesh",
+     "headline_hinglish": "PLI se 2.82 lakh crore nivesh",
+     "detail_hi": "Production 24.77 lakh crore, 15.11 lakh rozgaar.",
+     "detail_hinglish": "Production 24.77 lakh crore, 15.11 lakh rozgaar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep271-s3",
+     "headline_hi": "Bank write-off paanch saal sabse kam",
+     "headline_hinglish": "Bank write-off paanch saal sabse kam",
+     "detail_hi": "1.36 lakh crore write-off, 54,200 crore recovery.",
+     "detail_hinglish": "1.36 lakh crore write-off, 54,200 crore recovery.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep271-s4",
+     "headline_hi": "Khadyaan 378 million tonne, record",
+     "headline_hinglish": "Khadyaan 378 million tonne, record",
+     "detail_hi": "Chawal mein Bharat duniya mein number ek.",
+     "detail_hinglish": "Chawal mein Bharat duniya mein number ek.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    },
+    {
+     "id": "ca-ep271-s5",
+     "headline_hi": "Tourism index mein Bharat 31st",
+     "headline_hinglish": "Tourism index mein Bharat 31st",
+     "detail_hi": "Nau sthan sudhaar, 9.9 crore rozgaar mile.",
+     "detail_hinglish": "Nau sthan sudhaar, 9.9 crore rozgaar mile.",
+     "category_hi": "Tourism",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep271-mcq",
+    "q_hi": "PLI schemes ne kitna asal nivesh aakarshit kiya?",
+    "q_hinglish": "PLI schemes ne kitna asal nivesh aakarshit kiya?",
+    "options_hi": [
+     "1.97 lakh crore",
+     "2.82 lakh crore",
+     "15.89 lakh crore",
+     "24.77 lakh crore"
+    ],
+    "options_hinglish": [
+     "1.97 lakh crore",
+     "2.82 lakh crore",
+     "15.89 lakh crore",
+     "24.77 lakh crore"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
