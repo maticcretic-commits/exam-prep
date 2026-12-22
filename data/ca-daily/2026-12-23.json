@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-23",
+ "date_hi": "23 December 2026",
+ "date_en": "23 December 2026",
+ "episodes": [
+  {
+   "episode": 272,
+   "video_hi": "2WZzZHrNP4c",
+   "video_hinglish": "2WZzZHrNP4c",
+   "capsules": [
+    {
+     "id": "ca-ep272-s1",
+     "headline_hi": "Sensex 446 girkar 82,831 band",
+     "headline_hinglish": "Sensex 446 girkar 82,831 band",
+     "detail_hi": "Crude 90 dollar paar, aapki bachat par seedha asar.",
+     "detail_hinglish": "Crude 90 dollar paar, aapki bachat par seedha asar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep272-s2",
+     "headline_hi": "Manipur mein 153 ugravadiyon ka surrender",
+     "headline_hinglish": "Manipur mein 153 ugravadiyon ka surrender",
+     "detail_hi": "KCP ke 122 hathiyar bhi jama hue.",
+     "detail_hinglish": "KCP ke 122 hathiyar bhi jama hue.",
+     "category_hi": "Security",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep272-s3",
+     "headline_hi": "Delhi parks mein 5,130 CCTV lagenge",
+     "headline_hinglish": "Delhi parks mein 5,130 CCTV lagenge",
+     "detail_hi": "1,319 parks mein 26 January tak mahila suraksha.",
+     "detail_hinglish": "1,319 parks mein 26 January tak mahila suraksha.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep272-s4",
+     "headline_hi": "Delhi hawa phir very poor, AQI 328",
+     "headline_hinglish": "Delhi hawa phir very poor, AQI 328",
+     "detail_hi": "Mausam vibhag ne aur bigadne ki chetavni di.",
+     "detail_hinglish": "Mausam vibhag ne aur bigadne ki chetavni di.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep272-s5",
+     "headline_hi": "Mandhana phir ODI number ek",
+     "headline_hinglish": "Mandhana phir ODI number ek",
+     "detail_hi": "761 rating points, saatvi baar top par.",
+     "detail_hinglish": "761 rating points, saatvi baar top par.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep272-mcq",
+    "q_hi": "Delhi ke kitne parks mein CCTV camera lagenge?",
+    "q_hinglish": "Delhi ke kitne parks mein CCTV camera lagenge?",
+    "options_hi": [
+     "1,319 parks",
+     "513 parks",
+     "2,600 parks",
+     "1,000 parks"
+    ],
+    "options_hinglish": [
+     "1,319 parks",
+     "513 parks",
+     "2,600 parks",
+     "1,000 parks"
+    ],
+    "answer_index": 0
+   }
+  }
+ ]
+}
