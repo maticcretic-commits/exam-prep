@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "world-20261222-1322-01",
+      "published_ist": "2026-12-22T13:13:20+05:30",
+      "headline": "Dakshin Sudan: March tak teen ilaakon mein akaal",
+      "detail": "UN-backed Famine Review Committee ne Jonglei ke Nyirol, Uror aur Akobo West mein March ant tak akaal ki chetaavni di.",
+      "category": "World",
+      "exam_angle": "South Sudan; Jonglei; IPC; FAO; UNICEF; WFP.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "UN News",
+        "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1322-02",
+      "published_ist": "2026-12-22T12:09:58+05:30",
+      "headline": "Congo Ebola: hinsa se outbreak lamba khinch sakta",
+      "detail": "WHO pramukh Tedros ne hinsa rokne ki appeal ki; 18 December tak 13,566 case aur 6,800 mautein darj hain.",
+      "category": "World",
+      "exam_angle": "DR Congo; Ebola; WHO; Tedros Adhanom Ghebreyesus.",
+      "source": "Devdiscourse",
+      "source_url": "https://www.devdiscourse.com/article/health/4024342-who-chief-calls-for-peace-as-violence-fuels-ebola-outbreak-in-eastern-dr-congo",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Devdiscourse",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1222-01",
       "published_ist": "2026-12-22T11:24:27+05:30",
       "headline": "Mexico: Volaris-Viva merger ko sharton sahit manzoori",
@@ -373,58 +408,22 @@
       "image_credit": null
     },
     {
-      "id": "world-20261222-0822-03",
-      "published_ist": "2026-12-21T21:27:00+05:30",
-      "headline": "Malaysia: BN ne Anwar sarkaar chhodi",
-      "detail": "UMNO-BN ne ekta sarkaar se samarthan wapas lene aur mantri pad na lene ka faisla dohraaya; Anwar ke paas 126 saansad bataye gaye.",
+      "id": "world-20261222-1322-03",
+      "published_ist": "2026-12-21T23:50:00+05:30",
+      "headline": "Sheinbaum: Cuba mein sainya hastakshep bilkul nahi",
+      "detail": "Mexico ki rashtrapati Claudia Sheinbaum ne kaha Cuba ka bhavishya Cuban log hi tay karenge, hastakshep kabhi achha nahi hota.",
       "category": "World",
-      "exam_angle": "Malaysia; UMNO; Barisan Nasional; Anwar Ibrahim.",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/asia/malaysia-umno-barisan-nasional-ahmad-zahid-hamidi-anwar-ibrahim-6730011",
-      "genuineness": "verified",
-      "outlets": [
-        "Channel NewsAsia",
-        "The Straits Times",
-        "Malay Mail"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-0922-03",
-      "published_ist": "2026-12-21T21:23:00+05:30",
-      "headline": "Israel: Hamas ko nirastra karne 90 din",
-      "detail": "Raksha mantri Liberman ne Board of Peace se kaha, 90 din mein Hamas nirastra na hua to Israel har sadhan se kaarravaai karega.",
-      "category": "World",
-      "exam_angle": "Board of Peace; Hamas; Gaza.",
-      "source": "Deccan Herald",
-      "source_url": "https://www.deccanherald.com/world/if-they-dont-well-dismantle-them-israels-defence-minister-gives-trumps-board-of-peace-90-days-to-disarm-hamas-4262791",
-      "genuineness": "verified",
-      "outlets": [
-        "Deccan Herald",
-        "Times of Israel",
-        "Haaretz"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-2222-01",
-      "published_ist": "2026-12-21T21:15:24+05:30",
-      "headline": "Yemen sena: 719 hamlo mein 604 Houthi beasar",
-      "detail": "Yemen sena ke daave ke mutaabiq Taiz samet kai morchon par 84 hawaai aur 41 drone hamle hue, 91 upkaran nasht ya beasar hue.",
-      "category": "World",
-      "exam_angle": "Yemen; Houthi; Taiz.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-they-repelled-houthi-attacks-on-taiz-3017301",
+      "exam_angle": "Mexico; Cuba; Claudia Sheinbaum; non-intervention.",
+      "source": "RTHK",
+      "source_url": "https://news.rthk.hk/rthk/en/component/k2/1882389-20261222.htm",
       "genuineness": "corroborated",
       "outlets": [
-        "Arab News",
-        "Al Jazeera"
+        "AFP",
+        "Prensa Latina"
       ],
       "image": null,
       "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T12:23:44+05:30"
+  "updated_ist": "2026-12-22T13:23:29+05:30"
 }
