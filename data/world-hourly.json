@@ -19,6 +19,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261222-1522-01",
+      "published_ist": "2026-12-22T13:37:00+05:30",
+      "headline": "Zaporizhzhia par 756 Russian hamle, ek mara",
+      "detail": "Ek din mein 43 bastiion par hamlo mein 36 log ghayal hue, jinmein do bachche shaamil hain.",
+      "category": "World",
+      "exam_angle": "Ukraine; Zaporizhzhia; Russia-Ukraine war.",
+      "source": "Hromadske",
+      "source_url": "https://hromadske.ua/en/war/276348-russian-attacks-kill-eight-across-ukraine-as-zaporizhzhia-region-comes-under-756-strikes",
+      "genuineness": "verified",
+      "outlets": [
+        "Hromadske",
+        "Kyiv Post",
+        "Kyiv Independent"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1422-02",
       "published_ist": "2026-12-22T13:25:59+05:30",
       "headline": "China mein 2015 ke baad pehle MERS case",
@@ -120,6 +138,42 @@
       "outlets": [
         "Reuters",
         "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1522-02",
+      "published_ist": "2026-12-22T11:01:39+05:30",
+      "headline": "Macron: Lebanon ke liye naya multinational mission",
+      "detail": "UNIFIL ka mandate 31 December ko khatm hoga; Macron ne security vacuum rokne ke liye Lebanese sena ki madad ka prastaav rakha.",
+      "category": "World",
+      "exam_angle": "UNIFIL; Lebanon; UNSC Resolution 2844.",
+      "source": "Bluewin",
+      "source_url": "https://www.bluewin.ch/en/news/macron-seeks-new-multinational-un-mission-in-lebanon-li.3724928",
+      "genuineness": "verified",
+      "outlets": [
+        "Bluewin",
+        "Al Jazeera",
+        "ANews"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1522-03",
+      "published_ist": "2026-12-22T11:00:05+05:30",
+      "headline": "Imperial Brands ne chautha takeover prastaav thukraya",
+      "detail": "Altria aur Japan Tobacco ka 29.1 arab pound cash prastaav board ne kam keemat wala bataaya; firm offer ki deadline 24 December hai.",
+      "category": "World",
+      "exam_angle": "UK takeover rules; FTSE 100.",
+      "source": "Hurriyet Daily News",
+      "source_url": "https://www.hurriyetdailynews.com/amp/imperial-brands-rejects-29-billion-takeover-bid-230861",
+      "genuineness": "verified",
+      "outlets": [
+        "Hurriyet Daily News",
+        "The Wall Street Journal",
+        "The Times"
       ],
       "image": null,
       "image_credit": null
@@ -371,60 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0622-03",
-      "published_ist": "2026-12-22T04:33:10+05:30",
-      "headline": "Kuwait mein drone-missile khatre par siren",
-      "detail": "Kuwait sena ne dushman drone-missile hamlo ka jawaab dene ki baat kahi; Iran ke IRGC ne Ali Al Salem base par Patriot system ko nishaana banane ka daava kiya.",
-      "category": "World",
-      "exam_angle": "Kuwait; IRGC; Ali Al Salem.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Fox News",
-        "Gulf News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-0622-04",
-      "published_ist": "2026-12-22T04:14:43+05:30",
-      "headline": "Saudi ko 12 arab dollar missile-chetaavni system manzoor",
-      "detail": "America State Department ne ballistic missile warning aur satellite communication system ki sambhaavit bikri manzoor ki; Congress ko 18 December ko soochna di gayi thi.",
-      "category": "World",
-      "exam_angle": "Saudi Arabia; Foreign Military Sale.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/us-approves-possible-sale-saudi-ballistic-missile-warning-satellite-2026-12-22/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "U.S. Department of State"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1122-02",
-      "published_ist": "2026-12-22T04:06:00+05:30",
-      "headline": "SpaceX ne Starship booster safal pakda",
-      "detail": "Flight 16 mein Super Heavy booster tower ki baanhon mein pakda gaya aur 24 Starlink V3 satellite kaksha mein chhode gaye.",
-      "category": "World",
-      "exam_angle": "SpaceX Starship; Starlink; reusable rocket.",
-      "source": "Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
-      "genuineness": "verified",
-      "outlets": [
-        "Times of India",
-        "Spaceflight Now",
-        "Engadget"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T14:23:14+05:30"
+  "updated_ist": "2026-12-22T15:23:11+05:30"
 }
