@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "world-20261222-0722-01",
+      "published_ist": "2026-12-22T07:12:56+05:30",
+      "headline": "IMF ne Senegal ko 2 arab dollar manzoor",
+      "detail": "36 maheene ke karyakram mein Senegal ko turant lagbhag 365.6 million dollar mil sakenge, IMF board ne Somvaar ko manzoori di.",
+      "category": "World",
+      "exam_angle": "IMF; Extended Credit Facility; Senegal.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/imf-approves-2-billion-loan-arrangement-senegal-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "SocialNetLink"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-0722-02",
+      "published_ist": "2026-12-22T06:26:55+05:30",
+      "headline": "Fiji chunav-referendum 3 February 2027 ko",
+      "detail": "Rashtrapati ne dono writ jaari kiye; matdaata nayi sarkaar ke saath 2013 samvidhaan badalne par bhi faisla karenge.",
+      "category": "World",
+      "exam_angle": "Fiji; referendum; 2013 Constitution.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/fiji-set-vote-new-government-february-3-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "The Fiji Times",
+        "Fiji Sun"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-0622-01",
       "published_ist": "2026-12-22T06:14:37+05:30",
       "headline": "America House: China chip niyam 331-0 pass",
@@ -32,6 +67,24 @@
         "Yonhap",
         "Reuters",
         "Kyodo News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-0722-03",
+      "published_ist": "2026-12-22T05:05:31+05:30",
+      "headline": "Iraq drone hamle mein chaar mare",
+      "detail": "Dhi Qar mein gaadi par hamle mein Kataib Hezbollah commander samet chaar mare; Pradhaan Mantri ne turant jaanch ke aadesh diye.",
+      "category": "World",
+      "exam_angle": "Iraq; Kataib Hezbollah; Dhi Qar.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "AFP",
+        "Axios"
       ],
       "image": null,
       "image_credit": null
@@ -372,60 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-2022-04",
-      "published_ist": "2026-12-21T16:51:00+05:30",
-      "headline": "China: America chip niyamon par sakht kadam",
-      "detail": "China ke videsh mantraalay ne America ke chip niryat vidheyakon ko rashtriya suraksha ka atiranjan bataakar apne hiton ki raksha ke kadam ki chetaavni di.",
-      "category": "World",
-      "exam_angle": "America-China takneek pratispardha; semiconductor niryat niyantran.",
-      "source": "Anadolu Agency",
-      "source_url": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
-      "genuineness": "verified",
-      "outlets": [
-        "Anadolu Agency",
-        "BBC",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1922-04",
-      "published_ist": "2026-12-21T16:41:00+05:30",
-      "headline": "Russia tel utpaadan 23 saal nichla",
-      "detail": "November mein utpaadan roz 8.48 million barrel raha, 2003 ke baad sabse kam, Ukraine ke refinery hamlo ke beech OPEC-JODI aankde bole.",
-      "category": "World",
-      "exam_angle": "OPEC+; Russia-Ukraine yuddh aur tel.",
-      "source": "Bloomberg",
-      "source_url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Bloomberg",
-        "International Energy Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1722-02",
-      "published_ist": "2026-12-21T16:36:54+05:30",
-      "headline": "Serbia ke poorv PM Vucevic giraftaar",
-      "detail": "Milos Vucevic aur aath anya par bhrashtachar, pad ke durupyog aur money laundering ka shak hai; sabko 48 ghante hiraasat mein rakha gaya hai.",
-      "category": "World",
-      "exam_angle": "Serbia; Milos Vucevic; Novi Sad.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/serbias-former-pm-vucevic-arrested-corruption-investigation-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AP",
-        "AFP"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T06:24:25+05:30"
+  "updated_ist": "2026-12-22T07:23:08+05:30"
 }
