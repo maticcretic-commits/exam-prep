@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261222-1022-01",
+      "published_ist": "2026-12-22T08:50:00+05:30",
+      "headline": "Australia cyber hamlo par supply chain suraksha",
+      "detail": "Albanese ne kaha sarkaar Christmas aur naye saal tak supply chain chalaane ke liye har sambhav koshish kar rahi hai; Woolworths sabse zyada prabhaavit hai.",
+      "category": "World",
+      "exam_angle": "Australia; cyber security; Woolworths.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Prime Minister of Australia"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-0922-01",
       "published_ist": "2026-12-22T08:07:22+05:30",
       "headline": "Sheikh Hasina 25-27 December Bangladesh lautengi",
@@ -102,6 +119,23 @@
       "outlets": [
         "Dawn",
         "SCMP"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1022-02",
+      "published_ist": "2026-12-22T06:10:00+05:30",
+      "headline": "ISS cooling loop band, crew surakshit",
+      "detail": "NASA ne kaha Loop B ka pump kharaab hai, Loop A chal raha hai aur spare pump ke liye spacewalk par vichaar ho raha hai.",
+      "category": "World",
+      "exam_angle": "ISS; NASA; spacewalk.",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "NASA",
+        "Space.com"
       ],
       "image": null,
       "image_credit": null
@@ -390,42 +424,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-2122-03",
-      "published_ist": "2026-12-21T18:31:30+05:30",
-      "headline": "Israel: UNIFIL Syria seema par tainaat ho",
-      "detail": "Raksha mantri Liberman ne UNIFIL par Hezbollah se sahyog ka aarop lagaya aur nayi antarrashtriya sena Lebanon-Syria seema par rakhne ko kaha.",
-      "category": "World",
-      "exam_angle": "UNIFIL; Lebanon; Hezbollah; Syria seema.",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "The Times of Israel",
-        "Annahar"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1922-01",
-      "published_ist": "2026-12-21T18:22:47+05:30",
-      "headline": "China: Japan vyapaar ko raajnaitik neev chahiye",
-      "detail": "Up-pradhaanmantri He Lifeng ne Japan ke Kansai vyapaar pratinidhimandal se kaha ki aarthik sahyog ke liye mazboot raajnaitik aadhaar zaroori hai.",
-      "category": "World",
-      "exam_angle": "China-Japan sambandh; Taiwan mudda.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-2026-12-21/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T09:23:42+05:30"
+  "updated_ist": "2026-12-22T10:25:43+05:30"
 }
