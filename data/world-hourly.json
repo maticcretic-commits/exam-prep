@@ -141,6 +141,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261222-1122-01",
+      "published_ist": "2026-12-22T05:31:07+05:30",
+      "headline": "America: anthracite koyla par 100% tariff",
+      "detail": "Trump ke ghoshna-patra se 11 January 2027 se tariff lagega; EU-Japan samet kuchh saajhedaaron par 15% aur Britain par 10% seema hai.",
+      "category": "World",
+      "exam_angle": "Section 232; anthracite coal; steel.",
+      "source": "CNBC TV18",
+      "source_url": "https://www.cnbctv18.com/world/us-imposes-100-percent-tariff-on-anthracite-coal-imports-cites-steel-national-security-risks-20058507.htm",
+      "genuineness": "verified",
+      "outlets": [
+        "CNBC TV18",
+        "Reuters",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-0622-02",
       "published_ist": "2026-12-22T05:20:00+05:30",
       "headline": "Kim: Uttar Korea parmaanu shakti aur badhayega",
@@ -230,6 +248,24 @@
       "image_credit": null
     },
     {
+      "id": "world-20261222-1122-02",
+      "published_ist": "2026-12-22T04:06:00+05:30",
+      "headline": "SpaceX ne Starship booster safal pakda",
+      "detail": "Flight 16 mein Super Heavy booster tower ki baanhon mein pakda gaya aur 24 Starlink V3 satellite kaksha mein chhode gaye.",
+      "category": "World",
+      "exam_angle": "SpaceX Starship; Starlink; reusable rocket.",
+      "source": "Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Times of India",
+        "Spaceflight Now",
+        "Engadget"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-0622-05",
       "published_ist": "2026-12-22T02:44:19+05:30",
       "headline": "Catherine Pollard UN ki kaaryavaahak pramukh sifarish",
@@ -243,6 +279,24 @@
         "Reuters",
         "UN News",
         "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1122-03",
+      "published_ist": "2026-12-22T01:39:32+05:30",
+      "headline": "Gaza UN godam par gole, teen mare",
+      "detail": "Gaza Civil Defence ke mutaabiq UNRWA ke band godam mein sharan liye logon mein ek bachcha samet teen ki maut hui.",
+      "category": "World",
+      "exam_angle": "Gaza; UNRWA; Israel.",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/print/2052840",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Times of Israel"
       ],
       "image": null,
       "image_credit": null
@@ -369,62 +423,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-2022-01",
-      "published_ist": "2026-12-21T19:36:22+05:30",
-      "headline": "Sudan sone khaan girne se 30 se zyada mare",
-      "detail": "Do sarkari adhikaariyon ne Reuters ko 30 se zyada maut batayi, jabki AFP ke gawaahon ne 43 mare aur 47 ghaayal kahe.",
-      "category": "World",
-      "exam_angle": null,
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Anadolu Agency"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-2022-03",
-      "published_ist": "2026-12-21T19:02:50+05:30",
-      "headline": "Netanyahu: Eisenkot ne Iran hamla roka",
-      "detail": "Netanyahu ne kaha unhone 9 December ko bade hamle ki taiyaari ka aadesh diya tha, lekin Eisenkot ki party ne hamla rokne ke daave se inkaar kiya.",
-      "category": "World",
-      "exam_angle": "Israel-Iran tanaav; Hormuz jalsandhi.",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
-      "genuineness": "verified",
-      "outlets": [
-        "The Times of Israel",
-        "Haaretz",
-        "Ynet",
-        "The Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-2122-02",
-      "published_ist": "2026-12-21T18:52:00+05:30",
-      "headline": "Saddam Haftar poorvi Libya sena pramukh bane",
-      "detail": "Poorvi sansad ne unhe pita Khalifa Haftar ki jagah Libyan National Army ka commander-in-chief niyukt kiya; shapath 28 December ko hogi.",
-      "category": "World",
-      "exam_angle": "Libya; Libyan National Army; Khalifa Haftar.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-lawmakers-local-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "The National"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T10:25:43+05:30"
+  "updated_ist": "2026-12-22T11:24:40+05:30"
 }
