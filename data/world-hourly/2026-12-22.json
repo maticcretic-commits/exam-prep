@@ -140,5 +140,76 @@
     "published_ist": "2026-12-22T05:05:31+05:30",
     "source": "Al Jazeera",
     "source_url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+  },
+  {
+    "id": "world-20261222-0822-01",
+    "published_ist": "2026-12-22T06:30:00+05:30",
+    "headline": "Hormuz hamlo ke beech Brent 90.73 dollar",
+    "detail": "Do jahazon par agyaat projectile lage aur aag lagi; Saudi niryat badhne se Brent 0100 GMT par 90.73 dollar raha.",
+    "category": "World",
+    "exam_angle": "Strait of Hormuz; Brent crude; UKMTO.",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Economic Times",
+      "Gulf News"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261222-0822-02",
+    "published_ist": "2026-12-22T06:12:29+05:30",
+    "headline": "Crimea pul par sthaniya train phir chali",
+    "detail": "Ukrainian hamle ke 24 ghante se zyada baad suburban train seva bahal hui, lekin lambi doori ki train abhi band hain.",
+    "category": "World",
+    "exam_angle": "Crimean Bridge; Kerch Strait.",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/2052953",
+    "genuineness": "corroborated",
+    "outlets": [
+      "Dawn",
+      "SCMP"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261222-0822-03",
+    "published_ist": "2026-12-21T21:27:00+05:30",
+    "headline": "Malaysia: BN ne Anwar sarkaar chhodi",
+    "detail": "UMNO-BN ne ekta sarkaar se samarthan wapas lene aur mantri pad na lene ka faisla dohraaya; Anwar ke paas 126 saansad bataye gaye.",
+    "category": "World",
+    "exam_angle": "Malaysia; UMNO; Barisan Nasional; Anwar Ibrahim.",
+    "source": "Channel NewsAsia",
+    "source_url": "https://www.channelnewsasia.com/asia/malaysia-umno-barisan-nasional-ahmad-zahid-hamidi-anwar-ibrahim-6730011",
+    "genuineness": "verified",
+    "outlets": [
+      "Channel NewsAsia",
+      "The Straits Times",
+      "Malay Mail"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261222-0822-04",
+    "published_ist": "2026-12-21T13:54:09+05:30",
+    "headline": "Jazan bandargah hamle mein ek mazdoor mara",
+    "detail": "Saudi urja mantralaya ke mutaabiq Ravivaar ko pier par projectile gira, ek Filipino mazdoor mara aur do ghayal hue.",
+    "category": "World",
+    "exam_angle": "Jazan; Houthi; Saudi Arabia.",
+    "source": "Saudi Gazette",
+    "source_url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port",
+    "genuineness": "verified",
+    "outlets": [
+      "Saudi Gazette",
+      "Dawn",
+      "Arab News"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
