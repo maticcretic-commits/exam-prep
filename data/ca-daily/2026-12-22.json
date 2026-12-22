@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 270,
+   "video_hi": "kZdE6OBs2vE",
+   "video_hinglish": "kZdE6OBs2vE",
+   "capsules": [
+    {
+     "id": "ca-ep270-s1",
+     "headline_hi": "Supreme Court full strength: 38 judges",
+     "headline_hinglish": "Supreme Court full strength: 38 judges",
+     "detail_hi": "Mishra aur Nataraj ne shapath li, CJI ne dilayi.",
+     "detail_hinglish": "Mishra aur Nataraj ne shapath li, CJI ne dilayi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep270-s2",
+     "headline_hi": "PMAY-U mein 1 crore ghar pure",
+     "headline_hinglish": "PMAY-U mein 1 crore ghar pure",
+     "detail_hi": "125 kilometre metro bhi judi, 57,000 crore project manzoor.",
+     "detail_hinglish": "125 kilometre metro bhi judi, 57,000 crore project manzoor.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep270-s3",
+     "headline_hi": "Bandargaahon par 915 million tonne cargo",
+     "headline_hinglish": "Bandargaahon par 915 million tonne cargo",
+     "detail_hi": "904 ka target paar, jalmaarg cargo 218 million tonne.",
+     "detail_hinglish": "904 ka target paar, jalmaarg cargo 218 million tonne.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep270-s4",
+     "headline_hi": "The Dragon Letter Oscar shortlist mein",
+     "headline_hinglish": "The Dragon Letter Oscar shortlist mein",
+     "detail_hi": "Ladakhi film 230 mein se 15 mein chuni gayi.",
+     "detail_hinglish": "Ladakhi film 230 mein se 15 mein chuni gayi.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep270-s5",
+     "headline_hi": "Nikhat Zareen ne 54kg gold jeeta",
+     "headline_hinglish": "Nikhat Zareen ne 54kg gold jeeta",
+     "detail_hi": "Preeti Pawar ko 3-2 haraakar World berth pakki.",
+     "detail_hinglish": "Preeti Pawar ko 3-2 haraakar World berth pakki.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep270-mcq",
+    "q_hi": "Supreme Court ki full sanctioned strength ab kitni hai?",
+    "q_hinglish": "Supreme Court ki full sanctioned strength ab kitni hai?",
+    "options_hi": [
+     "34 judges",
+     "35 judges",
+     "36 judges",
+     "38 judges"
+    ],
+    "options_hinglish": [
+     "34 judges",
+     "35 judges",
+     "36 judges",
+     "38 judges"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
