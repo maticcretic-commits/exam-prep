@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "world-20261222-1422-01",
+      "published_ist": "2026-12-22T13:44:58+05:30",
+      "headline": "Dakshin Korea-America parmaanu pandubbi baatcheet phir",
+      "detail": "Seoul adhikaari ne kaha netaon ki mulaqaat ke baad nuclear-powered submarine aur uranium enrichment par working-level baatcheet phir shuru hogi.",
+      "category": "World",
+      "exam_angle": "South Korea; nuclear-powered submarine; uranium enrichment; OPCON.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Aju Press",
+        "The Korea Times"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1422-02",
+      "published_ist": "2026-12-22T13:25:59+05:30",
+      "headline": "China mein 2015 ke baad pehle MERS case",
+      "detail": "WHO ke anusaar Urumqi mein teen MERS case mile, ek mahila ki maut hui; 367 samparkon ki jaanch mein naya case nahi mila.",
+      "category": "World",
+      "exam_angle": "MERS-CoV; WHO; Urumqi; Xinjiang.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "WHO",
+        "The Hindu"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1322-01",
       "published_ist": "2026-12-22T13:13:20+05:30",
       "headline": "Dakshin Sudan: March tak teen ilaakon mein akaal",
@@ -14,6 +50,24 @@
         "Al Jazeera",
         "UN News",
         "Anadolu Agency"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1422-03",
+      "published_ist": "2026-12-22T12:43:00+05:30",
+      "headline": "China: America Latin America sambandh na bigaade",
+      "detail": "Beijing ne nau logon ke visa radd karne par aapatti jataai; America ne unpar Communist Party ke liye kaam karne ka aarop lagaya.",
+      "category": "World",
+      "exam_angle": "China; Latin America; visa revocation; Marco Rubio.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-warns-us-stop-disrupting-its-ties-with-latin-america-after-visa-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Lianhe Zaobao",
+        "SBS News"
       ],
       "image": null,
       "image_credit": null
@@ -370,60 +424,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0622-05",
-      "published_ist": "2026-12-22T02:44:19+05:30",
-      "headline": "Catherine Pollard UN ki kaaryavaahak pramukh sifarish",
-      "detail": "Suraksha Parishad ne 1 January se 28 February 2027 tak ke liye sifarish ki; antim niyukti Mahasabha karegi aur Guterres ka karyakaal 31 December ko khatm hoga.",
-      "category": "World",
-      "exam_angle": "UN Security Council; Secretary-General; Resolution 2846.",
-      "source": "UN News",
-      "source_url": "https://news.un.org/en/story/2026/12/1169042",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "UN News",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1122-03",
-      "published_ist": "2026-12-22T01:39:32+05:30",
-      "headline": "Gaza UN godam par gole, teen mare",
-      "detail": "Gaza Civil Defence ke mutaabiq UNRWA ke band godam mein sharan liye logon mein ek bachcha samet teen ki maut hui.",
-      "category": "World",
-      "exam_angle": "Gaza; UNRWA; Israel.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/print/2052840",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1322-03",
-      "published_ist": "2026-12-21T23:50:00+05:30",
-      "headline": "Sheinbaum: Cuba mein sainya hastakshep bilkul nahi",
-      "detail": "Mexico ki rashtrapati Claudia Sheinbaum ne kaha Cuba ka bhavishya Cuban log hi tay karenge, hastakshep kabhi achha nahi hota.",
-      "category": "World",
-      "exam_angle": "Mexico; Cuba; Claudia Sheinbaum; non-intervention.",
-      "source": "RTHK",
-      "source_url": "https://news.rthk.hk/rthk/en/component/k2/1882389-20261222.htm",
-      "genuineness": "corroborated",
-      "outlets": [
-        "AFP",
-        "Prensa Latina"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T13:23:29+05:30"
+  "updated_ist": "2026-12-22T14:23:14+05:30"
 }
