@@ -319,57 +319,128 @@
     "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
   },
   {
-    "id": "world-20261222-1122-01",
-    "published_ist": "2026-12-22T05:31:07+05:30",
-    "headline": "America: anthracite koyla par 100% tariff",
-    "detail": "Trump ke ghoshna-patra se 11 January 2027 se tariff lagega; EU-Japan samet kuchh saajhedaaron par 15% aur Britain par 10% seema hai.",
     "category": "World",
+    "detail": "Trump ke ghoshna-patra se 11 January 2027 se tariff lagega; EU-Japan samet kuchh saajhedaaron par 15% aur Britain par 10% seema hai.",
     "exam_angle": "Section 232; anthracite coal; steel.",
-    "source": "CNBC TV18",
-    "source_url": "https://www.cnbctv18.com/world/us-imposes-100-percent-tariff-on-anthracite-coal-imports-cites-steel-national-security-risks-20058507.htm",
     "genuineness": "verified",
+    "headline": "America: anthracite koyla par 100% tariff",
+    "id": "world-20261222-1122-01",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "CNBC TV18",
       "Reuters",
       "Xinhua"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-22T05:31:07+05:30",
+    "source": "CNBC TV18",
+    "source_url": "https://www.cnbctv18.com/world/us-imposes-100-percent-tariff-on-anthracite-coal-imports-cites-steel-national-security-risks-20058507.htm"
   },
   {
-    "id": "world-20261222-1122-02",
-    "published_ist": "2026-12-22T04:06:00+05:30",
-    "headline": "SpaceX ne Starship booster safal pakda",
-    "detail": "Flight 16 mein Super Heavy booster tower ki baanhon mein pakda gaya aur 24 Starlink V3 satellite kaksha mein chhode gaye.",
     "category": "World",
+    "detail": "Flight 16 mein Super Heavy booster tower ki baanhon mein pakda gaya aur 24 Starlink V3 satellite kaksha mein chhode gaye.",
     "exam_angle": "SpaceX Starship; Starlink; reusable rocket.",
-    "source": "Times of India",
-    "source_url": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
     "genuineness": "verified",
+    "headline": "SpaceX ne Starship booster safal pakda",
+    "id": "world-20261222-1122-02",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Times of India",
       "Spaceflight Now",
       "Engadget"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-22T04:06:00+05:30",
+    "source": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms"
   },
   {
-    "id": "world-20261222-1122-03",
-    "published_ist": "2026-12-22T01:39:32+05:30",
-    "headline": "Gaza UN godam par gole, teen mare",
-    "detail": "Gaza Civil Defence ke mutaabiq UNRWA ke band godam mein sharan liye logon mein ek bachcha samet teen ki maut hui.",
     "category": "World",
+    "detail": "Gaza Civil Defence ke mutaabiq UNRWA ke band godam mein sharan liye logon mein ek bachcha samet teen ki maut hui.",
     "exam_angle": "Gaza; UNRWA; Israel.",
-    "source": "Dawn",
-    "source_url": "https://www.dawn.com/news/print/2052840",
     "genuineness": "verified",
+    "headline": "Gaza UN godam par gole, teen mare",
+    "id": "world-20261222-1122-03",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Reuters",
       "Al Jazeera",
       "Times of Israel"
     ],
+    "published_ist": "2026-12-22T01:39:32+05:30",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/print/2052840"
+  },
+  {
+    "category": "World",
+    "detail": "Mexico ke pratispardha aayog ne merger manzoor kiya; dono airlinein alag brand rakhenge aur antim shartein abhi poori honi hain.",
+    "exam_angle": "Mexico; Volaris; Viva Aerobus; antitrust.",
+    "genuineness": "verified",
+    "headline": "Mexico: Volaris-Viva merger ko sharton sahit manzoori",
+    "id": "world-20261222-1222-01",
     "image": null,
-    "image_credit": null
+    "image_credit": null,
+    "outlets": [
+      "Aviacionline",
+      "Reuters",
+      "Volaris"
+    ],
+    "published_ist": "2026-12-22T11:24:27+05:30",
+    "source": "Aviacionline",
+    "source_url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/mexico/mexico-approves-volaris-and-viva-merger-subject-to-conditions_a6b2a10c81892a7a2e79bf0e5"
+  },
+  {
+    "category": "World",
+    "detail": "Southern Command ne Caribbean mein samudri aur amphibious abhyaas ki pushti ki; Cuba ke saath tanaav badha hua hai.",
+    "exam_angle": "Guantanamo Bay; Cuba; US Southern Command.",
+    "genuineness": "corroborated",
+    "headline": "Guantanamo ke paas America ka sainya abhyaas",
+    "id": "world-20261222-1222-02",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "Associated Press"
+    ],
+    "published_ist": "2026-12-22T11:11:54+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/americas/us-military-holds-drills-near-guantanamo-bay-cuba-tension-rises-2026-12-22/"
+  },
+  {
+    "category": "World",
+    "detail": "Mar-a-Lago mein Mangalvaar shaam ki baithak mein Iran, Gaza, Syria aur Lebanon par charcha hogi.",
+    "exam_angle": "Israel; Gadi Eisenkot; Gaza peace plan.",
+    "genuineness": "verified",
+    "headline": "Trump-Eisenkot pehli mulaqaat, Iran-Gaza agenda",
+    "id": "world-20261222-1222-03",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "Associated Press",
+      "The Jerusalem Post"
+    ],
+    "published_ist": "2026-12-22T10:32:38+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+  },
+  {
+    "category": "World",
+    "detail": "Saudi netritva wale gathbandhan ne aapoorti sthalon ko nishaana banaya aur Saudi ki ore aayi missile-drone roke.",
+    "exam_angle": "Yemen; Taiz; Houthi; Saudi-led coalition.",
+    "genuineness": "verified",
+    "headline": "Taiz mein Houthi thikaano par gathbandhan hamle",
+    "id": "world-20261222-1222-04",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Arab News",
+      "Gulf News",
+      "Ajel News"
+    ],
+    "published_ist": "2026-12-22T07:38:00+05:30",
+    "source": "Arab News",
+    "source_url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349"
   }
 ]
