@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261222-1922-01",
+      "published_ist": "2026-12-22T18:56:16+05:30",
+      "headline": "Spain: Vox Feijoo ko PM banayega",
+      "detail": "Vox ne samarthan pakka kiya; gathbandhan mein shaamil hone par faisla abhi baaki hai.",
+      "category": "World",
+      "exam_angle": "Spain; Vox; People's Party; Alberto Nunez Feijoo; Santiago Abascal.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/spains-far-right-vox-back-feijoo-pm-yet-decide-coalition-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "El Constitucional",
+        "Democrata"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1822-01",
       "published_ist": "2026-12-22T17:30:57+05:30",
       "headline": "Lampedusa kinare bacche ka shav mila",
@@ -407,25 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0722-02",
-      "published_ist": "2026-12-22T06:26:55+05:30",
-      "headline": "Fiji chunav-referendum 3 February 2027 ko",
-      "detail": "Rashtrapati ne dono writ jaari kiye; matdaata nayi sarkaar ke saath 2013 samvidhaan badalne par bhi faisla karenge.",
-      "category": "World",
-      "exam_angle": "Fiji; referendum; 2013 Constitution.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/fiji-set-vote-new-government-february-3-2026-12-22/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "The Fiji Times",
-        "Fiji Sun"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T18:23:16+05:30"
+  "updated_ist": "2026-12-22T19:22:16+05:30"
 }
