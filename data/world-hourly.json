@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "world-20261222-2222-01",
+      "published_ist": "2026-12-22T21:27:00+05:30",
+      "headline": "Eisenkot Trump se milne Florida pahunche",
+      "detail": "Pehli aamne-saamne mulaqaat mein Iran aur Gaza mudde pramukh rahenge; Eisenkot 10 December ko PM bane the.",
+      "category": "World",
+      "exam_angle": "Israel; Gadi Eisenkot; Donald Trump; Mar-a-Lago; Iran; Gaza.",
+      "source": "Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/us/israel-pm-gadi-eisenkot-lands-in-us-to-meet-trump-for-first-time-since-taking-office-whats-on-agenda-top-developments/articleshow/136956469.cms",
+      "genuineness": "verified",
+      "outlets": [
+        "Haaretz",
+        "Times of Israel",
+        "Times of India"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-2222-02",
+      "published_ist": "2026-12-22T20:06:35+05:30",
+      "headline": "Seattle barf toofan: lakhon bina bijli",
+      "detail": "Somvaar dopahar tak lagbhag 3.5 lakh graahak bina bijli the; Seattle-Tacoma airport par sainkadon udaanen radd huin.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Associated Press",
+      "source_url": "https://usa.inquirer.net/218944/pacific-northwest-snowstorm-snarls-christmas-travel-triggers-outages",
+      "genuineness": "verified",
+      "outlets": [
+        "Associated Press",
+        "BBC",
+        "KING 5"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-2222-03",
+      "published_ist": "2026-12-22T20:02:00+05:30",
+      "headline": "Netanyahu: Iran hamla Eisenkot ne roka",
+      "detail": "Eisenkot ne daava jhootha bataya aur Knesset samiti se jaanch maangi; Liberman ne aadesh ko gair-kanooni kaha.",
+      "category": "World",
+      "exam_angle": "Israel; Benjamin Netanyahu; Gadi Eisenkot; Avigdor Liberman; Iran; Knesset.",
+      "source": "Jerusalem Post",
+      "source_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001",
+      "genuineness": "verified",
+      "outlets": [
+        "Jerusalem Post",
+        "Times of Israel",
+        "Moneycontrol"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-2122-01",
       "published_ist": "2026-12-22T19:25:44+05:30",
       "headline": "Sanaa camp hamle mein 17 mare",
@@ -14,6 +68,23 @@
         "Reuters",
         "AFP",
         "Firstpost"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-2222-04",
+      "published_ist": "2026-12-22T19:15:41+05:30",
+      "headline": "Iran mein teesri rashtriya bandi",
+      "detail": "Prakritik gas bachaane ke liye sarkari daftar, school aur share bazaar band rahe; zaroori sevaayein jaari rahin.",
+      "category": "World",
+      "exam_angle": "Iran; natural gas shortage; energy security.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Al Jazeera",
+        "ANI"
       ],
       "image": null,
       "image_credit": null
@@ -67,6 +138,24 @@
       "outlets": [
         "Reuters",
         "LaPresse"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-2222-05",
+      "published_ist": "2026-12-22T17:15:55+05:30",
+      "headline": "America ne nau Latin American visa radd kiye",
+      "detail": "Washington ne China ke prabhaav ka aarop lagaya; Beijing ne aaropon ko be-buniyaad bataya.",
+      "category": "World",
+      "exam_angle": "US-China relations; Latin America; Marco Rubio; visa restrictions.",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked",
+      "genuineness": "verified",
+      "outlets": [
+        "Al Jazeera",
+        "Associated Press",
+        "South China Morning Post"
       ],
       "image": null,
       "image_credit": null
@@ -338,95 +427,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-1222-02",
-      "published_ist": "2026-12-22T11:11:54+05:30",
-      "headline": "Guantanamo ke paas America ka sainya abhyaas",
-      "detail": "Southern Command ne Caribbean mein samudri aur amphibious abhyaas ki pushti ki; Cuba ke saath tanaav badha hua hai.",
-      "category": "World",
-      "exam_angle": "Guantanamo Bay; Cuba; US Southern Command.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/us-military-holds-drills-near-guantanamo-bay-cuba-tension-rises-2026-12-22/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Associated Press"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1522-02",
-      "published_ist": "2026-12-22T11:01:39+05:30",
-      "headline": "Macron: Lebanon ke liye naya multinational mission",
-      "detail": "UNIFIL ka mandate 31 December ko khatm hoga; Macron ne security vacuum rokne ke liye Lebanese sena ki madad ka prastaav rakha.",
-      "category": "World",
-      "exam_angle": "UNIFIL; Lebanon; UNSC Resolution 2844.",
-      "source": "Bluewin",
-      "source_url": "https://www.bluewin.ch/en/news/macron-seeks-new-multinational-un-mission-in-lebanon-li.3724928",
-      "genuineness": "verified",
-      "outlets": [
-        "Bluewin",
-        "Al Jazeera",
-        "ANews"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1522-03",
-      "published_ist": "2026-12-22T11:00:05+05:30",
-      "headline": "Imperial Brands ne chautha takeover prastaav thukraya",
-      "detail": "Altria aur Japan Tobacco ka 29.1 arab pound cash prastaav board ne kam keemat wala bataaya; firm offer ki deadline 24 December hai.",
-      "category": "World",
-      "exam_angle": "UK takeover rules; FTSE 100.",
-      "source": "Hurriyet Daily News",
-      "source_url": "https://www.hurriyetdailynews.com/amp/imperial-brands-rejects-29-billion-takeover-bid-230861",
-      "genuineness": "verified",
-      "outlets": [
-        "Hurriyet Daily News",
-        "The Wall Street Journal",
-        "The Times"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1222-03",
-      "published_ist": "2026-12-22T10:32:38+05:30",
-      "headline": "Trump-Eisenkot pehli mulaqaat, Iran-Gaza agenda",
-      "detail": "Mar-a-Lago mein Mangalvaar shaam ki baithak mein Iran, Gaza, Syria aur Lebanon par charcha hogi.",
-      "category": "World",
-      "exam_angle": "Israel; Gadi Eisenkot; Gaza peace plan.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "The Jerusalem Post"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1022-01",
-      "published_ist": "2026-12-22T08:50:00+05:30",
-      "headline": "Australia cyber hamlo par supply chain suraksha",
-      "detail": "Albanese ne kaha sarkaar Christmas aur naye saal tak supply chain chalaane ke liye har sambhav koshish kar rahi hai; Woolworths sabse zyada prabhaavit hai.",
-      "category": "World",
-      "exam_angle": "Australia; cyber security; Woolworths.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Prime Minister of Australia"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T21:27:00+05:30"
+  "updated_ist": "2026-12-22T22:23:00+05:30"
 }
