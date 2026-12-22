@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "world-20261222-2122-01",
+      "published_ist": "2026-12-22T19:25:44+05:30",
+      "headline": "Sanaa camp hamle mein 17 mare",
+      "detail": "Houthi swasthya mantralaya ne Saudi par ilzaam lagaya; Yemen sarkar ne Houthi missile girne ki baat kahi, 30 ghayal hue.",
+      "category": "World",
+      "exam_angle": "Yemen; Sanaa; Houthi; Saudi Arabia.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Firstpost"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1922-01",
       "published_ist": "2026-12-22T18:56:16+05:30",
       "headline": "Spain: Vox Feijoo ko PM banayega",
@@ -67,6 +85,24 @@
         "Firstpost",
         "L'Orient Today",
         "Kathmandu Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-2122-02",
+      "published_ist": "2026-12-22T17:02:42+05:30",
+      "headline": "Britain: Joanne Young case mein chhatha doshi jail",
+      "detail": "Mohammed Hassan ko Winchester Crown Court ne yaun shoshan par aath saal ki saza sunayi.",
+      "category": "World",
+      "exam_angle": null,
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/sixth-man-jailed-over-uks-pelicot-type-rape-case-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "BBC",
+        "The Times"
       ],
       "image": null,
       "image_credit": null
@@ -390,43 +426,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0922-01",
-      "published_ist": "2026-12-22T08:07:22+05:30",
-      "headline": "Sheikh Hasina 25-27 December Bangladesh lautengi",
-      "detail": "Awami League ne kaha ve kisi bhi din laut sakti hain; BGB ne 11 zilon mein 135 platoon tainaat ki hain.",
-      "category": "World",
-      "exam_angle": "Bangladesh; Awami League; BGB.",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/world/sheikh-hasina-bangladesh-return-december-25-27-awami-league-protest-clashes-14068190.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Firstpost",
-        "Times of India",
-        "Moneycontrol"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1222-04",
-      "published_ist": "2026-12-22T07:38:00+05:30",
-      "headline": "Taiz mein Houthi thikaano par gathbandhan hamle",
-      "detail": "Saudi netritva wale gathbandhan ne aapoorti sthalon ko nishaana banaya aur Saudi ki ore aayi missile-drone roke.",
-      "category": "World",
-      "exam_angle": "Yemen; Taiz; Houthi; Saudi-led coalition.",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349",
-      "genuineness": "verified",
-      "outlets": [
-        "Arab News",
-        "Gulf News",
-        "Ajel News"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T20:24:51+05:30"
+  "updated_ist": "2026-12-22T21:27:00+05:30"
 }
