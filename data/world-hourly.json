@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "world-20261222-1622-01",
+      "published_ist": "2026-12-22T15:42:00+05:30",
+      "headline": "Serbia visphot: mrityu sankhya 20 hui",
+      "detail": "Belgrade ke paas 12 December ke visphot mein 1,700 se zyada ghayal hue; Russia ne ismein haath hone se inkaar kiya.",
+      "category": "World",
+      "exam_angle": "Serbia; Belgrade; Prva Iskra; Russia; GRU.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/death-toll-serbia-explosives-blast-rises-20-russia-denies-involvement-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1622-02",
+      "published_ist": "2026-12-22T15:29:16+05:30",
+      "headline": "Guinea Senate: Doumbouya samarthakon ko 38 seatein",
+      "detail": "Nayi Senate ki 54 chuni seaton mein se GMD ko 38 mili; 27 sadasya rashtrapati namit karenge.",
+      "category": "World",
+      "exam_angle": "Guinea; Mamady Doumbouya; Senate; bauxite; Simandou.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/guineas-doumbouya-tightens-grip-power-allies-sweep-senate-vote-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "AfricaGuinee"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1622-03",
+      "published_ist": "2026-12-22T15:10:00+05:30",
+      "headline": "Iran: Iraq hamle ka dardnaak badla lenge",
+      "detail": "Teen Irani nagrikon ki maut par Tehran ne America ko zimmedaar thahraya; Washington ne zimmedaari nahi li.",
+      "category": "World",
+      "exam_angle": "Iran; Iraq; Dhi Qar; Kataib Hezbollah; IRGC.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1422-01",
       "published_ist": "2026-12-22T13:44:58+05:30",
       "headline": "Dakshin Korea-America parmaanu pandubbi baatcheet phir",
@@ -371,61 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0622-02",
-      "published_ist": "2026-12-22T05:20:00+05:30",
-      "headline": "Kim: Uttar Korea parmaanu shakti aur badhayega",
-      "detail": "Party plenary samapt hone par Kim ne kaha sainya-videsh neeti mein badlaav nahi aur parmaanu mudra mazboot karne ke atirikt kadam liye gaye.",
-      "category": "World",
-      "exam_angle": "North Korea; KCNA; parmaanu neeti.",
-      "source": "Kyodo News",
-      "source_url": "https://english.kyodonews.net/articles/-/95239",
-      "genuineness": "verified",
-      "outlets": [
-        "Yonhap",
-        "Reuters",
-        "Kyodo News"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-0922-02",
-      "published_ist": "2026-12-22T05:11:35+05:30",
-      "headline": "Nigeria-Niger seema ke kuchh raaste band",
-      "detail": "Niger se nikale gaye Mahamid Arab samudaay ke 20,000 se zyada log Yobe-Borno mein profile hue; vishesh task force bani hai.",
-      "category": "World",
-      "exam_angle": "Nigeria; Niger; Mahamid Arab; ECOWAS.",
-      "source": "Punch",
-      "source_url": "https://punchng.com/expelled-arabs-fg-seals-borders-deploys-task-force/",
-      "genuineness": "verified",
-      "outlets": [
-        "Punch",
-        "Arab News",
-        "ICIR Nigeria"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-0722-03",
-      "published_ist": "2026-12-22T05:05:31+05:30",
-      "headline": "Iraq drone hamle mein chaar mare",
-      "detail": "Dhi Qar mein gaadi par hamle mein Kataib Hezbollah commander samet chaar mare; Pradhaan Mantri ne turant jaanch ke aadesh diye.",
-      "category": "World",
-      "exam_angle": "Iraq; Kataib Hezbollah; Dhi Qar.",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
-      "genuineness": "verified",
-      "outlets": [
-        "Al Jazeera",
-        "AFP",
-        "Axios"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T15:23:11+05:30"
+  "updated_ist": "2026-12-22T16:24:31+05:30"
 }
