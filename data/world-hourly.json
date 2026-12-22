@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "world-20261222-1222-01",
+      "published_ist": "2026-12-22T11:24:27+05:30",
+      "headline": "Mexico: Volaris-Viva merger ko sharton sahit manzoori",
+      "detail": "Mexico ke pratispardha aayog ne merger manzoor kiya; dono airlinein alag brand rakhenge aur antim shartein abhi poori honi hain.",
+      "category": "World",
+      "exam_angle": "Mexico; Volaris; Viva Aerobus; antitrust.",
+      "source": "Aviacionline",
+      "source_url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/mexico/mexico-approves-volaris-and-viva-merger-subject-to-conditions_a6b2a10c81892a7a2e79bf0e5",
+      "genuineness": "verified",
+      "outlets": [
+        "Aviacionline",
+        "Reuters",
+        "Volaris"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1222-02",
+      "published_ist": "2026-12-22T11:11:54+05:30",
+      "headline": "Guantanamo ke paas America ka sainya abhyaas",
+      "detail": "Southern Command ne Caribbean mein samudri aur amphibious abhyaas ki pushti ki; Cuba ke saath tanaav badha hua hai.",
+      "category": "World",
+      "exam_angle": "Guantanamo Bay; Cuba; US Southern Command.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/us-military-holds-drills-near-guantanamo-bay-cuba-tension-rises-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1222-03",
+      "published_ist": "2026-12-22T10:32:38+05:30",
+      "headline": "Trump-Eisenkot pehli mulaqaat, Iran-Gaza agenda",
+      "detail": "Mar-a-Lago mein Mangalvaar shaam ki baithak mein Iran, Gaza, Syria aur Lebanon par charcha hogi.",
+      "category": "World",
+      "exam_angle": "Israel; Gadi Eisenkot; Gaza peace plan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "The Jerusalem Post"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1022-01",
       "published_ist": "2026-12-22T08:50:00+05:30",
       "headline": "Australia cyber hamlo par supply chain suraksha",
@@ -31,6 +84,24 @@
         "Firstpost",
         "Times of India",
         "Moneycontrol"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1222-04",
+      "published_ist": "2026-12-22T07:38:00+05:30",
+      "headline": "Taiz mein Houthi thikaano par gathbandhan hamle",
+      "detail": "Saudi netritva wale gathbandhan ne aapoorti sthalon ko nishaana banaya aur Saudi ki ore aayi missile-drone roke.",
+      "category": "World",
+      "exam_angle": "Yemen; Taiz; Houthi; Saudi-led coalition.",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349",
+      "genuineness": "verified",
+      "outlets": [
+        "Arab News",
+        "Gulf News",
+        "Ajel News"
       ],
       "image": null,
       "image_credit": null
@@ -353,77 +424,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-2222-02",
-      "published_ist": "2026-12-21T21:10:33+05:30",
-      "headline": "America tel bhandaar record nichle star par",
-      "detail": "Strategic Petroleum Reserve 37 lakh barrel ghatkar 25.94 crore barrel reh gaya, 1982 ke baad sabse kam.",
-      "category": "World",
-      "exam_angle": "Strategic Petroleum Reserve; urja suraksha.",
-      "source": "Reuters via TradingView",
-      "source_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45L05Q:0-oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "U.S. Department of Energy"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-0922-04",
-      "published_ist": "2026-12-21T21:04:00+05:30",
-      "headline": "Kremlin: teen yuddh-viraam hi tay hain",
-      "detail": "Peskov ne kaha Moscow ko viraam badhane ke anurodh ki jaankari nahi; viraam 24-26 December, 31 December-2 January aur 6-8 January honge.",
-      "category": "World",
-      "exam_angle": "Russia-Ukraine; yuddh-viraam.",
-      "source": "The New Voice of Ukraine",
-      "source_url": "https://english.nv.ua/nation/ceasefire-and-talks-peskov-issues-new-statement-on-trilateral-format-50669935.html",
-      "genuineness": "verified",
-      "outlets": [
-        "The New Voice of Ukraine",
-        "APA",
-        "Sloboden Pecat"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-2122-01",
-      "published_ist": "2026-12-21T20:20:27+05:30",
-      "headline": "Taiz mein Houthi hamlo mein chaar mare",
-      "detail": "Yemen sarkar ne kaha mare gaye chaar nagrikon mein ek bachcha bhi tha; teen anya ghaayal hue.",
-      "category": "World",
-      "exam_angle": "Yemen; Houthi; Taiz.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2052825/houthis-kill-four-civilians-around-taiz-in-attacks-and-execution-yemeni-government",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Al Jazeera",
-        "Yemeni Interior Ministry"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-2022-02",
-      "published_ist": "2026-12-21T19:36:37+05:30",
-      "headline": "Beirut visphot: poorv PM Diab par warrant",
-      "detail": "Judge Tarek Bitar ne poorv pradhaanmantri Hassan Diab ke khilaaf giraftaari warrant jaari kiya; isse pehle nau varishth adhikaari giraftaar hue.",
-      "category": "World",
-      "exam_angle": "Beirut bandargaah visphot 2020; ammonium nitrate.",
-      "source": "AFP via The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/liveblog_entry/arrest-warrant-issued-for-lebanese-ex-pm-over-2020-beirut-port-blast-judicial-source/",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T11:24:40+05:30"
+  "updated_ist": "2026-12-22T12:23:44+05:30"
 }
