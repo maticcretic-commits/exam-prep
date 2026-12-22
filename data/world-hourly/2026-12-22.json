@@ -317,5 +317,59 @@
     "published_ist": "2026-12-22T06:10:00+05:30",
     "source": "NASA",
     "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
+  },
+  {
+    "id": "world-20261222-1122-01",
+    "published_ist": "2026-12-22T05:31:07+05:30",
+    "headline": "America: anthracite koyla par 100% tariff",
+    "detail": "Trump ke ghoshna-patra se 11 January 2027 se tariff lagega; EU-Japan samet kuchh saajhedaaron par 15% aur Britain par 10% seema hai.",
+    "category": "World",
+    "exam_angle": "Section 232; anthracite coal; steel.",
+    "source": "CNBC TV18",
+    "source_url": "https://www.cnbctv18.com/world/us-imposes-100-percent-tariff-on-anthracite-coal-imports-cites-steel-national-security-risks-20058507.htm",
+    "genuineness": "verified",
+    "outlets": [
+      "CNBC TV18",
+      "Reuters",
+      "Xinhua"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261222-1122-02",
+    "published_ist": "2026-12-22T04:06:00+05:30",
+    "headline": "SpaceX ne Starship booster safal pakda",
+    "detail": "Flight 16 mein Super Heavy booster tower ki baanhon mein pakda gaya aur 24 Starlink V3 satellite kaksha mein chhode gaye.",
+    "category": "World",
+    "exam_angle": "SpaceX Starship; Starlink; reusable rocket.",
+    "source": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
+    "genuineness": "verified",
+    "outlets": [
+      "Times of India",
+      "Spaceflight Now",
+      "Engadget"
+    ],
+    "image": null,
+    "image_credit": null
+  },
+  {
+    "id": "world-20261222-1122-03",
+    "published_ist": "2026-12-22T01:39:32+05:30",
+    "headline": "Gaza UN godam par gole, teen mare",
+    "detail": "Gaza Civil Defence ke mutaabiq UNRWA ke band godam mein sharan liye logon mein ek bachcha samet teen ki maut hui.",
+    "category": "World",
+    "exam_angle": "Gaza; UNRWA; Israel.",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/print/2052840",
+    "genuineness": "verified",
+    "outlets": [
+      "Reuters",
+      "Al Jazeera",
+      "Times of Israel"
+    ],
+    "image": null,
+    "image_credit": null
   }
 ]
