@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 269,
+   "video_hi": "ua7ssGlKTHc",
+   "video_hinglish": "ua7ssGlKTHc",
+   "capsules": [
+    {
+     "id": "ca-ep269-s1",
+     "headline_hi": "OCI aur videshiyon ke pradarshan par rok",
+     "headline_hinglish": "OCI aur videshiyon ke pradarshan par rok",
+     "detail_hi": "Sarkar virodhi andolan par entry ya stay rukega.",
+     "detail_hinglish": "Sarkar virodhi andolan par entry ya stay rukega.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep269-s2",
+     "headline_hi": "1.57 lakh crore ki atirikt maang",
+     "headline_hinglish": "1.57 lakh crore ki atirikt maang",
+     "detail_hi": "1.10 lakh crore net cash, khaad subsidy bhi shaamil.",
+     "detail_hinglish": "1.10 lakh crore net cash, khaad subsidy bhi shaamil.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep269-s3",
+     "headline_hi": "UPI fraud 19.45 lakh maamle record",
+     "headline_hinglish": "UPI fraud 19.45 lakh maamle record",
+     "detail_hi": "Aath mahine mein 1,701 crore ka nuksaan hua.",
+     "detail_hinglish": "Aath mahine mein 1,701 crore ka nuksaan hua.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep269-s4",
+     "headline_hi": "Gwalior mein pehla Telecom Manufacturing Zone",
+     "headline_hinglish": "Gwalior mein pehla Telecom Manufacturing Zone",
+     "detail_hi": "29 companiyan, 5,000 crore nivesh, 18,000 naukriyaan sambhav.",
+     "detail_hinglish": "29 companiyan, 5,000 crore nivesh, 18,000 naukriyaan sambhav.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep269-s5",
+     "headline_hi": "Catherine Pollard UN ki caretaker chief",
+     "headline_hinglish": "Catherine Pollard UN ki caretaker chief",
+     "detail_hi": "General Assembly ki manjuri baaki, karyakaal do mahine.",
+     "detail_hinglish": "General Assembly ki manjuri baaki, karyakaal do mahine.",
+     "category_hi": "World",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep269-mcq",
+    "q_hi": "Gwalior Telecom Manufacturing Zone mein kitna nivesh expected hai?",
+    "q_hinglish": "Gwalior Telecom Manufacturing Zone mein kitna nivesh expected hai?",
+    "options_hi": [
+     "3,000 crore rupaye",
+     "4,000 crore rupaye",
+     "5,000 crore rupaye",
+     "6,000 crore rupaye"
+    ],
+    "options_hinglish": [
+     "3,000 crore rupaye",
+     "4,000 crore rupaye",
+     "5,000 crore rupaye",
+     "6,000 crore rupaye"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
