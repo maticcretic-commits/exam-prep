@@ -1,6 +1,95 @@
 {
   "items": [
     {
+      "id": "world-20261222-0622-01",
+      "published_ist": "2026-12-22T06:14:37+05:30",
+      "headline": "America House: China chip niyam 331-0 pass",
+      "detail": "Export Controls Modernization Act Senate ke baad House se bhi pass hua; ab Trump ke hastakshar baaki hain.",
+      "category": "World",
+      "exam_angle": "AI chip export controls; China; Nvidia.",
+      "source": "Firstpost",
+      "source_url": "https://www.firstpost.com/business/us-house-chips-export-bill-nvidia-china-japan-netherlands-14068178.html",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "AP",
+        "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-0622-02",
+      "published_ist": "2026-12-22T05:20:00+05:30",
+      "headline": "Kim: Uttar Korea parmaanu shakti aur badhayega",
+      "detail": "Party plenary samapt hone par Kim ne kaha sainya-videsh neeti mein badlaav nahi aur parmaanu mudra mazboot karne ke atirikt kadam liye gaye.",
+      "category": "World",
+      "exam_angle": "North Korea; KCNA; parmaanu neeti.",
+      "source": "Kyodo News",
+      "source_url": "https://english.kyodonews.net/articles/-/95239",
+      "genuineness": "verified",
+      "outlets": [
+        "Yonhap",
+        "Reuters",
+        "Kyodo News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-0622-03",
+      "published_ist": "2026-12-22T04:33:10+05:30",
+      "headline": "Kuwait mein drone-missile khatre par siren",
+      "detail": "Kuwait sena ne dushman drone-missile hamlo ka jawaab dene ki baat kahi; Iran ke IRGC ne Ali Al Salem base par Patriot system ko nishaana banane ka daava kiya.",
+      "category": "World",
+      "exam_angle": "Kuwait; IRGC; Ali Al Salem.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Fox News",
+        "Gulf News"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-0622-04",
+      "published_ist": "2026-12-22T04:14:43+05:30",
+      "headline": "Saudi ko 12 arab dollar missile-chetaavni system manzoor",
+      "detail": "America State Department ne ballistic missile warning aur satellite communication system ki sambhaavit bikri manzoor ki; Congress ko 18 December ko soochna di gayi thi.",
+      "category": "World",
+      "exam_angle": "Saudi Arabia; Foreign Military Sale.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/us-approves-possible-sale-saudi-ballistic-missile-warning-satellite-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "U.S. Department of State"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-0622-05",
+      "published_ist": "2026-12-22T02:44:19+05:30",
+      "headline": "Catherine Pollard UN ki kaaryavaahak pramukh sifarish",
+      "detail": "Suraksha Parishad ne 1 January se 28 February 2027 tak ke liye sifarish ki; antim niyukti Mahasabha karegi aur Guterres ka karyakaal 31 December ko khatm hoga.",
+      "category": "World",
+      "exam_angle": "UN Security Council; Secretary-General; Resolution 2846.",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/12/1169042",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "UN News",
+        "Xinhua"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261221-2222-01",
       "published_ist": "2026-12-21T21:15:24+05:30",
       "headline": "Yemen sena: 719 hamlo mein 604 Houthi beasar",
@@ -336,97 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261221-1622-01",
-      "published_ist": "2026-12-21T15:53:12+05:30",
-      "headline": "Cameroon: vipaksh neta Kamto chunaav se baahar",
-      "detail": "Constitutional Council ne Yaounde ki MRC list radd ki, kyunki sthaniya samudaayon ka pratinidhitva kam tha; Maurice Kamto February ke sansadiya chunaav mein nahi lad sakenge.",
-      "category": "World",
-      "exam_angle": "Cameroon; Yaounde; Maurice Kamto; sansadiya chunaav.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/cameroon-bars-leading-opposition-figure-from-legislative-vote-2026-12-21/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Reuters",
-        "Africanews"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1722-03",
-      "published_ist": "2026-12-21T15:52:00+05:30",
-      "headline": "Sisi-Eisenkot phone: Gaza yojana par baat",
-      "detail": "Misr ke Rashtrapati Sisi ne Trump ki Gaza yojana, yuddhviraam aur bina rukaavat madad par zor diya; Eisenkot ne Hamas ko nihattha karne ki baat kahi.",
-      "category": "World",
-      "exam_angle": "Misr; Israel; Gaza shaanti yojana.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/egypts-president-israeli-pm-discuss-gaza-phone-call-egyptian-presidency-says-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Arab News",
-        "i24NEWS",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-2222-04",
-      "published_ist": "2026-12-21T15:32:45+05:30",
-      "headline": "France mantri Barrot kuch der Gaza ghuse",
-      "detail": "Jean-Noel Barrot tent le jaane wale saat truckon ke saath Kerem Shalom se ghuse; yuddh ke baad kisi videsh mantri ki pehli aisi entry thi.",
-      "category": "World",
-      "exam_angle": "Gaza; Kerem Shalom crossing.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2052794",
-      "genuineness": "verified",
-      "outlets": [
-        "AFP",
-        "Al Jazeera",
-        "The Times of Israel"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1622-02",
-      "published_ist": "2026-12-21T15:31:00+05:30",
-      "headline": "Serbia visphot jaanch mein EU jaanchkarta pahunche",
-      "detail": "Eurojust ke teen abhiyojak aur do visheshagya 12 December ke Prva Iskra visphot ki jaanch mein madad karenge, jismein 16 log mare the.",
-      "category": "World",
-      "exam_angle": "Serbia; Belgrade; Eurojust; European Union.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/eu-investigators-arrive-serbia-probe-deadly-munitions-factory-blast-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Dawn"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261221-1522-01",
-      "published_ist": "2026-12-21T14:49:25+05:30",
-      "headline": "Ukraine ne 100 varg km aur vaapas liya",
-      "detail": "Commander Biletskyi ke mutaabiq Donetsk-Luhansk mein Vivaldi abhiyaan se kul lagbhag 400 varg km vaapas mila; Reuters ne yuddh kshetra daave ki swatantra pushti nahi ki.",
-      "category": "World",
-      "exam_angle": "Ukraine; Donbas; Donetsk-Luhansk; Russia-Ukraine yuddh.",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/aerospace-defense/ukraine-regains-another-100-sq-km-east-front-senior-commander-says-2026-12-21/",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "Kyiv Post",
-        "UNN"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-21T22:23:14+05:30"
+  "updated_ist": "2026-12-22T06:24:25+05:30"
 }
