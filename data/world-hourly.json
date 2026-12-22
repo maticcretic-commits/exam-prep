@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "world-20261222-1822-01",
+      "published_ist": "2026-12-22T17:30:57+05:30",
+      "headline": "Lampedusa kinare bacche ka shav mila",
+      "detail": "Libya se aayi naav palatne se 19 mare the; Italian Red Cross ne Mangalvaar ko ek bacche ka shav milne ki baat kahi.",
+      "category": "World",
+      "exam_angle": "Lampedusa; central Mediterranean migration route; IOM.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/another-body-found-off-italys-lampedusa-after-migrant-shipwreck-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "LaPresse"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1722-01",
       "published_ist": "2026-12-22T16:49:26+05:30",
       "headline": "EU ne Ukraine ko 10 arab euro diye",
@@ -408,25 +425,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0622-01",
-      "published_ist": "2026-12-22T06:14:37+05:30",
-      "headline": "America House: China chip niyam 331-0 pass",
-      "detail": "Export Controls Modernization Act Senate ke baad House se bhi pass hua; ab Trump ke hastakshar baaki hain.",
-      "category": "World",
-      "exam_angle": "AI chip export controls; China; Nvidia.",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/business/us-house-chips-export-bill-nvidia-china-japan-netherlands-14068178.html",
-      "genuineness": "verified",
-      "outlets": [
-        "Reuters",
-        "AP",
-        "Al Jazeera"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T17:23:25+05:30"
+  "updated_ist": "2026-12-22T18:23:16+05:30"
 }
