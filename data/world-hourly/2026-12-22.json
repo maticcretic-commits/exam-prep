@@ -142,74 +142,146 @@
     "source_url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
   },
   {
-    "id": "world-20261222-0822-01",
-    "published_ist": "2026-12-22T06:30:00+05:30",
-    "headline": "Hormuz hamlo ke beech Brent 90.73 dollar",
-    "detail": "Do jahazon par agyaat projectile lage aur aag lagi; Saudi niryat badhne se Brent 0100 GMT par 90.73 dollar raha.",
     "category": "World",
+    "detail": "Do jahazon par agyaat projectile lage aur aag lagi; Saudi niryat badhne se Brent 0100 GMT par 90.73 dollar raha.",
     "exam_angle": "Strait of Hormuz; Brent crude; UKMTO.",
-    "source": "Reuters",
-    "source_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
     "genuineness": "verified",
+    "headline": "Hormuz hamlo ke beech Brent 90.73 dollar",
+    "id": "world-20261222-0822-01",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Reuters",
       "Economic Times",
       "Gulf News"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-22T06:30:00+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
   },
   {
-    "id": "world-20261222-0822-02",
-    "published_ist": "2026-12-22T06:12:29+05:30",
-    "headline": "Crimea pul par sthaniya train phir chali",
-    "detail": "Ukrainian hamle ke 24 ghante se zyada baad suburban train seva bahal hui, lekin lambi doori ki train abhi band hain.",
     "category": "World",
+    "detail": "Ukrainian hamle ke 24 ghante se zyada baad suburban train seva bahal hui, lekin lambi doori ki train abhi band hain.",
     "exam_angle": "Crimean Bridge; Kerch Strait.",
-    "source": "Dawn",
-    "source_url": "https://www.dawn.com/news/2052953",
     "genuineness": "corroborated",
+    "headline": "Crimea pul par sthaniya train phir chali",
+    "id": "world-20261222-0822-02",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Dawn",
       "SCMP"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-22T06:12:29+05:30",
+    "source": "Dawn",
+    "source_url": "https://www.dawn.com/news/2052953"
   },
   {
-    "id": "world-20261222-0822-03",
-    "published_ist": "2026-12-21T21:27:00+05:30",
-    "headline": "Malaysia: BN ne Anwar sarkaar chhodi",
-    "detail": "UMNO-BN ne ekta sarkaar se samarthan wapas lene aur mantri pad na lene ka faisla dohraaya; Anwar ke paas 126 saansad bataye gaye.",
     "category": "World",
+    "detail": "UMNO-BN ne ekta sarkaar se samarthan wapas lene aur mantri pad na lene ka faisla dohraaya; Anwar ke paas 126 saansad bataye gaye.",
     "exam_angle": "Malaysia; UMNO; Barisan Nasional; Anwar Ibrahim.",
-    "source": "Channel NewsAsia",
-    "source_url": "https://www.channelnewsasia.com/asia/malaysia-umno-barisan-nasional-ahmad-zahid-hamidi-anwar-ibrahim-6730011",
     "genuineness": "verified",
+    "headline": "Malaysia: BN ne Anwar sarkaar chhodi",
+    "id": "world-20261222-0822-03",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Channel NewsAsia",
       "The Straits Times",
       "Malay Mail"
     ],
-    "image": null,
-    "image_credit": null
+    "published_ist": "2026-12-21T21:27:00+05:30",
+    "source": "Channel NewsAsia",
+    "source_url": "https://www.channelnewsasia.com/asia/malaysia-umno-barisan-nasional-ahmad-zahid-hamidi-anwar-ibrahim-6730011"
   },
   {
-    "id": "world-20261222-0822-04",
-    "published_ist": "2026-12-21T13:54:09+05:30",
-    "headline": "Jazan bandargah hamle mein ek mazdoor mara",
-    "detail": "Saudi urja mantralaya ke mutaabiq Ravivaar ko pier par projectile gira, ek Filipino mazdoor mara aur do ghayal hue.",
     "category": "World",
+    "detail": "Saudi urja mantralaya ke mutaabiq Ravivaar ko pier par projectile gira, ek Filipino mazdoor mara aur do ghayal hue.",
     "exam_angle": "Jazan; Houthi; Saudi Arabia.",
-    "source": "Saudi Gazette",
-    "source_url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port",
     "genuineness": "verified",
+    "headline": "Jazan bandargah hamle mein ek mazdoor mara",
+    "id": "world-20261222-0822-04",
+    "image": null,
+    "image_credit": null,
     "outlets": [
       "Saudi Gazette",
       "Dawn",
       "Arab News"
     ],
+    "published_ist": "2026-12-21T13:54:09+05:30",
+    "source": "Saudi Gazette",
+    "source_url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port"
+  },
+  {
+    "category": "World",
+    "detail": "Awami League ne kaha ve kisi bhi din laut sakti hain; BGB ne 11 zilon mein 135 platoon tainaat ki hain.",
+    "exam_angle": "Bangladesh; Awami League; BGB.",
+    "genuineness": "verified",
+    "headline": "Sheikh Hasina 25-27 December Bangladesh lautengi",
+    "id": "world-20261222-0922-01",
     "image": null,
-    "image_credit": null
+    "image_credit": null,
+    "outlets": [
+      "Firstpost",
+      "Times of India",
+      "Moneycontrol"
+    ],
+    "published_ist": "2026-12-22T08:07:22+05:30",
+    "source": "Firstpost",
+    "source_url": "https://www.firstpost.com/world/sheikh-hasina-bangladesh-return-december-25-27-awami-league-protest-clashes-14068190.html"
+  },
+  {
+    "category": "World",
+    "detail": "Niger se nikale gaye Mahamid Arab samudaay ke 20,000 se zyada log Yobe-Borno mein profile hue; vishesh task force bani hai.",
+    "exam_angle": "Nigeria; Niger; Mahamid Arab; ECOWAS.",
+    "genuineness": "verified",
+    "headline": "Nigeria-Niger seema ke kuchh raaste band",
+    "id": "world-20261222-0922-02",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Punch",
+      "Arab News",
+      "ICIR Nigeria"
+    ],
+    "published_ist": "2026-12-22T05:11:35+05:30",
+    "source": "Punch",
+    "source_url": "https://punchng.com/expelled-arabs-fg-seals-borders-deploys-task-force/"
+  },
+  {
+    "category": "World",
+    "detail": "Raksha mantri Liberman ne Board of Peace se kaha, 90 din mein Hamas nirastra na hua to Israel har sadhan se kaarravaai karega.",
+    "exam_angle": "Board of Peace; Hamas; Gaza.",
+    "genuineness": "verified",
+    "headline": "Israel: Hamas ko nirastra karne 90 din",
+    "id": "world-20261222-0922-03",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Deccan Herald",
+      "Times of Israel",
+      "Haaretz"
+    ],
+    "published_ist": "2026-12-21T21:23:00+05:30",
+    "source": "Deccan Herald",
+    "source_url": "https://www.deccanherald.com/world/if-they-dont-well-dismantle-them-israels-defence-minister-gives-trumps-board-of-peace-90-days-to-disarm-hamas-4262791"
+  },
+  {
+    "category": "World",
+    "detail": "Peskov ne kaha Moscow ko viraam badhane ke anurodh ki jaankari nahi; viraam 24-26 December, 31 December-2 January aur 6-8 January honge.",
+    "exam_angle": "Russia-Ukraine; yuddh-viraam.",
+    "genuineness": "verified",
+    "headline": "Kremlin: teen yuddh-viraam hi tay hain",
+    "id": "world-20261222-0922-04",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "The New Voice of Ukraine",
+      "APA",
+      "Sloboden Pecat"
+    ],
+    "published_ist": "2026-12-21T21:04:00+05:30",
+    "source": "The New Voice of Ukraine",
+    "source_url": "https://english.nv.ua/nation/ceasefire-and-talks-peskov-issues-new-statement-on-trilateral-format-50669935.html"
   }
 ]
