@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "world-20261222-1722-01",
+      "published_ist": "2026-12-22T16:49:26+05:30",
+      "headline": "EU ne Ukraine ko 10 arab euro diye",
+      "detail": "Raksha ke liye 8.37 arab aur budget sahayata ke liye 1.45 arab euro diye gaye.",
+      "category": "World",
+      "exam_angle": "European Union; Ukraine; Ursula von der Leyen; Ukraine Support Loan.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Interfax-Ukraine",
+        "UNN"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1722-02",
+      "published_ist": "2026-12-22T16:18:21+05:30",
+      "headline": "Saudi Arabia 2030 mein G20 adhyaksh hoga",
+      "detail": "Cabinet ne chunaav ka swaagat kiya aur urja bazaar sthirta mein bhoomika dohraayi.",
+      "category": "World",
+      "exam_angle": "G20; Saudi Arabia; Riyadh; Vision 2030.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-arabia-affirms-pivotal-role-supporting-energy-markets-reliability-supplies-2026-12-22/",
+      "genuineness": "verified",
+      "outlets": [
+        "Reuters",
+        "Arab News",
+        "Sabq"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
       "id": "world-20261222-1622-01",
       "published_ist": "2026-12-22T15:42:00+05:30",
       "headline": "Serbia visphot: mrityu sankhya 20 hui",
@@ -14,6 +50,23 @@
         "Reuters",
         "Associated Press",
         "Al Jazeera"
+      ],
+      "image": null,
+      "image_credit": null
+    },
+    {
+      "id": "world-20261222-1722-03",
+      "published_ist": "2026-12-22T15:38:17+05:30",
+      "headline": "Stellantis France factory February bhar band",
+      "detail": "Zyada stock ke kaaran Rennes band rahega, Sochaux mein 7.5 din aur katauti hogi.",
+      "category": "World",
+      "exam_angle": "Stellantis; France; Rennes; Sochaux; Peugeot; Citroen.",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/stellantis-extend-stoppages-french-factories-cut-excess-stock-2026-12-22/",
+      "genuineness": "corroborated",
+      "outlets": [
+        "Reuters",
+        "AFP"
       ],
       "image": null,
       "image_credit": null
@@ -373,59 +426,7 @@
       ],
       "image": null,
       "image_credit": null
-    },
-    {
-      "id": "world-20261222-0822-02",
-      "published_ist": "2026-12-22T06:12:29+05:30",
-      "headline": "Crimea pul par sthaniya train phir chali",
-      "detail": "Ukrainian hamle ke 24 ghante se zyada baad suburban train seva bahal hui, lekin lambi doori ki train abhi band hain.",
-      "category": "World",
-      "exam_angle": "Crimean Bridge; Kerch Strait.",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2052953",
-      "genuineness": "corroborated",
-      "outlets": [
-        "Dawn",
-        "SCMP"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1022-02",
-      "published_ist": "2026-12-22T06:10:00+05:30",
-      "headline": "ISS cooling loop band, crew surakshit",
-      "detail": "NASA ne kaha Loop B ka pump kharaab hai, Loop A chal raha hai aur spare pump ke liye spacewalk par vichaar ho raha hai.",
-      "category": "World",
-      "exam_angle": "ISS; NASA; spacewalk.",
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
-      "genuineness": "corroborated",
-      "outlets": [
-        "NASA",
-        "Space.com"
-      ],
-      "image": null,
-      "image_credit": null
-    },
-    {
-      "id": "world-20261222-1122-01",
-      "published_ist": "2026-12-22T05:31:07+05:30",
-      "headline": "America: anthracite koyla par 100% tariff",
-      "detail": "Trump ke ghoshna-patra se 11 January 2027 se tariff lagega; EU-Japan samet kuchh saajhedaaron par 15% aur Britain par 10% seema hai.",
-      "category": "World",
-      "exam_angle": "Section 232; anthracite coal; steel.",
-      "source": "CNBC TV18",
-      "source_url": "https://www.cnbctv18.com/world/us-imposes-100-percent-tariff-on-anthracite-coal-imports-cites-steel-national-security-risks-20058507.htm",
-      "genuineness": "verified",
-      "outlets": [
-        "CNBC TV18",
-        "Reuters",
-        "Xinhua"
-      ],
-      "image": null,
-      "image_credit": null
     }
   ],
-  "updated_ist": "2026-12-22T16:24:31+05:30"
+  "updated_ist": "2026-12-22T17:23:25+05:30"
 }
