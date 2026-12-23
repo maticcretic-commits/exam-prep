@@ -2,6 +2,41 @@
  "items": [
   {
    "category": "World",
+   "detail": "Rashtrapati Pedro Alliana ne 120 din ki rashtriya jalvayu aapda ghoshit ki; baadh se 2 lakh se zyada log beghar hue ya ghar chhodne par majboor hain.",
+   "exam_angle": "Paraguay; El Nino; Asuncion; jalvayu aapda.",
+   "genuineness": "corroborated",
+   "headline": "Paraguay mein jalvayu aapda, sena tainaat",
+   "id": "world-20261223-2122-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Clarin"
+   ],
+   "published_ist": "2026-12-23T20:32:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "PCE mahangai November mein mahina-dar 0.1% aur saal-dar 3.8% rahi; core PCE 3.4% par raha, Fed ke 2% lakshya se upar.",
+   "exam_angle": "PCE inflation; Federal Reserve; America mahangai.",
+   "genuineness": "verified",
+   "headline": "America mahangai November mein dheemi padi",
+   "id": "world-20261223-2122-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Economic Times",
+    "Fox Business"
+   ],
+   "published_ist": "2026-12-23T19:50:59+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+  },
+  {
+   "category": "World",
    "detail": "Iraq ke Basra bandargah ke dakshin do tel tankeron par drone hamle hue; koi hataahat nahi, ek tanker ko halka nuksaan hua.",
    "exam_angle": "Iraq; Basra port; oil tankers; drone attack.",
    "genuineness": "verified",
@@ -20,6 +55,23 @@
   },
   {
    "category": "World",
+   "detail": "Russia ke 76 missile aur 240 drone hamlo mein kam se kam 19 mare; Christmas yuddh-viram aaj 2100 GMT se laagu hona hai.",
+   "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Kyiv; Zaporizhzhia.",
+   "genuineness": "corroborated",
+   "headline": "Ukraine hamlo mein mare 19 hue",
+   "id": "world-20261223-2122-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "published_ist": "2026-12-23T19:00:03+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+  },
+  {
+   "category": "World",
    "detail": "Murmansk court ne Odd Rune Berg ko golabaarud taskari mein chaar saal sajaa di; car mein 12 shikaar cartridge mile the.",
    "exam_angle": null,
    "genuineness": "corroborated",
@@ -34,6 +86,41 @@
    "published_ist": "2026-12-23T18:57:08+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/russian-court-sentences-norwegian-citizen-four-years-prison-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "Puno ilaake ke bhooskhalan mein marne walon ki sankhya 34 ho gayi; kai vaahan, yatri bason samet, ab bhi malbe ke neeche fanse hain.",
+   "exam_angle": "Peru; Puno; El Nino; bhooskhalan.",
+   "genuineness": "corroborated",
+   "headline": "Peru bhooskhalan mein mare 34 hue",
+   "id": "world-20261223-2122-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "AFP"
+   ],
+   "published_ist": "2026-12-23T18:20:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/environment/death-toll-landslide-southern-peru-climbs-34-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "Hu Henghua ko bhrashtachar aur satta ke durupyog ke aaropon mein Communist Party aur sarkari pad se nikala gaya; mamla abhiyojakon ko bheja gaya.",
+   "exam_angle": "China; Chongqing; CCDI; bhrashtachar-virodhi abhiyan.",
+   "genuineness": "verified",
+   "headline": "China: Chongqing ke purv mayor nishkasit",
+   "id": "world-20261223-2122-05",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Xinhua",
+    "Zaobao"
+   ],
+   "published_ist": "2026-12-23T17:58:55+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/media-telecom/china-expels-ex-chongqing-mayor-cites-corruption-political-books-2026-12-23/"
   },
   {
    "category": "World",
@@ -335,96 +422,7 @@
    "published_ist": "2026-12-23T13:20:00+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Bina permit gallium niryat par do companiyon par kul lagbhag 51.9 crore yuan jurmana laga; gallium chip aur raksha takneek mein kaam aata hai.",
-   "exam_angle": "Gallium; critical minerals; China export controls; semiconductors.",
-   "genuineness": "verified",
-   "headline": "China ne Japani companiyon par jurmana lagaya",
-   "id": "world-20261223-1622-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia",
-    "Xinhua"
-   ],
-   "published_ist": "2026-12-23T12:54:00+05:30",
-   "source": "Nikkei Asia",
-   "source_url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations"
-  },
-  {
-   "category": "World",
-   "detail": "Bank of Thailand ne lagataar paanchvi baithak mein sarvasammati se policy dar 1.00% par rakhi; agle saal badlav sambhav bataya.",
-   "exam_angle": "Bank of Thailand; monetary policy; policy rate.",
-   "genuineness": "verified",
-   "headline": "Thailand kendriya bank: dar 1% par sthir",
-   "id": "world-20261223-1722-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Channel NewsAsia",
-    "The Wall Street Journal"
-   ],
-   "published_ist": "2026-12-23T12:30:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/markets/asia/thai-central-bank-keeps-key-interest-rate-unchanged-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Paschimi Saudi ki taraf badhe cruise missile aur drone ko hawai raksha ne nasht kiya; nuksan ki khabar nahi.",
-   "exam_angle": "Saudi Arabia; Houthi; Yemen; air defence.",
-   "genuineness": "verified",
-   "headline": "Saudi ne Houthi missile, drone giraye",
-   "id": "world-20261223-1422-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Anadolu Agency",
-    "Gulf News",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-23T12:18:37+05:30",
-   "source": "The Express Tribune",
-   "source_url": "https://tribune.com.pk/story/2647031/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia"
-  },
-  {
-   "category": "World",
-   "detail": "Kenya mein kul 9 case aur 2 mautein huin; aakhiri mareez 11 November ko discharge hua tha.",
-   "exam_angle": "Ebola; WHO 42-day rule; Bundibugyo strain; Kenya.",
-   "genuineness": "verified",
-   "headline": "Kenya Ebola-mukt ghoshit, 42 din bina case",
-   "id": "world-20261223-1322-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "The Eastleigh Voice",
-    "Dawan Africa"
-   ],
-   "published_ist": "2026-12-23T11:50:42+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "PM Eisenkot ne Trump se mulaqat ke baad kaha, suraksha vyavastha tay hue bina Syria se sena wapsi nahi hogi.",
-   "exam_angle": "Israel-Syria; Golan Heights; Eisenkot; Trump.",
-   "genuineness": "corroborated",
-   "headline": "Israel Syria se baatcheet ke liye taiyaar",
-   "id": "world-20261223-1322-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Annahar"
-   ],
-   "published_ist": "2026-12-23T11:41:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/"
   }
  ],
- "updated_ist": "2026-12-23T20:22:16+05:30"
+ "updated_ist": "2026-12-23T21:23:19+05:30"
 }
