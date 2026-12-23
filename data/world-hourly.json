@@ -2,6 +2,24 @@
  "items": [
   {
    "category": "World",
+   "detail": "Iraq ke Basra bandargah ke dakshin do tel tankeron par drone hamle hue; koi hataahat nahi, ek tanker ko halka nuksaan hua.",
+   "exam_angle": "Iraq; Basra port; oil tankers; drone attack.",
+   "genuineness": "verified",
+   "headline": "Basra paas do tanker par drone hamla",
+   "id": "world-20261223-2022-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "The National",
+    "Al Jazeera"
+   ],
+   "published_ist": "2026-12-23T19:04:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
+  },
+  {
+   "category": "World",
    "detail": "Murmansk court ne Odd Rune Berg ko golabaarud taskari mein chaar saal sajaa di; car mein 12 shikaar cartridge mile the.",
    "exam_angle": null,
    "genuineness": "corroborated",
@@ -16,6 +34,24 @@
    "published_ist": "2026-12-23T18:57:08+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/russian-court-sentences-norwegian-citizen-four-years-prison-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "FTC aur do rajyon ne Roblox par bachchon ki suraksha ke jhoothe daavon aur COPPA ullanghan ka aarop lagaya; company ne aaropon ko galat bataya.",
+   "exam_angle": "FTC; COPPA; child safety; Roblox.",
+   "genuineness": "verified",
+   "headline": "America: Roblox par bachchon suraksha mukadma",
+   "id": "world-20261223-2022-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "9to5Mac",
+    "USA Today",
+    "Adgully"
+   ],
+   "published_ist": "2026-12-23T17:53:16+05:30",
+   "source": "9to5Mac",
+   "source_url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/"
   },
   {
    "category": "World",
@@ -51,6 +87,23 @@
    "published_ist": "2026-12-23T16:47:47+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/middle-east/britain-formally-accuses-iran-arbitrary-detention-british-couple-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "2022 mein Kabul se laapata Afghan-American Mahmood Habibi ki maut Taliban ke diye namoonon ke DNA test se pusht hui; parivaar ne shav saunpne ki maang ki.",
+   "exam_angle": "Afghanistan; Taliban; Mahmood Habibi; US State Department.",
+   "genuineness": "corroborated",
+   "headline": "Mahmood Habibi ki maut DNA se pusht",
+   "id": "world-20261223-2022-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Khaama Press"
+   ],
+   "published_ist": "2026-12-23T16:37:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/us-confirms-death-missing-afghan-born-american-by-dna-testing-family-says-2026-12-23/"
   },
   {
    "category": "World",
@@ -371,61 +424,7 @@
    "published_ist": "2026-12-23T11:41:00+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Visphot-taskari mamla sabse badi suraksha adalat bhejne ke khilaf pradarshan 1 December se jaari hai; Beirut mein yatayat lagbhag thap raha.",
-   "exam_angle": "Lebanon; Hezbollah; Beirut; Judicial Council.",
-   "genuineness": "verified",
-   "headline": "Beirut mein Hezbollah samarthakon ne sadkein roki",
-   "id": "world-20261223-1222-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "The National"
-   ],
-   "published_ist": "2026-12-23T11:37:12+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
-  },
-  {
-   "category": "World",
-   "detail": "Houthi ne Saudi hamle ka ilzaam lagaya, Yemen sarkar ne Houthi missile ka daava kiya; mare gaye logon mein 12 bacche, 35 ghayal.",
-   "exam_angle": "Yemen; Houthi; Saudi Arabia; Bab el-Mandeb.",
-   "genuineness": "verified",
-   "headline": "Sanaa camp hamle mein 19 mare",
-   "id": "world-20261223-1422-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "The Guardian",
-    "Reuters",
-    "AFP",
-    "BBC"
-   ],
-   "published_ist": "2026-12-23T10:42:36+05:30",
-   "source": "Tulsa Daily Herald",
-   "source_url": "https://www.tulsadailyherald.com/stories/yemens-houthis-say-saudi-strike-kills-at-least-19-at-civilian-camp,2371657"
-  },
-  {
-   "category": "World",
-   "detail": "Gaza City mein car par drone hamle mein teen mare; West Bank raid mein 16 saal ka ladka bhi mara gaya.",
-   "exam_angle": "Gaza ceasefire; West Bank; Israel-Palestine.",
-   "genuineness": "corroborated",
-   "headline": "Gaza mein Israeli hamlo mein paanch mare",
-   "id": "world-20261223-1422-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "AFP"
-   ],
-   "published_ist": "2026-12-23T09:42:15+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
   }
  ],
- "updated_ist": "2026-12-23T19:24:18+05:30"
+ "updated_ist": "2026-12-23T20:22:16+05:30"
 }
