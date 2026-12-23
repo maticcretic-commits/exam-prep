@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-24",
+ "date_hi": "24 December 2026",
+ "date_en": "24 December 2026",
+ "episodes": [
+  {
+   "episode": 276,
+   "video_hi": "Cud-H7pvQf8",
+   "video_hinglish": "Cud-H7pvQf8",
+   "capsules": [
+    {
+     "id": "ca-ep276-s1",
+     "headline_hi": "Petrol 5 rupaye sasta hua",
+     "headline_hinglish": "Petrol 5 rupaye sasta hua",
+     "detail_hi": "Nayara pumps par diesel 3 rupaye kam, aapke kharche par seedha asar.",
+     "detail_hinglish": "Nayara pumps par diesel 3 rupaye kam, aapke kharche par seedha asar.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep276-s2",
+     "headline_hi": "Azim Premji ko Indira Gandhi Prize",
+     "headline_hinglish": "Azim Premji ko Indira Gandhi Prize",
+     "detail_hi": "2026 ka shanti aur vikas puraskar Wipro sansthapak ko.",
+     "detail_hinglish": "2026 ka shanti aur vikas puraskar Wipro sansthapak ko.",
+     "category_hi": "Awards",
+     "category_en": "Awards"
+    },
+    {
+     "id": "ca-ep276-s3",
+     "headline_hi": "CAT mein 12 ko 100 percentile",
+     "headline_hinglish": "CAT mein 12 ko 100 percentile",
+     "detail_hi": "IIM Indore ne result jaari kiya, 3 mahilaayein shaamil.",
+     "detail_hinglish": "IIM Indore ne result jaari kiya, 3 mahilaayein shaamil.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep276-s4",
+     "headline_hi": "Chennai mein World Chess Tour",
+     "headline_hinglish": "Chennai mein World Chess Tour",
+     "detail_hi": "2027 se 2029 tak har saal ek event hoga.",
+     "detail_hinglish": "2027 se 2029 tak har saal ek event hoga.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep276-s5",
+     "headline_hi": "5,000 nayi PG medical seats",
+     "headline_hinglish": "5,000 nayi PG medical seats",
+     "detail_hi": "Kendra sarkar ne nayi yojana ko manzoori di.",
+     "detail_hinglish": "Kendra sarkar ne nayi yojana ko manzoori di.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep276-mcq",
+    "q_hi": "Nayara Energy ne petrol kitne rupaye per litre sasta kiya?",
+    "q_hinglish": "Nayara Energy ne petrol kitne rupaye per litre sasta kiya?",
+    "options_hi": [
+     "3 rupaye",
+     "4 rupaye",
+     "5 rupaye",
+     "7 rupaye"
+    ],
+    "options_hinglish": [
+     "3 rupaye",
+     "4 rupaye",
+     "5 rupaye",
+     "7 rupaye"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
