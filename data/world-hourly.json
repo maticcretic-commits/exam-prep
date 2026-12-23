@@ -2,6 +2,24 @@
  "items": [
   {
    "category": "World",
+   "detail": "Johannesburg ke paschim Randfontein mein suspected mass shooting mein mare avaidh khanik maane ja rahe hain; police jaanch jaari hai.",
+   "exam_angle": "South Africa; Johannesburg; illegal mining; zama zama.",
+   "genuineness": "verified",
+   "headline": "South Africa mein nau laashein mili",
+   "id": "world-20261223-1622-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "The Citizen",
+    "eNCA"
+   ],
+   "published_ist": "2026-12-23T16:04:40+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/africa/south-african-police-say-nine-bodies-found-suspected-mass-shooting-2026-12-23/"
+  },
+  {
+   "category": "World",
    "detail": "Pehli suraksha paramarsh baithak mein Beijing ne Belt and Road pariyojanaon ki suraksha par bhi zor diya.",
    "exam_angle": "Belt and Road Initiative; China-Belarus; Malaszewicze rail hub.",
    "genuineness": "corroborated",
@@ -51,6 +69,41 @@
    "published_ist": "2026-12-23T14:41:00+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "AI se tez hue cyber hamlo ke beech sarkar ne Cyber Crisis Office ko Alert Mode mein rakha; 20 December ko sarkari bank par hamla hua tha.",
+   "exam_angle": "Portugal; cyber security; Cyber Crisis Office; AI-driven attacks.",
+   "genuineness": "corroborated",
+   "headline": "Portugal cyber sankat daftar alert par",
+   "id": "world-20261223-1622-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Xinhua"
+   ],
+   "published_ist": "2026-12-23T14:36:08+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "Bina permit gallium niryat par do companiyon par kul lagbhag 51.9 crore yuan jurmana laga; gallium chip aur raksha takneek mein kaam aata hai.",
+   "exam_angle": "Gallium; critical minerals; China export controls; semiconductors.",
+   "genuineness": "verified",
+   "headline": "China ne Japani companiyon par jurmana lagaya",
+   "id": "world-20261223-1622-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Nikkei Asia",
+    "Xinhua"
+   ],
+   "published_ist": "2026-12-23T12:54:00+05:30",
+   "source": "Nikkei Asia",
+   "source_url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations"
   },
   {
    "category": "World",
@@ -369,58 +422,7 @@
    "published_ist": "2026-12-23T05:19:00+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/science/astronauts-prep-spacewalks-fix-international-space-stations-broken-ac-unit-2026-12-22/"
-  },
-  {
-   "category": "World",
-   "detail": "Brazil Daniel Perez ko manzoori dega, America Maria Luiza Viotti ka visa bahaal karega; dono videsh mantriyon ki baat-cheet ke baad samjhauta.",
-   "exam_angle": "Brazil-America sambandh; rajdoot; Marco Rubio; Mauro Vieira.",
-   "genuineness": "corroborated",
-   "headline": "Brazil-America rajdoot vivaad suljha",
-   "id": "world-20261223-0922-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Associated Press"
-   ],
-   "published_ist": "2026-12-23T05:08:01+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/americas/brazil-grant-approval-us-ambassador-us-restore-brazilian-diplomats-visa-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "La Paz ke uttar Mapiri sone ki khaan mein 35 khanik fanse; El Nino baadh se 450 se zyada parivar prabhavit.",
-   "exam_angle": "Bolivia; El Nino; La Paz; Mapiri.",
-   "genuineness": "corroborated",
-   "headline": "Bolivia baadh: chhah mare, 35 khanik fanse",
-   "id": "world-20261223-0822-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "AFP",
-    "Xinhua"
-   ],
-   "published_ist": "2026-12-23T05:05:00+05:30",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece"
-  },
-  {
-   "category": "World",
-   "detail": "Is hafte Basra aur Khor Fakkan ke paas kam se kam chaar tel tanker hit hue; hamlaawaron ki pehchan abhi saaf nahi.",
-   "exam_angle": "Strait of Hormuz; Iraq; UAE; tel tanker; UKMTO.",
-   "genuineness": "corroborated",
-   "headline": "Iraq-UAE paas chaar tanker par hamle",
-   "id": "world-20261223-1022-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "AFP"
-   ],
-   "published_ist": "2026-12-23T04:54:54+05:30",
-   "source": "Business Recorder",
-   "source_url": "https://www.brecorder.com/news/40454909"
   }
  ],
- "updated_ist": "2026-12-23T15:23:54+05:30"
+ "updated_ist": "2026-12-23T16:22:53+05:30"
 }
