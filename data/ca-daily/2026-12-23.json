@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 274,
+   "video_hi": "1u5I4ff7Sfc",
+   "video_hinglish": "1u5I4ff7Sfc",
+   "capsules": [
+    {
+     "id": "ca-ep274-s1",
+     "headline_hi": "HTT-40 Ankur IAF mein shaamil",
+     "headline_hinglish": "HTT-40 Ankur IAF mein shaamil",
+     "detail_hi": "70 aircraft ka contract, training January 2028 se.",
+     "detail_hinglish": "70 aircraft ka contract, training January 2028 se.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep274-s2",
+     "headline_hi": "Chhe saal mein 10 trade deals",
+     "headline_hinglish": "Chhe saal mein 10 trade deals",
+     "detail_hi": "Dairy, poultry aur GM food par koi concession nahi.",
+     "detail_hinglish": "Dairy, poultry aur GM food par koi concession nahi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep274-s3",
+     "headline_hi": "Doping suppliers ko paanch saal jail",
+     "headline_hinglish": "Doping suppliers ko paanch saal jail",
+     "detail_hi": "Under-18 case mein 10 saal aur 5 lakh fine.",
+     "detail_hinglish": "Under-18 case mein 10 saal aur 5 lakh fine.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep274-s4",
+     "headline_hi": "Kisan Diwas par Charan Singh yaad",
+     "headline_hinglish": "Kisan Diwas par Charan Singh yaad",
+     "detail_hi": "Paanchve Pradhan Mantri ki 124vi jayanti manayi gayi.",
+     "detail_hinglish": "Paanchve Pradhan Mantri ki 124vi jayanti manayi gayi.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    },
+    {
+     "id": "ca-ep274-s5",
+     "headline_hi": "Bharat women ne South Africa sweep kiya",
+     "headline_hinglish": "Bharat women ne South Africa sweep kiya",
+     "detail_hi": "Mandhana 137, Shafali 131, jeet 154 run se.",
+     "detail_hinglish": "Mandhana 137, Shafali 131, jeet 154 run se.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep274-mcq",
+    "q_hi": "HTT-40 Ankur ke kitne aircraft ka contract hai?",
+    "q_hinglish": "HTT-40 Ankur ke kitne aircraft ka contract hai?",
+    "options_hi": [
+     "50 aircraft",
+     "90 aircraft",
+     "180 aircraft",
+     "70 aircraft"
+    ],
+    "options_hinglish": [
+     "50 aircraft",
+     "90 aircraft",
+     "180 aircraft",
+     "70 aircraft"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
