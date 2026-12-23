@@ -72,6 +72,76 @@
     ],
     "answer_index": 0
    }
+  },
+  {
+   "episode": 273,
+   "video_hi": "mLPKp5PuVkM",
+   "video_hinglish": "mLPKp5PuVkM",
+   "capsules": [
+    {
+     "id": "ca-ep273-s1",
+     "headline_hi": "Lok Sabha ne 1.57 lakh crore manzoor",
+     "headline_hinglish": "Lok Sabha ne 1.57 lakh crore manzoor",
+     "detail_hi": "2026-27 ke liye supplementary grants paas hue.",
+     "detail_hinglish": "2026-27 ke liye supplementary grants paas hue.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep273-s2",
+     "headline_hi": "SEBI ne videshi nivesh niyam aasan kiye",
+     "headline_hinglish": "SEBI ne videshi nivesh niyam aasan kiye",
+     "detail_hi": "SME IPO niyamon mein bhi badlav hua.",
+     "detail_hinglish": "SME IPO niyamon mein bhi badlav hua.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep273-s3",
+     "headline_hi": "Renewable mein 123 billion dollar nivesh",
+     "headline_hinglish": "Renewable mein 123 billion dollar nivesh",
+     "detail_hi": "Paanch saal mein Bharat ko bada nivesh mila.",
+     "detail_hinglish": "Paanch saal mein Bharat ko bada nivesh mila.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep273-s4",
+     "headline_hi": "Starship V3 ki solahvi test udaan",
+     "headline_hinglish": "Starship V3 ki solahvi test udaan",
+     "detail_hi": "24 Starlink satellite orbit mein chhode gaye.",
+     "detail_hinglish": "24 Starlink satellite orbit mein chhode gaye.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep273-s5",
+     "headline_hi": "Bharat ne Sri Lanka ko paanch wicket haraya",
+     "headline_hinglish": "Bharat ne Sri Lanka ko paanch wicket haraya",
+     "detail_hi": "169 run ka lakshya 16.3 over mein poora.",
+     "detail_hinglish": "169 run ka lakshya 16.3 over mein poora.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep273-mcq",
+    "q_hi": "Lok Sabha ne kitne supplementary grants paas kiye?",
+    "q_hinglish": "Lok Sabha ne kitne supplementary grants paas kiye?",
+    "options_hi": [
+     "1.10 lakh crore",
+     "2.57 lakh crore",
+     "1.57 lakh crore",
+     "57 hazaar crore"
+    ],
+    "options_hinglish": [
+     "1.10 lakh crore",
+     "2.57 lakh crore",
+     "1.57 lakh crore",
+     "57 hazaar crore"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
