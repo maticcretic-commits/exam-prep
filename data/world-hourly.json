@@ -2,6 +2,24 @@
  "items": [
   {
    "category": "World",
+   "detail": "Paschimi Saudi ki taraf badhe cruise missile aur drone ko hawai raksha ne nasht kiya; nuksan ki khabar nahi.",
+   "exam_angle": "Saudi Arabia; Houthi; Yemen; air defence.",
+   "genuineness": "verified",
+   "headline": "Saudi ne Houthi missile, drone giraye",
+   "id": "world-20261223-1422-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Anadolu Agency",
+    "Gulf News",
+    "Al Jazeera"
+   ],
+   "published_ist": "2026-12-23T12:18:37+05:30",
+   "source": "The Express Tribune",
+   "source_url": "https://tribune.com.pk/story/2647031/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia"
+  },
+  {
+   "category": "World",
    "detail": "Kenya mein kul 9 case aur 2 mautein huin; aakhiri mareez 11 November ko discharge hua tha.",
    "exam_angle": "Ebola; WHO 42-day rule; Bundibugyo strain; Kenya.",
    "genuineness": "verified",
@@ -52,6 +70,42 @@
    "published_ist": "2026-12-23T11:37:12+05:30",
    "source": "Al Jazeera",
    "source_url": "https://www.aljazeera.com/amp/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+  },
+  {
+   "category": "World",
+   "detail": "Houthi ne Saudi hamle ka ilzaam lagaya, Yemen sarkar ne Houthi missile ka daava kiya; mare gaye logon mein 12 bacche, 35 ghayal.",
+   "exam_angle": "Yemen; Houthi; Saudi Arabia; Bab el-Mandeb.",
+   "genuineness": "verified",
+   "headline": "Sanaa camp hamle mein 19 mare",
+   "id": "world-20261223-1422-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "The Guardian",
+    "Reuters",
+    "AFP",
+    "BBC"
+   ],
+   "published_ist": "2026-12-23T10:42:36+05:30",
+   "source": "Tulsa Daily Herald",
+   "source_url": "https://www.tulsadailyherald.com/stories/yemens-houthis-say-saudi-strike-kills-at-least-19-at-civilian-camp,2371657"
+  },
+  {
+   "category": "World",
+   "detail": "Gaza City mein car par drone hamle mein teen mare; West Bank raid mein 16 saal ka ladka bhi mara gaya.",
+   "exam_angle": "Gaza ceasefire; West Bank; Israel-Palestine.",
+   "genuineness": "corroborated",
+   "headline": "Gaza mein Israeli hamlo mein paanch mare",
+   "id": "world-20261223-1422-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Al Jazeera",
+    "AFP"
+   ],
+   "published_ist": "2026-12-23T09:42:15+05:30",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
   },
   {
    "category": "World",
@@ -231,6 +285,24 @@
   },
   {
    "category": "World",
+   "detail": "Cooling loop ka pump kharab hone par 24 December se kam se kam do spacewalk hongi; saat antariksh yatri surakshit hain.",
+   "exam_angle": "ISS; NASA; spacewalk; Anil Menon.",
+   "genuineness": "verified",
+   "headline": "ISS marammat ke liye spacewalk tay",
+   "id": "world-20261223-1422-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "NASA",
+    "NASASpaceFlight"
+   ],
+   "published_ist": "2026-12-23T05:19:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/science/astronauts-prep-spacewalks-fix-international-space-stations-broken-ac-unit-2026-12-22/"
+  },
+  {
+   "category": "World",
    "detail": "Brazil Daniel Perez ko manzoori dega, America Maria Luiza Viotti ka visa bahaal karega; dono videsh mantriyon ki baat-cheet ke baad samjhauta.",
    "exam_angle": "Brazil-America sambandh; rajdoot; Marco Rubio; Mauro Vieira.",
    "genuineness": "corroborated",
@@ -349,78 +421,7 @@
    "published_ist": "2026-12-23T02:33:56+05:30",
    "source": "Arab News",
    "source_url": "https://www.arabnews.com/middle-east/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief-3017457"
-  },
-  {
-   "category": "World",
-   "detail": "Rani Isetnofret I aur Rajkumar Khaemwaset ke naam wale granite taboot mile; yeh khoj lagbhag 3,200 saal purani hai.",
-   "exam_angle": "Egypt; Saqqara; Ramses II; prachin itihaas.",
-   "genuineness": "verified",
-   "headline": "Saqqara mein Ramses II parivaar ki kabr mili",
-   "id": "world-20261223-1222-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "NHK WORLD-JAPAN",
-    "Smithsonian Magazine",
-    "Scientific American"
-   ],
-   "published_ist": "2026-12-23T02:07:05+05:30",
-   "source": "NHK WORLD-JAPAN",
-   "source_url": "https://www.nhk.or.jp/nhkworld/news/20261223de96020/"
-  },
-  {
-   "category": "World",
-   "detail": "Puno ilaake mein El Nino se judi bhaari barish ke baad bhooskhalan, do hafte mein dusra bada haadsa; khoj jaari hai.",
-   "exam_angle": "Peru; El Nino; Puno; landslide.",
-   "genuineness": "verified",
-   "headline": "Peru bhooskhalan mein kam se kam 23 mare",
-   "id": "world-20261223-0622-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "CNN"
-   ],
-   "published_ist": "2026-12-23T01:27:51+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
-  },
-  {
-   "category": "World",
-   "detail": "Dhaka ne ghoshana ko 'bluff' kaha; Bharat ne shanti aur loktantrik sthan banaye rakhne ki appeal ki.",
-   "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; extradition.",
-   "genuineness": "verified",
-   "headline": "Hasina 25-27 December Bangladesh lautengi?",
-   "id": "world-20261223-0822-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "The Tribune",
-    "The Hindu",
-    "Times of India"
-   ],
-   "published_ist": "2026-12-23T01:21:21+05:30",
-   "source": "The Tribune",
-   "source_url": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/"
-  },
-  {
-   "category": "World",
-   "detail": "IMF board ne dusri-teesri sameeksha poori ki; kul vitaran lagbhag 3.9 arab dollar hoga, arthavyavastha sikudne ka anumaan hai.",
-   "exam_angle": "IMF; Ukraine; Extended Fund Facility; Russia-Ukraine war.",
-   "genuineness": "corroborated",
-   "headline": "IMF se Ukraine ko 1.6 arab dollar",
-   "id": "world-20261223-1022-05",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Ukrinform"
-   ],
-   "published_ist": "2026-12-23T01:18:00+05:30",
-   "source": "Ukrinform",
-   "source_url": "https://www.ukrinform.net/rubric-economy/4198030-ukraine-to-receive-nearly-16-bn-from-imf-koretskyi.html"
   }
  ],
- "updated_ist": "2026-12-23T13:23:36+05:30"
+ "updated_ist": "2026-12-23T14:22:16+05:30"
 }
