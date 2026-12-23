@@ -2,6 +2,58 @@
  "items": [
   {
    "category": "World",
+   "detail": "Pehli suraksha paramarsh baithak mein Beijing ne Belt and Road pariyojanaon ki suraksha par bhi zor diya.",
+   "exam_angle": "Belt and Road Initiative; China-Belarus; Malaszewicze rail hub.",
+   "genuineness": "corroborated",
+   "headline": "China-Belarus suraksha sahyog nayi unchai par",
+   "id": "world-20261223-1522-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "BelTA"
+   ],
+   "published_ist": "2026-12-23T15:06:46+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/china-pledges-greater-security-ties-with-belarus-2026-12-23/"
+  },
+  {
+   "category": "World",
+   "detail": "Zenddmya ko America mein teesri BCMA CAR-T therapy ke roop mein manzoori mili; trial mein 95% mareezon ne response diya.",
+   "exam_angle": "CAR-T therapy; multiple myeloma; BCMA; US FDA.",
+   "genuineness": "verified",
+   "headline": "Blood cancer ki nayi CAR-T therapy manzoor",
+   "id": "world-20261223-1522-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "US FDA",
+    "ThePrint",
+    "Targeted Oncology"
+   ],
+   "published_ist": "2026-12-23T14:45:38+05:30",
+   "source": "ThePrint",
+   "source_url": "https://theprint.in/health/us-fda-clears-new-car-t-therapy-for-blood-cancer-after-95-response-in-phase-2-trial-how-it-works/3134383/"
+  },
+  {
+   "category": "World",
+   "detail": "Zaporizhzhia mein nau, Kyiv mein do aur Dnipropetrovsk mein teen mare; 48 ghante ka Christmas yuddh-viram aaj GMT 21:00 se tay hai.",
+   "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Zaporizhzhia; Dnipro River.",
+   "genuineness": "corroborated",
+   "headline": "Ukraine hamlo mein mare 14 hue",
+   "id": "world-20261223-1522-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "The Sun"
+   ],
+   "published_ist": "2026-12-23T14:41:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+  },
+  {
+   "category": "World",
    "detail": "Paschimi Saudi ki taraf badhe cruise missile aur drone ko hawai raksha ne nasht kiya; nuksan ki khabar nahi.",
    "exam_angle": "Saudi Arabia; Houthi; Yemen; air defence.",
    "genuineness": "verified",
@@ -124,6 +176,23 @@
    "published_ist": "2026-12-23T09:41:06+05:30",
    "source": "Korea Herald",
    "source_url": "https://m.koreaherald.com/article/10978484"
+  },
+  {
+   "category": "World",
+   "detail": "Japan sarkar agle saal garmi tak naya roadmap tay karegi; 2051 tak decommissioning ka lakshya barkarar hai.",
+   "exam_angle": "Fukushima Daiichi; TEPCO; nuclear decommissioning; 2011 tsunami.",
+   "genuineness": "corroborated",
+   "headline": "Fukushima plant bandi ka roadmap badlega",
+   "id": "world-20261223-1522-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Kyodo News",
+    "Jiji Press"
+   ],
+   "published_ist": "2026-12-23T09:40:33+05:30",
+   "source": "The Japan Times",
+   "source_url": "https://www.japantimes.co.jp/news/2026/12/23/japan/fukushima-nuclear-plant-decommissioning/"
   },
   {
    "category": "World",
@@ -351,77 +420,7 @@
    "published_ist": "2026-12-23T04:54:54+05:30",
    "source": "Business Recorder",
    "source_url": "https://www.brecorder.com/news/40454909"
-  },
-  {
-   "category": "World",
-   "detail": "Pyongyang ne Japan ki nayi suraksha neeti ko 'reinvasion' ki koshish kaha aur poore Japan ko nishana banane ki chetavni di.",
-   "exam_angle": "North Korea; Japan security strategy; KCNA; nuclear submarine.",
-   "genuineness": "verified",
-   "headline": "Uttar Korea ki Japan ko khuli dhamki",
-   "id": "world-20261223-1322-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Yonhap",
-    "Chosun Biz",
-    "Inquirer"
-   ],
-   "published_ist": "2026-12-23T04:50:24+05:30",
-   "source": "Yonhap",
-   "source_url": "https://en.yna.co.kr/view/AEN20261223000900315"
-  },
-  {
-   "category": "World",
-   "detail": "2020 bandargah visphot par purva PM Hassan Diab samet 50 se zyada purva adhikariyon par hatya ka aarop-patra; visphot mein 220 se zyada mare the.",
-   "exam_angle": "Lebanon; Beirut port blast 2020; ammonium nitrate.",
-   "genuineness": "corroborated",
-   "headline": "Beirut blast: 50+ adhikariyon par hatya aarop",
-   "id": "world-20261223-0622-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Times of Israel"
-   ],
-   "published_ist": "2026-12-23T04:39:27+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/"
-  },
-  {
-   "category": "World",
-   "detail": "Flight 16 mein booster aur Ship 43 dono tower arms ne pakde; 24 Starlink V3 satellite bhi chhode gaye.",
-   "exam_angle": "SpaceX Starship; reusable rocket; Starlink.",
-   "genuineness": "verified",
-   "headline": "SpaceX Starship ka pehla double catch",
-   "id": "world-20261223-0722-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "News18",
-    "Spaceflight Now",
-    "Universe Today"
-   ],
-   "published_ist": "2026-12-23T04:33:00+05:30",
-   "source": "News18",
-   "source_url": "https://www.news18.com/science/catch-me-if-you-can-elon-musks-spacex-makes-history-with-starships-double-rocket-grab-ws-lrt-10479319.html"
-  },
-  {
-   "category": "World",
-   "detail": "Tripoli High State Council ne Saddam Haftar ki LNA commander niyukti ko ekpakshiya batakar asweekar kiya.",
-   "exam_angle": "Libya; Haftar; Tripoli-Benghazi vibhajan.",
-   "genuineness": "corroborated",
-   "headline": "Libya: Tripoli ne Haftar niyukti thukrayi",
-   "id": "world-20261223-0722-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Alwasat"
-   ],
-   "published_ist": "2026-12-23T02:33:56+05:30",
-   "source": "Arab News",
-   "source_url": "https://www.arabnews.com/middle-east/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief-3017457"
   }
  ],
- "updated_ist": "2026-12-23T14:22:16+05:30"
+ "updated_ist": "2026-12-23T15:23:54+05:30"
 }
