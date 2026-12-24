@@ -1,426 +1,428 @@
 {
- "items": [
-  {
-   "category": "World",
-   "detail": "Hong Kong jail mein band 79-varshiya Jimmy Lai hospital mein hain; America ne maanveeya parole aur Britain ne turant rihaai maangi.",
-   "exam_angle": "Hong Kong; Jimmy Lai; national security law.",
-   "genuineness": "corroborated",
-   "headline": "Jimmy Lai rihaai: America ne maang ki",
-   "id": "world-20261224-0722-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "AFP"
-   ],
-   "published_ist": "2026-12-24T07:04:11+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/us-urges-humanitarian-release-jailed-hong-kong-activist-jimmy-lai-2026-12-24/"
-  },
-  {
-   "category": "World",
-   "detail": "Guyana ki Catherine Pollard 1 January se 28 February 2027 tak UN ki karyavaahak Mahasachiv rahengi, sangathan ki pehli mahila pramukh.",
-   "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Guyana.",
-   "genuineness": "verified",
-   "headline": "Catherine Pollard UN ki karyavaahak pramukh",
-   "id": "world-20261224-0722-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Associated Press",
-    "UN News",
-    "CNN",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-24T04:09:00+05:30",
-   "source": "Associated Press",
-   "source_url": "https://www.csi.com/news/world/story/0001/20261223/0f15911af66bf8e17f5c923582916725"
-  },
-  {
-   "category": "World",
-   "detail": "Trump prashaasan ne kaha Busan samjhauta 10 July 2027 tak badhega; Beijing ki pushti abhi baaki hai.",
-   "exam_angle": "US-China trade; Busan Agreement; tariffs; rare earths.",
-   "genuineness": "verified",
-   "headline": "America-China vyaapaar yuddh-viram chhah maah badha",
-   "id": "world-20261224-0722-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Associated Press",
-    "South China Morning Post",
-    "Nikkei Asia",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-24T03:11:00+05:30",
-   "source": "Associated Press",
-   "source_url": "https://www.csi.com/pf/story/0001/20261223/35c0c1d24eaae230333cc930de3d7061"
-  },
-  {
-   "category": "World",
-   "detail": "Basra mein Iran ke consul ne kaha Dhi Qar hamle ke chaaron mare Irani nagrik the aur rashtriyata ke kaaran nishaana bane.",
-   "exam_angle": "Iraq; Dhi Qar; Iran; drone attack.",
-   "genuineness": "corroborated",
-   "headline": "Iraq drone hamla: chaar mare Irani",
-   "id": "world-20261224-0622-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-24T02:42:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/iranian-consul-says-iraq-drone-attack-victims-targeted-their-nationality-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Afghan raksha mantralaya ke mutaabiq North Waziristan thikane par kareeb 60 log the; daava swatantra roop se pusht nahi hua.",
-   "exam_angle": "Afghanistan; Pakistan; North Waziristan; Paktika.",
-   "genuineness": "corroborated",
-   "headline": "Afghanistan ne Pakistan mein hawai hamla kiya",
-   "id": "world-20261224-0622-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Times Now"
-   ],
-   "published_ist": "2026-12-24T01:31:47+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-carried-out-airstrikes-northern-pakistan-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Canadian commander Boivin ne kaha dono chhote abhyaas the; NATO aur NORAD sahyog par asar nahi padega, Pentagon ne kaha.",
-   "exam_angle": "Canada; America; NATO; NORAD.",
-   "genuineness": "corroborated",
-   "headline": "America ne Canada ko do abhyaason se roka",
-   "id": "world-20261224-0622-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "CBC News"
-   ],
-   "published_ist": "2026-12-23T23:33:21+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/americas/us-excludes-canadian-military-two-exercises-general-tells-cbc-news-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Zelenskiy ne kaha Ukraine 8 January ke baad bhi yuddh-viram jaari rakhne ko taiyaar hai, par Putin ki sahmati par sandeh hai.",
-   "exam_angle": "Ukraine; Russia; ceasefire; Zelenskiy.",
-   "genuineness": "corroborated",
-   "headline": "Ukraine yuddh-viram badhaane ko taiyaar",
-   "id": "world-20261224-0622-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Axios"
-   ],
-   "published_ist": "2026-12-23T23:13:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "UN chief Guterres ne kaha 2027 mein 23.4 crore logon ko madad chahiye hogi; 2026 mein 9.5 crore tak madad pahunchi, 3.1 crore bina madad rahe.",
-   "exam_angle": "United Nations; humanitarian appeal 2027; OCHA; Guterres.",
-   "genuineness": "corroborated",
-   "headline": "UN: 2027 ke liye 37 arab dollar appeal",
-   "id": "world-20261223-2222-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "UN News",
-    "Bernama"
-   ],
-   "published_ist": "2026-12-23T20:39:05+05:30",
-   "source": "UN News",
-   "source_url": "https://news.un.org/en/story/2026/12/1169064"
-  },
-  {
-   "category": "World",
-   "detail": "Rashtrapati Pedro Alliana ne 120 din ki rashtriya jalvayu aapda ghoshit ki; baadh se 2 lakh se zyada log beghar hue ya ghar chhodne par majboor hain.",
-   "exam_angle": "Paraguay; El Nino; Asuncion; jalvayu aapda.",
-   "genuineness": "corroborated",
-   "headline": "Paraguay mein jalvayu aapda, sena tainaat",
-   "id": "world-20261223-2122-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Clarin"
-   ],
-   "published_ist": "2026-12-23T20:32:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "PCE mahangai November mein mahina-dar 0.1% aur saal-dar 3.8% rahi; core PCE 3.4% par raha, Fed ke 2% lakshya se upar.",
-   "exam_angle": "PCE inflation; Federal Reserve; America mahangai.",
-   "genuineness": "verified",
-   "headline": "America mahangai November mein dheemi padi",
-   "id": "world-20261223-2122-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Economic Times",
-    "Fox Business"
-   ],
-   "published_ist": "2026-12-23T19:50:59+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Iraq ke Basra bandargah ke dakshin do tel tankeron par drone hamle hue; koi hataahat nahi, ek tanker ko halka nuksaan hua.",
-   "exam_angle": "Iraq; Basra port; oil tankers; drone attack.",
-   "genuineness": "verified",
-   "headline": "Basra paas do tanker par drone hamla",
-   "id": "world-20261223-2022-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "The National",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-23T19:04:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Russia ke 76 missile aur 240 drone hamlo mein kam se kam 19 mare; Christmas yuddh-viram aaj 2100 GMT se laagu hona hai.",
-   "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Kyiv; Zaporizhzhia.",
-   "genuineness": "corroborated",
-   "headline": "Ukraine hamlo mein mare 19 hue",
-   "id": "world-20261223-2122-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-23T19:00:03+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Murmansk court ne Odd Rune Berg ko golabaarud taskari mein chaar saal sajaa di; car mein 12 shikaar cartridge mile the.",
-   "exam_angle": null,
-   "genuineness": "corroborated",
-   "headline": "Russia: Norwegian nagrik ko chaar saal jail",
-   "id": "world-20261223-1922-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "NRK"
-   ],
-   "published_ist": "2026-12-23T18:57:08+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/russian-court-sentences-norwegian-citizen-four-years-prison-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Puno ilaake ke bhooskhalan mein marne walon ki sankhya 34 ho gayi; kai vaahan, yatri bason samet, ab bhi malbe ke neeche fanse hain.",
-   "exam_angle": "Peru; Puno; El Nino; bhooskhalan.",
-   "genuineness": "corroborated",
-   "headline": "Peru bhooskhalan mein mare 34 hue",
-   "id": "world-20261223-2122-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "AFP"
-   ],
-   "published_ist": "2026-12-23T18:20:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/environment/death-toll-landslide-southern-peru-climbs-34-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Hu Henghua ko bhrashtachar aur satta ke durupyog ke aaropon mein Communist Party aur sarkari pad se nikala gaya; mamla abhiyojakon ko bheja gaya.",
-   "exam_angle": "China; Chongqing; CCDI; bhrashtachar-virodhi abhiyan.",
-   "genuineness": "verified",
-   "headline": "China: Chongqing ke purv mayor nishkasit",
-   "id": "world-20261223-2122-05",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Xinhua",
-    "Zaobao"
-   ],
-   "published_ist": "2026-12-23T17:58:55+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/media-telecom/china-expels-ex-chongqing-mayor-cites-corruption-political-books-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "FTC aur do rajyon ne Roblox par bachchon ki suraksha ke jhoothe daavon aur COPPA ullanghan ka aarop lagaya; company ne aaropon ko galat bataya.",
-   "exam_angle": "FTC; COPPA; child safety; Roblox.",
-   "genuineness": "verified",
-   "headline": "America: Roblox par bachchon suraksha mukadma",
-   "id": "world-20261223-2022-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "9to5Mac",
-    "USA Today",
-    "Adgully"
-   ],
-   "published_ist": "2026-12-23T17:53:16+05:30",
-   "source": "9to5Mac",
-   "source_url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/"
-  },
-  {
-   "category": "World",
-   "detail": "Min Aung Hlaing ne kaha sena 24 December se do din tak hamle roke gi taaki Isai samudaay Christmas mana sakein; aatm-raksha karwai ismein shaamil nahi hogi.",
-   "exam_angle": "Myanmar; Min Aung Hlaing; Christmas ceasefire; civil war.",
-   "genuineness": "verified",
-   "headline": "Myanmar sena Christmas par hamle rokegi",
-   "id": "world-20261223-2222-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "DW",
-    "Bangkok Post"
-   ],
-   "published_ist": "2026-12-23T17:19:49+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/myanmar-military-stop-offensive-two-days-christmas-army-backed-leader-says-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "48 ghante ka viram Budhvaar 21:00 GMT se laagu hoga; Kremlin ne kaha Kyiv bhi maane to hi safal hoga.",
-   "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Kremlin.",
-   "genuineness": "verified",
-   "headline": "Russia Christmas yuddh-viram nibhayega: Kremlin",
-   "id": "world-20261223-1822-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "AFP",
-    "APA"
-   ],
-   "published_ist": "2026-12-23T17:01:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/kremlin-says-russia-will-stick-holiday-ceasefire-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Craig-Lindsay Foreman jasusi ke aarop mein 10 saal ki sajaa kaat rahe hain, jise ve nakarte hain; London ne tatkaal samadhan maanga.",
-   "exam_angle": null,
-   "genuineness": "corroborated",
-   "headline": "Britain: Iran mein Foreman dampati ki hirasat manmaani",
-   "id": "world-20261223-1822-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "UK Foreign Office"
-   ],
-   "published_ist": "2026-12-23T16:47:47+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/britain-formally-accuses-iran-arbitrary-detention-british-couple-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "2022 mein Kabul se laapata Afghan-American Mahmood Habibi ki maut Taliban ke diye namoonon ke DNA test se pusht hui; parivaar ne shav saunpne ki maang ki.",
-   "exam_angle": "Afghanistan; Taliban; Mahmood Habibi; US State Department.",
-   "genuineness": "corroborated",
-   "headline": "Mahmood Habibi ki maut DNA se pusht",
-   "id": "world-20261223-2022-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Khaama Press"
-   ],
-   "published_ist": "2026-12-23T16:37:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/us-confirms-death-missing-afghan-born-american-by-dna-testing-family-says-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Bekaa ghaati ke Janta paas bhoomigat missile nirmaan sthal par hamla hua; Israel ne kaha hathiyaar kshamata bahaali rokna maksad tha.",
-   "exam_angle": "Israel-Lebanon; Hezbollah; Bekaa Valley; Janta.",
-   "genuineness": "verified",
-   "headline": "Israel ne Lebanon mein Hezbollah thikana maara",
-   "id": "world-20261223-1922-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "The Times of Israel",
-    "Xinhua",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-23T16:09:03+05:30",
-   "source": "The Times of Israel",
-   "source_url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-on-underground-hezbollah-missile-plant-deep-inside-lebanon/"
-  },
-  {
-   "category": "World",
-   "detail": "Johannesburg ke paschim Randfontein mein suspected mass shooting mein mare avaidh khanik maane ja rahe hain; police jaanch jaari hai.",
-   "exam_angle": "South Africa; Johannesburg; illegal mining; zama zama.",
-   "genuineness": "verified",
-   "headline": "South Africa mein nau laashein mili",
-   "id": "world-20261223-1622-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "The Citizen",
-    "eNCA"
-   ],
-   "published_ist": "2026-12-23T16:04:40+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/africa/south-african-police-say-nine-bodies-found-suspected-mass-shooting-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Eisenkot se mulaqaat ke baad Trump ne kaha Hamas ke nishastrikaran mein nakami par ve Israeli karwai ka samarthan karenge.",
-   "exam_angle": "Gaza; Hamas disarmament; Board of Peace.",
-   "genuineness": "verified",
-   "headline": "Trump: Hamas na mane to Israel ka saath",
-   "id": "world-20261223-1822-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "The Times of Israel",
-    "Reuters"
-   ],
-   "published_ist": "2026-12-23T15:36:54+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
-  },
-  {
-   "category": "World",
-   "detail": "Pehli suraksha paramarsh baithak mein Beijing ne Belt and Road pariyojanaon ki suraksha par bhi zor diya.",
-   "exam_angle": "Belt and Road Initiative; China-Belarus; Malaszewicze rail hub.",
-   "genuineness": "corroborated",
-   "headline": "China-Belarus suraksha sahyog nayi unchai par",
-   "id": "world-20261223-1522-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "BelTA"
-   ],
-   "published_ist": "2026-12-23T15:06:46+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china/china-pledges-greater-security-ties-with-belarus-2026-12-23/"
-  }
- ],
- "updated_ist": "2026-12-24T07:23:36+05:30"
+  "items": [
+    {
+      "category": "World",
+      "detail": "Sultan Ibrahim ne istifa dene wale mantriyon ko sthirata ke liye sarkaar mein bane rehne ka aadesh diya.",
+      "exam_angle": "Malaysia; Sultan Ibrahim; Anwar Ibrahim; Barisan Nasional.",
+      "genuineness": "verified",
+      "headline": "Malaysia naresh: mantri pad par bane rahein",
+      "id": "world-20261224-0822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Malay Mail",
+        "Malaysiakini"
+      ],
+      "published_ist": "2026-12-24T07:57:45+05:30",
+      "source": "Malaysiakini",
+      "source_url": "https://www.malaysiakini.com/news/917109-agong-tells-bn-ministers-deputies-to-get-back-to-work"
+    },
+    {
+      "category": "World",
+      "detail": "China ki saalaana report mein America par tariff aur export-control ke durupyog ka aarop laga.",
+      "exam_angle": "WTO; China; America; tariffs; export controls.",
+      "genuineness": "verified",
+      "headline": "China: America ne WTO niyam tode",
+      "id": "world-20261224-0822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Xinhua",
+        "Lianhe Zaobao"
+      ],
+      "published_ist": "2026-12-24T07:48:26+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-says-us-violated-wto-obligations-annual-compliance-report-2026-12-24/"
+    },
+    {
+      "category": "World",
+      "detail": "Purvi Saudi ki ore daagi missile nasht ki gayi; malbe se koi ghaayal nahi hua.",
+      "exam_angle": "Saudi Arabia; Houthi; Yemen; ballistic missile.",
+      "genuineness": "verified",
+      "headline": "Saudi ne Houthi ballistic missile roki",
+      "id": "world-20261224-0822-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Ajel News"
+      ],
+      "published_ist": "2026-12-24T07:26:17+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/"
+    },
+    {
+      "category": "World",
+      "detail": "Hong Kong jail mein band 79-varshiya Jimmy Lai hospital mein hain; America ne maanveeya parole aur Britain ne turant rihaai maangi.",
+      "exam_angle": "Hong Kong; Jimmy Lai; national security law.",
+      "genuineness": "corroborated",
+      "headline": "Jimmy Lai rihaai: America ne maang ki",
+      "id": "world-20261224-0722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP"
+      ],
+      "published_ist": "2026-12-24T07:04:11+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/us-urges-humanitarian-release-jailed-hong-kong-activist-jimmy-lai-2026-12-24/"
+    },
+    {
+      "category": "World",
+      "detail": "Dakshin Korea Supreme Court ne Chey Tae-won ki appeal khaarij kar talaak sampatti bantwara pakka kiya.",
+      "exam_angle": "South Korea; SK Group; Chey Tae-won; Supreme Court.",
+      "genuineness": "verified",
+      "headline": "SK adhyaksh ko 944 arab won dene honge",
+      "id": "world-20261224-0822-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Yonhap",
+        "Chosun Biz"
+      ],
+      "published_ist": "2026-12-24T06:56:20+05:30",
+      "source": "Chosun Biz",
+      "source_url": "https://biz.chosun.com/en/en-society/2026/12/24/57SDBXZ62BDXJJHIIFKB36XCHU/"
+    },
+    {
+      "category": "World",
+      "detail": "Guyana ki Catherine Pollard 1 January se 28 February 2027 tak UN ki karyavaahak Mahasachiv rahengi, sangathan ki pehli mahila pramukh.",
+      "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Guyana.",
+      "genuineness": "verified",
+      "headline": "Catherine Pollard UN ki karyavaahak pramukh",
+      "id": "world-20261224-0722-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "UN News",
+        "CNN",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-24T04:09:00+05:30",
+      "source": "Associated Press",
+      "source_url": "https://www.csi.com/news/world/story/0001/20261223/0f15911af66bf8e17f5c923582916725"
+    },
+    {
+      "category": "World",
+      "detail": "Trump prashaasan ne kaha Busan samjhauta 10 July 2027 tak badhega; Beijing ki pushti abhi baaki hai.",
+      "exam_angle": "US-China trade; Busan Agreement; tariffs; rare earths.",
+      "genuineness": "verified",
+      "headline": "America-China vyaapaar yuddh-viram chhah maah badha",
+      "id": "world-20261224-0722-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "South China Morning Post",
+        "Nikkei Asia",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-24T03:11:00+05:30",
+      "source": "Associated Press",
+      "source_url": "https://www.csi.com/pf/story/0001/20261223/35c0c1d24eaae230333cc930de3d7061"
+    },
+    {
+      "category": "World",
+      "detail": "Basra mein Iran ke consul ne kaha Dhi Qar hamle ke chaaron mare Irani nagrik the aur rashtriyata ke kaaran nishaana bane.",
+      "exam_angle": "Iraq; Dhi Qar; Iran; drone attack.",
+      "genuineness": "corroborated",
+      "headline": "Iraq drone hamla: chaar mare Irani",
+      "id": "world-20261224-0622-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-24T02:42:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iranian-consul-says-iraq-drone-attack-victims-targeted-their-nationality-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Afghan raksha mantralaya ke mutaabiq North Waziristan thikane par kareeb 60 log the; daava swatantra roop se pusht nahi hua.",
+      "exam_angle": "Afghanistan; Pakistan; North Waziristan; Paktika.",
+      "genuineness": "corroborated",
+      "headline": "Afghanistan ne Pakistan mein hawai hamla kiya",
+      "id": "world-20261224-0622-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Times Now"
+      ],
+      "published_ist": "2026-12-24T01:31:47+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-carried-out-airstrikes-northern-pakistan-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Expressway par 45 gaadiyon ko takkar maarne wale chaalak ko roka gaya; 21 log ghaayal hue.",
+      "exam_angle": "Singapore; police firing; expressway.",
+      "genuineness": "verified",
+      "headline": "Singapore: police goli se bus chaalak mara",
+      "id": "world-20261224-0822-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Straits Times",
+        "South China Morning Post"
+      ],
+      "published_ist": "2026-12-24T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/"
+    },
+    {
+      "category": "World",
+      "detail": "Canadian commander Boivin ne kaha dono chhote abhyaas the; NATO aur NORAD sahyog par asar nahi padega, Pentagon ne kaha.",
+      "exam_angle": "Canada; America; NATO; NORAD.",
+      "genuineness": "corroborated",
+      "headline": "America ne Canada ko do abhyaason se roka",
+      "id": "world-20261224-0622-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "CBC News"
+      ],
+      "published_ist": "2026-12-23T23:33:21+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/us-excludes-canadian-military-two-exercises-general-tells-cbc-news-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Zelenskiy ne kaha Ukraine 8 January ke baad bhi yuddh-viram jaari rakhne ko taiyaar hai, par Putin ki sahmati par sandeh hai.",
+      "exam_angle": "Ukraine; Russia; ceasefire; Zelenskiy.",
+      "genuineness": "corroborated",
+      "headline": "Ukraine yuddh-viram badhaane ko taiyaar",
+      "id": "world-20261224-0622-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Axios"
+      ],
+      "published_ist": "2026-12-23T23:13:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "UN chief Guterres ne kaha 2027 mein 23.4 crore logon ko madad chahiye hogi; 2026 mein 9.5 crore tak madad pahunchi, 3.1 crore bina madad rahe.",
+      "exam_angle": "United Nations; humanitarian appeal 2027; OCHA; Guterres.",
+      "genuineness": "corroborated",
+      "headline": "UN: 2027 ke liye 37 arab dollar appeal",
+      "id": "world-20261223-2222-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "UN News",
+        "Bernama"
+      ],
+      "published_ist": "2026-12-23T20:39:05+05:30",
+      "source": "UN News",
+      "source_url": "https://news.un.org/en/story/2026/12/1169064"
+    },
+    {
+      "category": "World",
+      "detail": "Rashtrapati Pedro Alliana ne 120 din ki rashtriya jalvayu aapda ghoshit ki; baadh se 2 lakh se zyada log beghar hue ya ghar chhodne par majboor hain.",
+      "exam_angle": "Paraguay; El Nino; Asuncion; jalvayu aapda.",
+      "genuineness": "corroborated",
+      "headline": "Paraguay mein jalvayu aapda, sena tainaat",
+      "id": "world-20261223-2122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Clarin"
+      ],
+      "published_ist": "2026-12-23T20:32:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "PCE mahangai November mein mahina-dar 0.1% aur saal-dar 3.8% rahi; core PCE 3.4% par raha, Fed ke 2% lakshya se upar.",
+      "exam_angle": "PCE inflation; Federal Reserve; America mahangai.",
+      "genuineness": "verified",
+      "headline": "America mahangai November mein dheemi padi",
+      "id": "world-20261223-2122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Economic Times",
+        "Fox Business"
+      ],
+      "published_ist": "2026-12-23T19:50:59+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Iraq ke Basra bandargah ke dakshin do tel tankeron par drone hamle hue; koi hataahat nahi, ek tanker ko halka nuksaan hua.",
+      "exam_angle": "Iraq; Basra port; oil tankers; drone attack.",
+      "genuineness": "verified",
+      "headline": "Basra paas do tanker par drone hamla",
+      "id": "world-20261223-2022-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The National",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-23T19:04:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Russia ke 76 missile aur 240 drone hamlo mein kam se kam 19 mare; Christmas yuddh-viram aaj 2100 GMT se laagu hona hai.",
+      "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Kyiv; Zaporizhzhia.",
+      "genuineness": "corroborated",
+      "headline": "Ukraine hamlo mein mare 19 hue",
+      "id": "world-20261223-2122-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-23T19:00:03+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Murmansk court ne Odd Rune Berg ko golabaarud taskari mein chaar saal sajaa di; car mein 12 shikaar cartridge mile the.",
+      "exam_angle": null,
+      "genuineness": "corroborated",
+      "headline": "Russia: Norwegian nagrik ko chaar saal jail",
+      "id": "world-20261223-1922-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "NRK"
+      ],
+      "published_ist": "2026-12-23T18:57:08+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/russian-court-sentences-norwegian-citizen-four-years-prison-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Puno ilaake ke bhooskhalan mein marne walon ki sankhya 34 ho gayi; kai vaahan, yatri bason samet, ab bhi malbe ke neeche fanse hain.",
+      "exam_angle": "Peru; Puno; El Nino; bhooskhalan.",
+      "genuineness": "corroborated",
+      "headline": "Peru bhooskhalan mein mare 34 hue",
+      "id": "world-20261223-2122-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP"
+      ],
+      "published_ist": "2026-12-23T18:20:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/death-toll-landslide-southern-peru-climbs-34-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Hu Henghua ko bhrashtachar aur satta ke durupyog ke aaropon mein Communist Party aur sarkari pad se nikala gaya; mamla abhiyojakon ko bheja gaya.",
+      "exam_angle": "China; Chongqing; CCDI; bhrashtachar-virodhi abhiyan.",
+      "genuineness": "verified",
+      "headline": "China: Chongqing ke purv mayor nishkasit",
+      "id": "world-20261223-2122-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Xinhua",
+        "Zaobao"
+      ],
+      "published_ist": "2026-12-23T17:58:55+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/media-telecom/china-expels-ex-chongqing-mayor-cites-corruption-political-books-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "FTC aur do rajyon ne Roblox par bachchon ki suraksha ke jhoothe daavon aur COPPA ullanghan ka aarop lagaya; company ne aaropon ko galat bataya.",
+      "exam_angle": "FTC; COPPA; child safety; Roblox.",
+      "genuineness": "verified",
+      "headline": "America: Roblox par bachchon suraksha mukadma",
+      "id": "world-20261223-2022-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "9to5Mac",
+        "USA Today",
+        "Adgully"
+      ],
+      "published_ist": "2026-12-23T17:53:16+05:30",
+      "source": "9to5Mac",
+      "source_url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/"
+    },
+    {
+      "category": "World",
+      "detail": "Min Aung Hlaing ne kaha sena 24 December se do din tak hamle roke gi taaki Isai samudaay Christmas mana sakein; aatm-raksha karwai ismein shaamil nahi hogi.",
+      "exam_angle": "Myanmar; Min Aung Hlaing; Christmas ceasefire; civil war.",
+      "genuineness": "verified",
+      "headline": "Myanmar sena Christmas par hamle rokegi",
+      "id": "world-20261223-2222-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "DW",
+        "Bangkok Post"
+      ],
+      "published_ist": "2026-12-23T17:19:49+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/myanmar-military-stop-offensive-two-days-christmas-army-backed-leader-says-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "48 ghante ka viram Budhvaar 21:00 GMT se laagu hoga; Kremlin ne kaha Kyiv bhi maane to hi safal hoga.",
+      "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Kremlin.",
+      "genuineness": "verified",
+      "headline": "Russia Christmas yuddh-viram nibhayega: Kremlin",
+      "id": "world-20261223-1822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "APA"
+      ],
+      "published_ist": "2026-12-23T17:01:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/kremlin-says-russia-will-stick-holiday-ceasefire-2026-12-23/"
+    },
+    {
+      "category": "World",
+      "detail": "Craig-Lindsay Foreman jasusi ke aarop mein 10 saal ki sajaa kaat rahe hain, jise ve nakarte hain; London ne tatkaal samadhan maanga.",
+      "exam_angle": null,
+      "genuineness": "corroborated",
+      "headline": "Britain: Iran mein Foreman dampati ki hirasat manmaani",
+      "id": "world-20261223-1822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "UK Foreign Office"
+      ],
+      "published_ist": "2026-12-23T16:47:47+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/britain-formally-accuses-iran-arbitrary-detention-british-couple-2026-12-23/"
+    }
+  ],
+  "updated_ist": "2026-12-24T08:23:59+05:30"
 }
