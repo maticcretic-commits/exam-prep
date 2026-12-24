@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 277,
+   "video_hi": "_IiRR2NqO5w",
+   "video_hinglish": "_IiRR2NqO5w",
+   "capsules": [
+    {
+     "id": "ca-ep277-s1",
+     "headline_hi": "Parliament: 1.10 lakh crore extra kharch",
+     "headline_hinglish": "Parliament: 1.10 lakh crore extra kharch",
+     "detail_hi": "Khaad aur gas ke daam badhne par manzoori mili.",
+     "detail_hinglish": "Khaad aur gas ke daam badhne par manzoori mili.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep277-s2",
+     "headline_hi": "Core sector growth 4.5 pratishat",
+     "headline_hinglish": "Core sector growth 4.5 pratishat",
+     "detail_hi": "November mein growth aadhi se zyada ghati.",
+     "detail_hinglish": "November mein growth aadhi se zyada ghati.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep277-s3",
+     "headline_hi": "Doping par 10 saal tak jail",
+     "headline_hinglish": "Doping par 10 saal tak jail",
+     "detail_hi": "Rajya Sabha ne Anti-Doping Bill paas kiya.",
+     "detail_hinglish": "Rajya Sabha ne Anti-Doping Bill paas kiya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep277-s4",
+     "headline_hi": "Surya Ghar: 75 lakh ghar jude",
+     "headline_hinglish": "Surya Ghar: 75 lakh ghar jude",
+     "detail_hi": "Chhat par solar se 22 gigawatt bijli bani.",
+     "detail_hinglish": "Chhat par solar se 22 gigawatt bijli bani.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep277-s5",
+     "headline_hi": "India-EU trade deal 80 pratishat taiyaar",
+     "headline_hinglish": "India-EU trade deal 80 pratishat taiyaar",
+     "detail_hi": "Free trade samjhote ka text lagbhag tay hai.",
+     "detail_hinglish": "Free trade samjhote ka text lagbhag tay hai.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep277-mcq",
+    "q_hi": "PM Surya Ghar Yojana se kitne lakh ghar jud chuke hain?",
+    "q_hinglish": "PM Surya Ghar Yojana se kitne lakh ghar jud chuke hain?",
+    "options_hi": [
+     "50 lakh",
+     "75 lakh",
+     "90 lakh",
+     "1 crore"
+    ],
+    "options_hinglish": [
+     "50 lakh",
+     "75 lakh",
+     "90 lakh",
+     "1 crore"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
