@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 279,
+   "video_hi": "kSRuRzcPwSw",
+   "video_hinglish": "kSRuRzcPwSw",
+   "capsules": [
+    {
+     "id": "ca-ep279-s1",
+     "headline_hi": "GST Bills: giraftari power khatm",
+     "headline_hinglish": "GST Bills: giraftari power khatm",
+     "detail_hi": "Prosecution threshold ab 5 crore rupaye hoga.",
+     "detail_hinglish": "Prosecution threshold ab 5 crore rupaye hoga.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep279-s2",
+     "headline_hi": "NH-65 six-lane, 10,287 crore manzoor",
+     "headline_hinglish": "NH-65 six-lane, 10,287 crore manzoor",
+     "detail_hi": "Hyderabad-Vijayawada safar 3 ghante ka hoga.",
+     "detail_hinglish": "Hyderabad-Vijayawada safar 3 ghante ka hoga.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep279-s3",
+     "headline_hi": "IndiaAI: 244 labs, 23 rajyon mein",
+     "headline_hinglish": "IndiaAI: 244 labs, 23 rajyon mein",
+     "detail_hi": "27 NIELIT labs abhi se chal rahi hain.",
+     "detail_hinglish": "27 NIELIT labs abhi se chal rahi hain.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep279-s4",
+     "headline_hi": "Supercomputing 125 petaflops paar karega",
+     "headline_hinglish": "Supercomputing 125 petaflops paar karega",
+     "detail_hi": "43 supercomputer, 7 naye aur judenge.",
+     "detail_hinglish": "43 supercomputer, 7 naye aur judenge.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep279-s5",
+     "headline_hi": "Anti-Doping Bill: 10 saal jail",
+     "headline_hinglish": "Anti-Doping Bill: 10 saal jail",
+     "detail_hi": "Banned dawai bechne walon par sakht saza.",
+     "detail_hinglish": "Banned dawai bechne walon par sakht saza.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep279-mcq",
+    "q_hi": "Hyderabad-Vijayawada NH-65 project ki kul lambai kitni hai?",
+    "q_hinglish": "Hyderabad-Vijayawada NH-65 project ki kul lambai kitni hai?",
+    "options_hi": [
+     "180 km",
+     "226 km",
+     "260 km",
+     "300 km"
+    ],
+    "options_hinglish": [
+     "180 km",
+     "226 km",
+     "260 km",
+     "300 km"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
