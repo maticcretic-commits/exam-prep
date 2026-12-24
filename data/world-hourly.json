@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Khyber ke Qambar Khel mein aatmghaati dhamake mein 37 log ghayal hue; police ne hamla TTP se joda.",
+      "exam_angle": "Pakistan; Khyber Pakhtunkhwa; Qambar Khel; TTP.",
+      "genuineness": "verified",
+      "headline": "Pakistan janaza dhamaka: mare 27 hue",
+      "id": "world-20261224-1722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Dawn",
+        "Associated Press",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-24T16:43:00+05:30",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053455/at-least-19-killed-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
+    },
+    {
+      "category": "World",
+      "detail": "1 December se incident response calls mein tezi aayi; company ne swa-chalit hacking tools ko kaaran bataaya.",
+      "exam_angle": "Cloudflare; cybersecurity; REACT unit.",
+      "genuineness": "verified",
+      "headline": "Cloudflare: cyber madad calls 3,000% badhi",
+      "id": "world-20261224-1722-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "TechCrunch",
+        "The Times of India",
+        "Firstpost"
+      ],
+      "published_ist": "2026-12-24T16:05:00+05:30",
+      "source": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-warns-of-ai-powered-hackers-targeting-companies-reports-3000-jump-in-attack-response-calls/articleshow/137012131.cms"
+    },
+    {
+      "category": "World",
       "detail": "Iraq ke tel rajasv se corridor ka vittaposhan hoga; kaam January-February 2027 mein shuru karne ka lakshya hai.",
       "exam_angle": "Turkey; Iraq; Development Road; Grand Faw Port.",
       "genuineness": "verified",
@@ -196,6 +232,24 @@
     },
     {
       "category": "World",
+      "detail": "Eisenkot ne Syria par dialogue ki baat maani, par suraksha vyavastha bina sena vaapsi se inkaar kiya.",
+      "exam_angle": "Israel; Syria; Gadi Eisenkot; Ahmed al-Sharaa.",
+      "genuineness": "verified",
+      "headline": "Syria-Israel samjhota sambhav: Syrian salaahkaar",
+      "id": "world-20261224-1722-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Haaretz",
+        "Reuters",
+        "The Times of Israel"
+      ],
+      "published_ist": "2026-12-24T11:30:00+05:30",
+      "source": "Haaretz",
+      "source_url": "https://www.haaretz.com/middle-east-news/syria/2026-12-24/ty-article/.premium/top-syrian-official-sees-possible-understanding-with-israel-under-eisenkot/000001a2-a713-df37-aff6-bfb3a8160000"
+    },
+    {
+      "category": "World",
       "detail": "Chhaatra andolan ke pradhaan mantri ummeedvaar Dejan Soskic ko sansad adhyaksh ne sarkaar banaane ko kaha; Student List ke paas 250 mein 140 seat hain.",
       "exam_angle": "Serbia; Dejan Soskic; Student List; Aleksandar Cupic.",
       "genuineness": "verified",
@@ -262,6 +316,24 @@
       "published_ist": "2026-12-24T10:09:03+05:30",
       "source": "The Tribune",
       "source_url": "https://www.tribuneindia.com/news/india/bangladeshs-ousted-leader-sheikh-hasina-plans-to-end-exile-in-india-return-home-on-saturday-says-aide/"
+    },
+    {
+      "category": "World",
+      "detail": "UN ne Carrefour hinsa se prabhaavit 1.84 lakh logon ke liye 6 crore dollar ki aapat yojana ghoshit ki.",
+      "exam_angle": "Haiti; Carrefour; UN OCHA; Port-au-Prince.",
+      "genuineness": "verified",
+      "headline": "Haiti: 3.4 lakh ko tatkaal madad chaahiye",
+      "id": "world-20261224-1722-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "UN OCHA",
+        "Le Temps",
+        "EWN"
+      ],
+      "published_ist": "2026-12-24T10:01:36+05:30",
+      "source": "EWN",
+      "source_url": "https://www.ewn.co.za/2026/12/24/urgent-assistance-needed-for-340-000-people-in-haiti-un"
     },
     {
       "category": "World",
@@ -351,77 +423,7 @@
       "published_ist": "2026-12-24T07:40:21+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/"
-    },
-    {
-      "category": "World",
-      "detail": "Company ne anaadhikrit drone upyog ka kaaran bataya; Ukraine ne samjhaute par company ka daava khaarij kiya.",
-      "exam_angle": "SpaceX; Starlink; Ukraine; drone warfare.",
-      "genuineness": "corroborated",
-      "headline": "SpaceX: Ukraine mein Starlink gati seemit ki",
-      "id": "world-20261224-1122-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-24T07:40:17+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
-    },
-    {
-      "category": "World",
-      "detail": "Purvi Saudi ki ore daagi missile nasht ki gayi; malbe se koi ghaayal nahi hua.",
-      "exam_angle": "Saudi Arabia; Houthi; Yemen; ballistic missile.",
-      "genuineness": "verified",
-      "headline": "Saudi ne Houthi ballistic missile roki",
-      "id": "world-20261224-0822-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Ajel News"
-      ],
-      "published_ist": "2026-12-24T07:26:17+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/"
-    },
-    {
-      "category": "World",
-      "detail": "Hong Kong jail mein band 79-varshiya Jimmy Lai hospital mein hain; America ne maanveeya parole aur Britain ne turant rihaai maangi.",
-      "exam_angle": "Hong Kong; Jimmy Lai; national security law.",
-      "genuineness": "corroborated",
-      "headline": "Jimmy Lai rihaai: America ne maang ki",
-      "id": "world-20261224-0722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP"
-      ],
-      "published_ist": "2026-12-24T07:04:11+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/us-urges-humanitarian-release-jailed-hong-kong-activist-jimmy-lai-2026-12-24/"
-    },
-    {
-      "category": "World",
-      "detail": "Dakshin Korea Supreme Court ne Chey Tae-won ki appeal khaarij kar talaak sampatti bantwara pakka kiya.",
-      "exam_angle": "South Korea; SK Group; Chey Tae-won; Supreme Court.",
-      "genuineness": "verified",
-      "headline": "SK adhyaksh ko 944 arab won dene honge",
-      "id": "world-20261224-0822-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Yonhap",
-        "Chosun Biz"
-      ],
-      "published_ist": "2026-12-24T06:56:20+05:30",
-      "source": "Chosun Biz",
-      "source_url": "https://biz.chosun.com/en/en-society/2026/12/24/57SDBXZ62BDXJJHIIFKB36XCHU/"
     }
   ],
-  "updated_ist": "2026-12-24T16:25:25+05:30"
+  "updated_ist": "2026-12-24T17:23:10+05:30"
 }
