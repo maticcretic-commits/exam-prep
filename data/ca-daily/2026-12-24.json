@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 278,
+   "video_hi": "jRS_l_5TtR4",
+   "video_hinglish": "jRS_l_5TtR4",
+   "capsules": [
+    {
+     "id": "ca-ep278-s1",
+     "headline_hi": "Tourism index mein India 31st rank",
+     "headline_hinglish": "Tourism index mein India 31st rank",
+     "detail_hi": "Nau sthan chadhkar South Asia mein sabse aage.",
+     "detail_hinglish": "Nau sthan chadhkar South Asia mein sabse aage.",
+     "category_hi": "Tourism",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep278-s2",
+     "headline_hi": "Banking Bill: FDI cap 49 pratishat",
+     "headline_hinglish": "Banking Bill: FDI cap 49 pratishat",
+     "detail_hi": "Bill Standing Committee ko bheja jayega.",
+     "detail_hinglish": "Bill Standing Committee ko bheja jayega.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep278-s3",
+     "headline_hi": "Census 2027: 21 divyangta gini jayengi",
+     "headline_hinglish": "Census 2027: 21 divyangta gini jayengi",
+     "detail_hi": "Nau badi shreniyon mein poora data milega.",
+     "detail_hinglish": "Nau badi shreniyon mein poora data milega.",
+     "category_hi": "Census",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep278-s4",
+     "headline_hi": "Coir Yojana 2030-31 tak badhi",
+     "headline_hinglish": "Coir Yojana 2030-31 tak badhi",
+     "detail_hi": "459 crore rupaye se karigaron ko sahara milega.",
+     "detail_hinglish": "459 crore rupaye se karigaron ko sahara milega.",
+     "category_hi": "MSME",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep278-s5",
+     "headline_hi": "Thermal plants mein koyla 25.1 MT",
+     "headline_hinglish": "Thermal plants mein koyla 25.1 MT",
+     "detail_hi": "Bijli gharo ke paas majboot fuel buffer hai.",
+     "detail_hinglish": "Bijli gharo ke paas majboot fuel buffer hai.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep278-mcq",
+    "q_hi": "Travel and Tourism Development Index 2026 mein India ki rank kya hai?",
+    "q_hinglish": "Travel and Tourism Development Index 2026 mein India ki rank kya hai?",
+    "options_hi": [
+     "25",
+     "28",
+     "31",
+     "40"
+    ],
+    "options_hinglish": [
+     "25",
+     "28",
+     "31",
+     "40"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
