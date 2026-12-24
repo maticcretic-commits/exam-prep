@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-25",
+ "date_hi": "25 December 2026",
+ "date_en": "25 December 2026",
+ "episodes": [
+  {
+   "episode": 280,
+   "video_hi": "n5RJkRk_YVM",
+   "video_hinglish": "n5RJkRk_YVM",
+   "capsules": [
+    {
+     "id": "ca-ep280-s1",
+     "headline_hi": "Consumer helpline se 165 crore refund",
+     "headline_hinglish": "Consumer helpline se 165 crore refund",
+     "detail_hi": "Online kharid mein atka paisa, aapki jeb ko seedha fayda.",
+     "detail_hinglish": "Online kharid mein atka paisa, aapki jeb ko seedha fayda.",
+     "category_hi": "Consumer",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep280-s2",
+     "headline_hi": "America-China trade truce July 2027 tak",
+     "headline_hinglish": "America-China trade truce July 2027 tak",
+     "detail_hi": "Tariff kam rahenge, rare earth pabandi bhi dheeli hogi.",
+     "detail_hinglish": "Tariff kam rahenge, rare earth pabandi bhi dheeli hogi.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep280-s3",
+     "headline_hi": "BSNL ko pehla private-sector CMD mila",
+     "headline_hinglish": "BSNL ko pehla private-sector CMD mila",
+     "detail_hi": "Nokia India ke Tarun Chhabra teen saal ke liye.",
+     "detail_hinglish": "Nokia India ke Tarun Chhabra teen saal ke liye.",
+     "category_hi": "Telecom",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep280-s4",
+     "headline_hi": "ONGC ko Assam tel, Tripura gas mili",
+     "headline_hinglish": "ONGC ko Assam tel, Tripura gas mili",
+     "detail_hi": "Rudrasagar aur North Baramura mein nayi khoj hui.",
+     "detail_hinglish": "Rudrasagar aur North Baramura mein nayi khoj hui.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep280-s5",
+     "headline_hi": "Mistletoe genome: 94 billion akshar record",
+     "headline_hinglish": "Mistletoe genome: 94 billion akshar record",
+     "detail_hi": "Insaan ke genome se tees guna se zyada bada.",
+     "detail_hinglish": "Insaan ke genome se tees guna se zyada bada.",
+     "category_hi": "Science",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep280-mcq",
+    "q_hi": "National Consumer Helpline ka toll-free number kya hai?",
+    "q_hinglish": "National Consumer Helpline ka toll-free number kya hai?",
+    "options_hi": [
+     "1098",
+     "181",
+     "1930",
+     "1915"
+    ],
+    "options_hinglish": [
+     "1098",
+     "181",
+     "1930",
+     "1915"
+    ],
+    "answer_index": 3
+   }
+  }
+ ]
+}
