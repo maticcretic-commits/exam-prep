@@ -2,6 +2,61 @@
  "items": [
   {
    "category": "World",
+   "detail": "Hong Kong jail mein band 79-varshiya Jimmy Lai hospital mein hain; America ne maanveeya parole aur Britain ne turant rihaai maangi.",
+   "exam_angle": "Hong Kong; Jimmy Lai; national security law.",
+   "genuineness": "corroborated",
+   "headline": "Jimmy Lai rihaai: America ne maang ki",
+   "id": "world-20261224-0722-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "AFP"
+   ],
+   "published_ist": "2026-12-24T07:04:11+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/us-urges-humanitarian-release-jailed-hong-kong-activist-jimmy-lai-2026-12-24/"
+  },
+  {
+   "category": "World",
+   "detail": "Guyana ki Catherine Pollard 1 January se 28 February 2027 tak UN ki karyavaahak Mahasachiv rahengi, sangathan ki pehli mahila pramukh.",
+   "exam_angle": "United Nations; Secretary-General; Catherine Pollard; Guyana.",
+   "genuineness": "verified",
+   "headline": "Catherine Pollard UN ki karyavaahak pramukh",
+   "id": "world-20261224-0722-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Associated Press",
+    "UN News",
+    "CNN",
+    "Al Jazeera"
+   ],
+   "published_ist": "2026-12-24T04:09:00+05:30",
+   "source": "Associated Press",
+   "source_url": "https://www.csi.com/news/world/story/0001/20261223/0f15911af66bf8e17f5c923582916725"
+  },
+  {
+   "category": "World",
+   "detail": "Trump prashaasan ne kaha Busan samjhauta 10 July 2027 tak badhega; Beijing ki pushti abhi baaki hai.",
+   "exam_angle": "US-China trade; Busan Agreement; tariffs; rare earths.",
+   "genuineness": "verified",
+   "headline": "America-China vyaapaar yuddh-viram chhah maah badha",
+   "id": "world-20261224-0722-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Associated Press",
+    "South China Morning Post",
+    "Nikkei Asia",
+    "Al Jazeera"
+   ],
+   "published_ist": "2026-12-24T03:11:00+05:30",
+   "source": "Associated Press",
+   "source_url": "https://www.csi.com/pf/story/0001/20261223/35c0c1d24eaae230333cc930de3d7061"
+  },
+  {
+   "category": "World",
    "detail": "Basra mein Iran ke consul ne kaha Dhi Qar hamle ke chaaron mare Irani nagrik the aur rashtriyata ke kaaran nishaana bane.",
    "exam_angle": "Iraq; Dhi Qar; Iran; drone attack.",
    "genuineness": "corroborated",
@@ -365,60 +420,7 @@
    "published_ist": "2026-12-23T15:06:46+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/china/china-pledges-greater-security-ties-with-belarus-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "Zenddmya ko America mein teesri BCMA CAR-T therapy ke roop mein manzoori mili; trial mein 95% mareezon ne response diya.",
-   "exam_angle": "CAR-T therapy; multiple myeloma; BCMA; US FDA.",
-   "genuineness": "verified",
-   "headline": "Blood cancer ki nayi CAR-T therapy manzoor",
-   "id": "world-20261223-1522-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "US FDA",
-    "ThePrint",
-    "Targeted Oncology"
-   ],
-   "published_ist": "2026-12-23T14:45:38+05:30",
-   "source": "ThePrint",
-   "source_url": "https://theprint.in/health/us-fda-clears-new-car-t-therapy-for-blood-cancer-after-95-response-in-phase-2-trial-how-it-works/3134383/"
-  },
-  {
-   "category": "World",
-   "detail": "Zaporizhzhia mein nau, Kyiv mein do aur Dnipropetrovsk mein teen mare; 48 ghante ka Christmas yuddh-viram aaj GMT 21:00 se tay hai.",
-   "exam_angle": "Russia-Ukraine war; Christmas ceasefire; Zaporizhzhia; Dnipro River.",
-   "genuineness": "corroborated",
-   "headline": "Ukraine hamlo mein mare 14 hue",
-   "id": "world-20261223-1522-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "The Sun"
-   ],
-   "published_ist": "2026-12-23T14:41:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
-  },
-  {
-   "category": "World",
-   "detail": "IRGC ka daava hai ki Khasab ke uttar aur Musandam ke poorv mein do tel tanker samudri surangon se takrakar jal uthe.",
-   "exam_angle": "Strait of Hormuz; IRGC; naval mines; Oman.",
-   "genuineness": "corroborated",
-   "headline": "Hormuz mein do tanker mein aag",
-   "id": "world-20261223-1722-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "IRNA",
-    "Al Jazeera",
-    "Xinhua"
-   ],
-   "published_ist": "2026-12-23T14:37:31+05:30",
-   "source": "IRNA",
-   "source_url": "https://en.irna.ir/news/86357345/Two-more-violating-tankers-catch-fire-in-Strait-of-Hormuz-IRGC"
   }
  ],
- "updated_ist": "2026-12-24T06:24:19+05:30"
+ "updated_ist": "2026-12-24T07:23:36+05:30"
 }
