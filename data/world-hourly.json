@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Takaichi cabinet ne fiscal 2027 ke liye raksha aur vikas kharch badhaya; naya bond jaari lagbhag 39.5 trillion yen par seemit rakha gaya.",
+      "exam_angle": "Japan; Sanae Takaichi; budget; fiscal 2027.",
+      "genuineness": "corroborated",
+      "headline": "Japan ka record 151.7 trillion yen budget",
+      "id": "world-20261225-0822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Jiji Press"
+      ],
+      "published_ist": "2026-12-25T06:33:00+05:30",
+      "source": "Jiji Press",
+      "source_url": "https://www.nippon.com/en/articles/print/59522"
+    },
+    {
+      "category": "World",
       "detail": "Reuters ne paanch maut batayi, lekin Iraq suraksha cell ne kisi ke marne se inkaar kiya; Jurf al-Sakhar mein do gaadiyaan phati.",
       "exam_angle": "Iraq; Jurf al-Sakhar; Kataib Hezbollah.",
       "genuineness": "verified",
@@ -37,6 +54,23 @@
     },
     {
       "category": "World",
+      "detail": "Christmas subah tez baarish aur khatarnaak surf ke kaaran Sydney ke beaches se door rehne ki chetaavni di gayi.",
+      "exam_angle": "Australia; Sydney; Bureau of Meteorology; mausam.",
+      "genuineness": "corroborated",
+      "headline": "Sydney Christmas toofaan: 117 km/h hawa",
+      "id": "world-20261225-0822-02",
+      "image": "../images/world/world-20261225-0822-02.jpg",
+      "image_credit": "Weatherzone",
+      "outlets": [
+        "Reuters",
+        "Weatherzone"
+      ],
+      "published_ist": "2026-12-25T04:14:37+05:30",
+      "source": "Weatherzone",
+      "source_url": "https://www.weatherzone.com/au/news/severe-weather-warning-for-sydney-and-nearby-areas-after-117-kmh-gust-torrential-rain/1891725"
+    },
+    {
+      "category": "World",
       "detail": "St Peter's Basilica mein Christmas Eve Mass mein Pope Leo ne kaha, baantna, vinamrata aur daya hi jeevan ka raasta hai.",
       "exam_angle": "Vatican; Pope Leo XIV; Christmas.",
       "genuineness": "verified",
@@ -52,6 +86,23 @@
       "published_ist": "2026-12-25T04:02:28+05:30",
       "source": "Vatican News",
       "source_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
+    },
+    {
+      "category": "World",
+      "detail": "Puno mein Interoceanic Highway par bhooskhalan ke baad 10,000 se adhik log alag-thalag pade hain aur bachaav jaari hai.",
+      "exam_angle": "Peru; Puno; Interoceanic Highway; El Nino.",
+      "genuineness": "corroborated",
+      "headline": "Peru bhooskhalan: mare 64 hue",
+      "id": "world-20261225-0822-03",
+      "image": "../images/world/world-20261225-0822-03.jpg",
+      "image_credit": "TRT World",
+      "outlets": [
+        "Reuters",
+        "TRT World"
+      ],
+      "published_ist": "2026-12-25T03:03:40+05:30",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/0b05537e7dd3"
     },
     {
       "category": "World",
@@ -377,61 +428,7 @@
       "published_ist": "2026-12-24T16:05:00+05:30",
       "source": "The Times of India",
       "source_url": "https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-warns-of-ai-powered-hackers-targeting-companies-reports-3000-jump-in-attack-response-calls/articleshow/137012131.cms"
-    },
-    {
-      "category": "World",
-      "detail": "Iraq ke tel rajasv se corridor ka vittaposhan hoga; kaam January-February 2027 mein shuru karne ka lakshya hai.",
-      "exam_angle": "Turkey; Iraq; Development Road; Grand Faw Port.",
-      "genuineness": "verified",
-      "headline": "Turkey-Iraq Development Road samjhauta sign",
-      "id": "world-20261224-1622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The National",
-        "TRT World"
-      ],
-      "published_ist": "2026-12-24T15:39:30+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/turkey-iraq-sign-agreement-transport-project-ministry-says-2026-12-24/"
-    },
-    {
-      "category": "World",
-      "detail": "Khan Younis ke ghar par subah hamla hua; Israeli sena ne Hamas ladake ko nishaana bataaya, chikitsa sroton ne kaha.",
-      "exam_angle": "Gaza; Khan Younis; Israel; Hamas.",
-      "genuineness": "verified",
-      "headline": "Gaza hamla: pati-patni mare, bachche ghayal",
-      "id": "world-20261224-2022-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Al Quds",
-        "Palestine Chronicle"
-      ],
-      "published_ist": "2026-12-24T14:53:19+05:30",
-      "source": "Palestine Chronicle",
-      "source_url": "https://www.palestinechronicle.com/israel-kills-palestinian-parents-wounds-their-two-children-in-gaza/"
-    },
-    {
-      "category": "World",
-      "detail": "Rashtrapati Mirziyoyev ne sardi taiyaari mein kami par Abdugani Saginov ko hataaya; desh eendhan kami jhel raha hai.",
-      "exam_angle": "Uzbekistan; Uzbekneftegaz; Shavkat Mirziyoyev; energy security.",
-      "genuineness": "verified",
-      "headline": "Uzbekistan: tel-gas company pramukh hataaye gaye",
-      "id": "world-20261224-1922-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Kursiv",
-        "Central Asia Wire"
-      ],
-      "published_ist": "2026-12-24T14:21:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/energy/uzbek-president-fires-state-oil-gas-company-head-fuel-runs-short-2026-12-24/"
     }
   ],
-  "updated_ist": "2026-12-25T07:23:35+05:30"
+  "updated_ist": "2026-12-25T08:23:47+05:30"
 }
