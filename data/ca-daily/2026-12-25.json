@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 283,
+   "video_hi": "wlcxftIlW1o",
+   "video_hinglish": "wlcxftIlW1o",
+   "capsules": [
+    {
+     "id": "ca-ep283-s1",
+     "headline_hi": "Online fraud par 85% paisa wapas",
+     "headline_hinglish": "Online fraud par 85% paisa wapas",
+     "detail_hi": "1 January se RBI niyam, zyada se zyada 25,000 rupaye.",
+     "detail_hinglish": "1 January se RBI niyam, zyada se zyada 25,000 rupaye.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep283-s2",
+     "headline_hi": "UN ki pehli mahila pramukh bani",
+     "headline_hinglish": "UN ki pehli mahila pramukh bani",
+     "detail_hi": "Guyana ki Catherine Pollard do mahine caretaker rahengi.",
+     "detail_hinglish": "Guyana ki Catherine Pollard do mahine caretaker rahengi.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep283-s3",
+     "headline_hi": "Sansad ne 1.57 lakh crore manzoor",
+     "headline_hinglish": "Sansad ne 1.57 lakh crore manzoor",
+     "detail_hi": "Supplementary Demands se sarkari kharch ko hari jhandi mili.",
+     "detail_hinglish": "Supplementary Demands se sarkari kharch ko hari jhandi mili.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep283-s4",
+     "headline_hi": "ISRO ko Tokyo mein 3 award",
+     "headline_hinglish": "ISRO ko Tokyo mein 3 award",
+     "detail_hi": "Sentinel Asia mein data aur training ke liye samman mila.",
+     "detail_hinglish": "Sentinel Asia mein data aur training ke liye samman mila.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep283-s5",
+     "headline_hi": "Anmol Kharb phir national champion",
+     "headline_hinglish": "Anmol Kharb phir national champion",
+     "detail_hi": "Badminton final mein top seed ko seedhe game mein haraya.",
+     "detail_hinglish": "Badminton final mein top seed ko seedhe game mein haraya.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep283-mcq",
+    "q_hi": "RBI fraud compensation ki zyada se zyada seema kitni hai?",
+    "q_hinglish": "RBI fraud compensation ki zyada se zyada seema kitni hai?",
+    "options_hi": [
+     "10,000 rupaye",
+     "50,000 rupaye",
+     "1 lakh rupaye",
+     "25,000 rupaye"
+    ],
+    "options_hinglish": [
+     "10,000 rupaye",
+     "50,000 rupaye",
+     "1 lakh rupaye",
+     "25,000 rupaye"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
