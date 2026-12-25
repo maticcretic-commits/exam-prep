@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Russia ne kaha truck, electric aur hybrid gaadiyon par rok jaari hai; car kshatigrast hisse ko railway hisse se paar kar rahi hain.",
+      "exam_angle": "Russia; Crimea Bridge; Ukraine; Kerch Strait.",
+      "genuineness": "verified",
+      "headline": "Crimea pul par seemit car traffic bahaal",
+      "id": "world-20261225-1422-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Caucasian Knot",
+        "RBC-Ukraine"
+      ],
+      "published_ist": "2026-12-25T13:34:13+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/limited-traffic-resumes-crimea-bridge-russia-says-2026-12-25/"
+    },
+    {
+      "category": "World",
+      "detail": "Saudi-netritva gathbandhan ke pravakta Turki al-Malki ne kaha havaai raksha ne drone roka aur nasht kar diya.",
+      "exam_angle": "Saudi Arabia; Houthi; Riyadh; Yemen.",
+      "genuineness": "verified",
+      "headline": "Saudi ne Riyadh taraf Houthi drone giraya",
+      "id": "world-20261225-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Arabiya",
+        "Al Jazeera",
+        "The Peninsula Qatar"
+      ],
+      "published_ist": "2026-12-25T13:30:00+05:30",
+      "source": "Al Arabiya",
+      "source_url": "https://english.alarabiya.net/News/middle-east/2026/12/25/saudi-air-defenses-intercept-houthi-drone-as-coalition-releases-taiz-strike-footage"
+    },
+    {
+      "category": "World",
       "detail": "Sudan sena ka daava hai ki RSF subah seema paar karke Gedaref sthitiyon par aaya; Ethiopia ne kal kaha tha uski zameen se hamla nahi hoga.",
       "exam_angle": "Sudan; RSF; Ethiopia; Gedaref.",
       "genuineness": "verified",
@@ -20,6 +56,24 @@
     },
     {
       "category": "World",
+      "detail": "PM Ali al-Zaidi ne kaha suraksha bal pure desh mein tainaat honge aur koi ilaaka rajya adhikaar se bahar nahi rahega.",
+      "exam_angle": "Iraq; Ali al-Zaidi; PMF; Kataib Hezbollah.",
+      "genuineness": "verified",
+      "headline": "Iraq: chhah mahine mein hathiyaar sarkaar ke paas",
+      "id": "world-20261225-1422-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "ANews",
+        "Iraqi News Agency"
+      ],
+      "published_ist": "2026-12-25T12:10:04+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country"
+    },
+    {
+      "category": "World",
       "detail": "AI se hue sandeh wale hamle mein naam, janm tithi aur passport ke pehle teen ank khul sakte hain; jaanch jaari hai.",
       "exam_angle": "South Korea; Korea Customs Service; cyberattack; data breach.",
       "genuineness": "verified",
@@ -35,6 +89,24 @@
       "published_ist": "2026-12-25T11:55:00+05:30",
       "source": "The Hindu BusinessLine",
       "source_url": "https://www.thehindubusinessline.com/info-tech/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/article71855742.ece"
+    },
+    {
+      "category": "World",
+      "detail": "Havana se rajnaik karmiyon ko vaapas bulane ki taiyaari hai; Cuba ne is kadam ko America ke dabav se joda.",
+      "exam_angle": "Trinidad and Tobago; Cuba; Havana; Caribbean.",
+      "genuineness": "verified",
+      "headline": "Trinidad ne Cuba se sambandh ghataaye",
+      "id": "world-20261225-1422-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "CNC3",
+        "WiredJA"
+      ],
+      "published_ist": "2026-12-25T09:46:29+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
     },
     {
       "category": "World",
@@ -354,78 +426,7 @@
       "published_ist": "2026-12-25T03:03:40+05:30",
       "source": "TRT World",
       "source_url": "https://www.trtworld.com/article/0b05537e7dd3"
-    },
-    {
-      "category": "World",
-      "detail": "Iran ke saat tanker mine se takrane ke daave ko America ke Vitt Mantri Scott Bessent ne jhootha kaha.",
-      "exam_angle": "Strait of Hormuz; Iran; America.",
-      "genuineness": "corroborated",
-      "headline": "Hormuz mine daava jhootha: Bessent",
-      "id": "world-20261225-0722-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Moneycontrol"
-      ],
-      "published_ist": "2026-12-25T02:15:00+05:30",
-      "source": "Moneycontrol",
-      "source_url": "https://www.moneycontrol.com/world/irgc-is-lying-scott-bessent-junks-iran-s-claims-of-oil-tankers-hitting-mines-in-strait-of-hormuz-article-14111188.html"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne kaha agle kuch hafton mein Cuba par sainya karwai zaroori hai ya nahi, is par faisla hoga.",
-      "exam_angle": "Cuba; America; Guantanamo Bay.",
-      "genuineness": "corroborated",
-      "headline": "Trump: Cuba karwai par jald faisla",
-      "id": "world-20261225-0722-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-25T01:53:00+05:30",
-      "source": "Moneycontrol",
-      "source_url": "https://www.moneycontrol.com/world/trump-says-he-will-decide-on-us-military-action-against-cuba-in-next-couple-of-weeks-president-diaz-canel-warns-of-hell-on-earth-article-14111187.html"
-    },
-    {
-      "category": "World",
-      "detail": "Amsterdam court ne privacy khatre par turant rok lagayi; recording se AI training bhi band, Meta appeal karega.",
-      "exam_angle": "Netherlands; Meta; privacy; Amsterdam District Court.",
-      "genuineness": "verified",
-      "headline": "Netherlands mein Meta smart glasses bikri band",
-      "id": "world-20261225-1222-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "CNN",
-        "The Register"
-      ],
-      "published_ist": "2026-12-25T01:16:48+05:30",
-      "source": "The Register",
-      "source_url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
-    },
-    {
-      "category": "World",
-      "detail": "Menon aur Kutryk ne chaar mein se do fluid lines kholi; atka clamp agle spacewalk mein hataya jayega, saaton crew surakshit.",
-      "exam_angle": "ISS; NASA; spacewalk; Anil Menon; Joshua Kutryk.",
-      "genuineness": "verified",
-      "headline": "ISS cooling pump marammat: 6 ghante spacewalk",
-      "id": "world-20261225-1222-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "NASA",
-        "Reuters",
-        "CNN"
-      ],
-      "published_ist": "2026-12-25T00:22:00+05:30",
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
     }
   ],
-  "updated_ist": "2026-12-25T13:24:09+05:30"
+  "updated_ist": "2026-12-25T14:22:16+05:30"
 }
