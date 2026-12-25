@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 282,
+   "video_hi": "FmJbB2wGAFw",
+   "video_hinglish": "FmJbB2wGAFw",
+   "capsules": [
+    {
+     "id": "ca-ep282-s1",
+     "headline_hi": "India ki saaf bijli 318 GW paar",
+     "headline_hinglish": "India ki saaf bijli 318 GW paar",
+     "detail_hi": "Non-fossil capacity kul bijli ka lagbhag 56% hui.",
+     "detail_hinglish": "Non-fossil capacity kul bijli ka lagbhag 56% hui.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep282-s2",
+     "headline_hi": "Doping supplier ko 10 saal jail",
+     "headline_hinglish": "Doping supplier ko 10 saal jail",
+     "detail_hi": "Anti-Doping Bill Rajya Sabha se paas, khiladi par criminal case nahi.",
+     "detail_hinglish": "Anti-Doping Bill Rajya Sabha se paas, khiladi par criminal case nahi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep282-s3",
+     "headline_hi": "Online safety par naye niyam aayenge?",
+     "headline_hinglish": "Online safety par naye niyam aayenge?",
+     "detail_hi": "MeitY paper: VPN registration, deepfake aur WhatsApp par charcha.",
+     "detail_hinglish": "MeitY paper: VPN registration, deepfake aur WhatsApp par charcha.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep282-s4",
+     "headline_hi": "India-Qatar kaidi samjhauta lagu hua",
+     "headline_hinglish": "India-Qatar kaidi samjhauta lagu hua",
+     "detail_hi": "Saza kaat rahe logon ke transfer ka samjhauta ab prabhavi.",
+     "detail_hinglish": "Saza kaat rahe logon ke transfer ka samjhauta ab prabhavi.",
+     "category_hi": "Foreign",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep282-s5",
+     "headline_hi": "Archery mein India sabse aage, 10 gold",
+     "headline_hinglish": "Archery mein India sabse aage, 10 gold",
+     "detail_hi": "Asian Youth Championship mein kul 19 medal, pehli baar top.",
+     "detail_hinglish": "Asian Youth Championship mein kul 19 medal, pehli baar top.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep282-mcq",
+    "q_hi": "November tak India ki non-fossil bijli capacity kitni hui?",
+    "q_hinglish": "November tak India ki non-fossil bijli capacity kitni hui?",
+    "options_hi": [
+     "231 GW",
+     "300 GW",
+     "318.48 GW",
+     "49 GW"
+    ],
+    "options_hinglish": [
+     "231 GW",
+     "300 GW",
+     "318.48 GW",
+     "49 GW"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
