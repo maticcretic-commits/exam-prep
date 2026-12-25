@@ -72,6 +72,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 281,
+   "video_hi": "9Ox-wkax9k4",
+   "video_hinglish": "9Ox-wkax9k4",
+   "capsules": [
+    {
+     "id": "ca-ep281-s1",
+     "headline_hi": "Myth: GST khatm ho gaya?",
+     "headline_hinglish": "Myth: GST khatm ho gaya?",
+     "detail_hi": "Fact: tax waisa hi, sirf arrest power khatm hui.",
+     "detail_hinglish": "Fact: tax waisa hi, sirf arrest power khatm hui.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep281-s2",
+     "headline_hi": "PSU bankon mein FDI 49% tak?",
+     "headline_hinglish": "PSU bankon mein FDI 49% tak?",
+     "detail_hi": "Banking bill Lok Sabha mein, abhi seema 20% hai.",
+     "detail_hinglish": "Banking bill Lok Sabha mein, abhi seema 20% hai.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep281-s3",
+     "headline_hi": "Sookha ilaakon mein 175 din rozgaar",
+     "headline_hinglish": "Sookha ilaakon mein 175 din rozgaar",
+     "detail_hi": "Paanch rajyon mein guarantee 125 se 175 din hui.",
+     "detail_hinglish": "Paanch rajyon mein guarantee 125 se 175 din hui.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep281-s4",
+     "headline_hi": "Odisha rail par 11,220 crore manzoor",
+     "headline_hinglish": "Odisha rail par 11,220 crore manzoor",
+     "detail_hi": "163 km ki do linein, pehli PPP-HAM rail yojana.",
+     "detail_hinglish": "163 km ki do linein, pehli PPP-HAM rail yojana.",
+     "category_hi": "Railways",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep281-s5",
+     "headline_hi": "PMEGP se 36 lakh se zyada rozgaar",
+     "headline_hinglish": "PMEGP se 36 lakh se zyada rozgaar",
+     "detail_hi": "4.03 lakh chhote udyam, 80% grameen ilaakon mein.",
+     "detail_hinglish": "4.03 lakh chhote udyam, 80% grameen ilaakon mein.",
+     "category_hi": "MSME",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep281-mcq",
+    "q_hi": "PSU bankon mein FDI ki nayi prastavit seema kitni hai?",
+    "q_hinglish": "PSU bankon mein FDI ki nayi prastavit seema kitni hai?",
+    "options_hi": [
+     "26%",
+     "49%",
+     "51%",
+     "74%"
+    ],
+    "options_hinglish": [
+     "26%",
+     "49%",
+     "51%",
+     "74%"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
