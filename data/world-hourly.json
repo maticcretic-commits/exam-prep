@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Beijing ne kaha America ka chip niryat kanoon lagu hua to vaishvik supply chain mein arajakta hogi aur China kadey jawaabi kadam uthayega.",
+      "exam_angle": "China-America; semiconductor; export controls.",
+      "genuineness": "verified",
+      "headline": "China: chip kanoon par jawaabi karwai",
+      "id": "world-20261225-2222-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-25T20:50:40+05:30",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053733"
+    },
+    {
+      "category": "World",
+      "detail": "Christmas yuddhviraam ke aakhiri ghanton mein Donetsk mein do log mare; Russia ne Ukraine par 3,000 se zyada ullanghan ka aarop lagaya.",
+      "exam_angle": "Russia-Ukraine; Christmas truce; Donetsk.",
+      "genuineness": "verified",
+      "headline": "Ukraine yuddhviraam: do mare, aarop-pratyaarop",
+      "id": "world-20261225-2222-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Associated Press",
+        "The Times"
+      ],
+      "published_ist": "2026-12-25T20:09:30+05:30",
+      "source": "CGTN",
+      "source_url": "https://newseu.cgtn.com/news/2026-12-25/Christmas-truce-nears-end-as-Ukraine-and-Russia-report-violations-1TapkEzZ21O/p.html"
+    },
+    {
+      "category": "World",
       "detail": "Christmas chaawal bantne ki galat khabar par Calabar mein bheed judi; police ke mutaabiq 12 ghaayal hue aur koi bantwara ho nahi raha tha.",
       "exam_angle": "Nigeria; Calabar; Cross River.",
       "genuineness": "verified",
@@ -86,6 +122,23 @@
       "published_ist": "2026-12-25T17:26:29+05:30",
       "source": "Arab News",
       "source_url": "https://www.arabnews.com/middle-east/iran-says-facilitated-chinese-ships-passage-through-hormuz-3017752"
+    },
+    {
+      "category": "World",
+      "detail": "Khyber mein janaze par hue aatmghaati dhamake ke mamle mein do kathit madadgaaron samet 12 sandigdh giraftaar hue.",
+      "exam_angle": "Pakistan; Khyber Pakhtunkhwa; TTP.",
+      "genuineness": "corroborated",
+      "headline": "Pakistan janaza dhamaka: 12 giraftaar",
+      "id": "world-20261225-2222-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "PTI",
+        "Dawn"
+      ],
+      "published_ist": "2026-12-25T17:11:00+05:30",
+      "source": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/world/pakistan/12-suspects-arrested-in-connection-with-suicide-attack-in-pakistans-khyber-pakhtunkhwa-4267465"
     },
     {
       "category": "World",
@@ -368,60 +421,7 @@
       "published_ist": "2026-12-25T11:34:18+05:30",
       "source": "TRT World",
       "source_url": "https://www.trtworld.com/article/ab823686e500"
-    },
-    {
-      "category": "World",
-      "detail": "Ukraine adhikaari Ivan Fedorov ke mutaabiq 47 bastiyon par drone, top aur rocket hamlo mein chaar log ghaayal hue.",
-      "exam_angle": "Ukraine; Zaporizhzhia; Russia; yuddhviraam.",
-      "genuineness": "verified",
-      "headline": "Zaporizhzhia par 516 hamle, chaar ghaayal",
-      "id": "world-20261225-1522-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Ukrainska Pravda",
-        "UNN"
-      ],
-      "published_ist": "2026-12-25T10:53:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
-    },
-    {
-      "category": "World",
-      "detail": "Islamic Ministry ke circular ke baad resort, guesthouse aur aabaad dweepon par Christmas jashn rokne aur kaarravaai ke nirdesh diye gaye.",
-      "exam_angle": "Maldives; Religious Unity Act; Christmas.",
-      "genuineness": "corroborated",
-      "headline": "Maldives mein Christmas jashn par rok",
-      "id": "world-20261225-1522-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "News18",
-        "Adhadhu"
-      ],
-      "published_ist": "2026-12-25T10:43:00+05:30",
-      "source": "News18",
-      "source_url": "https://www.news18.com/world/contrary-to-islamic-faith-maldives-imposes-nationwide-ban-on-christmas-festivities-ws-lrt-10482776.html"
-    },
-    {
-      "category": "World",
-      "detail": "Havana se rajnaik karmiyon ko vaapas bulane ki taiyaari hai; Cuba ne is kadam ko America ke dabav se joda.",
-      "exam_angle": "Trinidad and Tobago; Cuba; Havana; Caribbean.",
-      "genuineness": "verified",
-      "headline": "Trinidad ne Cuba se sambandh ghataaye",
-      "id": "world-20261225-1422-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "CNC3",
-        "WiredJA"
-      ],
-      "published_ist": "2026-12-25T09:46:29+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
     }
   ],
-  "updated_ist": "2026-12-25T21:23:30+05:30"
+  "updated_ist": "2026-12-25T22:23:06+05:30"
 }
