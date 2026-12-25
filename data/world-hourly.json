@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "25-27 December wapsi ki sambhaavna par lagbhag 10,000 suraksha karmi tainaat hue; Dhaka ne bina kagzaat pravesh se inkaar kiya.",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; extradition.",
+      "genuineness": "verified",
+      "headline": "Hasina wapsi: Bangladesh mein suraksha sakht",
+      "id": "world-20261225-1122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "PTI",
+        "Associated Press",
+        "AFP"
+      ],
+      "published_ist": "2026-12-25T09:12:10+05:30",
+      "source": "Business Today",
+      "source_url": "https://www.businesstoday.in/amp/world/story/sheikh-hasinas-return-bangladesh-govt-gears-up-awami-league-mobilises-supporters-575650-2026-12-25"
+    },
+    {
+      "category": "World",
+      "detail": "Jindo ke paas do tanker takraaye; 648 kilolitre bunker tel wali tanki phati, 35 crew surakshit rahe, risaav ki maatra abhi tay nahi.",
+      "exam_angle": "South Korea; Jindo; oil spill; bunker fuel.",
+      "genuineness": "verified",
+      "headline": "Dakshin Korea: tanker takkar, tel risaav",
+      "id": "world-20261225-1122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Yonhap",
+        "Chosun Biz"
+      ],
+      "published_ist": "2026-12-25T08:55:46+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/south-korea-battles-oil-spill-rough-seas-after-tankers-collide-2026-12-25/"
+    },
+    {
+      "category": "World",
       "detail": "Christmas Eve par 7,338 flights late hue aur do lakh se zyada graahak bina bijli rahe.",
       "exam_angle": "America; winter storm; FlightAware.",
       "genuineness": "verified",
@@ -70,6 +106,24 @@
       "published_ist": "2026-12-25T06:07:48+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+    },
+    {
+      "category": "World",
+      "detail": "Khyber ke Qambar Khel mein janaze ki namaaz ke dauraan dhamake mein 50 se adhik log ghayal hue; TTP ne zimmedaari se inkaar kiya.",
+      "exam_angle": "Pakistan; Khyber Pakhtunkhwa; Qambar Khel; TTP.",
+      "genuineness": "verified",
+      "headline": "Pakistan janaze par aatmghaati dhamaka: 27 mare",
+      "id": "world-20261225-1122-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "Al Jazeera",
+        "Business Recorder"
+      ],
+      "published_ist": "2026-12-25T05:42:47+05:30",
+      "source": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455256"
     },
     {
       "category": "World",
@@ -175,6 +229,24 @@
       "published_ist": "2026-12-25T03:45:00+05:30",
       "source": "Kyodo News",
       "source_url": "https://english.kyodonews.net/articles/-/95542"
+    },
+    {
+      "category": "World",
+      "detail": "Reuters ke mutaabiq S-400 hastantaran jald shuru ho sakta hai; Turkiye raksha mantralaya ne malikana haq chhodne ki prakriya shuru batayi.",
+      "exam_angle": "Turkiye; S-400; Indonesia; F-35; CAATSA.",
+      "genuineness": "verified",
+      "headline": "Turkiye S-400 Indonesia bhejne ki taiyaari",
+      "id": "world-20261225-1122-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Bianet"
+      ],
+      "published_ist": "2026-12-25T03:23:00+05:30",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/turkey-begins-transfer-of-russian-s-400s-to-indonesia-paving-way-for-purchase-of-us-f-35s/amp/"
     },
     {
       "category": "World",
@@ -351,79 +423,7 @@
       "published_ist": "2026-12-24T22:07:00+05:30",
       "source": "The Hindu",
       "source_url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Russia ko badle mein 22 shav mile; Ukraine mein pehchan ke liye jaanch hogi, adhikaariyon ne kaha.",
-      "exam_angle": "Ukraine; Russia; repatriation; ICRC.",
-      "genuineness": "verified",
-      "headline": "Russia-Ukraine: 251 shav Ukraine laute",
-      "id": "world-20261224-2222-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Arab News",
-        "Kyiv Post",
-        "Hromadske",
-        "Ukrinform"
-      ],
-      "published_ist": "2026-12-24T20:42:43+05:30",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/world/ukraine-receives-251-bodies-in-swap-with-russia-3017672"
-    },
-    {
-      "category": "World",
-      "detail": "Mezzeh ilaake mein gaadi mein rakha visphotak phata, saat ghayal hue; kisi ne zimmedaari nahi li.",
-      "exam_angle": "Syria; Damascus; Mezzeh.",
-      "genuineness": "corroborated",
-      "headline": "Damascus taxi dhamake mein teen mare",
-      "id": "world-20261225-1022-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "AFP"
-      ],
-      "published_ist": "2026-12-24T20:30:34+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
-    },
-    {
-      "category": "World",
-      "detail": "NASA ke Anil Menon aur Canada ke Joshua Kutryk kharab coolant pump badalne ki taiyaari kar rahe hain; doosri spacewalk 26 December ko hogi.",
-      "exam_angle": "ISS; NASA; CSA; spacewalk.",
-      "genuineness": "verified",
-      "headline": "ISS marammat: do astronaut spacewalk par nikle",
-      "id": "world-20261224-2122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "NASA",
-        "CNN",
-        "Deccan Herald"
-      ],
-      "published_ist": "2026-12-24T20:08:35+05:30",
-      "source": "Deccan Herald",
-      "source_url": "https://www.deccanherald.com/science/space/anil-menon-joshua-kutryk-on-emergency-spacewalk-to-repair-iss-cooling-system-4266633"
-    },
-    {
-      "category": "World",
-      "detail": "Amsterdam court ne gupt filming ke privacy khatre par turant rok lagaayi; niyam todne par roz 1 lakh euro jurmana lagega.",
-      "exam_angle": "Netherlands; Meta; privacy; Amsterdam District Court.",
-      "genuineness": "verified",
-      "headline": "Netherlands: Meta smart glasses bikri band",
-      "id": "world-20261224-2022-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "TechCrunch",
-        "Engadget"
-      ],
-      "published_ist": "2026-12-24T19:15:00+05:30",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     }
   ],
-  "updated_ist": "2026-12-25T10:23:23+05:30"
+  "updated_ist": "2026-12-25T11:23:14+05:30"
 }
