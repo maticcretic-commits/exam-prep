@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-26",
+ "date_hi": "26 December 2026",
+ "date_en": "26 December 2026",
+ "episodes": [
+  {
+   "episode": 284,
+   "video_hi": "eNJTETHDqI4",
+   "video_hinglish": "eNJTETHDqI4",
+   "capsules": [
+    {
+     "id": "ca-ep284-s1",
+     "headline_hi": "Failed payment par roz 100 rupaye",
+     "headline_hinglish": "Failed payment par roz 100 rupaye",
+     "detail_hi": "Der se refund par aapki jeb mein roz 100 rupaye, bina claim kiye.",
+     "detail_hinglish": "Der se refund par aapki jeb mein roz 100 rupaye, bina claim kiye.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep284-s2",
+     "headline_hi": "Article 142 se Bindu judge bani",
+     "headline_hinglish": "Article 142 se Bindu judge bani",
+     "detail_hi": "Supreme Court ne Delhi District Judge niyukti ka aadesh diya.",
+     "detail_hinglish": "Supreme Court ne Delhi District Judge niyukti ka aadesh diya.",
+     "category_hi": "Judiciary",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep284-s3",
+     "headline_hi": "DRDO ka underwater drone safal",
+     "headline_hinglish": "DRDO ka underwater drone safal",
+     "detail_hi": "Arabian Sea mein teen din HEAUV deep-dive trial hue.",
+     "detail_hinglish": "Arabian Sea mein teen din HEAUV deep-dive trial hue.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep284-s4",
+     "headline_hi": "India-Indonesia 47th samudra patrol",
+     "headline_hinglish": "India-Indonesia 47th samudra patrol",
+     "detail_hi": "INS Kirch ke saath CORPAT Sri Vijaya Puram mein samapt.",
+     "detail_hinglish": "INS Kirch ke saath CORPAT Sri Vijaya Puram mein samapt.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep284-s5",
+     "headline_hi": "Archery mein India pehli baar top",
+     "headline_hinglish": "Archery mein India pehli baar top",
+     "detail_hi": "Sharjah mein 19 medal, jinmein 10 gold shamil hain.",
+     "detail_hinglish": "Sharjah mein 19 medal, jinmein 10 gold shamil hain.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep284-mcq",
+    "q_hi": "Failed digital payment ke der se refund par roz kitna compensation milega?",
+    "q_hinglish": "Failed digital payment ke der se refund par roz kitna compensation milega?",
+    "options_hi": [
+     "50 rupaye",
+     "100 rupaye",
+     "200 rupaye",
+     "500 rupaye"
+    ],
+    "options_hinglish": [
+     "50 rupaye",
+     "100 rupaye",
+     "200 rupaye",
+     "500 rupaye"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
