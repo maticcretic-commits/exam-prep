@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "China ke pravakta Guo Jiakun ne kaha America Cuba par bal ki dhamki, naakabandi aur pabandiyan turant band kare.",
+      "exam_angle": "China; Cuba; America; UN Charter.",
+      "genuineness": "corroborated",
+      "headline": "China: Cuba par bal dhamki band karo",
+      "id": "world-20261225-1522-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Hindu",
+        "Xinhua"
+      ],
+      "published_ist": "2026-12-25T14:53:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece"
+    },
+    {
+      "category": "World",
       "detail": "Russia ne kaha truck, electric aur hybrid gaadiyon par rok jaari hai; car kshatigrast hisse ko railway hisse se paar kar rahi hain.",
       "exam_angle": "Russia; Crimea Bridge; Ukraine; Kerch Strait.",
       "genuineness": "verified",
@@ -35,6 +52,23 @@
       "published_ist": "2026-12-25T13:30:00+05:30",
       "source": "Al Arabiya",
       "source_url": "https://english.alarabiya.net/News/middle-east/2026/12/25/saudi-air-defenses-intercept-houthi-drone-as-coalition-releases-taiz-strike-footage"
+    },
+    {
+      "category": "World",
+      "detail": "Haaretz ke hisaab se Eisenkot sarkaar ke khilaf virodhon mein ab tak 190 log giraftaar hue, jinmein 99 nabalig hain.",
+      "exam_angle": "Israel; Gadi Eisenkot; Knesset.",
+      "genuineness": "corroborated",
+      "headline": "Israel virodh: kul 190 giraftaar, 99 nabalig",
+      "id": "world-20261225-1522-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Anadolu Agency",
+        "Haaretz"
+      ],
+      "published_ist": "2026-12-25T13:18:00+05:30",
+      "source": "Times Now",
+      "source_url": "https://www.timesnownews.com/world/middle-east/190-arrested-in-anti-eisenkot-protests-across-israel-amid-attacks-on-police-and-journalists-watch-article-156724369"
     },
     {
       "category": "World",
@@ -89,6 +123,41 @@
       "published_ist": "2026-12-25T11:55:00+05:30",
       "source": "The Hindu BusinessLine",
       "source_url": "https://www.thehindubusinessline.com/info-tech/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people/article71855742.ece"
+    },
+    {
+      "category": "World",
+      "detail": "Ukraine adhikaari Ivan Fedorov ke mutaabiq 47 bastiyon par drone, top aur rocket hamlo mein chaar log ghaayal hue.",
+      "exam_angle": "Ukraine; Zaporizhzhia; Russia; yuddhviraam.",
+      "genuineness": "verified",
+      "headline": "Zaporizhzhia par 516 hamle, chaar ghaayal",
+      "id": "world-20261225-1522-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Ukrainska Pravda",
+        "UNN"
+      ],
+      "published_ist": "2026-12-25T10:53:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+    },
+    {
+      "category": "World",
+      "detail": "Islamic Ministry ke circular ke baad resort, guesthouse aur aabaad dweepon par Christmas jashn rokne aur kaarravaai ke nirdesh diye gaye.",
+      "exam_angle": "Maldives; Religious Unity Act; Christmas.",
+      "genuineness": "corroborated",
+      "headline": "Maldives mein Christmas jashn par rok",
+      "id": "world-20261225-1522-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "News18",
+        "Adhadhu"
+      ],
+      "published_ist": "2026-12-25T10:43:00+05:30",
+      "source": "News18",
+      "source_url": "https://www.news18.com/world/contrary-to-islamic-faith-maldives-imposes-nationwide-ban-on-christmas-festivities-ws-lrt-10482776.html"
     },
     {
       "category": "World",
@@ -355,78 +424,7 @@
       "published_ist": "2026-12-25T04:02:28+05:30",
       "source": "Vatican News",
       "source_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
-    },
-    {
-      "category": "World",
-      "detail": "Ukraine samarthan se jude Japani companiyon ke 16 adhikaariyon par anishchitkaaleen pratibandh laga, ek British bhi shaamil hai.",
-      "exam_angle": "Russia; Japan; Ukraine; pratibandh.",
-      "genuineness": "verified",
-      "headline": "Russia: 15 Japani nagrikon par pravesh pratibandh",
-      "id": "world-20261225-0922-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Kyodo News",
-        "Jiji Press",
-        "Izvestia"
-      ],
-      "published_ist": "2026-12-25T03:45:00+05:30",
-      "source": "Kyodo News",
-      "source_url": "https://english.kyodonews.net/articles/-/95542"
-    },
-    {
-      "category": "World",
-      "detail": "Do ghante peechhe ke dauraan bus ne 45 gaadiyon ko takkar maari; police ne chetaavni ke baad goli chalaayi, aatank link ke saboot nahi.",
-      "exam_angle": "Singapore; Bukit Timah Expressway.",
-      "genuineness": "verified",
-      "headline": "Singapore bus driver goli se mara, 21 ghaayal",
-      "id": "world-20261225-1322-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Channel NewsAsia",
-        "Dawn",
-        "News18"
-      ],
-      "published_ist": "2026-12-25T03:30:00+05:30",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881"
-    },
-    {
-      "category": "World",
-      "detail": "Reuters ke mutaabiq S-400 hastantaran jald shuru ho sakta hai; Turkiye raksha mantralaya ne malikana haq chhodne ki prakriya shuru batayi.",
-      "exam_angle": "Turkiye; S-400; Indonesia; F-35; CAATSA.",
-      "genuineness": "verified",
-      "headline": "Turkiye S-400 Indonesia bhejne ki taiyaari",
-      "id": "world-20261225-1122-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Bianet"
-      ],
-      "published_ist": "2026-12-25T03:23:00+05:30",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/turkey-begins-transfer-of-russian-s-400s-to-indonesia-paving-way-for-purchase-of-us-f-35s/amp/"
-    },
-    {
-      "category": "World",
-      "detail": "Puno mein Interoceanic Highway par bhooskhalan ke baad 10,000 se adhik log alag-thalag pade hain aur bachaav jaari hai.",
-      "exam_angle": "Peru; Puno; Interoceanic Highway; El Nino.",
-      "genuineness": "corroborated",
-      "headline": "Peru bhooskhalan: mare 64 hue",
-      "id": "world-20261225-0822-03",
-      "image": "../images/world/world-20261225-0822-03.jpg",
-      "image_credit": "TRT World",
-      "outlets": [
-        "Reuters",
-        "TRT World"
-      ],
-      "published_ist": "2026-12-25T03:03:40+05:30",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/0b05537e7dd3"
     }
   ],
-  "updated_ist": "2026-12-25T14:22:16+05:30"
+  "updated_ist": "2026-12-25T15:22:53+05:30"
 }
