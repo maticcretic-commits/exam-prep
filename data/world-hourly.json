@@ -2,6 +2,58 @@
   "items": [
     {
       "category": "World",
+      "detail": "Rashtrapati Stubb ne kaha Budhvaar giraya gaya vast sambhavtah Russian cruise missile tha, lekin jaanboojh kar hamla maanane ka aadhaar nahi.",
+      "exam_angle": "Finland; Russia; NATO; cruise missile.",
+      "genuineness": "corroborated",
+      "headline": "Finland: giraya vast Russian cruise missile",
+      "id": "world-20261225-1722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-25T16:48:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+    },
+    {
+      "category": "World",
+      "detail": "Mirziyoyev ne kaha SQB, Agrobank aur National Bank ke 2027 mein IPO honge, teen chhote bank bhi privatise honge.",
+      "exam_angle": "Uzbekistan; Central Asia; banking; IPO; privatisation.",
+      "genuineness": "verified",
+      "headline": "Uzbekistan bade bank 2027 mein privatise",
+      "id": "world-20261225-1722-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Herald.uz",
+        "buzb.uz"
+      ],
+      "published_ist": "2026-12-25T16:38:10+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/uzbek-president-promises-banking-privatisations-ipos-2027-2026-12-25/"
+    },
+    {
+      "category": "World",
+      "detail": "Urbi et Orbi sandesh mein Pope ne AI ke khatre aur Ukraine, Gaza, Sudan ke bachcho ke dukh par vivek jagaane ko kaha.",
+      "exam_angle": "Vatican; Pope Leo XIV; Urbi et Orbi; international law.",
+      "genuineness": "corroborated",
+      "headline": "Pope Leo: AI par chetaavni, jaago",
+      "id": "world-20261225-1722-03",
+      "image": "../images/world/world-20261225-1722-03.jpg",
+      "image_credit": "Vatican News",
+      "outlets": [
+        "Vatican News",
+        "CNN"
+      ],
+      "published_ist": "2026-12-25T16:30:00+05:30",
+      "source": "Vatican News",
+      "source_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+    },
+    {
+      "category": "World",
       "detail": "President Sadyr Japarov ne kuch construction rokne aur factory raat chalane ko kaha; gharo ko bachaana sabse pehle hai.",
       "exam_angle": "Kyrgyzstan; Central Asia; hydropower; energy security.",
       "genuineness": "corroborated",
@@ -371,60 +423,7 @@
       "published_ist": "2026-12-25T05:27:12+05:30",
       "source": "Dawn",
       "source_url": "https://www.dawn.com/news/2053600"
-    },
-    {
-      "category": "World",
-      "detail": "Bina ijazat drone ghusne par kanoon todega aur karmchaari turant kaarwai karke drone nasht bhi kar sakte hain.",
-      "exam_angle": "United Kingdom; Ministry of Defence; drone security.",
-      "genuineness": "verified",
-      "headline": "UK: 155 raksha sthan anti-drone zone",
-      "id": "world-20261225-1622-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "The Times",
-        "UK Ministry of Defence"
-      ],
-      "published_ist": "2026-12-25T05:27:12+05:30",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2053603"
-    },
-    {
-      "category": "World",
-      "detail": "December mein Tokyo core mahangai 3.1% rahi, Bank of Japan ke 2% lakshya se lagatar chauthe mahine upar.",
-      "exam_angle": "Japan; Bank of Japan; mahangai.",
-      "genuineness": "corroborated",
-      "headline": "Tokyo mahangai 3.1%, BOJ dabav badha",
-      "id": "world-20261225-0722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "investingLive"
-      ],
-      "published_ist": "2026-12-25T05:11:17+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
-    },
-    {
-      "category": "World",
-      "detail": "Dakshin Korea ke Mangalvaar ke raksha abhyaas par Japan ne Tokyo aur Seoul dono jagah sakht virodh jataaya.",
-      "exam_angle": "Dokdo; Takeshima; Japan; Dakshin Korea.",
-      "genuineness": "verified",
-      "headline": "Dokdo abhyaas par Japan ka virodh",
-      "id": "world-20261225-0922-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "NHK WORLD-JAPAN",
-        "Kyodo News",
-        "Yonhap"
-      ],
-      "published_ist": "2026-12-25T04:38:00+05:30",
-      "source": "NHK WORLD-JAPAN",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261225de97277/"
     }
   ],
-  "updated_ist": "2026-12-25T16:24:12+05:30"
+  "updated_ist": "2026-12-25T17:27:52+05:30"
 }
