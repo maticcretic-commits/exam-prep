@@ -2,6 +2,24 @@
   "items": [
     {
       "category": "World",
+      "detail": "Christmas Eve par 7,338 flights late hue aur do lakh se zyada graahak bina bijli rahe.",
+      "exam_angle": "America; winter storm; FlightAware.",
+      "genuineness": "verified",
+      "headline": "America toofaan: 1,301 flights radd",
+      "id": "world-20261225-0922-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "CNN",
+        "USA TODAY",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-25T08:15:00+05:30",
+      "source": "USA TODAY",
+      "source_url": "https://www.usatoday.com/story/news/weather/2026/12/24/holiday-travel-winter-storms-weather-updates--live/93368564007/"
+    },
+    {
+      "category": "World",
       "detail": "Takaichi cabinet ne fiscal 2027 ke liye raksha aur vikas kharch badhaya; naya bond jaari lagbhag 39.5 trillion yen par seemit rakha gaya.",
       "exam_angle": "Japan; Sanae Takaichi; budget; fiscal 2027.",
       "genuineness": "corroborated",
@@ -54,6 +72,24 @@
     },
     {
       "category": "World",
+      "detail": "Dakshin Korea ke Mangalvaar ke raksha abhyaas par Japan ne Tokyo aur Seoul dono jagah sakht virodh jataaya.",
+      "exam_angle": "Dokdo; Takeshima; Japan; Dakshin Korea.",
+      "genuineness": "verified",
+      "headline": "Dokdo abhyaas par Japan ka virodh",
+      "id": "world-20261225-0922-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "NHK WORLD-JAPAN",
+        "Kyodo News",
+        "Yonhap"
+      ],
+      "published_ist": "2026-12-25T04:38:00+05:30",
+      "source": "NHK WORLD-JAPAN",
+      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261225de97277/"
+    },
+    {
+      "category": "World",
       "detail": "Christmas subah tez baarish aur khatarnaak surf ke kaaran Sydney ke beaches se door rehne ki chetaavni di gayi.",
       "exam_angle": "Australia; Sydney; Bureau of Meteorology; mausam.",
       "genuineness": "corroborated",
@@ -86,6 +122,24 @@
       "published_ist": "2026-12-25T04:02:28+05:30",
       "source": "Vatican News",
       "source_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
+    },
+    {
+      "category": "World",
+      "detail": "Ukraine samarthan se jude Japani companiyon ke 16 adhikaariyon par anishchitkaaleen pratibandh laga, ek British bhi shaamil hai.",
+      "exam_angle": "Russia; Japan; Ukraine; pratibandh.",
+      "genuineness": "verified",
+      "headline": "Russia: 15 Japani nagrikon par pravesh pratibandh",
+      "id": "world-20261225-0922-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Kyodo News",
+        "Jiji Press",
+        "Izvestia"
+      ],
+      "published_ist": "2026-12-25T03:45:00+05:30",
+      "source": "Kyodo News",
+      "source_url": "https://english.kyodonews.net/articles/-/95542"
     },
     {
       "category": "World",
@@ -137,6 +191,41 @@
       "published_ist": "2026-12-25T01:53:00+05:30",
       "source": "Moneycontrol",
       "source_url": "https://www.moneycontrol.com/world/trump-says-he-will-decide-on-us-military-action-against-cuba-in-next-couple-of-weeks-president-diaz-canel-warns-of-hell-on-earth-article-14111187.html"
+    },
+    {
+      "category": "World",
+      "detail": "Fiscal 2027-31 ke liye host nation support pichhle 1.05 trillion yen se 50% se zyada badhega.",
+      "exam_angle": "Japan; host nation support; US Forces Japan.",
+      "genuineness": "corroborated",
+      "headline": "Japan: US sainik kharch record 1.66 trillion yen",
+      "id": "world-20261225-0922-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Jiji Press"
+      ],
+      "published_ist": "2026-12-25T00:00:00+05:30",
+      "source": "The Straits Times",
+      "source_url": "https://WWW.STRAITSTIMES.COM/asia/east-asia/japan-agrees-record-10-billion-in-us-troop-hosting-payment"
+    },
+    {
+      "category": "World",
+      "detail": "Dow 0.86% badhkar 50,539.15 aur S&P 500 0.71% badhkar 7,430.92 par band hua.",
+      "exam_angle": "America; Dow Jones; S&P 500; Santa Claus rally.",
+      "genuineness": "verified",
+      "headline": "Wall Street Christmas Eve par badha",
+      "id": "world-20261225-0922-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Wall Street Journal",
+        "USA TODAY"
+      ],
+      "published_ist": "2026-12-24T23:30:00+05:30",
+      "source": "The Wall Street Journal",
+      "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
     },
     {
       "category": "World",
@@ -337,98 +426,7 @@
       "published_ist": "2026-12-24T17:23:00+05:30",
       "source": "Times Now",
       "source_url": "https://www.timesnownews.com/world/us/us-news/china-says-us-chip-bill-violates-trump-xi-understanding-warns-of-fresh-trade-retaliation-article-156720645/amp"
-    },
-    {
-      "category": "World",
-      "detail": "Urumqi ke teen mareezon mein koi mahamaari sambandh ya oont sampark nahi mila; srot jaanch mein hai, WHO ne kaha.",
-      "exam_angle": "WHO; MERS-CoV; Urumqi; Xinjiang.",
-      "genuineness": "verified",
-      "headline": "China MERS: teen case, sambandh nahi mila",
-      "id": "world-20261224-1922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "WHO",
-        "Reuters",
-        "The Economic Times"
-      ],
-      "published_ist": "2026-12-24T17:22:56+05:30",
-      "source": "WHO",
-      "source_url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus"
-    },
-    {
-      "category": "World",
-      "detail": "Raksha mantralaya ke mutaabiq transfer poora hote hi CAATSA pratibandh aur F-35 khareed ki rukavaton par kaam saath chalega.",
-      "exam_angle": "Turkey; S-400; CAATSA; F-35.",
-      "genuineness": "verified",
-      "headline": "Turkey ne Russian S-400 chhodna shuru kiya",
-      "id": "world-20261224-2122-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Hurriyet Daily News",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-24T17:13:44+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems"
-    },
-    {
-      "category": "World",
-      "detail": "Zelenskyy ne frontline par drone aur topkhaana hamle kahe; Russia ne 346 ullanghan ka daava kiya, swatantra pushti nahi hui.",
-      "exam_angle": "Ukraine; Russia; Christmas ceasefire; Zelenskyy.",
-      "genuineness": "verified",
-      "headline": "Ukraine yuddh-viram: dono par ullanghan aarop",
-      "id": "world-20261224-2022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Firstpost",
-        "Associated Press",
-        "CNN",
-        "ABC News"
-      ],
-      "published_ist": "2026-12-24T17:06:49+05:30",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/diplomacy/russia-ukraine-christmas-truce-faces-early-test-as-both-sides-trade-accusations-of-violations-14068897.html"
-    },
-    {
-      "category": "World",
-      "detail": "Khyber ke Qambar Khel mein aatmghaati dhamake mein 37 log ghayal hue; police ne hamla TTP se joda.",
-      "exam_angle": "Pakistan; Khyber Pakhtunkhwa; Qambar Khel; TTP.",
-      "genuineness": "verified",
-      "headline": "Pakistan janaza dhamaka: mare 27 hue",
-      "id": "world-20261224-1722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Dawn",
-        "Associated Press",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-24T16:43:00+05:30",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2053455/at-least-19-killed-32-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
-    },
-    {
-      "category": "World",
-      "detail": "1 December se incident response calls mein tezi aayi; company ne swa-chalit hacking tools ko kaaran bataaya.",
-      "exam_angle": "Cloudflare; cybersecurity; REACT unit.",
-      "genuineness": "verified",
-      "headline": "Cloudflare: cyber madad calls 3,000% badhi",
-      "id": "world-20261224-1722-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "TechCrunch",
-        "The Times of India",
-        "Firstpost"
-      ],
-      "published_ist": "2026-12-24T16:05:00+05:30",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/technology/tech-news/cloudflare-warns-of-ai-powered-hackers-targeting-companies-reports-3000-jump-in-attack-response-calls/articleshow/137012131.cms"
     }
   ],
-  "updated_ist": "2026-12-25T08:23:47+05:30"
+  "updated_ist": "2026-12-25T09:23:47+05:30"
 }
