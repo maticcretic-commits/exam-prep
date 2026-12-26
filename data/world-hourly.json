@@ -2,6 +2,59 @@
   "items": [
     {
       "category": "World",
+      "detail": "Sarkari aankdon mein mare 7,021 aur pakke mamle 13,946 hue; Bundibugyo Ebola ki koi manzoor vaccine ya ilaaj nahi hai.",
+      "exam_angle": "DR Congo; Ebola; Bundibugyo; WHO.",
+      "genuineness": "corroborated",
+      "headline": "Congo Ebola: mare 7,021 hue",
+      "id": "world-20261226-1522-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-26T14:19:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+    },
+    {
+      "category": "World",
+      "detail": "Koizumi ne maana sainik maut mamle mein top adhikaariyon se baat nahi ki; is mamle mein paanch log giraftaar hue hain.",
+      "exam_angle": null,
+      "genuineness": "verified",
+      "headline": "Japan raksha mantri ne chook maani",
+      "id": "world-20261226-1522-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "BBC",
+        "Xinhua"
+      ],
+      "published_ist": "2026-12-26T10:37:38+05:30",
+      "source": "Arab News Japan",
+      "source_url": "https://www.arabnews.jp/en/japan/japan-defense-minister-admits-communication-failures-as-army-death-scandal-widens-3002093"
+    },
+    {
+      "category": "World",
+      "detail": "Trump AI chip niyantran bill par hastakshar karenge; China ne kaha jawabee kadam uthayega aur supply chain mein afra-tafri hogi.",
+      "exam_angle": "America-China takraav; AI chip; niryat niyantran.",
+      "genuineness": "verified",
+      "headline": "China: US chip bill par jawab denge",
+      "id": "world-20261226-1522-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Global Times"
+      ],
+      "published_ist": "2026-12-26T07:34:00+05:30",
+      "source": "GMA News Online",
+      "source_url": "https://www.gmanetwork.com/news/topstories/world/1013750/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation/story/"
+    },
+    {
+      "category": "World",
       "detail": "Ethiopia ke videsh mantralaya ne RSF hamlo ke aarop thukraye aur Sudan seema par turant yuddhviraam ki maang ki.",
       "exam_angle": "Ethiopia; Sudan; RSF; SAF.",
       "genuineness": "corroborated",
@@ -370,60 +423,7 @@
       "published_ist": "2026-12-26T03:11:00+05:30",
       "source": "Times Now",
       "source_url": "https://www.timesnownews.com/world/irans-christmas-warning-to-trump-we-will-turn-us-ai-centres-into-ashes-article-156726105/amp"
-    },
-    {
-      "category": "World",
-      "detail": "Pakistan ne Islamabad daftar band karne ka aadesh diya; Al Jazeera ne ise press swatantrata par gambheer hamla bataaya.",
-      "exam_angle": "Pakistan; Al Jazeera; press swatantrata; Reko Diq.",
-      "genuineness": "verified",
-      "headline": "Pakistan ne Al Jazeera daftar band kiya",
-      "id": "world-20261226-0922-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AP",
-        "Arab News",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-26T01:44:50+05:30",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/media/pakistan-closes-al-jazeeras-office-over-failure-to-obtain-necessary-approval-to-continue-operating-3017793"
-    },
-    {
-      "category": "World",
-      "detail": "Palestine videsh mantralaya ne kaha 1990 ke Argentina dhamakon se Palestiniyon ko jodna nyaayik jaanch ke nishkarshon ke khilaaf hai.",
-      "exam_angle": "Palestine; Argentina; Javier Milei; AMIA dhamaka.",
-      "genuineness": "corroborated",
-      "headline": "Palestine ne Milei ke aarop thukraye",
-      "id": "world-20261226-0722-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "WAFA",
-        "Anadolu Agency"
-      ],
-      "published_ist": "2026-12-26T01:25:00+05:30",
-      "source": "News.az",
-      "source_url": "https://news.az/news/palestinians-urge-argentinas-milei-to-withdraw-bombing-allegations"
-    },
-    {
-      "category": "World",
-      "detail": "San Gaban ke mayor ne kaha Puno mein 21 December ke bhooskhalan mein mare logon ki sankhya 73 ho gayi, kareeb 60 ab bhi laapata hain.",
-      "exam_angle": "Peru; El Nino; Puno; bhooskhalan.",
-      "genuineness": "verified",
-      "headline": "Peru bhooskhalan: mare 73 hue",
-      "id": "world-20261226-0622-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "Xinhua",
-        "EFE"
-      ],
-      "published_ist": "2026-12-26T00:00:00+05:30",
-      "source": "The Straits Times",
-      "source_url": "https://WWW.STRAITSTIMES.COM/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing"
     }
   ],
-  "updated_ist": "2026-12-26T14:27:15+05:30"
+  "updated_ist": "2026-12-26T15:23:40+05:30"
 }
