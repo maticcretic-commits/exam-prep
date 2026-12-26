@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 285,
+   "video_hi": "kUGdV2-9vO0",
+   "video_hinglish": "kUGdV2-9vO0",
+   "capsules": [
+    {
+     "id": "ca-ep285-s1",
+     "headline_hi": "Veer Bal Diwas: 22 bachchon ko samman",
+     "headline_hinglish": "Veer Bal Diwas: 22 bachchon ko samman",
+     "detail_hi": "Rashtrapati 16 rajyon ke 22 bachchon ko Bal Puraskar dengi.",
+     "detail_hinglish": "Rashtrapati 16 rajyon ke 22 bachchon ko Bal Puraskar dengi.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep285-s2",
+     "headline_hi": "SHANTI Act se nuclear private khula",
+     "headline_hinglish": "SHANTI Act se nuclear private khula",
+     "detail_hi": "Private companiyan licence lekar nuclear power mein aa sakengi.",
+     "detail_hinglish": "Private companiyan licence lekar nuclear power mein aa sakengi.",
+     "category_hi": "Energy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep285-s3",
+     "headline_hi": "Renewable mein record 51.69 GW juda",
+     "headline_hinglish": "Renewable mein record 51.69 GW juda",
+     "detail_hi": "January-November mein sabse zyada saalana capacity badhi.",
+     "detail_hinglish": "January-November mein sabse zyada saalana capacity badhi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep285-s4",
+     "headline_hi": "HPV vaccine ki 1.06 crore dose",
+     "headline_hinglish": "HPV vaccine ki 1.06 crore dose",
+     "detail_hi": "14 saal ki ladkiyon ko rashtriya abhiyan mein dose mili.",
+     "detail_hinglish": "14 saal ki ladkiyon ko rashtriya abhiyan mein dose mili.",
+     "category_hi": "Health",
+     "category_en": "Health"
+    },
+    {
+     "id": "ca-ep285-s5",
+     "headline_hi": "Japan ka record defence budget manzoor",
+     "headline_hinglish": "Japan ka record defence budget manzoor",
+     "detail_hi": "13.4 trillion yen se zyada, drone aur stealth par zor.",
+     "detail_hinglish": "13.4 trillion yen se zyada, drone aur stealth par zor.",
+     "category_hi": "World",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep285-mcq",
+    "q_hi": "SHANTI Act ke tahat Bharat ka nuclear capacity target 2047 tak kitna hai?",
+    "q_hinglish": "SHANTI Act ke tahat Bharat ka nuclear capacity target 2047 tak kitna hai?",
+    "options_hi": [
+     "50 GW",
+     "75 GW",
+     "100 GW",
+     "150 GW"
+    ],
+    "options_hinglish": [
+     "50 GW",
+     "75 GW",
+     "100 GW",
+     "150 GW"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
