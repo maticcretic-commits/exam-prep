@@ -2,6 +2,40 @@
   "items": [
     {
       "category": "World",
+      "detail": "Min Aung Hlaing 27-29 December Guilin mein Lancang-Mekong shikhar sammelan mein honge; yeh is saal unki doosri China yaatra hai.",
+      "exam_angle": "Myanmar; China; Lancang-Mekong Cooperation; Guilin; ASEAN.",
+      "genuineness": "corroborated",
+      "headline": "Myanmar neta Min Aung Hlaing China jayenge",
+      "id": "world-20261226-0822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Irrawaddy"
+      ],
+      "published_ist": "2026-12-26T07:34:52+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"
+    },
+    {
+      "category": "World",
+      "detail": "Serbia mein Ravivaar rashtrapati chunaav hai; 12 December ke visphotak karkhaane dhamake mein 20 mare the, Russia par sandeh Moscow ne thukraya hai.",
+      "exam_angle": "Serbia; Belgrade; Radomir Saicic; EU; Russia.",
+      "genuineness": "corroborated",
+      "headline": "Serbia rashtrapati chunaav dhamake ki chhaaya mein",
+      "id": "world-20261226-0822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "published_ist": "2026-12-26T07:30:55+05:30",
+      "source": "1News",
+      "source_url": "https://www.1news.co.nz/2026/12/26/serbia-to-elect-president-in-shadow-of-deadly-factory-blasts/"
+    },
+    {
+      "category": "World",
       "detail": "Samjiyon mein China seema ke paas naye resort ka udghaatan Thursday hua; Kim ke saath patni Ri Sol-ju aur beti Ju-ae bhi theen.",
       "exam_angle": "North Korea; Samjiyon; Mount Paektu; KCNA.",
       "genuineness": "corroborated",
@@ -88,6 +122,23 @@
       "published_ist": "2026-12-26T01:25:00+05:30",
       "source": "News.az",
       "source_url": "https://news.az/news/palestinians-urge-argentinas-milei-to-withdraw-bombing-allegations"
+    },
+    {
+      "category": "World",
+      "detail": "Uttari Ecuador ke Esmeraldas praant mein bhaari baarish se bhooskhalan hue; mantri Roberto Luque ne 17 mauton ki jaankari di.",
+      "exam_angle": "Ecuador; El Nino; Esmeraldas; bhooskhalan.",
+      "genuineness": "corroborated",
+      "headline": "Ecuador bhooskhalan mein 17 mare",
+      "id": "world-20261226-0822-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Ecuador Infrastructure Minister"
+      ],
+      "published_ist": "2026-12-26T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
     },
     {
       "category": "World",
@@ -368,59 +419,7 @@
       "published_ist": "2026-12-25T15:23:00+05:30",
       "source": "Bernama",
       "source_url": "https://www.bernama.com/en/news.php?id=2651904"
-    },
-    {
-      "category": "World",
-      "detail": "President Sadyr Japarov ne kuch construction rokne aur factory raat chalane ko kaha; gharo ko bachaana sabse pehle hai.",
-      "exam_angle": "Kyrgyzstan; Central Asia; hydropower; energy security.",
-      "genuineness": "corroborated",
-      "headline": "Kyrgyzstan bijli sankat: factory raat shift",
-      "id": "world-20261225-1622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "24.kg"
-      ],
-      "published_ist": "2026-12-25T15:05:00+05:30",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com/world/rest-of-world/kyrgyzstan-restricts-economic-activity-and-electricity-use-to-tackle-fuel-shortage/articleshow/137036747.cms"
-    },
-    {
-      "category": "World",
-      "detail": "China ke pravakta Guo Jiakun ne kaha America Cuba par bal ki dhamki, naakabandi aur pabandiyan turant band kare.",
-      "exam_angle": "China; Cuba; America; UN Charter.",
-      "genuineness": "corroborated",
-      "headline": "China: Cuba par bal dhamki band karo",
-      "id": "world-20261225-1522-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Hindu",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-25T14:53:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Russia ne kaha truck, electric aur hybrid gaadiyon par rok jaari hai; car kshatigrast hisse ko railway hisse se paar kar rahi hain.",
-      "exam_angle": "Russia; Crimea Bridge; Ukraine; Kerch Strait.",
-      "genuineness": "verified",
-      "headline": "Crimea pul par seemit car traffic bahaal",
-      "id": "world-20261225-1422-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Caucasian Knot",
-        "RBC-Ukraine"
-      ],
-      "published_ist": "2026-12-25T13:34:13+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/limited-traffic-resumes-crimea-bridge-russia-says-2026-12-25/"
     }
   ],
-  "updated_ist": "2026-12-26T07:23:22+05:30"
+  "updated_ist": "2026-12-26T08:23:36+05:30"
 }
