@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 287,
+   "video_hi": "51AycP6Nu-g",
+   "video_hinglish": "51AycP6Nu-g",
+   "capsules": [
+    {
+     "id": "ca-ep287-s1",
+     "headline_hi": "RBI: bank risk kaam bahar nahi",
+     "headline_hinglish": "RBI: bank risk kaam bahar nahi",
+     "detail_hi": "Risk, compliance aur audit outsourcing par rok lagegi.",
+     "detail_hinglish": "Risk, compliance aur audit outsourcing par rok lagegi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep287-s2",
+     "headline_hi": "Core industries growth 4.5% par giri",
+     "headline_hinglish": "Core industries growth 4.5% par giri",
+     "detail_hi": "November mein chhah mahine ka sabse kam star raha.",
+     "detail_hinglish": "November mein chhah mahine ka sabse kam star raha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep287-s3",
+     "headline_hi": "Vanya takraav ke 10 hotspot chune",
+     "headline_hinglish": "Vanya takraav ke 10 hotspot chune",
+     "detail_hi": "Paanch prajatiyon par khaas dhyaan diya jayega.",
+     "detail_hinglish": "Paanch prajatiyon par khaas dhyaan diya jayega.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep287-s4",
+     "headline_hi": "Khelo India mein Maharashtra sabse aage",
+     "headline_hinglish": "Khelo India mein Maharashtra sabse aage",
+     "detail_hi": "Kul 143 medal ke saath pehla sthan mila.",
+     "detail_hinglish": "Kul 143 medal ke saath pehla sthan mila.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep287-s5",
+     "headline_hi": "Shreyanka ne ek over mein 31 run",
+     "headline_hinglish": "Shreyanka ne ek over mein 31 run",
+     "detail_hi": "Mahila List A cricket mein naya record bana.",
+     "detail_hinglish": "Mahila List A cricket mein naya record bana.",
+     "category_hi": "Cricket",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep287-mcq",
+    "q_hi": "Khelo India Youth Games mein Maharashtra ne kul kitne medal jeete?",
+    "q_hinglish": "Khelo India Youth Games mein Maharashtra ne kul kitne medal jeete?",
+    "options_hi": [
+     "120",
+     "135",
+     "150",
+     "143"
+    ],
+    "options_hinglish": [
+     "120",
+     "135",
+     "150",
+     "143"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
