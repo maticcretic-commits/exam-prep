@@ -2,6 +2,24 @@
   "items": [
     {
       "category": "World",
+      "detail": "Kataib Hezbollah ne shaam 6 baje se dootavaas se 250 metre door rehne ko kaha; Iraq ne Baghdad mein suraksha bal tainaat kiye.",
+      "exam_angle": "Iraq; Kataib Hezbollah; Baghdad; US Embassy.",
+      "genuineness": "verified",
+      "headline": "Baghdad US dootavaas paas rehne par chetaavni",
+      "id": "world-20261226-1822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "Rudaw"
+      ],
+      "published_ist": "2026-12-26T18:08:46+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+    },
+    {
+      "category": "World",
       "detail": "Hasina ne kaha woh Somvaar 28 December subah Benapole seema se lautengi; Dhaka ne maut ki saza par amal ki chetaavni di hai.",
       "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; Benapole.",
       "genuineness": "verified",
@@ -141,6 +159,24 @@
       "published_ist": "2026-12-26T11:44:48+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26/"
+    },
+    {
+      "category": "World",
+      "detail": "Christmas Eve par nidhan hua; unka 2018 ka 19.69 second 200m rashtriya record abhi bhi kayam hai.",
+      "exam_angle": "Clarence Munyai; South Africa; 200m record 19.69 second.",
+      "genuineness": "verified",
+      "headline": "South Africa sprinter Munyai ka nidhan, 28",
+      "id": "world-20261226-1822-02",
+      "image": "../images/world/world-20261226-1822-02.jpg",
+      "image_credit": "Al Jazeera",
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "IOL"
+      ],
+      "published_ist": "2026-12-26T11:17:52+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead"
     },
     {
       "category": "World",
@@ -391,41 +427,7 @@
       "published_ist": "2026-12-26T07:04:00+05:30",
       "source": "MercoPress",
       "source_url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25"
-    },
-    {
-      "category": "World",
-      "detail": "Samjiyon mein China seema ke paas naye resort ka udghaatan Thursday hua; Kim ke saath patni Ri Sol-ju aur beti Ju-ae bhi theen.",
-      "exam_angle": "North Korea; Samjiyon; Mount Paektu; KCNA.",
-      "genuineness": "corroborated",
-      "headline": "Kim Jong-un ne ski resort khola",
-      "id": "world-20261226-0722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Yonhap",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-26T06:59:02+05:30",
-      "source": "The Korea Times",
-      "source_url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
-    },
-    {
-      "category": "World",
-      "detail": "Indhan utaar rahe jahaaz par hawai hamle mein Houthi media ke anusaar 10 ghayal hue; Saudi gathbandhan ne 3 taskari jahaazon par karwai kahi.",
-      "exam_angle": "Yemen; Houthi; Saudi gathbandhan; Ras Isa; Laal Saagar.",
-      "genuineness": "corroborated",
-      "headline": "Yemen Ras Isa bandargaah par hamla: 2 mare",
-      "id": "world-20261226-1122-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-26T06:05:10+05:30",
-      "source": "Deccan Herald",
-      "source_url": "https://www.deccanherald.com/world/west-asia/airstrike-hits-fuel-vessel-at-yemens-ras-isa-port-military-sources-say-4267954"
     }
   ],
-  "updated_ist": "2026-12-26T17:23:56+05:30"
+  "updated_ist": "2026-12-26T18:23:35+05:30"
 }
