@@ -19,6 +19,24 @@
     },
     {
       "category": "World",
+      "detail": "Christchurch paas West Melton mein 2,900 hectare aag 70% kabu mein hai; Christmas par 600 se zyada log nikale gaye the.",
+      "exam_angle": "New Zealand; Canterbury; Christchurch; jangal aag.",
+      "genuineness": "verified",
+      "headline": "New Zealand jangal aag: 16 ghar jale",
+      "id": "world-20261226-1122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "The Press",
+        "Fire and Emergency New Zealand"
+      ],
+      "published_ist": "2026-12-26T09:49:01+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
+    },
+    {
+      "category": "World",
       "detail": "Dakshin Brazil ke Porto Belo mein Shukravaar raat vriddhaashram mein aag lagi; 13 mare, 7 ghayal bachaaye gaye, kaaran ki jaanch hogi.",
       "exam_angle": "Brazil; Santa Catarina; Porto Belo.",
       "genuineness": "verified",
@@ -88,6 +106,25 @@
     },
     {
       "category": "World",
+      "detail": "Stubb ne kaha giraaya gaya vastav sambhavtah visphotak wala Russian Kh-101 cruise missile tha; Shukravaar Porvoo paas naye ullanghan ki jaanch shuru hui.",
+      "exam_angle": "Finland; Russia; Kh-101; NATO; hawai seema.",
+      "genuineness": "verified",
+      "headline": "Finland: phir Russian hawai ullanghan ka shak",
+      "id": "world-20261226-1122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Hindu",
+        "Channel NewsAsia",
+        "Al Jazeera",
+        "AFP"
+      ],
+      "published_ist": "2026-12-26T07:09:27+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece"
+    },
+    {
+      "category": "World",
       "detail": "Samjiyon mein China seema ke paas naye resort ka udghaatan Thursday hua; Kim ke saath patni Ri Sol-ju aur beti Ju-ae bhi theen.",
       "exam_angle": "North Korea; Samjiyon; Mount Paektu; KCNA.",
       "genuineness": "corroborated",
@@ -102,6 +139,23 @@
       "published_ist": "2026-12-26T06:59:02+05:30",
       "source": "The Korea Times",
       "source_url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
+    },
+    {
+      "category": "World",
+      "detail": "Indhan utaar rahe jahaaz par hawai hamle mein Houthi media ke anusaar 10 ghayal hue; Saudi gathbandhan ne 3 taskari jahaazon par karwai kahi.",
+      "exam_angle": "Yemen; Houthi; Saudi gathbandhan; Ras Isa; Laal Saagar.",
+      "genuineness": "corroborated",
+      "headline": "Yemen Ras Isa bandargaah par hamla: 2 mare",
+      "id": "world-20261226-1122-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-26T06:05:10+05:30",
+      "source": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/world/west-asia/airstrike-hits-fuel-vessel-at-yemens-ras-isa-port-military-sources-say-4267954"
     },
     {
       "category": "World",
@@ -368,59 +422,7 @@
       "published_ist": "2026-12-25T19:13:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/business/energy/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply-2026-12-25/"
-    },
-    {
-      "category": "World",
-      "detail": "UKMTO ne kaha Al Jubail se 66 nautical mile uttar-purab ek tanker ko agyaat projectile laga; aag bujha di gayi aur saara crew surakshit hai.",
-      "exam_angle": "Saudi Arabia; Al Jubail; UKMTO; samudri suraksha.",
-      "genuineness": "corroborated",
-      "headline": "Saudi paas tanker par hamla, aag bujhi",
-      "id": "world-20261226-0622-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "UKMTO"
-      ],
-      "published_ist": "2026-12-25T18:00:00+05:30",
-      "source": "The Hans India",
-      "source_url": "https://www.thehansindia.com/news/international/tanker-hit-by-unknown-projectile-off-saudi-arabias-al-jubail-crew-safe-ukmto-1155932"
-    },
-    {
-      "category": "World",
-      "detail": "Cyber hamle mein kareeb 3 lakh logon ka data, 9,000 My Number ID aur 11,000 bank khaata number ujagar ho sakte hain.",
-      "exam_angle": "Japan; Mynaportal; My Number; cyber suraksha.",
-      "genuineness": "corroborated",
-      "headline": "Japan Mynaportal: 3 lakh data leak",
-      "id": "world-20261226-1022-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Japan Times",
-        "Reuters"
-      ],
-      "published_ist": "2026-12-25T17:59:00+05:30",
-      "source": "Channel NewsAsia",
-      "source_url": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026"
-    },
-    {
-      "category": "World",
-      "detail": "Tehran ne kaha yeh kadam Australia ke IRGC ko aatanki soochi mein daalne ke jawaab mein 2019 ke kanoon ke tahat hai.",
-      "exam_angle": "Iran; Australia; IRGC; Royal Australian Navy.",
-      "genuineness": "verified",
-      "headline": "Iran: Australian Navy aatanki sangathan ghoshit",
-      "id": "world-20261226-0722-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "IRNA",
-        "Xinhua",
-        "The Times of Israel"
-      ],
-      "published_ist": "2026-12-25T17:48:35+05:30",
-      "source": "IRNA",
-      "source_url": "https://en.irna.ir/news/86358764/Iran-lists-Australian-Navy-as-terrorist-organization"
     }
   ],
-  "updated_ist": "2026-12-26T10:24:17+05:30"
+  "updated_ist": "2026-12-26T11:31:38+05:30"
 }
