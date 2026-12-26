@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-27",
+ "date_hi": "27 December 2026",
+ "date_en": "27 December 2026",
+ "episodes": [
+  {
+   "episode": 288,
+   "video_hi": "7ntCSgvfuB0",
+   "video_hinglish": "7ntCSgvfuB0",
+   "capsules": [
+    {
+     "id": "ca-ep288-s1",
+     "headline_hi": "Mehngai 6.17% par, RBI pareshan",
+     "headline_hinglish": "Mehngai 6.17% par, RBI pareshan",
+     "detail_hi": "Khana mehnga hai, aapke kharche par seedha asar padega.",
+     "detail_hinglish": "Khana mehnga hai, aapke kharche par seedha asar padega.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep288-s2",
+     "headline_hi": "PSU bank FDI 49% ka prastaav",
+     "headline_hinglish": "PSU bank FDI 49% ka prastaav",
+     "detail_hi": "Bill Standing Committee ke paas jaanch ke liye gaya.",
+     "detail_hinglish": "Bill Standing Committee ke paas jaanch ke liye gaya.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep288-s3",
+     "headline_hi": "Bihar ki 7 gufaayein UNESCO list mein",
+     "headline_hinglish": "Bihar ki 7 gufaayein UNESCO list mein",
+     "detail_hi": "Barabar-Nagarjuni se tentative list 82 site ki hui.",
+     "detail_hinglish": "Barabar-Nagarjuni se tentative list 82 site ki hui.",
+     "category_hi": "Heritage",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep288-s4",
+     "headline_hi": "22 bacchon ko Rashtriya Bal Puraskar",
+     "headline_hinglish": "22 bacchon ko Rashtriya Bal Puraskar",
+     "detail_hi": "Rashtrapati Murmu ne Vigyan Bhawan mein samman diya.",
+     "detail_hinglish": "Rashtrapati Murmu ne Vigyan Bhawan mein samman diya.",
+     "category_hi": "Awards",
+     "category_en": "Awards"
+    },
+    {
+     "id": "ca-ep288-s5",
+     "headline_hi": "Azim Premji ko Indira Gandhi Peace Prize",
+     "headline_hinglish": "Azim Premji ko Indira Gandhi Peace Prize",
+     "detail_hi": "Shiksha aur samaj seva ke liye ek crore ka puraskar.",
+     "detail_hinglish": "Shiksha aur samaj seva ke liye ek crore ka puraskar.",
+     "category_hi": "Awards",
+     "category_en": "Awards"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep288-mcq",
+    "q_hi": "PSU bankon mein FDI limit kitni karne ka prastaav hai?",
+    "q_hinglish": "PSU bankon mein FDI limit kitni karne ka prastaav hai?",
+    "options_hi": [
+     "20%",
+     "49%",
+     "74%",
+     "100%"
+    ],
+    "options_hinglish": [
+     "20%",
+     "49%",
+     "74%",
+     "100%"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
