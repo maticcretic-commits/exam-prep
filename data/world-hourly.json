@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Samjiyon mein China seema ke paas naye resort ka udghaatan Thursday hua; Kim ke saath patni Ri Sol-ju aur beti Ju-ae bhi theen.",
+      "exam_angle": "North Korea; Samjiyon; Mount Paektu; KCNA.",
+      "genuineness": "corroborated",
+      "headline": "Kim Jong-un ne ski resort khola",
+      "id": "world-20261226-0722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Yonhap",
+        "Reuters"
+      ],
+      "published_ist": "2026-12-26T06:59:02+05:30",
+      "source": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261226/n-korean-leader-attends-opening-ceremony-of-new-ski-resort"
+    },
+    {
+      "category": "World",
       "detail": "Iraq ke Kataeb Hezbollah ne kaha usne Thursday ko Kuwait mein US base ko nishana banaya; Kuwait ne kaha drone Iraq se aaye the.",
       "exam_angle": "Iraq; Kuwait; Kataeb Hezbollah; Paschim Asia.",
       "genuineness": "verified",
@@ -54,6 +71,23 @@
       "published_ist": "2026-12-26T03:51:48+05:30",
       "source": "The Kyiv Independent",
       "source_url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+      "category": "World",
+      "detail": "Palestine videsh mantralaya ne kaha 1990 ke Argentina dhamakon se Palestiniyon ko jodna nyaayik jaanch ke nishkarshon ke khilaaf hai.",
+      "exam_angle": "Palestine; Argentina; Javier Milei; AMIA dhamaka.",
+      "genuineness": "corroborated",
+      "headline": "Palestine ne Milei ke aarop thukraye",
+      "id": "world-20261226-0722-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "WAFA",
+        "Anadolu Agency"
+      ],
+      "published_ist": "2026-12-26T01:25:00+05:30",
+      "source": "News.az",
+      "source_url": "https://news.az/news/palestinians-urge-argentinas-milei-to-withdraw-bombing-allegations"
     },
     {
       "category": "World",
@@ -178,6 +212,24 @@
       "published_ist": "2026-12-25T18:00:00+05:30",
       "source": "The Hans India",
       "source_url": "https://www.thehansindia.com/news/international/tanker-hit-by-unknown-projectile-off-saudi-arabias-al-jubail-crew-safe-ukmto-1155932"
+    },
+    {
+      "category": "World",
+      "detail": "Tehran ne kaha yeh kadam Australia ke IRGC ko aatanki soochi mein daalne ke jawaab mein 2019 ke kanoon ke tahat hai.",
+      "exam_angle": "Iran; Australia; IRGC; Royal Australian Navy.",
+      "genuineness": "verified",
+      "headline": "Iran: Australian Navy aatanki sangathan ghoshit",
+      "id": "world-20261226-0722-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "IRNA",
+        "Xinhua",
+        "The Times of Israel"
+      ],
+      "published_ist": "2026-12-25T17:48:35+05:30",
+      "source": "IRNA",
+      "source_url": "https://en.irna.ir/news/86358764/Iran-lists-Australian-Navy-as-terrorist-organization"
     },
     {
       "category": "World",
@@ -368,60 +420,7 @@
       "published_ist": "2026-12-25T13:34:13+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/europe/limited-traffic-resumes-crimea-bridge-russia-says-2026-12-25/"
-    },
-    {
-      "category": "World",
-      "detail": "Saudi-netritva gathbandhan ke pravakta Turki al-Malki ne kaha havaai raksha ne drone roka aur nasht kar diya.",
-      "exam_angle": "Saudi Arabia; Houthi; Riyadh; Yemen.",
-      "genuineness": "verified",
-      "headline": "Saudi ne Riyadh taraf Houthi drone giraya",
-      "id": "world-20261225-1422-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Arabiya",
-        "Al Jazeera",
-        "The Peninsula Qatar"
-      ],
-      "published_ist": "2026-12-25T13:30:00+05:30",
-      "source": "Al Arabiya",
-      "source_url": "https://english.alarabiya.net/News/middle-east/2026/12/25/saudi-air-defenses-intercept-houthi-drone-as-coalition-releases-taiz-strike-footage"
-    },
-    {
-      "category": "World",
-      "detail": "Haaretz ke hisaab se Eisenkot sarkaar ke khilaf virodhon mein ab tak 190 log giraftaar hue, jinmein 99 nabalig hain.",
-      "exam_angle": "Israel; Gadi Eisenkot; Knesset.",
-      "genuineness": "corroborated",
-      "headline": "Israel virodh: kul 190 giraftaar, 99 nabalig",
-      "id": "world-20261225-1522-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Anadolu Agency",
-        "Haaretz"
-      ],
-      "published_ist": "2026-12-25T13:18:00+05:30",
-      "source": "Times Now",
-      "source_url": "https://www.timesnownews.com/world/middle-east/190-arrested-in-anti-eisenkot-protests-across-israel-amid-attacks-on-police-and-journalists-watch-article-156724369"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ke 100% anthracite tariff 11 January 2027 se lagu honge; EU-Japan jaise saathiyon par 15% aur UK par 10% seema hai.",
-      "exam_angle": "America; Section 232; anthracite coal.",
-      "genuineness": "verified",
-      "headline": "America: anthracite koyla par 100% tariff",
-      "id": "world-20261225-2122-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Business Today",
-        "Fox Business",
-        "The Hindu BusinessLine"
-      ],
-      "published_ist": "2026-12-25T13:12:46+05:30",
-      "source": "Business Today",
-      "source_url": "https://www.businesstoday.in/amp/world/story/trump-just-hit-anthracite-coal-imports-with-a-massive-100-tariff-who-gets-exempted-575668-2026-12-25"
     }
   ],
-  "updated_ist": "2026-12-26T06:23:54+05:30"
+  "updated_ist": "2026-12-26T07:23:22+05:30"
 }
