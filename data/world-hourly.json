@@ -2,6 +2,41 @@
   "items": [
     {
       "category": "World",
+      "detail": "Ethiopia ke videsh mantralaya ne RSF hamlo ke aarop thukraye aur Sudan seema par turant yuddhviraam ki maang ki.",
+      "exam_angle": "Ethiopia; Sudan; RSF; SAF.",
+      "genuineness": "corroborated",
+      "headline": "Ethiopia: Sudan hamle humse nahi hue",
+      "id": "world-20261226-1422-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Addis Standard"
+      ],
+      "published_ist": "2026-12-26T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/"
+    },
+    {
+      "category": "World",
+      "detail": "Board of Peace ne Istanbul mein Jared Kushner aur Khalil al-Hayya ki mulaqaat ki report ko bilkul jhootha bataya.",
+      "exam_angle": "Gaza; Hamas; Board of Peace; Jared Kushner.",
+      "genuineness": "verified",
+      "headline": "Kushner-Hamas mulaqaat ki khabar jhoothi",
+      "id": "world-20261226-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Times of Israel",
+        "The Jerusalem Post",
+        "Ynet News"
+      ],
+      "published_ist": "2026-12-26T07:17:39+05:30",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/completely-untrue-board-of-peace-denies-reported-meeting-between-kushner-and-hamas-chief-in-istanbul/"
+    },
+    {
+      "category": "World",
       "detail": "Indonesia ke Raksha Mantralaya ne kaha Turkey se S-400 khareed ka koi samjhauta ya faisla nahi hai aur koi transfer nahi ho raha.",
       "exam_angle": "Indonesia; Turkey; S-400; Russia; F-35.",
       "genuineness": "corroborated",
@@ -373,23 +408,6 @@
     },
     {
       "category": "World",
-      "detail": "Uttari Ecuador ke Esmeraldas praant mein bhaari baarish se bhooskhalan hue; mantri Roberto Luque ne 17 mauton ki jaankari di.",
-      "exam_angle": "Ecuador; El Nino; Esmeraldas; bhooskhalan.",
-      "genuineness": "corroborated",
-      "headline": "Ecuador bhooskhalan mein 17 mare",
-      "id": "world-20261226-0822-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Ecuador Infrastructure Minister"
-      ],
-      "published_ist": "2026-12-26T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
-    },
-    {
-      "category": "World",
       "detail": "San Gaban ke mayor ne kaha Puno mein 21 December ke bhooskhalan mein mare logon ki sankhya 73 ho gayi, kareeb 60 ab bhi laapata hain.",
       "exam_angle": "Peru; El Nino; Puno; bhooskhalan.",
       "genuineness": "verified",
@@ -405,25 +423,7 @@
       "published_ist": "2026-12-26T00:00:00+05:30",
       "source": "The Straits Times",
       "source_url": "https://WWW.STRAITSTIMES.COM/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing"
-    },
-    {
-      "category": "World",
-      "detail": "DR Congo ki rajdhani Kinshasa mein chaar din ki baarish-baadh se 115 mare, 12 laapata hain; 5,600 se zyada parivaar prabhaavit hue.",
-      "exam_angle": "DR Congo; Kinshasa; El Nino; baadh.",
-      "genuineness": "verified",
-      "headline": "Kinshasa baadh mein 115 mare",
-      "id": "world-20261226-0922-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AP",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-25T22:05:58+05:30",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/liveblog_entry/torrential-rain-in-democratic-republic-of-congo-kills-115-people-in-capital-kinshasa-officials-say/"
     }
   ],
-  "updated_ist": "2026-12-26T13:31:10+05:30"
+  "updated_ist": "2026-12-26T14:27:15+05:30"
 }
