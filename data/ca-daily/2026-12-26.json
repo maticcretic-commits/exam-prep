@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 286,
+   "video_hi": "92W7Ies6fDQ",
+   "video_hinglish": "92W7Ies6fDQ",
+   "capsules": [
+    {
+     "id": "ca-ep286-s1",
+     "headline_hi": "Model BIT 4.0 ko Cabinet manzoori",
+     "headline_hinglish": "Model BIT 4.0 ko Cabinet manzoori",
+     "detail_hi": "Videshi nivesh ke liye naya treaty framework aaya.",
+     "detail_hinglish": "Videshi nivesh ke liye naya treaty framework aaya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep286-s2",
+     "headline_hi": "Chief Secretaries ka chhatha sammelan shuru",
+     "headline_hinglish": "Chief Secretaries ka chhatha sammelan shuru",
+     "detail_hi": "PM Modi Delhi mein do din ke sammelan ki adhyakshta karenge.",
+     "detail_hinglish": "PM Modi Delhi mein do din ke sammelan ki adhyakshta karenge.",
+     "category_hi": "National",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep286-s3",
+     "headline_hi": "DRDO underwater drone ka deep trial",
+     "headline_hinglish": "DRDO underwater drone ka deep trial",
+     "detail_hi": "HEAUV ne Arab Sagar mein teen din trial poora kiya.",
+     "detail_hinglish": "HEAUV ne Arab Sagar mein teen din trial poora kiya.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep286-s4",
+     "headline_hi": "Seafood export record 73,890 crore",
+     "headline_hinglish": "Seafood export record 73,890 crore",
+     "detail_hi": "Vitt varsh mein export 18.4% badha.",
+     "detail_hinglish": "Vitt varsh mein export 18.4% badha.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep286-s5",
+     "headline_hi": "One Pensioner One Portal launch",
+     "headline_hinglish": "One Pensioner One Portal launch",
+     "detail_hi": "83 crore ki yojana se pension seva ek jagah milegi.",
+     "detail_hinglish": "83 crore ki yojana se pension seva ek jagah milegi.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep286-mcq",
+    "q_hi": "Model BIT ka purana framework kis saal manzoor hua tha?",
+    "q_hinglish": "Model BIT ka purana framework kis saal manzoor hua tha?",
+    "options_hi": [
+     "2010",
+     "2015",
+     "2020",
+     "2024"
+    ],
+    "options_hinglish": [
+     "2010",
+     "2015",
+     "2020",
+     "2024"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
