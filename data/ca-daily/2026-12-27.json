@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 290,
+   "video_hi": "2wVfhhjlLQo",
+   "video_hinglish": "2wVfhhjlLQo",
+   "capsules": [
+    {
+     "id": "ca-ep290-s1",
+     "headline_hi": "Mann Ki Baat mein 8% growth",
+     "headline_hinglish": "Mann Ki Baat mein 8% growth",
+     "detail_hi": "2026 mein economy lagbhag 8% badhi, kheti 4.5%.",
+     "detail_hinglish": "2026 mein economy lagbhag 8% badhi, kheti 4.5%.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep290-s2",
+     "headline_hi": "22 bachchon ko Bal Puraskar",
+     "headline_hinglish": "22 bachchon ko Bal Puraskar",
+     "detail_hi": "Rashtrapati Murmu ne Veer Baal Diwas par samman diya.",
+     "detail_hinglish": "Rashtrapati Murmu ne Veer Baal Diwas par samman diya.",
+     "category_hi": "Awards",
+     "category_en": "Awards"
+    },
+    {
+     "id": "ca-ep290-s3",
+     "headline_hi": "Tourism rank mein India 31st",
+     "headline_hinglish": "Tourism rank mein India 31st",
+     "detail_hi": "9 sthan upar, South Asia mein sabse aage.",
+     "detail_hinglish": "9 sthan upar, South Asia mein sabse aage.",
+     "category_hi": "Tourism",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep290-s4",
+     "headline_hi": "Rail haadse 88% kam hue",
+     "headline_hinglish": "Rail haadse 88% kam hue",
+     "detail_hi": "135 se ghatkar 16, Kavach se suraksha badhi.",
+     "detail_hinglish": "135 se ghatkar 16, Kavach se suraksha badhi.",
+     "category_hi": "Transport",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep290-s5",
+     "headline_hi": "Mahila kaamkaaj 41.7% tak badha",
+     "headline_hinglish": "Mahila kaamkaaj 41.7% tak badha",
+     "detail_hi": "33 crore Jan Dhan khaate mahilaon ke naam.",
+     "detail_hinglish": "33 crore Jan Dhan khaate mahilaon ke naam.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep290-mcq",
+    "q_hi": "Travel and Tourism Development Index 2026 mein India ki rank kya hai?",
+    "q_hinglish": "Travel and Tourism Development Index 2026 mein India ki rank kya hai?",
+    "options_hi": [
+     "40th",
+     "31st",
+     "22nd",
+     "35th"
+    ],
+    "options_hinglish": [
+     "40th",
+     "31st",
+     "22nd",
+     "35th"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
