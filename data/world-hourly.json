@@ -2,6 +2,25 @@
   "items": [
     {
       "category": "World",
+      "detail": "Aath saal baad Amir Yaron March 2027 tak pad par reh sakte hain, taaki sarkaar uttaradhikari chun sake; karyakaal December 2028 tak tha.",
+      "exam_angle": "Israel; Bank of Israel; Amir Yaron; kendriya bank swatantrata.",
+      "genuineness": "verified",
+      "headline": "Israel kendriya bank pramukh ne isteefa diya",
+      "id": "world-20261227-1922-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Globes",
+        "The Jerusalem Post",
+        "Ynet News",
+        "Reuters"
+      ],
+      "published_ist": "2026-12-27T19:05:00+05:30",
+      "source": "Globes",
+      "source_url": "https://en.globes.co.il/en/article-bank-of-israel-governor-amir-yaron-unexpectedly-resigns-1001569092"
+    },
+    {
+      "category": "World",
       "detail": "Saad Oraibi navy aur Mohammed Rashid air defence sambhalenge; niyukti sabse oonche suraksha alert ke ek din baad hui.",
       "exam_angle": "Iraq; Baghdad; Kataib Hezbollah; Ali al-Zaidi.",
       "genuineness": "verified",
@@ -55,6 +74,95 @@
     },
     {
       "category": "World",
+      "detail": "Quneitra mein al-Asbah station bandh ho gaya; lagbhag 15,000 logon ki paani supply aur teen ilaakon ki bijli prabhavit hui, Syria urja mantralaya ne kaha.",
+      "exam_angle": "Syria; Israel; Quneitra; Golan Heights.",
+      "genuineness": "corroborated",
+      "headline": "Syria paani station par Israeli golabari",
+      "id": "world-20261227-1522-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "TRT World"
+      ],
+      "published_ist": "2026-12-27T15:15:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-shelling-damages-water-pumping-station-southern-syria-2026-12-27/"
+    },
+    {
+      "category": "World",
+      "detail": "Parmaanu pramukh Mohammad Eslami ne kaha gati ya paimaana kam nahi hua; IAEA nirikshan ke liye pehle protocol aur suraksha guarantee chahiye.",
+      "exam_angle": "Iran; AEOI; Mohammad Eslami; IAEA; NPT.",
+      "genuineness": "verified",
+      "headline": "Iran: parmaanu kaam pehle se mazboot",
+      "id": "world-20261227-1922-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Al Jazeera",
+        "The Jerusalem Post"
+      ],
+      "published_ist": "2026-12-27T15:12:00+05:30",
+      "source": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/world/middle-east/stronger-than-before-iran-vows-to-press-ahead-with-nuclear-activities-despite-us-warning/articleshow/137078998.cms"
+    },
+    {
+      "category": "World",
+      "detail": "Nabi Chit mein ek building par do hamle hue aur Shaara Heights par 17 se zyada hamle hue; pehle 300 metre door hatne ki chetaavni di gayi thi.",
+      "exam_angle": "Lebanon; Bekaa Valley; Hezbollah; Israel.",
+      "genuineness": "corroborated",
+      "headline": "Bekaa Valley mein Israel ke hawai hamle",
+      "id": "world-20261227-1522-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post"
+      ],
+      "published_ist": "2026-12-27T14:57:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+    },
+    {
+      "category": "World",
+      "detail": "CM Suvendu Adhikari ne kaha Paschim Bengal police seema ke zero point tak suraksha degi; Petrapole par suraksha badha di gayi hai.",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Petrapole-Benapole; Awami League.",
+      "genuineness": "verified",
+      "headline": "Hasina ko seema tak suraksha milegi",
+      "id": "world-20261227-1922-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Hindu",
+        "Reuters",
+        "Outlook India",
+        "ABP Live"
+      ],
+      "published_ist": "2026-12-27T14:22:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-to-provide-security-to-sheikh-hasina-till-border-says-cm-adhikari/article71861582.ece"
+    },
+    {
+      "category": "World",
+      "detail": "Sarkari aankdon ke mutaabiq aath pranton mein 14,001 pusht mamle ho gaye hain.",
+      "exam_angle": "DR Congo; Ebola; Bundibugyo; WHO.",
+      "genuineness": "verified",
+      "headline": "Congo Ebola mautein 7,066 tak pahunchi",
+      "id": "world-20261227-1422-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-27T14:06:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/"
+    },
+    {
+      "category": "World",
       "detail": "IOM ke mutaabiq Gallabat se shukravaar ko hi lagbhag 4,975 log bhaage; sena-RSF ladai ke baad seema crossing bandh hai.",
       "exam_angle": "Sudan; Ethiopia; RSF; Gallabat; Gadarif.",
       "genuineness": "verified",
@@ -87,111 +195,6 @@
       "published_ist": "2026-12-27T13:42:16+05:30",
       "source": "The Santiago Post",
       "source_url": "https://www.thesantiagopost.com/2026/12/27/paraguay-ordena-evacuar-alberdi-7500-habitantes-crecida-record-rio-paraguay-28-muertos-50000-evacuados/?lang=en"
-    },
-    {
-      "category": "World",
-      "detail": "Yaounde ke Ngoa-Ekelle military stadium mein Tiakola concert se pehle bheed dabne se nau yuva mahilaon ke shav hospital pahunche, CRTV ne kaha.",
-      "exam_angle": "Cameroon; Yaounde; crowd crush; Tiakola.",
-      "genuineness": "verified",
-      "headline": "Cameroon concert bheed mein nau mahilayein mari",
-      "id": "world-20261227-1722-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "Reuters",
-        "CRTV"
-      ],
-      "published_ist": "2026-12-27T09:48:31+05:30",
-      "source": "Khaleej Times",
-      "source_url": "https://www.khaleejtimes.com/world/deaths-crowd-crush-french-rapper-show-cameroon"
-    },
-    {
-      "category": "World",
-      "detail": "Rashtrapati Muizzu ne 21 December ko immigration kanoon manzoor kiya; rok gazette ke teen mahine baad laagu hogi aur dual nationals par bhi hogi.",
-      "exam_angle": "Maldives; Israel; Mohamed Muizzu; immigration law.",
-      "genuineness": "verified",
-      "headline": "Maldives mein Israeli passport par sthaayi rok",
-      "id": "world-20261227-1722-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Times Now",
-        "WION",
-        "OneOnline"
-      ],
-      "published_ist": "2026-12-26T23:47:00+05:30",
-      "source": "Times Now",
-      "source_url": "https://www.timesnownews.com/world/maldives-permanently-bans-israeli-passport-holders-from-entering-country-article-156728466/amp"
-    },
-    {
-      "category": "World",
-      "detail": "Commerce ministry ne kaha final nishkarsh tayyar hain aur sahi samay par jaari honge; America ke saath trade truce 10 July tak badha hai.",
-      "exam_angle": "China; America; trade barrier; Section 301; tariff.",
-      "genuineness": "corroborated",
-      "headline": "China ne America trade jaanch poori ki",
-      "id": "world-20261227-1622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Lianhe Zaobao"
-      ],
-      "published_ist": "2026-12-27T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/"
-    },
-    {
-      "category": "World",
-      "detail": "Quneitra mein al-Asbah station bandh ho gaya; lagbhag 15,000 logon ki paani supply aur teen ilaakon ki bijli prabhavit hui, Syria urja mantralaya ne kaha.",
-      "exam_angle": "Syria; Israel; Quneitra; Golan Heights.",
-      "genuineness": "corroborated",
-      "headline": "Syria paani station par Israeli golabari",
-      "id": "world-20261227-1522-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "TRT World"
-      ],
-      "published_ist": "2026-12-27T15:15:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israeli-shelling-damages-water-pumping-station-southern-syria-2026-12-27/"
-    },
-    {
-      "category": "World",
-      "detail": "Nabi Chit mein ek building par do hamle hue aur Shaara Heights par 17 se zyada hamle hue; pehle 300 metre door hatne ki chetaavni di gayi thi.",
-      "exam_angle": "Lebanon; Bekaa Valley; Hezbollah; Israel.",
-      "genuineness": "corroborated",
-      "headline": "Bekaa Valley mein Israel ke hawai hamle",
-      "id": "world-20261227-1522-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The Jerusalem Post"
-      ],
-      "published_ist": "2026-12-27T14:57:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
-    },
-    {
-      "category": "World",
-      "detail": "Sarkari aankdon ke mutaabiq aath pranton mein 14,001 pusht mamle ho gaye hain.",
-      "exam_angle": "DR Congo; Ebola; Bundibugyo; WHO.",
-      "genuineness": "verified",
-      "headline": "Congo Ebola mautein 7,066 tak pahunchi",
-      "id": "world-20261227-1422-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-27T14:06:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/"
     },
     {
       "category": "World",
@@ -371,6 +374,24 @@
     },
     {
       "category": "World",
+      "detail": "Yaounde ke Ngoa-Ekelle military stadium mein Tiakola concert se pehle bheed dabne se nau yuva mahilaon ke shav hospital pahunche, CRTV ne kaha.",
+      "exam_angle": "Cameroon; Yaounde; crowd crush; Tiakola.",
+      "genuineness": "verified",
+      "headline": "Cameroon concert bheed mein nau mahilayein mari",
+      "id": "world-20261227-1722-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "CRTV"
+      ],
+      "published_ist": "2026-12-27T09:48:31+05:30",
+      "source": "Khaleej Times",
+      "source_url": "https://www.khaleejtimes.com/world/deaths-crowd-crush-french-rapper-show-cameroon"
+    },
+    {
+      "category": "World",
       "detail": "Rashad al-Alimi ne kaha Taiz ki Houthi gherabandi khatm karna sarkaar ki sabse badi prathmikta hai.",
       "exam_angle": "Yemen; Taiz; Houthi; Rashad al-Alimi.",
       "genuineness": "verified",
@@ -404,25 +425,7 @@
       "published_ist": "2026-12-27T09:12:18+05:30",
       "source": "Business Standard",
       "source_url": "https://www.business-standard.com/world-news/china-s-industrial-profit-growth-slows-to-3-month-low-in-nov-on-weak-demand-126122700105_1.html"
-    },
-    {
-      "category": "World",
-      "detail": "Dhaka mein 24 ghante mein 406 giraftaar hue; aath jilon mein tod-phod aur sadak jaam report hue.",
-      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; Dhaka.",
-      "genuineness": "verified",
-      "headline": "Bangladesh mein Hasina wapsi se pehle 406 giraftaar",
-      "id": "world-20261227-0922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "ANI",
-        "Prothom Alo",
-        "The Hindu"
-      ],
-      "published_ist": "2026-12-27T08:30:05+05:30",
-      "source": "Asianet Newsable",
-      "source_url": "https://newsable.asianetnews.com/world/bangladesh-authorities-mobilize-against-awami-league-return-protests-articleshow-oz8gz4v"
     }
   ],
-  "updated_ist": "2026-12-27T18:23:06+05:30"
+  "updated_ist": "2026-12-27T19:25:11+05:30"
 }
