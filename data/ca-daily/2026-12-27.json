@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 289,
+   "video_hi": "TsLQA7Vqsn0",
+   "video_hinglish": "TsLQA7Vqsn0",
+   "capsules": [
+    {
+     "id": "ca-ep289-s1",
+     "headline_hi": "Chief Secretaries ki 6th conference Delhi mein",
+     "headline_hinglish": "Chief Secretaries ki 6th conference Delhi mein",
+     "detail_hi": "Theme hai Viksit Rajya for Viksit Bharat 2047.",
+     "detail_hinglish": "Theme hai Viksit Rajya for Viksit Bharat 2047.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep289-s2",
+     "headline_hi": "RBI ke naye payment niyam jaari",
+     "headline_hinglish": "RBI ke naye payment niyam jaari",
+     "detail_hi": "Offline payment ki limit 500 rupaye per transaction.",
+     "detail_hinglish": "Offline payment ki limit 500 rupaye per transaction.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep289-s3",
+     "headline_hi": "Shafali Verma ka 1000 run record",
+     "headline_hinglish": "Shafali Verma ka 1000 run record",
+     "detail_hi": "Ek saal mein 1000 T20I run banane wali pehli batter.",
+     "detail_hinglish": "Ek saal mein 1000 T20I run banane wali pehli batter.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep289-s4",
+     "headline_hi": "IPO se record 2.2 lakh crore",
+     "headline_hinglish": "IPO se record 2.2 lakh crore",
+     "detail_hi": "2026 mein IPO fundraising ka teesra record saal.",
+     "detail_hinglish": "2026 mein IPO fundraising ka teesra record saal.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep289-s5",
+     "headline_hi": "Himanta Sarma phir BAI president",
+     "headline_hinglish": "Himanta Sarma phir BAI president",
+     "detail_hi": "Teesri baar chune gaye, karyakaal 2030 tak.",
+     "detail_hinglish": "Teesri baar chune gaye, karyakaal 2030 tak.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep289-mcq",
+    "q_hi": "RBI ke naye niyam mein offline payment ki limit per transaction kitni hai?",
+    "q_hinglish": "RBI ke naye niyam mein offline payment ki limit per transaction kitni hai?",
+    "options_hi": [
+     "200 rupaye",
+     "1,000 rupaye",
+     "500 rupaye",
+     "2,000 rupaye"
+    ],
+    "options_hinglish": [
+     "200 rupaye",
+     "1,000 rupaye",
+     "500 rupaye",
+     "2,000 rupaye"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
