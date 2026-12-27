@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Vipaksh ke mutaabiq Fico Putin se milne Moscow gaye hain; Dennik N ne Somvaar baithak ki khabar di, Slovakia sarkaar ne tippani nahi ki.",
+      "exam_angle": "Slovakia; European Union; Russia-Ukraine yuddh.",
+      "genuineness": "corroborated",
+      "headline": "Slovakia PM Fico Moscow ravana hue",
+      "id": "world-20261227-2122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Dennik N"
+      ],
+      "published_ist": "2026-12-27T21:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/slovak-pm-fico-heads-moscow-talks-with-putin-opposition-leader-says-2026-12-27/"
+    },
+    {
+      "category": "World",
+      "detail": "Zelenskyy ke mutaabiq Bryansk ke Elektrodetal plant par FP-5, Neptune, Sapsan aur FP-7 missile se hamla hua; plant Iskander-Kinzhal ke hisse banata hai.",
+      "exam_angle": "Ukraine-Russia yuddh; Iskander; Kinzhal; ballistic missile.",
+      "genuineness": "verified",
+      "headline": "Ukraine ne pehli baar desi missile chalaye",
+      "id": "world-20261227-2122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Kyiv Post",
+        "Ukrinform",
+        "Ukrainska Pravda"
+      ],
+      "published_ist": "2026-12-27T20:40:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
+    },
+    {
+      "category": "World",
       "detail": "Aath saal baad Amir Yaron March 2027 tak pad par reh sakte hain, taaki sarkaar uttaradhikari chun sake; karyakaal December 2028 tak tha.",
       "exam_angle": "Israel; Bank of Israel; Amir Yaron; kendriya bank swatantrata.",
       "genuineness": "verified",
@@ -389,43 +425,7 @@
       "published_ist": "2026-12-27T09:58:00+05:30",
       "source": "Moneycontrol",
       "source_url": "https://www.moneycontrol.com/news/business/hackers-use-ai-to-target-over-50-payment-firms-in-china-one-loses-millions-of-yuan-14111807.html"
-    },
-    {
-      "category": "World",
-      "detail": "Rashad al-Alimi ne kaha Taiz ki Houthi gherabandi khatm karna sarkaar ki sabse badi prathmikta hai.",
-      "exam_angle": "Yemen; Taiz; Houthi; Rashad al-Alimi.",
-      "genuineness": "verified",
-      "headline": "Yemen sarkaar: Taiz gherabandi todna prathmikta",
-      "id": "world-20261227-1122-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Gulf News",
-        "Yemen Presidential Leadership Council"
-      ],
-      "published_ist": "2026-12-27T09:36:41+05:30",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2054117/yemens-government-vows-to-break-houthi-siege-of-taiz"
-    },
-    {
-      "category": "World",
-      "detail": "November mein industrial munafa 4.9% badha, October ke 20.1% se bahut kam; electronics sector ne kul growth ko sahara diya.",
-      "exam_angle": "China; National Bureau of Statistics; industrial profits; economy.",
-      "genuineness": "verified",
-      "headline": "China industrial munafa growth November mein dheema",
-      "id": "world-20261227-1122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Xinhua",
-        "Lianhe Zaobao"
-      ],
-      "published_ist": "2026-12-27T09:12:18+05:30",
-      "source": "Business Standard",
-      "source_url": "https://www.business-standard.com/world-news/china-s-industrial-profit-growth-slows-to-3-month-low-in-nov-on-weak-demand-126122700105_1.html"
     }
   ],
-  "updated_ist": "2026-12-27T20:23:04+05:30"
+  "updated_ist": "2026-12-27T21:23:16+05:30"
 }
