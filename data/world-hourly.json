@@ -2,6 +2,24 @@
   "items": [
     {
       "category": "World",
+      "detail": "Sarkari aankdon ke mutaabiq aath pranton mein 14,001 pusht mamle ho gaye hain.",
+      "exam_angle": "DR Congo; Ebola; Bundibugyo; WHO.",
+      "genuineness": "verified",
+      "headline": "Congo Ebola mautein 7,066 tak pahunchi",
+      "id": "world-20261227-1422-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "AFP",
+        "Associated Press"
+      ],
+      "published_ist": "2026-12-27T14:06:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/"
+    },
+    {
+      "category": "World",
       "detail": "Dolakha mein Simrik Air ka helicopter hydropower project ke liye saaman le ja raha tha; chaaron sawaar mare gaye.",
       "exam_angle": "Nepal; Dolakha; Simrik Air; hydropower.",
       "genuineness": "verified",
@@ -34,6 +52,24 @@
       "published_ist": "2026-12-27T12:59:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/"
+    },
+    {
+      "category": "World",
+      "detail": "AFP ke mutaabiq mare gaye logon mein ek baccha aur Hamas ke varishth adhikari Shakeeb Owewi bhi the.",
+      "exam_angle": "Gaza; Hamas; Israel; ceasefire.",
+      "genuineness": "verified",
+      "headline": "Gaza hamlo mein gyarah Filistin mare",
+      "id": "world-20261227-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "The Times of Israel"
+      ],
+      "published_ist": "2026-12-27T11:31:00+05:30",
+      "source": "Prothom Alo",
+      "source_url": "https://en.prothomalo.com/amp/story/international/zl5dtzf6cv"
     },
     {
       "category": "World",
@@ -388,43 +424,7 @@
       "published_ist": "2026-12-27T01:05:55+05:30",
       "source": "Arab News",
       "source_url": "https://www.arabnews.com/world/us-military-repositions-key-aircraft-near-cuba-afp-analysis-3017870"
-    },
-    {
-      "category": "World",
-      "detail": "Porto Belo mein Christmas Day lagi aag mein saat log bachaye gaye; kaaran ki jaanch jaari hai.",
-      "exam_angle": "Brazil; Santa Catarina; Porto Belo.",
-      "genuineness": "verified",
-      "headline": "Brazil vriddhaashram aag mein 14 mare",
-      "id": "world-20261227-1022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "CNN",
-        "Al Jazeera",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-27T01:00:00+05:30",
-      "source": "The New Indian Express",
-      "source_url": "https://www.newindianexpress.com/world/2026/Dec/27/fire-in-a-brazilian-retirement-home-kills-14-people-2"
-    },
-    {
-      "category": "World",
-      "detail": "Christmas yuddhviram khatm hone ke baad hue hamle mein ek vyakti mara aur 13 ghayal hue.",
-      "exam_angle": "Ukraine; Russia; North Korea; Kyiv.",
-      "genuineness": "verified",
-      "headline": "Kyiv par North Korea missile hamla: Zelenskyy",
-      "id": "world-20261227-0722-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "CNN",
-        "The Times"
-      ],
-      "published_ist": "2026-12-27T00:14:12+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
     }
   ],
-  "updated_ist": "2026-12-27T13:23:25+05:30"
+  "updated_ist": "2026-12-27T14:23:38+05:30"
 }
