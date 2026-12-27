@@ -2,6 +2,60 @@
   "items": [
     {
       "category": "World",
+      "detail": "Hezbollah ne kaha uske chief of staff Bilal Abu Issa Beirut ke dakshin Israeli hamle mein mare gaye.",
+      "exam_angle": "Hezbollah; Lebanon; Israel; Beirut.",
+      "genuineness": "verified",
+      "headline": "Hezbollah ne sainya pramukh ki maut pusht ki",
+      "id": "world-20261227-1122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-27T10:49:00+05:30",
+      "source": "Dunya News",
+      "source_url": "https://dunyanews.tv/amp/english/990416.php"
+    },
+    {
+      "category": "World",
+      "detail": "Rashad al-Alimi ne kaha Taiz ki Houthi gherabandi khatm karna sarkaar ki sabse badi prathmikta hai.",
+      "exam_angle": "Yemen; Taiz; Houthi; Rashad al-Alimi.",
+      "genuineness": "verified",
+      "headline": "Yemen sarkaar: Taiz gherabandi todna prathmikta",
+      "id": "world-20261227-1122-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "Gulf News",
+        "Yemen Presidential Leadership Council"
+      ],
+      "published_ist": "2026-12-27T09:36:41+05:30",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2054117/yemens-government-vows-to-break-houthi-siege-of-taiz"
+    },
+    {
+      "category": "World",
+      "detail": "November mein industrial munafa 4.9% badha, October ke 20.1% se bahut kam; electronics sector ne kul growth ko sahara diya.",
+      "exam_angle": "China; National Bureau of Statistics; industrial profits; economy.",
+      "genuineness": "verified",
+      "headline": "China industrial munafa growth November mein dheema",
+      "id": "world-20261227-1122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Xinhua",
+        "Lianhe Zaobao"
+      ],
+      "published_ist": "2026-12-27T09:12:18+05:30",
+      "source": "Business Standard",
+      "source_url": "https://www.business-standard.com/world-news/china-s-industrial-profit-growth-slows-to-3-month-low-in-nov-on-weak-demand-126122700105_1.html"
+    },
+    {
+      "category": "World",
       "detail": "Dhaka mein 24 ghante mein 406 giraftaar hue; aath jilon mein tod-phod aur sadak jaam report hue.",
       "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; Dhaka.",
       "genuineness": "verified",
@@ -370,60 +424,7 @@
       "published_ist": "2026-12-26T19:08:24+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/"
-    },
-    {
-      "category": "World",
-      "detail": "School mein sharan liye visthapit nagrik mare; Houthi aur Saudi-samarthit sarkaar ke beech ladai tez hui.",
-      "exam_angle": "Yemen; Taiz; Houthi.",
-      "genuineness": "corroborated",
-      "headline": "Yemen Taiz school hamle mein saat mare",
-      "id": "world-20261226-1922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Anadolu Agency"
-      ],
-      "published_ist": "2026-12-26T18:55:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
-    },
-    {
-      "category": "World",
-      "detail": "Governor House ke saalana Christmas karyakram mein bheed gate todkar ghusi; zyadatar mahilayein aur bachche mare.",
-      "exam_angle": "Nigeria; Bauchi; Christmas stampede.",
-      "genuineness": "verified",
-      "headline": "Nigeria Bauchi Christmas bheed mein 20 mare",
-      "id": "world-20261226-1922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Channels Television",
-        "Tribune Online"
-      ],
-      "published_ist": "2026-12-26T18:52:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/"
-    },
-    {
-      "category": "World",
-      "detail": "Kataib Hezbollah ne shaam 6 baje se dootavaas se 250 metre door rehne ko kaha; Iraq ne Baghdad mein suraksha bal tainaat kiye.",
-      "exam_angle": "Iraq; Kataib Hezbollah; Baghdad; US Embassy.",
-      "genuineness": "verified",
-      "headline": "Baghdad US dootavaas paas rehne par chetaavni",
-      "id": "world-20261226-1822-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Rudaw"
-      ],
-      "published_ist": "2026-12-26T18:08:46+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
     }
   ],
-  "updated_ist": "2026-12-27T10:24:01+05:30"
+  "updated_ist": "2026-12-27T11:23:37+05:30"
 }
