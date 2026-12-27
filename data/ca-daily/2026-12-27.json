@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 291,
+   "video_hi": "_sgzip962rA",
+   "video_hinglish": "_sgzip962rA",
+   "capsules": [
+    {
+     "id": "ca-ep291-s1",
+     "headline_hi": "Hasina Petrapole se wapsi ki taiyaari",
+     "headline_hinglish": "Hasina Petrapole se wapsi ki taiyaari",
+     "detail_hi": "Bengal sarkar zero point tak suraksha degi.",
+     "detail_hinglish": "Bengal sarkar zero point tak suraksha degi.",
+     "category_hi": "International",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep291-s2",
+     "headline_hi": "Shalinder Kaur Mediation Council chairperson",
+     "headline_hinglish": "Shalinder Kaur Mediation Council chairperson",
+     "detail_hi": "Karyakaal 4 saal ya 70 varsh tak.",
+     "detail_hinglish": "Karyakaal 4 saal ya 70 varsh tak.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep291-s3",
+     "headline_hi": "Meghalaya koyla khaan dhamake mein 10 maut",
+     "headline_hinglish": "Meghalaya koyla khaan dhamake mein 10 maut",
+     "detail_hi": "East Jaintia Hills mein SIT jaanch shuru.",
+     "detail_hinglish": "East Jaintia Hills mein SIT jaanch shuru.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep291-s4",
+     "headline_hi": "Barfbaari se Jammu-Srinagar highway band",
+     "headline_hinglish": "Barfbaari se Jammu-Srinagar highway band",
+     "detail_hi": "Ladakh mein 63 log surakshit nikale gaye.",
+     "detail_hinglish": "Ladakh mein 63 log surakshit nikale gaye.",
+     "category_hi": "Disaster",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep291-s5",
+     "headline_hi": "INS Ikshak Mozambique ke Nacala bandargaah par",
+     "headline_hinglish": "INS Ikshak Mozambique ke Nacala bandargaah par",
+     "detail_hi": "Sanyukt prashikshan aur samudaay karyakram hue.",
+     "detail_hinglish": "Sanyukt prashikshan aur samudaay karyakram hue.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep291-mcq",
+    "q_hi": "Petrapole-Benapole border crossing kis rajya mein hai?",
+    "q_hinglish": "Petrapole-Benapole border crossing kis rajya mein hai?",
+    "options_hi": [
+     "Assam",
+     "Tripura",
+     "West Bengal",
+     "Meghalaya"
+    ],
+    "options_hinglish": [
+     "Assam",
+     "Tripura",
+     "West Bengal",
+     "Meghalaya"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
