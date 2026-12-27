@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-28",
+ "date_hi": "28 December 2026",
+ "date_en": "28 December 2026",
+ "episodes": [
+  {
+   "episode": 292,
+   "video_hi": "n-MBtrKDp1U",
+   "video_hinglish": "n-MBtrKDp1U",
+   "capsules": [
+    {
+     "id": "ca-ep292-s1",
+     "headline_hi": "FPI ne 1.06 lakh crore nikale",
+     "headline_hinglish": "FPI ne 1.06 lakh crore nikale",
+     "detail_hi": "Aapke share bazaar nivesh par seedha asar pad sakta hai.",
+     "detail_hinglish": "Aapke share bazaar nivesh par seedha asar pad sakta hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep292-s2",
+     "headline_hi": "Chemicals kshetra mein 71,973 prashikshit",
+     "headline_hinglish": "Chemicals kshetra mein 71,973 prashikshit",
+     "detail_hi": "CIPET ka placement rate 91 percent raha.",
+     "detail_hinglish": "CIPET ka placement rate 91 percent raha.",
+     "category_hi": "Skill",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep292-s3",
+     "headline_hi": "Hawai kiraye par adhiktam seema maangi",
+     "headline_hinglish": "Hawai kiraye par adhiktam seema maangi",
+     "detail_hi": "CAIT ne National Maximum Fare framework maanga.",
+     "detail_hinglish": "CAIT ne National Maximum Fare framework maanga.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep292-s4",
+     "headline_hi": "Bharat mahila team ki 5 wicket jeet",
+     "headline_hinglish": "Bharat mahila team ki 5 wicket jeet",
+     "detail_hi": "Shafali Verma 61 run banaakar not out rahi.",
+     "detail_hinglish": "Shafali Verma 61 run banaakar not out rahi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep292-s5",
+     "headline_hi": "Pharma niryat 4.9 percent badha",
+     "headline_hinglish": "Pharma niryat 4.9 percent badha",
+     "detail_hi": "April-September mein 16.14 billion dollar raha.",
+     "detail_hinglish": "April-September mein 16.14 billion dollar raha.",
+     "category_hi": "Trade",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep292-mcq",
+    "q_hi": "CIPET ka placement rate kitna raha?",
+    "q_hinglish": "CIPET ka placement rate kitna raha?",
+    "options_hi": [
+     "81 percent",
+     "91 percent",
+     "71 percent",
+     "95 percent"
+    ],
+    "options_hinglish": [
+     "81 percent",
+     "91 percent",
+     "71 percent",
+     "95 percent"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
