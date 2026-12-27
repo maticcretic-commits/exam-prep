@@ -2,6 +2,40 @@
   "items": [
     {
       "category": "World",
+      "detail": "Quneitra mein al-Asbah station bandh ho gaya; lagbhag 15,000 logon ki paani supply aur teen ilaakon ki bijli prabhavit hui, Syria urja mantralaya ne kaha.",
+      "exam_angle": "Syria; Israel; Quneitra; Golan Heights.",
+      "genuineness": "corroborated",
+      "headline": "Syria paani station par Israeli golabari",
+      "id": "world-20261227-1522-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "TRT World"
+      ],
+      "published_ist": "2026-12-27T15:15:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-shelling-damages-water-pumping-station-southern-syria-2026-12-27/"
+    },
+    {
+      "category": "World",
+      "detail": "Nabi Chit mein ek building par do hamle hue aur Shaara Heights par 17 se zyada hamle hue; pehle 300 metre door hatne ki chetaavni di gayi thi.",
+      "exam_angle": "Lebanon; Bekaa Valley; Hezbollah; Israel.",
+      "genuineness": "corroborated",
+      "headline": "Bekaa Valley mein Israel ke hawai hamle",
+      "id": "world-20261227-1522-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Jerusalem Post"
+      ],
+      "published_ist": "2026-12-27T14:57:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+    },
+    {
+      "category": "World",
       "detail": "Sarkari aankdon ke mutaabiq aath pranton mein 14,001 pusht mamle ho gaye hain.",
       "exam_angle": "DR Congo; Ebola; Bundibugyo; WHO.",
       "genuineness": "verified",
@@ -20,56 +54,20 @@
     },
     {
       "category": "World",
-      "detail": "AFP ke mutaabiq mare gaye logon mein ek baccha aur Hamas ke varishth adhikari Shakeeb Owewi bhi the.",
-      "exam_angle": "Gaza; Hamas; Israel; ceasefire.",
-      "genuineness": "verified",
-      "headline": "Gaza hamlo mein gyarah Filistin mare",
-      "id": "world-20261227-1422-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "Reuters",
-        "The Times of Israel"
-      ],
-      "published_ist": "2026-12-27T11:31:00+05:30",
-      "source": "Prothom Alo",
-      "source_url": "https://en.prothomalo.com/amp/story/international/zl5dtzf6cv"
-    },
-    {
-      "category": "World",
-      "detail": "Saudi adhikariyon ke mutaabiq roki gayi Houthi cruise missile ke malbe se 24 log ghayal bhi hue.",
-      "exam_angle": "Saudi Arabia; Riyadh; Houthi; Yemen.",
-      "genuineness": "verified",
-      "headline": "Riyadh mein missile malbe se do mahilayein mari",
-      "id": "world-20261227-1422-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "CNN"
-      ],
-      "published_ist": "2026-12-27T00:59:00+05:30",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2053952"
-    },
-    {
-      "category": "World",
-      "detail": "Taiz mein visthapit logon ko sharan diye school par drone hamle mein 60 log ghayal hue; sarkaar ne Houthiyon ko zimmedaar thahraya.",
-      "exam_angle": "Yemen; Taiz; Houthi; drone strike.",
+      "detail": "Paanch online stores se lagbhag 18,000 graahakon ke card samet data chori hone ka khatra hai; company ne shanivaar ko samasya theek kar di.",
+      "exam_angle": "Australia; cyber security; data breach; Electrolux.",
       "genuineness": "corroborated",
-      "headline": "Yemen school hamle mein saat mare",
-      "id": "world-20261227-1422-04",
+      "headline": "Electrolux Australia stores par cyber hamla",
+      "id": "world-20261227-1522-03",
       "image": null,
       "image_credit": null,
       "outlets": [
         "Reuters",
-        "Anadolu Agency"
+        "Electrolux Group"
       ],
-      "published_ist": "2026-12-26T20:41:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece"
+      "published_ist": "2026-12-27T13:30:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
     },
     {
       "category": "World",
@@ -108,6 +106,24 @@
     },
     {
       "category": "World",
+      "detail": "AFP ke mutaabiq mare gaye logon mein ek baccha aur Hamas ke varishth adhikari Shakeeb Owewi bhi the.",
+      "exam_angle": "Gaza; Hamas; Israel; ceasefire.",
+      "genuineness": "verified",
+      "headline": "Gaza hamlo mein gyarah Filistin mare",
+      "id": "world-20261227-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Reuters",
+        "The Times of Israel"
+      ],
+      "published_ist": "2026-12-27T11:31:00+05:30",
+      "source": "Prothom Alo",
+      "source_url": "https://en.prothomalo.com/amp/story/international/zl5dtzf6cv"
+    },
+    {
+      "category": "World",
       "detail": "Hezbollah ne kaha uske chief of staff Bilal Abu Issa Beirut ke dakshin Israeli hamle mein mare gaye.",
       "exam_angle": "Hezbollah; Lebanon; Israel; Beirut.",
       "genuineness": "verified",
@@ -123,6 +139,24 @@
       "published_ist": "2026-12-27T10:49:00+05:30",
       "source": "Dunya News",
       "source_url": "https://dunyanews.tv/amp/english/990416.php"
+    },
+    {
+      "category": "World",
+      "detail": "Raja Sultan Ibrahim ke aadesh ke baad Zahid aur BN mantri purane padon par lautenge; agla aam chunaav June 2027 tak hoga.",
+      "exam_angle": "Malaysia; Barisan Nasional; Anwar Ibrahim; UMNO.",
+      "genuineness": "verified",
+      "headline": "Malaysia BN sarkaar mein wapas aayegi",
+      "id": "world-20261227-1522-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Straits Times",
+        "New Straits Times",
+        "Malay Mail"
+      ],
+      "published_ist": "2026-12-27T10:39:00+05:30",
+      "source": "Malay Mail",
+      "source_url": "https://www.malaymail.com/amp/news/malaysia/2026/12/27/zahid-says-bn-returning-to-govt-after-audience-with-king-ge16-by-june-2027/248625"
     },
     {
       "category": "World",
@@ -389,43 +423,7 @@
       "published_ist": "2026-12-27T04:11:08+05:30",
       "source": "ChosunBiz",
       "source_url": "https://biz.chosun.com/en/en-international/2026/12/27/GHLC76H5S5FWTLDXEQME6UGKSY/"
-    },
-    {
-      "category": "World",
-      "detail": "2027 mein Norway, phir Azerbaijan, Austria aur 2030 mein Armenia adhyaksh banenge; paanch din ki maun prakriya abhi baaki hai.",
-      "exam_angle": "OSCE; Norway; Azerbaijan; Armenia; Europe suraksha.",
-      "genuineness": "verified",
-      "headline": "OSCE ke agle chaar adhyaksh tay hue",
-      "id": "world-20261227-0622-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-27T03:04:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/osce-agrees-four-year-plan-future-chairs-switzerland-says-2026-12-26/"
-    },
-    {
-      "category": "World",
-      "detail": "Beirut ke dakshin mein hue hamle mein Bilal Abu Issa ke mare jaane ki pushti abhi baaki hai.",
-      "exam_angle": "Israel; Lebanon; Hezbollah; Beirut.",
-      "genuineness": "verified",
-      "headline": "Israel ne Hezbollah sainya pramukh ko nishana banaya",
-      "id": "world-20261227-0722-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "CNN"
-      ],
-      "published_ist": "2026-12-27T02:42:39+05:30",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/amp/"
     }
   ],
-  "updated_ist": "2026-12-27T14:24:09+05:30"
+  "updated_ist": "2026-12-27T15:23:05+05:30"
 }
