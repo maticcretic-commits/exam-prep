@@ -354,5 +354,93 @@
     "published_ist": "2026-12-27T23:31:45+05:30",
     "source": "Al Jazeera",
     "source_url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+  },
+  {
+    "category": "World",
+    "detail": "San Joaquin County ke Gurdwara Sri Guru Hargobind Sahib ji mein Ravivaar shaam firing ke baad chhe log hospital bheje gaye aur ek sandeh giraftaar hua.",
+    "exam_angle": null,
+    "genuineness": "verified",
+    "headline": "California gurdwara firing, chhe ghayal, ek giraftaar",
+    "id": "world-20261228-1022-01",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "USA TODAY",
+      "The Tribune",
+      "Mathrubhumi"
+    ],
+    "published_ist": "2026-12-28T10:01:00+05:30",
+    "source": "USA TODAY",
+    "source_url": "https://www.usatoday.com/story/news/nation/2026/12/27/sikh-temple-shooting-california--live/93392823007/"
+  },
+  {
+    "category": "World",
+    "detail": "Truth Social post mein Trump ne kaha ki lagbhag saare chips China (Taiwan) mein bante hain, jo America ki lambe samay ki neeti se alag laga.",
+    "exam_angle": "Taiwan; China; AI chips; USA.",
+    "genuineness": "verified",
+    "headline": "Trump ne Taiwan ko China ka hissa kaha",
+    "id": "world-20261228-1022-02",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "Moneycontrol",
+      "Axios"
+    ],
+    "published_ist": "2026-12-28T09:54:22+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/"
+  },
+  {
+    "category": "World",
+    "detail": "Lavrov ne TASS se kaha ki sthaayi yuddhviraam se Kyiv ko sena phir sangathit karne ka mauka milega, isliye Russia ispar sahmat nahi hoga.",
+    "exam_angle": "Ukraine; Russia; Sergei Lavrov; ceasefire.",
+    "genuineness": "corroborated",
+    "headline": "Russia sthaayi yuddhviraam nahi maanega: Lavrov",
+    "id": "world-20261228-1022-03",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "TASS"
+    ],
+    "published_ist": "2026-12-28T09:36:04+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/"
+  },
+  {
+    "category": "World",
+    "detail": "Summary ke mutaabiq kamzor yen gharelu keematon ko badha sakta hai; BOJ 18 December ko rate 31 saal ke uchch star 1.5 percent kar chuka hai.",
+    "exam_angle": "Japan; Bank of Japan; yen; monetary policy.",
+    "genuineness": "corroborated",
+    "headline": "Bank of Japan: kamzor yen se mehangai chinta",
+    "id": "world-20261228-1022-04",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Reuters",
+      "Bank of Japan"
+    ],
+    "published_ist": "2026-12-28T05:20:00+05:30",
+    "source": "Reuters",
+    "source_url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/"
+  },
+  {
+    "category": "World",
+    "detail": "15-sadasya Caribbean bloc ne kaha ki woh dono sarkaron ki sahmati se takraav taalane ke liye madhyasth banne ko taiyaar hai, jabki Guyana aur Trinidad and Tobago ne samarthan nahi diya.",
+    "exam_angle": "CARICOM; Cuba; USA; Caribbean.",
+    "genuineness": "verified",
+    "headline": "CARICOM ne America-Cuba madhyasthata pesh ki",
+    "id": "world-20261228-1022-05",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Al Jazeera",
+      "CNN",
+      "NHK"
+    ],
+    "published_ist": "2026-12-28T00:50:39+05:30",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
   }
 ]
