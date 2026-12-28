@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-29",
+ "date_hi": "29 December 2026",
+ "date_en": "29 December 2026",
+ "episodes": [
+  {
+   "episode": 296,
+   "video_hi": "8fpUri0SUsc",
+   "video_hinglish": "8fpUri0SUsc",
+   "capsules": [
+    {
+     "id": "ca-ep296-s1",
+     "headline_hi": "Failed payment par roz 100 rupaye milenge",
+     "headline_hinglish": "Failed payment par roz 100 rupaye milenge",
+     "detail_hi": "RBI ka naya niyam: refund late hua to aapke kharche par seedha asar nahi, bank roz 100 rupaye dega.",
+     "detail_hinglish": "RBI ka naya niyam: refund late hua to aapke kharche par seedha asar nahi, bank roz 100 rupaye dega.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep296-s2",
+     "headline_hi": "Madhya Pradesh mein UCC 1 January se",
+     "headline_hinglish": "Madhya Pradesh mein UCC 1 January se",
+     "detail_hi": "CM ne ghoshna ki, rajya mein Uniform Civil Code naye saal se laagu hoga.",
+     "detail_hinglish": "CM ne ghoshna ki, rajya mein Uniform Civil Code naye saal se laagu hoga.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep296-s3",
+     "headline_hi": "Hasina ko Bangladesh mein pravesh nahi mila",
+     "headline_hinglish": "Hasina ko Bangladesh mein pravesh nahi mila",
+     "detail_hi": "Petrapole seema par samarthak jute, lekin wapsi ki koshish nakam rahi.",
+     "detail_hinglish": "Petrapole seema par samarthak jute, lekin wapsi ki koshish nakam rahi.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep296-s4",
+     "headline_hi": "Bharat mein cheeton ki sankhya 60 paar",
+     "headline_hinglish": "Bharat mein cheeton ki sankhya 60 paar",
+     "detail_hi": "Mann Ki Baat mein PM Modi ne cheeta pariyojana ki safalta batayi.",
+     "detail_hinglish": "Mann Ki Baat mein PM Modi ne cheeta pariyojana ki safalta batayi.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep296-s5",
+     "headline_hi": "Navy ki pehli mahila hydrographer bani",
+     "headline_hinglish": "Navy ki pehli mahila hydrographer bani",
+     "detail_hi": "Goa mein 51ve Basic Hydrography Course se adhikari ne yogyaata haasil ki.",
+     "detail_hinglish": "Goa mein 51ve Basic Hydrography Course se adhikari ne yogyaata haasil ki.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep296-mcq",
+    "q_hi": "Failed payment ka refund late hone par RBI ke niyam se roz kitne rupaye milenge?",
+    "q_hinglish": "Failed payment ka refund late hone par RBI ke niyam se roz kitne rupaye milenge?",
+    "options_hi": [
+     "50 rupaye",
+     "200 rupaye",
+     "500 rupaye",
+     "100 rupaye"
+    ],
+    "options_hinglish": [
+     "50 rupaye",
+     "200 rupaye",
+     "500 rupaye",
+     "100 rupaye"
+    ],
+    "answer_index": 3
+   }
+  }
+ ]
+}
