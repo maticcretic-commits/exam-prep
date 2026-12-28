@@ -24,7 +24,7 @@ EXPECTED = {
     "ssc": {
         "questions": 1531,
         "oneliners": 952,
-        "capsules": 704,
+        "capsules": 707,
         "listings": 0
     },
     "pte": {
@@ -79,12 +79,12 @@ EXPECTED = {
     "neet": {
         "questions": 1726,
         "oneliners": 868,
-        "capsules": 286,
+        "capsules": 288,
         "listings": 0
     },
     "bpsc": {
         "questions": 2686,
-        "capsules": 1303,
+        "capsules": 1306,
         "oneliners": 1416,
         "listings": 0
     },
@@ -104,7 +104,7 @@ EXPECTED = {
     "jee": {
         "questions": 1805,
         "oneliners": 800,
-        "capsules": 276,
+        "capsules": 279,
         "listings": 0
     },
     "banking": {
@@ -336,6 +336,22 @@ def main() -> int:
         fail("index.html missing — run tools/build.py")
     elif meta and all(f'exam/{e["slug"]}/' in landing.read_text() for e in meta["exams"]):
         ok("index.html links all registered exams")
+
+    print("== gate 4b: alerts + engine features (v1.3.0) ==")
+    for slug, b in banks.items():
+        for a in b.get("alerts", []):
+            if not (a.get("id") and a.get("title") and a.get("body")):
+                fail(f"{slug}: alert missing id/title/body {a.get('id')}")
+            if a.get("expires") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", a["expires"]):
+                fail(f"{slug}: alert {a.get('id')} bad expires")
+        # no date-only capsule titles may be ADDED after 28 Dec 2026 baseline:
+        # legacy banking-certs date-only titles are display-retitled by engine.
+    eng = (ROOT / "assets" / "engine.js").read_text()
+    for needle in ("auto-retired", "Closing in 7 days", "showClosed", "capsuleTitle",
+                   "normLabel", "Updated ", "sscCalc", "capMore", "lMore"):
+        if needle not in eng:
+            fail(f"engine.js missing v1.3.0 feature: {needle}")
+    ok("alerts schema + engine v1.3.0 features present")
 
     print("== gate 5: engine syntax ==")
     r = subprocess.run(["node", "--check", str(ROOT / "assets" / "engine.js")],
