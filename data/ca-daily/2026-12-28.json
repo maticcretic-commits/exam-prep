@@ -142,6 +142,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 294,
+   "video_hi": "869cnzizrkM",
+   "video_hinglish": "869cnzizrkM",
+   "capsules": [
+    {
+     "id": "ca-ep294-s1",
+     "headline_hi": "ISRO ka NavIC phir chaalu hua",
+     "headline_hinglish": "ISRO ka NavIC phir chaalu hua",
+     "detail_hi": "NVS-03 satellite se chaar-satellite seva bahaal hui.",
+     "detail_hinglish": "NVS-03 satellite se chaar-satellite seva bahaal hui.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep294-s2",
+     "headline_hi": "Madhya Pradesh mein UCC 1 January se",
+     "headline_hinglish": "Madhya Pradesh mein UCC 1 January se",
+     "detail_hi": "CM Mohan Yadav ne ghoshna ki hai.",
+     "detail_hinglish": "CM Mohan Yadav ne ghoshna ki hai.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep294-s3",
+     "headline_hi": "Shafali Verma ke 1000 T20I run",
+     "headline_hinglish": "Shafali Verma ke 1000 T20I run",
+     "detail_hi": "Ek saal mein aisa karne wali pehli mahila khiladi.",
+     "detail_hinglish": "Ek saal mein aisa karne wali pehli mahila khiladi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep294-s4",
+     "headline_hi": "Mutual fund AUM 88.9 lakh crore",
+     "headline_hinglish": "Mutual fund AUM 88.9 lakh crore",
+     "detail_hi": "SEBI ke anusaar record star par pahuncha.",
+     "detail_hinglish": "SEBI ke anusaar record star par pahuncha.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep294-s5",
+     "headline_hi": "DRDO HEAUV ke deep-dive trial poore",
+     "headline_hinglish": "DRDO HEAUV ke deep-dive trial poore",
+     "detail_hi": "Arab Sagar mein teen din ke parikshan hue.",
+     "detail_hinglish": "Arab Sagar mein teen din ke parikshan hue.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep294-mcq",
+    "q_hi": "NavIC seva kis satellite se bahaal hui?",
+    "q_hinglish": "NavIC seva kis satellite se bahaal hui?",
+    "options_hi": [
+     "NVS-01",
+     "NVS-03",
+     "GSAT-30",
+     "RISAT-2"
+    ],
+    "options_hinglish": [
+     "NVS-01",
+     "NVS-03",
+     "GSAT-30",
+     "RISAT-2"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
