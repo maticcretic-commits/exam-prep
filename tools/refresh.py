@@ -5,7 +5,15 @@ The cron worker researches fresh content, writes it to a JSON file, and runs:
     python3 tools/refresh.py --items /tmp/refresh-items-<date>-<slot>.json --slot morning|evening
 
 Input format:
-    {"<slug>": {"questions": [...], "oneliners": [...], "capsules": [...], "listings": [...]}, ...}
+    {"<slug>": {"questions": [...], "oneliners": [...], "capsules": [...],
+                "listings": [...], "alerts": [...]}, ...}
+Alerts (optional): if present, REPLACES the exam's alerts[] wholesale
+(approved stale-alert retirement, 28 Dec 2026). Each alert needs
+id/title/body; expires (YYYY-MM-DD) makes the engine auto-retire it.
+Capsule anti-flood gate (28 Dec 2026): date-only titles and exact
+duplicate titles are dropped; a capsule whose title already sits on
+>=3 other exam banks is dropped unless slug is current-affairs or
+the item carries "exam_specific": true.
 Question items need: subject, q, o (options), a (answer idx), e (explanation);
 topic/module/difficulty/qual etc. optional. IDs are assigned automatically.
 
@@ -70,11 +78,24 @@ def main() -> int:
     ap.add_argument("--items", required=True, help="JSON file with new items per slug")
     ap.add_argument("--slot", required=True, choices=["morning", "evening"])
     ap.add_argument("--dry-run", action="store_true", help="validate + report, do not push")
+    ap.add_argument("--force-push", action="store_true", help="push assets/pages/tools even if no new data items")
     args = ap.parse_args()
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     items = json.loads(Path(args.items).read_text())
     log_path = LOGDIR / f"refresh-{today}-{args.slot}.log"
+
+    # cross-bank capsule title census for the anti-flood gate
+    title_banks = {}
+    for bp in (ROOT / "data").glob("*.json"):
+        if bp.stem in ("meta", "world-hourly"):
+            continue
+        try:
+            bb = json.loads(bp.read_text())
+        except Exception:
+            continue
+        for c in bb.get("capsules", []):
+            title_banks.setdefault(norm(c.get("title") or ""), set()).add(bp.stem)
 
     changed = {}   # slug -> {added counts}
     failures = []
@@ -85,24 +106,33 @@ def main() -> int:
             failures.append(f"{slug}: unknown exam slug")
             continue
         bank = json.loads(bank_path.read_text())
+        # tolerate banks migrated without some collection keys (e.g. ielts has no listings)
+        for _k in ("questions", "oneliners", "capsules", "videos", "listings", "resources"):
+            bank.setdefault(_k, [])
         existing_ids = {q["id"] for q in bank["questions"]}
         existing_ids |= {o["id"] for o in bank["oneliners"]}
         existing_ids |= {c["id"] for c in bank["capsules"]}
         existing_ids |= {v["id"] for v in bank["videos"]}
         existing_ids |= {l["id"] for l in bank["listings"]}
 
-        # id sequence state for questions
+        # id sequence state: scan ALL collections sharing the id sequence,
+        # so a re-run never re-issues ids already used by oneliners/capsules
         prefix, maxseq = None, 0
-        for q in bank["questions"]:
-            m = ID_RE.fullmatch(q.get("id") or "")
-            if m:
-                prefix = prefix or m.group(1)
-                maxseq = max(maxseq, int(m.group(2)))
+        for coll in ("questions", "oneliners", "capsules", "videos", "listings"):
+            for it in bank[coll]:
+                m = ID_RE.fullmatch(it.get("id") or "")
+                if m:
+                    prefix = prefix or m.group(1)
+                    maxseq = max(maxseq, int(m.group(2)))
 
-        # duplicate screen corpus: shingles of every existing question
+        # duplicate screen corpora: questions (q+options), oneliners (text),
+        # capsules (title+body) — 8-word shingles, Jaccard >= 0.80 drops dupes
         corpus = [(q["id"], shingles(qtext(q))) for q in bank["questions"]]
+        ol_corpus = [shingles(o.get("text") or "") for o in bank["oneliners"]]
+        cap_corpus = [shingles((c.get("title") or "") + " " + (c.get("body") or ""))
+                      for c in bank["capsules"]]
 
-        added = {"questions": 0, "oneliners": 0, "capsules": 0, "listings": 0}
+        added = {"questions": 0, "oneliners": 0, "capsules": 0, "listings": 0, "alerts": 0}
         slug_src = f"{slug}-prep"
 
         for q in bundle.get("questions", []):
@@ -138,13 +168,34 @@ def main() -> int:
             added["questions"] += 1
 
         for kind, key in (("oneliners", "text"), ("capsules", "title")):
+            corp = ol_corpus if kind == "oneliners" else cap_corpus
             for it in bundle.get(kind, []):
                 if it.get("id") and it["id"] in existing_ids:
                     continue
                 if not (it.get(key) or "").strip():
                     continue
+                if kind == "capsules":
+                    t = it["title"].strip()
+                    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", t):
+                        print(f"  {slug}: dropped date-only capsule title {t}")
+                        continue
+                    if norm(t) in {norm(c.get("title") or "") for c in bank["capsules"]}:
+                        continue  # exact duplicate title already in bank
+                    others = title_banks.get(norm(t), set()) - {slug}
+                    if len(others) >= 3 and slug != "current-affairs" and not it.get("exam_specific"):
+                        print(f"  {slug}: dropped generic capsule (on {len(others)} other banks): {t[:60]}")
+                        continue
+                if kind == "oneliners" and norm(it["text"]) in {norm(o.get("text") or "") for o in bank["oneliners"]}:
+                    continue  # exact duplicate one-liner
+                itext = it["text"] if kind == "oneliners" else (it["title"] + " " + it.get("body", ""))
+                sset = shingles(itext)
+                if any(jaccard(sset, es) >= 0.80 for es in corp):
+                    continue  # duplicate of existing bank item
                 maxseq += 1
                 iid = f"{prefix}-{maxseq:06d}"
+                if iid in existing_ids:
+                    failures.append(f"{slug}: id collision {iid} — aborting slug")
+                    break
                 entry = {"id": iid, "subject": it.get("subject", "")}
                 if kind == "oneliners":
                     entry["text"] = it["text"]
@@ -153,6 +204,7 @@ def main() -> int:
                     entry["body"] = it.get("body", "")
                 bank["oneliners" if kind == "oneliners" else "capsules"].append(entry)
                 existing_ids.add(iid)
+                corp.append(sset)
                 added[kind] += 1
 
         for l in bundle.get("listings", []):
@@ -169,18 +221,35 @@ def main() -> int:
             existing_ids.add(lid)
             added["listings"] += 1
 
+        if "alerts" in bundle:
+            new_alerts = []
+            for a in bundle.get("alerts") or []:
+                if not (a.get("id") and a.get("title") and a.get("body")):
+                    failures.append(f"{slug}: alert missing id/title/body: {a}")
+                    continue
+                if a.get("expires") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", a["expires"]):
+                    failures.append(f"{slug}: alert {a['id']} bad expires {a['expires']}")
+                    continue
+                keep = {k: a[k] for k in ("id", "title", "body", "level", "date", "expires") if k in a}
+                keep.setdefault("level", "info")
+                keep.setdefault("date", today)
+                new_alerts.append(keep)
+            if new_alerts != bank.get("alerts", []):
+                bank["alerts"] = new_alerts
+                added["alerts"] = len(new_alerts)
+
         if any(added.values()):
             bank["updated"] = today
             bank_path.write_text(json.dumps(bank, ensure_ascii=False))
             changed[slug] = added
-            print(f"  {slug}: +{added['questions']}q +{added['oneliners']}ol +{added['capsules']}cap +{added['listings']}list")
+            print(f"  {slug}: +{added['questions']}q +{added['oneliners']}ol +{added['capsules']}cap +{added['listings']}list alerts={added['alerts']}")
 
     if failures:
         print("refresh ABORTED — input problems:")
         for f in failures:
             print("  FAIL:", f)
         return 1
-    if not changed:
+    if not changed and not args.force_push:
         print("refresh: nothing new to add (all dupes/skipped).")
         return 0
 
@@ -192,7 +261,10 @@ def main() -> int:
         print("refresh ABORTED: cannot find EXPECTED block in qa.py")
         return 1
     expected = eval(m.group(1))
-    for slug, added in changed.items():
+    # raise baselines for EVERY bank (not just this run's changed slugs), so a
+    # slug whose items landed in an earlier attempt is never left behind
+    all_slugs = sorted(p.stem for p in (ROOT / "data").glob("*.json") if p.stem != "meta")
+    for slug in all_slugs:
         bank = json.loads((ROOT / "data" / f"{slug}.json").read_text())
         for k in ("questions", "oneliners", "capsules", "videos", "listings", "resources"):
             new_n = len(bank.get(k, []))
@@ -202,7 +274,8 @@ def main() -> int:
                 return 1
             if new_n != old_n:
                 expected.setdefault(slug, {})[k] = new_n
-    new_block = "EXPECTED = " + json.dumps(expected, indent=4).replace('"', '"')
+    # replace only the dict (group 1); the "EXPECTED = " prefix stays in place
+    new_block = json.dumps(expected, indent=4)
     # keep python-dict style: json.dumps output is valid python for this shape
     qa_src = qa_src[:m.start(1)] + new_block + qa_src[m.end(1):]
     qa_path.write_text(qa_src)
@@ -226,8 +299,10 @@ def main() -> int:
         return 0
 
     # push: changed data files + qa.py + rebuilt pages
-    push_files = [f"data/{s}.json" for s in changed] + ["tools/qa.py", "index.html"] + \
-                 [f"exam/{s}/index.html" for s in changed]
+    all_pages = sorted(str(pp.relative_to(ROOT)) for pp in (ROOT / "exam").glob("*/index.html"))
+    push_files = [f"data/{s}.json" for s in changed] + \
+        ["tools/qa.py", "tools/refresh.py", "tools/build.py",
+         "assets/engine.js", "assets/style.css", "index.html"] + all_pages
     msg = f"Refresh {today} {args.slot}: " + ", ".join(
         f"{s} +{a['questions']}q+{a['oneliners']}ol+{a['capsules']}cap+{a['listings']}l" for s, a in changed.items())
     ok_slugs = []
