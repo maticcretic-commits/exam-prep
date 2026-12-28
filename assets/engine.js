@@ -1,4 +1,4 @@
-/* ExamPrep shared quiz engine v1.2.0
+/* ExamPrep shared quiz engine v1.3.0
  * ONE copy serves every exam. Fix a bug here once, not N times.
  * Consumes data/<slug>.json in the unified schema. No other input.
  * v1.1.0 adds: Vacancies tab (listings[] with deadline badges, sort, filters,
@@ -7,6 +7,11 @@
  *   practice mode (countdown + auto-submit), post-test review panel
  *   (attempted/correct/accuracy, subject split, weakest topics, wrong-answer
  *   review) and the interactive typing drill used by capsules.
+ * v1.3.0 (weekly research 28 Dec 2026, approved): alerts auto-retire on
+ *   expires/validUntil; vacancies hide closed by default + closing-in-7-days
+ *   strip + near-duplicate collapse; capsule search + date-only retitle;
+ *   subject labels merged case-insensitively; Updated date shown; long lists
+ *   render in chunks (Show more); SSC raw-score calculator.
  */
 (function () {
   'use strict';
@@ -26,6 +31,8 @@
     listCat: 'all',
     listQuery: '',
     locked: false,
+    showClosed: false, showDupListings: false, closingOnly: false,
+    capQuery: '', capShown: 50, olShown: 200, listShown: 50,
     timer: { active: false, durMin: 15, endAt: 0 }
   };
   var tickerStarted = false;
@@ -37,9 +44,24 @@
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
+  function normLabel(x) {
+    return String(x || '').toLowerCase().replace(/[-–—]/g, ' ')
+      .replace(/[^a-z0-9&/ ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function stripHtml(x) {
+    var d = document.createElement('div'); d.innerHTML = x || '';
+    return (d.textContent || '').replace(/\s+/g, ' ').trim();
+  }
+  function fmtDate(ds) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ds || '');
+    if (!m) return ds || '';
+    var mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2] - 1];
+    return (+m[3]) + ' ' + mon + ' ' + m[1];
+  }
+
   function filteredQuestions() {
     var qs = S.data.questions;
-    if (S.subject !== 'all') qs = qs.filter(function (q) { return q.subject === S.subject; });
+    if (S.subject !== 'all') qs = qs.filter(function (q) { return normLabel(q.subject) === S.subject; });
     if (S.query) {
       var ql = S.query.toLowerCase();
       qs = qs.filter(function (q) {
@@ -50,11 +72,19 @@
   }
 
   function subjects() {
-    var seen = {}, out = [];
+    var groups = {};
     S.data.questions.forEach(function (q) {
-      if (q.subject && !seen[q.subject]) { seen[q.subject] = 1; out.push(q.subject); }
+      if (!q.subject) return;
+      var k = normLabel(q.subject);
+      groups[k] = groups[k] || { key: k, variants: {}, n: 0 };
+      groups[k].variants[q.subject] = (groups[k].variants[q.subject] || 0) + 1;
+      groups[k].n++;
     });
-    return out.sort();
+    return Object.keys(groups).map(function (k) {
+      var g = groups[k];
+      g.label = Object.keys(g.variants).sort(function (a, b) { return g.variants[b] - g.variants[a]; })[0];
+      return g;
+    }).sort(function (a, b) { return a.label.localeCompare(b.label); });
   }
 
   /* ---------- practice tab ---------- */
@@ -68,14 +98,23 @@
     var h = '';
     h += '<div class="toolbar">';
     h += '<select id="fSubject" aria-label="Filter by subject"><option value="all">All subjects (' + S.data.questions.length + ')</option>';
-    subjects().forEach(function (s) {
-      var n = S.data.questions.filter(function (q) { return q.subject === s; }).length;
-      h += '<option value="' + esc(s) + '"' + (S.subject === s ? ' selected' : '') + '>' + esc(s) + ' (' + n + ')</option>';
+    subjects().forEach(function (g) {
+      h += '<option value="' + esc(g.key) + '"' + (S.subject === g.key ? ' selected' : '') + '>' + esc(g.label) + ' (' + g.n + ')</option>';
     });
     h += '</select>';
     h += '<input id="fSearch" type="search" placeholder="Search questions…" value="' + esc(S.query) + '" aria-label="Search questions">';
     h += '</div>';
 
+    if (slug === 'ssc') {
+      h += '<div class="card toolcard"><h3 class="captitle">SSC raw-score calculator</h3>'
+        + '<div class="capbody">CGL/CHSL Tier-I pattern: <b>+2</b> per correct, <b>−0.50</b> per wrong. '
+        + 'This is your <b>raw</b> score only — SSC normalisation (equipercentile, shift-wise) cannot be '
+        + 'calculated exactly without your shift data, so treat any predicted normalised score or rank with caution.</div>'
+        + '<div class="toolrow"><label>Correct <input id="sscC" type="number" min="0" max="100" value="0"></label>'
+        + '<label>Wrong <input id="sscW" type="number" min="0" max="100" value="0"></label>'
+        + '<button id="sscCalc" class="tbtn" type="button">Calculate</button>'
+        + '<span id="sscOut" aria-live="polite"></span></div></div>';
+    }
     var answeredCount = Object.keys(S.answered).length;
     h += '<div class="timerbar">';
     if (S.timer.active) {
@@ -136,6 +175,14 @@
 
     el('tabBody').innerHTML = h;
 
+    var sc = el('sscCalc');
+    if (sc) sc.addEventListener('click', function () {
+      var c = Math.max(0, parseInt(el('sscC').value, 10) || 0);
+      var w = Math.max(0, parseInt(el('sscW').value, 10) || 0);
+      var raw = c * 2 - w * 0.5;
+      el('sscOut').innerHTML = 'Raw score: <b>' + raw.toFixed(2) + ' / 200</b> · attempted ' + (c + w)
+        + ' · accuracy ' + (c + w ? Math.round(100 * c / (c + w)) : 0) + '%';
+    });
     el('fSubject').addEventListener('change', function (e) { S.subject = e.target.value; S.page = 0; renderPractice(); });
     var deb = null;
     el('fSearch').addEventListener('input', function (e) {
@@ -176,7 +223,11 @@
       (JSON.parse(localStorage.getItem('ep-dismissed-alerts') || '[]')).forEach(function (k) { dismissed[k] = 1; });
     } catch (e) {}
     var h = '';
+    var today = new Date(); today.setHours(0, 0, 0, 0);
     alerts.forEach(function (a) {
+      var exp = a.expires || a.validUntil || a.valid_until || '';
+      var em = /^(\d{4})-(\d{2})-(\d{2})$/.exec(exp);
+      if (em && new Date(+em[1], +em[2] - 1, +em[3]) < today) return; // auto-retired
       var key = slug + ':' + (a.id || '');
       if (dismissed[key]) return;
       h += '<div class="alert ' + esc(a.level || 'info') + '" role="note"><div class="alertbody">'
@@ -308,25 +359,58 @@
   /* ---------- one-liners tab ---------- */
   function renderOneliners() {
     var ols = S.data.oneliners;
-    var h = '<div class="stats"><span>Total one-liners: <b>' + ols.length + '</b></span></div>';
+    var shown = ols.slice(0, S.olShown);
+    var h = '<div class="stats"><span>Total one-liners: <b>' + ols.length + '</b></span>'
+      + '<span>Showing <b>' + shown.length + '</b></span></div>';
     h += '<ol class="oneliners">';
-    ols.forEach(function (o) { h += '<li>' + o.text + '</li>'; });
+    shown.forEach(function (o) { h += '<li>' + o.text + '</li>'; });
     h += '</ol>';
+    if (shown.length < ols.length) h += '<div class="links"><button id="olMore" class="btn">Show more one-liners</button></div>';
     el('tabBody').innerHTML = h;
+    var b = el('olMore');
+    if (b) b.addEventListener('click', function () { S.olShown += 200; renderOneliners(); });
   }
 
   /* ---------- capsules tab ---------- */
+  function capsuleTitle(c) {
+    var t = stripHtml(c.title);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(t)) {
+      var body = stripHtml(c.body);
+      var head = body.split(/(?<=[.!?])\s/)[0] || body;
+      if (head.length > 90) head = head.slice(0, 90).trim() + '…';
+      return esc(head || 'Capsule') + ' <span class="dim">(' + esc(fmtDate(t)) + ')</span>';
+    }
+    return c.title;
+  }
   function renderCapsules() {
-    var caps = S.data.capsules;
-    var h = '<div class="stats"><span>Total capsules: <b>' + caps.length + '</b></span></div>';
+    var caps = S.data.capsules.slice().reverse(); // newest first
+    if (S.capQuery) {
+      var q = S.capQuery.toLowerCase();
+      caps = caps.filter(function (c) {
+        return (stripHtml(c.title) + ' ' + stripHtml(c.body) + ' ' + (c.subject || '')).toLowerCase().indexOf(q) !== -1;
+      });
+    }
+    var shown = caps.slice(0, S.capShown);
+    var h = '<div class="toolbar"><input id="capSearch" type="search" placeholder="Search capsules…" value="'
+      + esc(S.capQuery) + '" aria-label="Search capsules"></div>';
+    h += '<div class="stats"><span>Total capsules: <b>' + S.data.capsules.length + '</b></span>'
+      + '<span>Showing <b>' + shown.length + '</b> of ' + caps.length + ' (newest first)</span></div>';
     h += '<div class="caps">';
-    caps.forEach(function (c) {
+    shown.forEach(function (c) {
       h += '<article class="card"><div class="qmeta"><span class="chip">' + esc(c.subject || '') + '</span></div>'
-        + '<h3 class="captitle">' + c.title + '</h3>'
+        + '<h3 class="captitle">' + capsuleTitle(c) + '</h3>'
         + '<div class="capbody">' + c.body + '</div></article>';
     });
     h += '</div>';
+    if (shown.length < caps.length) h += '<div class="links"><button id="capMore" class="btn">Show more capsules</button></div>';
     el('tabBody').innerHTML = h;
+    var deb = null;
+    el('capSearch').addEventListener('input', function (e) {
+      clearTimeout(deb);
+      deb = setTimeout(function () { S.capQuery = e.target.value.trim(); S.capShown = 50; renderCapsules(); }, 250);
+    });
+    var b = el('capMore');
+    if (b) b.addEventListener('click', function () { S.capShown += 50; renderCapsules(); });
     wireTypingDrills();
   }
 
@@ -418,8 +502,28 @@
     return out.sort();
   }
 
+  function listingPosts(l) {
+    var m = /([\d,]{2,})\s*(?:posts|seats|slots|vacancies)/i.exec((l.title || '') + ' ' + (l.posts || ''));
+    return m ? m[1].replace(/,/g, '') : '';
+  }
+  function collapseListings(ls) {
+    if (S.showDupListings) return ls;
+    var seen = {}, out = [];
+    ls.forEach(function (l) {
+      var posts = listingPosts(l);
+      var org = normLabel(l.org).split(' ').slice(0, 3).join(' ');
+      var key = posts && l.deadline ? org + '|' + posts + '|' + l.deadline : '';
+      if (key && seen[key]) { seen[key]._similar = (seen[key]._similar || 0) + 1; return; }
+      var copy = {}; for (var k in l) copy[k] = l[k]; copy._similar = 0;
+      if (key) seen[key] = copy;
+      out.push(copy);
+    });
+    return out;
+  }
   function filteredListings() {
     var ls = (S.data.listings || []).slice();
+    if (!S.showClosed) ls = ls.filter(function (l) { var n = daysLeft(l.deadline); return n === null || n >= 0; });
+    if (S.closingOnly) ls = ls.filter(function (l) { var n = daysLeft(l.deadline); return n !== null && n >= 0 && n <= 7; });
     if (S.listCat !== 'all') ls = ls.filter(function (l) { return l.cat === S.listCat; });
     if (S.listQuery) {
       var q = S.listQuery.toLowerCase();
@@ -442,7 +546,7 @@
       if (db === null) return -1;
       return da - db;
     });
-    return ls;
+    return collapseListings(ls);
   }
 
   function specRow(dt, dd) {
@@ -451,9 +555,13 @@
   }
 
   function renderListings() {
-    var ls = filteredListings();
+    var lsAll = filteredListings();
+    var ls = lsAll.slice(0, S.listShown);
     var total = (S.data.listings || []).length;
     var open = (S.data.listings || []).filter(function (l) { var n = daysLeft(l.deadline); return n === null || n >= 0; }).length;
+    var closedN = total - open;
+    var closing = (S.data.listings || []).filter(function (l) { var n = daysLeft(l.deadline); return n !== null && n >= 0 && n <= 7; });
+    var closingDedup = collapseListings(closing.slice());
 
     var h = '<div class="toolbar">';
     h += '<select id="lCat" aria-label="Filter by category"><option value="all">All categories (' + total + ')</option>';
@@ -471,8 +579,16 @@
     h += '<input id="lSearch" type="search" placeholder="Search vacancies…" value="' + esc(S.listQuery) + '" aria-label="Search vacancies">';
     h += '</div>';
 
+    if (closing.length) {
+      h += '<div class="alert urgent closingstrip"><div class="alertbody"><b>Closing in 7 days: '
+        + closingDedup.length + ' vacancies</b><div>Apply before the last date — always confirm on the official notification.</div></div>'
+        + '<button id="lClosing" class="tbtn" type="button">' + (S.closingOnly ? 'Show all open' : 'Show closing soon') + '</button></div>';
+    }
     h += '<div class="stats"><span>Open: <b class="good">' + open + '</b></span>'
-      + '<span>Showing <b>' + ls.length + '</b> of ' + total + '</span></div>';
+      + '<span>Closed hidden: <b>' + (S.showClosed ? 0 : closedN) + '</b></span>'
+      + '<span>Showing <b>' + ls.length + '</b> of ' + lsAll.length + '</span>'
+      + '<button id="lClosed" class="tbtn ghost" type="button">' + (S.showClosed ? 'Hide closed' : 'Show closed (' + closedN + ')') + '</button>'
+      + '<button id="lDup" class="tbtn ghost" type="button">' + (S.showDupListings ? 'Collapse similar' : 'Show similar listings') + '</button></div>';
 
     if (!ls.length) h += '<p class="empty">No vacancies match your filter.</p>';
     ls.forEach(function (l) {
@@ -494,10 +610,12 @@
       if (l.apply) h += '<a class="btn" href="' + esc(l.apply) + '" target="_blank" rel="noopener">Apply online</a>';
       if (l.notify && l.notify !== l.apply) h += '<a class="btn ghost" href="' + esc(l.notify) + '" target="_blank" rel="noopener">Official notification</a>';
       h += '</div>';
+      if (l._similar) h += '<div class="vnote">+ ' + l._similar + ' similar listing' + (l._similar === 1 ? '' : 's') + ' collapsed — use “Show similar listings” to see all.</div>';
       if (l.verifyNote) h += '<div class="vnote">' + esc(l.verifyNote) + '</div>';
       h += '</article>';
     });
 
+    if (ls.length < lsAll.length) h += '<div class="links"><button id="lMore" class="btn">Show more vacancies</button></div>';
     var pipe = S.data.pipeline || [];
     if (pipe.length) {
       h += '<h2 class="secttl">In the pipeline (' + pipe.length + ')</h2>';
@@ -526,12 +644,16 @@
 
     el('tabBody').innerHTML = h;
 
-    el('lCat').addEventListener('change', function (e) { S.listCat = e.target.value; renderListings(); });
-    el('lSort').addEventListener('change', function (e) { S.listSort = e.target.value; renderListings(); });
+    el('lCat').addEventListener('change', function (e) { S.listCat = e.target.value; S.listShown = 50; renderListings(); });
+    el('lSort').addEventListener('change', function (e) { S.listSort = e.target.value; S.listShown = 50; renderListings(); });
+    var lc = el('lClosing'); if (lc) lc.addEventListener('click', function () { S.closingOnly = !S.closingOnly; S.listShown = 50; renderListings(); });
+    el('lClosed').addEventListener('click', function () { S.showClosed = !S.showClosed; S.listShown = 50; renderListings(); });
+    el('lDup').addEventListener('click', function () { S.showDupListings = !S.showDupListings; S.listShown = 50; renderListings(); });
+    var lm = el('lMore'); if (lm) lm.addEventListener('click', function () { S.listShown += 50; renderListings(); });
     var deb = null;
     el('lSearch').addEventListener('input', function (e) {
       clearTimeout(deb);
-      deb = setTimeout(function () { S.listQuery = e.target.value.trim(); renderListings(); }, 250);
+      deb = setTimeout(function () { S.listQuery = e.target.value.trim(); S.listShown = 50; renderListings(); }, 250);
     });
   }
 
@@ -621,6 +743,7 @@
     if ((data.listings || []).length) parts.push(data.listings.length + ' vacancies');
     if ((data.videos || []).length) parts.push(data.videos.length + ' videos');
     if ((data.resources || []).length) parts.push(data.resources.length + ' resources');
+    if (data.updated) parts.push('Updated ' + fmtDate(data.updated));
     var sub = el('examSub');
     if (sub) sub.textContent = parts.join(' · ') || 'Content coming soon';
 
