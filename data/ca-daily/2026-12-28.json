@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 295,
+   "video_hi": "t6SgBX8Ipx8",
+   "video_hinglish": "t6SgBX8Ipx8",
+   "capsules": [
+    {
+     "id": "ca-ep295-s1",
+     "headline_hi": "Sach ya Jhooth: 100 se zyada Ramsar sites?",
+     "headline_hinglish": "Sach ya Jhooth: 100 se zyada Ramsar sites?",
+     "detail_hi": "Sach hai — Bharat mein kul 103 Ramsar sites ho gayi hain.",
+     "detail_hinglish": "Sach hai — Bharat mein kul 103 Ramsar sites ho gayi hain.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep295-s2",
+     "headline_hi": "Forex reserves 700.87 arab dollar hue",
+     "headline_hinglish": "Forex reserves 700.87 arab dollar hue",
+     "detail_hi": "RBI ke anusaar ek hafte mein 1.17 arab dollar ki kami aayi.",
+     "detail_hinglish": "RBI ke anusaar ek hafte mein 1.17 arab dollar ki kami aayi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep295-s3",
+     "headline_hi": "Kashmir mein record barfbaari, IMD red alert",
+     "headline_hinglish": "Kashmir mein record barfbaari, IMD red alert",
+     "detail_hi": "Srinagar mein 30 cm barf giri, 22 flights radd huin.",
+     "detail_hinglish": "Srinagar mein 30 cm barf giri, 22 flights radd huin.",
+     "category_hi": "Weather",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep295-s4",
+     "headline_hi": "Delhi ke avaidh nirmaan ko 2030 tak suraksha",
+     "headline_hinglish": "Delhi ke avaidh nirmaan ko 2030 tak suraksha",
+     "detail_hi": "Rashtrapati ne Delhi Laws Amendment Act ko manzoori di.",
+     "detail_hinglish": "Rashtrapati ne Delhi Laws Amendment Act ko manzoori di.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep295-s5",
+     "headline_hi": "Lonar jheel mein naya jeevanu mila",
+     "headline_hinglish": "Lonar jheel mein naya jeevanu mila",
+     "detail_hi": "Billgrantia alkalidenitrificans zehreela kachra saaf kar sakta hai.",
+     "detail_hinglish": "Billgrantia alkalidenitrificans zehreela kachra saaf kar sakta hai.",
+     "category_hi": "Science",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep295-mcq",
+    "q_hi": "Bharat mein kul kitni Ramsar sites ho gayi hain?",
+    "q_hinglish": "Bharat mein kul kitni Ramsar sites ho gayi hain?",
+    "options_hi": [
+     "95",
+     "100",
+     "103",
+     "110"
+    ],
+    "options_hinglish": [
+     "95",
+     "100",
+     "103",
+     "110"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
