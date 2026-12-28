@@ -2,57 +2,38 @@
   "items": [
     {
       "category": "World",
-      "detail": "Brazil ke nyaay mantralaya ke mutaabiq chhe Brazil naagrik waapas aaye aur ek Rusi naagrik ko Russia pratyarpit kiya gaya; Washington Post ne use Sergei Cherkasov bataaya.",
-      "exam_angle": "Brazil; Russia; pratyarpan; GRU; ICC.",
-      "genuineness": "verified",
-      "headline": "Brazil-Russia kaidi adla-badli, jahaaz Moscow ravaana",
-      "id": "world-20261228-1422-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The Washington Post",
-        "Aviacionline"
-      ],
-      "published_ist": "2026-12-28T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/plane-thought-be-carrying-russian-man-freed-prisoner-swap-with-brazil-is-en-2026-12-28/"
-    },
-    {
-      "category": "World",
-      "detail": "Chaar-manzila imaarat Somvaar subah Alkenrath ilaake mein giri; ek vyakti bachaaya gaya aur girne ka kaaran abhi pata nahi.",
-      "exam_angle": "Germany; Leverkusen; Bayer.",
-      "genuineness": "verified",
-      "headline": "Germany: Leverkusen imaarat giri, 11 laapata",
-      "id": "world-20261228-1422-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "dpa",
-        "WDR"
-      ],
-      "published_ist": "2026-12-28T11:49:00+05:30",
-      "source": "Daily Sabah",
-      "source_url": "https://www.dailysabah.com/world/europe/apartment-building-collapses-in-germany-11-missing"
-    },
-    {
-      "category": "World",
-      "detail": "Adhikaariyon ke mutaabiq Rostov-on-Don ilaake mein chhe aur Nevinnomyssk mein teen log ghayal hue; Reuters ne swatantra pushti nahi ki.",
-      "exam_angle": "Russia; Ukraine; Rostov-on-Don; drone.",
+      "detail": "Kremlin salaahkaar Yuri Ushakov ne hamle ko bina uksaave ki aakraamakta kaha; Iran ne use UN Charter ka ullanghan bataaya.",
+      "exam_angle": "Cuba; Russia; Iran; UN Charter.",
       "genuineness": "corroborated",
-      "headline": "Ukraine drone hamle: dakshin Russia mein 9 ghayal",
-      "id": "world-20261228-1422-03",
+      "headline": "Russia-Iran ne Cuba hamle ki ninda ki",
+      "id": "world-20261228-1522-01",
       "image": null,
       "image_credit": null,
       "outlets": [
         "Reuters",
-        "Governor Yuri Slyusar official statement",
-        "Governor Vladimir Vladimirov official statement"
+        "Dawn"
       ],
-      "published_ist": "2026-12-28T11:05:00+05:30",
+      "published_ist": "2026-12-28T14:56:00+05:30",
       "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece"
+      "source_url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+    },
+    {
+      "category": "World",
+      "detail": "Petrapole-Benapole par Bangladesh taraf ke darwaaze band mile; Hasina ne kaha ve agle mahine phir koshish karengi.",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Petrapole-Benapole; pratyarpan.",
+      "genuineness": "verified",
+      "headline": "Hasina ko Bangladesh seema se lautna pada",
+      "id": "world-20261228-1522-02",
+      "image": "../images/world/world-20261228-1522-02.jpg",
+      "image_credit": "The Hindu",
+      "outlets": [
+        "The Hindu",
+        "Associated Press",
+        "The Times"
+      ],
+      "published_ist": "2026-12-28T12:54:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
     },
     {
       "category": "World",
@@ -110,6 +91,24 @@
     },
     {
       "category": "World",
+      "detail": "Chaar-manzila imaarat Somvaar subah Alkenrath ilaake mein giri; ek vyakti bachaaya gaya aur girne ka kaaran abhi pata nahi.",
+      "exam_angle": "Germany; Leverkusen; Bayer.",
+      "genuineness": "verified",
+      "headline": "Germany: Leverkusen imaarat giri, 11 laapata",
+      "id": "world-20261228-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "dpa",
+        "WDR"
+      ],
+      "published_ist": "2026-12-28T11:49:00+05:30",
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/world/europe/apartment-building-collapses-in-germany-11-missing"
+    },
+    {
+      "category": "World",
       "detail": "Kareeb 1,160 graahak prabhaavit hue aur 138 khaaton se kul S$227,000 ke anaadhikrit transfer hue; bank rakam waapas karega.",
       "exam_angle": "Singapore; cyber suraksha; MAS; digital banking.",
       "genuineness": "verified",
@@ -125,6 +124,24 @@
       "published_ist": "2026-12-28T11:05:39+05:30",
       "source": "CNA",
       "source_url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+    },
+    {
+      "category": "World",
+      "detail": "Adhikaariyon ke mutaabiq Rostov-on-Don ilaake mein chhe aur Nevinnomyssk mein teen log ghayal hue; Reuters ne swatantra pushti nahi ki.",
+      "exam_angle": "Russia; Ukraine; Rostov-on-Don; drone.",
+      "genuineness": "corroborated",
+      "headline": "Ukraine drone hamle: dakshin Russia mein 9 ghayal",
+      "id": "world-20261228-1422-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Governor Yuri Slyusar official statement",
+        "Governor Vladimir Vladimirov official statement"
+      ],
+      "published_ist": "2026-12-28T11:05:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece"
     },
     {
       "category": "World",
@@ -409,25 +426,7 @@
       "published_ist": "2026-12-28T05:20:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/"
-    },
-    {
-      "category": "World",
-      "detail": "Zidanku Silk Manuscript ka pehla bhaag 80 saal baad America se lautkar Hunan Museum mein rakha gaya; teeno bhaag ab China mein hain.",
-      "exam_angle": "China; Zidanku Silk Manuscripts; Warring States Period; Hunan Museum.",
-      "genuineness": "verified",
-      "headline": "2,300 saal purani resham pandulipi China lauti",
-      "id": "world-20261228-1222-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "China Daily",
-        "South China Morning Post",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-28T05:05:04+05:30",
-      "source": "China Daily",
-      "source_url": "https://en.chinaculture.org/a/202612/28/WS6b31a0a9e4b03ebf851a49f8.html"
     }
   ],
-  "updated_ist": "2026-12-28T14:24:26+05:30"
+  "updated_ist": "2026-12-28T15:23:50+05:30"
 }
