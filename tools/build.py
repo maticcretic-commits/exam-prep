@@ -9,6 +9,7 @@ renders tools/templates/*.html, and emits:
 Refresh flow: update data/*.json -> run this -> push. No HTML surgery, ever.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -26,7 +27,9 @@ def render(tpl: str, ctx: dict) -> str:
 def main() -> int:
     meta = json.loads((ROOT / "data" / "meta.json").read_text())
     exams = meta["exams"]
-    engine_v = meta.get("engine_version", "1.0.0")
+    eng = (ROOT / "assets" / "engine.js").read_text()[:200]
+    m = re.search(r"engine v([0-9]+\.[0-9]+\.[0-9]+)", eng)
+    engine_v = m.group(1) if m else meta.get("engine_version", "1.0.0")
     landing_tpl = (TOOLS / "templates" / "landing.html").read_text()
     exam_tpl = (TOOLS / "templates" / "exam.html").read_text()
 
