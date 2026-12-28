@@ -2,6 +2,60 @@
   "items": [
     {
       "category": "World",
+      "detail": "Brazil ke nyaay mantralaya ke mutaabiq chhe Brazil naagrik waapas aaye aur ek Rusi naagrik ko Russia pratyarpit kiya gaya; Washington Post ne use Sergei Cherkasov bataaya.",
+      "exam_angle": "Brazil; Russia; pratyarpan; GRU; ICC.",
+      "genuineness": "verified",
+      "headline": "Brazil-Russia kaidi adla-badli, jahaaz Moscow ravaana",
+      "id": "world-20261228-1422-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Washington Post",
+        "Aviacionline"
+      ],
+      "published_ist": "2026-12-28T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/plane-thought-be-carrying-russian-man-freed-prisoner-swap-with-brazil-is-en-2026-12-28/"
+    },
+    {
+      "category": "World",
+      "detail": "Chaar-manzila imaarat Somvaar subah Alkenrath ilaake mein giri; ek vyakti bachaaya gaya aur girne ka kaaran abhi pata nahi.",
+      "exam_angle": "Germany; Leverkusen; Bayer.",
+      "genuineness": "verified",
+      "headline": "Germany: Leverkusen imaarat giri, 11 laapata",
+      "id": "world-20261228-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "dpa",
+        "WDR"
+      ],
+      "published_ist": "2026-12-28T11:49:00+05:30",
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/world/europe/apartment-building-collapses-in-germany-11-missing"
+    },
+    {
+      "category": "World",
+      "detail": "Adhikaariyon ke mutaabiq Rostov-on-Don ilaake mein chhe aur Nevinnomyssk mein teen log ghayal hue; Reuters ne swatantra pushti nahi ki.",
+      "exam_angle": "Russia; Ukraine; Rostov-on-Don; drone.",
+      "genuineness": "corroborated",
+      "headline": "Ukraine drone hamle: dakshin Russia mein 9 ghayal",
+      "id": "world-20261228-1422-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Governor Yuri Slyusar official statement",
+        "Governor Vladimir Vladimirov official statement"
+      ],
+      "published_ist": "2026-12-28T11:05:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece"
+    },
+    {
+      "category": "World",
       "detail": "Trump ke mutaabiq Havana bandargaah ki sainya suvidha aur naval shipyard tabah hue; nuksaan ki swatantra pushti abhi nahi hui.",
       "exam_angle": "Cuba; Havana; America; SOUTHCOM; drone.",
       "genuineness": "verified",
@@ -373,61 +427,7 @@
       "published_ist": "2026-12-28T05:05:04+05:30",
       "source": "China Daily",
       "source_url": "https://en.chinaculture.org/a/202612/28/WS6b31a0a9e4b03ebf851a49f8.html"
-    },
-    {
-      "category": "World",
-      "detail": "Esmeraldas tat ke paas naav palatne se chhe log mare, do bache aur teen abhi laapata hain.",
-      "exam_angle": "Ecuador; Esmeraldas; El Nino.",
-      "genuineness": "verified",
-      "headline": "Ecuador naav palatne se chhe mare",
-      "id": "world-20261228-0822-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Xinhua",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-28T04:41:00+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne kaha ve China chip niryat rokne wale vidheyak par hastakshar nahi karenge, lekin use kanoon banne denge.",
-      "exam_angle": "America-China sambandh; AI chips; niryat niyantran.",
-      "genuineness": "verified",
-      "headline": "Trump chip niryat kanoon par sign nahi karenge",
-      "id": "world-20261228-0722-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "CNN",
-        "USA Today"
-      ],
-      "published_ist": "2026-12-28T04:32:00+05:30",
-      "source": "Associated Press",
-      "source_url": "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/"
-    },
-    {
-      "category": "World",
-      "detail": "Chhatra andolan ke mutaabiq Radomir Saicic ko 86.6 percent vote mile; aadhikaarik natije abhi baaki hain, Ivica Dacic ko 9 percent mile.",
-      "exam_angle": "Serbia; Radomir Saicic; Student List; Balkan rajneeti.",
-      "genuineness": "verified",
-      "headline": "Serbia: chhatra ummeedvaar Saicic jeete",
-      "id": "world-20261228-0622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "CNN",
-        "The Straits Times",
-        "BBC"
-      ],
-      "published_ist": "2026-12-28T03:35:00+05:30",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl?cid=external-feeds_iluminar_meta"
     }
   ],
-  "updated_ist": "2026-12-28T13:23:41+05:30"
+  "updated_ist": "2026-12-28T14:24:26+05:30"
 }
