@@ -214,3 +214,9 @@ footer.site { text-align: center; color: var(--muted); font-size: 0.82rem; paddi
 .td-ta { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); font: inherit; line-height: 1.6; resize: vertical; }
 .td-stats { margin-top: 8px; font-size: 0.9rem; }
 .td-result { margin-top: 10px; }
+
+/* v1.3.0 weekly-research interface fixes */
+.toolrow{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.6rem}
+.toolrow input{width:5.5rem;padding:.35rem .5rem}
+.closingstrip{align-items:center}
+.closingstrip .tbtn{white-space:nowrap}
