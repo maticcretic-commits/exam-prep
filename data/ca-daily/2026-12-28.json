@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 293,
+   "video_hi": "UIP-TMHpCM8",
+   "video_hinglish": "UIP-TMHpCM8",
+   "capsules": [
+    {
+     "id": "ca-ep293-s1",
+     "headline_hi": "Lok Sabha mein janajatiya adhikar behes",
+     "headline_hinglish": "Lok Sabha mein janajatiya adhikar behes",
+     "detail_hi": "BJP ne teen-line whip jaari kiya hai.",
+     "detail_hinglish": "BJP ne teen-line whip jaari kiya hai.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep293-s2",
+     "headline_hi": "114 Rafale par phir baatcheet hogi",
+     "headline_hinglish": "114 Rafale par phir baatcheet hogi",
+     "detail_hi": "French Dassault team January ke dusre hafte aayegi.",
+     "detail_hinglish": "French Dassault team January ke dusre hafte aayegi.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep293-s3",
+     "headline_hi": "Forex bhandaar 700.87 billion dollar",
+     "headline_hinglish": "Forex bhandaar 700.87 billion dollar",
+     "detail_hi": "18 December tak 1.17 billion dollar ghata.",
+     "detail_hinglish": "18 December tak 1.17 billion dollar ghata.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep293-s4",
+     "headline_hi": "22 bacchon ko Bal Puraskar mila",
+     "headline_hinglish": "22 bacchon ko Bal Puraskar mila",
+     "detail_hi": "16 rajyon aur kendra shasit pradeshon se chune gaye.",
+     "detail_hinglish": "16 rajyon aur kendra shasit pradeshon se chune gaye.",
+     "category_hi": "Awards",
+     "category_en": "Awards"
+    },
+    {
+     "id": "ca-ep293-s5",
+     "headline_hi": "Vaishali Vantika ke 3.5 ank",
+     "headline_hinglish": "Vaishali Vantika ke 3.5 ank",
+     "detail_hi": "World Rapid mein chaar round baad majboot shuruaat.",
+     "detail_hinglish": "World Rapid mein chaar round baad majboot shuruaat.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep293-mcq",
+    "q_hi": "Bal Puraskar kitne bacchon ko mila?",
+    "q_hinglish": "Bal Puraskar kitne bacchon ko mila?",
+    "options_hi": [
+     "16 bacche",
+     "20 bacche",
+     "25 bacche",
+     "22 bacche"
+    ],
+    "options_hinglish": [
+     "16 bacche",
+     "20 bacche",
+     "25 bacche",
+     "22 bacche"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
