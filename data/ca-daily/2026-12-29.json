@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 298,
+   "video_hi": "_o3NcqrF7TY",
+   "video_hinglish": "_o3NcqrF7TY",
+   "capsules": [
+    {
+     "id": "ca-ep298-s1",
+     "headline_hi": "GST ke teen bill Parliament se pass",
+     "headline_hinglish": "GST ke teen bill Parliament se pass",
+     "detail_hi": "Kar adhikariyon ki giraftari shakti khatm, mukadma seema 5 crore rupaye hui.",
+     "detail_hinglish": "Kar adhikariyon ki giraftari shakti khatm, mukadma seema 5 crore rupaye hui.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep298-s2",
+     "headline_hi": "National Water Awards mein 69 vijeta sammanit",
+     "headline_hinglish": "National Water Awards mein 69 vijeta sammanit",
+     "detail_hi": "Rashtrapati Murmu ne diye puraskar, Uttar Pradesh sarvashreshth rajya raha.",
+     "detail_hinglish": "Rashtrapati Murmu ne diye puraskar, Uttar Pradesh sarvashreshth rajya raha.",
+     "category_hi": "Awards",
+     "category_en": "Awards"
+    },
+    {
+     "id": "ca-ep298-s3",
+     "headline_hi": "Gaganyaan G1 module ka test safal",
+     "headline_hinglish": "Gaganyaan G1 module ka test safal",
+     "detail_hi": "Orbital Module ne Bengaluru mein paryavaran parikshan pass kiya, 450 se zyada sensor lage hain.",
+     "detail_hinglish": "Orbital Module ne Bengaluru mein paryavaran parikshan pass kiya, 450 se zyada sensor lage hain.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep298-s4",
+     "headline_hi": "Driving licence par points system aayega",
+     "headline_hinglish": "Driving licence par points system aayega",
+     "detail_hi": "Motor Vehicles Bill Lok Sabha mein pesh, 75 saal se upar test zaroori hoga.",
+     "detail_hinglish": "Motor Vehicles Bill Lok Sabha mein pesh, 75 saal se upar test zaroori hoga.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep298-s5",
+     "headline_hi": "Srinagar airport par flights phir shuru",
+     "headline_hinglish": "Srinagar airport par flights phir shuru",
+     "detail_hi": "Barfbaari ke teen din baad 18 flights chalin, 3,361 yatriyon ne safar kiya.",
+     "detail_hinglish": "Barfbaari ke teen din baad 18 flights chalin, 3,361 yatriyon ne safar kiya.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep298-mcq",
+    "q_hi": "GST billon mein mukadma chalane ki nayi seema kitni hai?",
+    "q_hinglish": "GST billon mein mukadma chalane ki nayi seema kitni hai?",
+    "options_hi": [
+     "1 crore rupaye",
+     "2 crore rupaye",
+     "5 crore rupaye",
+     "10 crore rupaye"
+    ],
+    "options_hinglish": [
+     "1 crore rupaye",
+     "2 crore rupaye",
+     "5 crore rupaye",
+     "10 crore rupaye"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
