@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 299,
+   "video_hi": "l6bOBdDKx5Y",
+   "video_hinglish": "l6bOBdDKx5Y",
+   "capsules": [
+    {
+     "id": "ca-ep299-s1",
+     "headline_hi": "Census 2027 mein 34 lakh karmchari tainaat",
+     "headline_hinglish": "Census 2027 mein 34 lakh karmchari tainaat",
+     "detail_hi": "16vi janganana digital hogi, budget 11,718 crore rupaye manzoor hua.",
+     "detail_hinglish": "16vi janganana digital hogi, budget 11,718 crore rupaye manzoor hua.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep299-s2",
+     "headline_hi": "Railways Bill Rajya Sabha se pass",
+     "headline_hinglish": "Railways Bill Rajya Sabha se pass",
+     "detail_hi": "Patthar phenkne par 3,000 rupaye jurmana, bullet train ke niyam banenge.",
+     "detail_hinglish": "Patthar phenkne par 3,000 rupaye jurmana, bullet train ke niyam banenge.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep299-s3",
+     "headline_hi": "UDAN ke 18 airport par flights nahi",
+     "headline_hinglish": "UDAN ke 18 airport par flights nahi",
+     "detail_hi": "191 route band hue, 708 crore rupaye kharch ho chuke hain.",
+     "detail_hinglish": "191 route band hue, 708 crore rupaye kharch ho chuke hain.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep299-s4",
+     "headline_hi": "Bina ruke toll, 9 plaza par shuru",
+     "headline_hinglish": "Bina ruke toll, 9 plaza par shuru",
+     "detail_hi": "MLFF system chhe mahine mein sabhi rashtriya rajmargon par aayega.",
+     "detail_hinglish": "MLFF system chhe mahine mein sabhi rashtriya rajmargon par aayega.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep299-s5",
+     "headline_hi": "Rupee dollar ke muqable 93.51 par band",
+     "headline_hinglish": "Rupee dollar ke muqable 93.51 par band",
+     "detail_hi": "Forex bhandar 700.87 arab dollar hai, aayat mehngi ho sakti hai.",
+     "detail_hinglish": "Forex bhandar 700.87 arab dollar hai, aayat mehngi ho sakti hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep299-mcq",
+    "q_hi": "Census 2027 Bharat ki kaunsi janganana hai?",
+    "q_hinglish": "Census 2027 Bharat ki kaunsi janganana hai?",
+    "options_hi": [
+     "14vi",
+     "15vi",
+     "17vi",
+     "16vi"
+    ],
+    "options_hinglish": [
+     "14vi",
+     "15vi",
+     "17vi",
+     "16vi"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
