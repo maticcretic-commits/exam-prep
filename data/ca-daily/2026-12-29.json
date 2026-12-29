@@ -72,6 +72,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 297,
+   "video_hi": "vsTMOx_gkZs",
+   "video_hinglish": "vsTMOx_gkZs",
+   "capsules": [
+    {
+     "id": "ca-ep297-s1",
+     "headline_hi": "Factory output growth sirf 2.8 percent",
+     "headline_hinglish": "Factory output growth sirf 2.8 percent",
+     "detail_hi": "November mein IIP growth 13 mahine ke sabse kam star par rahi, MoSPI ne bataya.",
+     "detail_hinglish": "November mein IIP growth 13 mahine ke sabse kam star par rahi, MoSPI ne bataya.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep297-s2",
+     "headline_hi": "Railway suraksha bill Rajya Sabha mein pass",
+     "headline_hinglish": "Railway suraksha bill Rajya Sabha mein pass",
+     "detail_hi": "Railways Amendment Bill se suraksha aur high-speed train ko badhava milega.",
+     "detail_hinglish": "Railways Amendment Bill se suraksha aur high-speed train ko badhava milega.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep297-s3",
+     "headline_hi": "16 crore gharon tak nal ka paani",
+     "headline_hinglish": "16 crore gharon tak nal ka paani",
+     "detail_hi": "Jal Jeevan Mission se 16 crore se zyada gramin gharon ko tap connection mila.",
+     "detail_hinglish": "Jal Jeevan Mission se 16 crore se zyada gramin gharon ko tap connection mila.",
+     "category_hi": "Schemes",
+     "category_en": "Schemes"
+    },
+    {
+     "id": "ca-ep297-s4",
+     "headline_hi": "Pranav V bane World Rapid Chess champion",
+     "headline_hinglish": "Pranav V bane World Rapid Chess champion",
+     "detail_hi": "Bharat ke Pranav V ne vishwa rapid chess ka khitab jeeta.",
+     "detail_hinglish": "Bharat ke Pranav V ne vishwa rapid chess ka khitab jeeta.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep297-s5",
+     "headline_hi": "UDAN ke 18 airport par flight nahi",
+     "headline_hinglish": "UDAN ke 18 airport par flight nahi",
+     "detail_hi": "Sarkar ne bataya, UDAN yojana ke 18 airporton par scheduled flight nahi hai.",
+     "detail_hinglish": "Sarkar ne bataya, UDAN yojana ke 18 airporton par scheduled flight nahi hai.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep297-mcq",
+    "q_hi": "November 2026 mein Bharat ki IIP growth kitni rahi?",
+    "q_hinglish": "November 2026 mein Bharat ki IIP growth kitni rahi?",
+    "options_hi": [
+     "14.2 percent",
+     "2.8 percent",
+     "5.1 percent",
+     "7.1 percent"
+    ],
+    "options_hinglish": [
+     "14.2 percent",
+     "2.8 percent",
+     "5.1 percent",
+     "7.1 percent"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
