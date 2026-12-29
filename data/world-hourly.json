@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Lithuania ne teen Rusi aur do Lithuanian nagrikon ko pratibandh todkar Russia ke sainya udyog ko upkaran bhejne ke shak mein hirasat mein liya; jaanch FNTT kar rahi hai.",
+      "exam_angle": "Lithuania; Russia; antarrashtriya pratibandh; FNTT; Baltic.",
+      "genuineness": "corroborated",
+      "headline": "Lithuania: Russia supply par paanch giraftaar",
+      "id": "world-20261229-1922-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Hromadske"
+      ],
+      "published_ist": "2026-12-29T18:24:06+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/lithuania-detains-5-over-suspected-supplies-russian-military-2026-12-29/"
+    },
+    {
+      "category": "World",
       "detail": "Ivory Coast ne Haiti police ki madad ke liye UN-backed Gang Suppression Force mein lagbhag 750 sainik bhejna shuru kiya; ye Africa ke bahar uska pehla mission hai.",
       "exam_angle": "Ivory Coast; Haiti; UN Gang Suppression Force; UN Security Council.",
       "genuineness": "corroborated",
@@ -16,6 +33,23 @@
       "published_ist": "2026-12-29T17:16:43+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/"
+    },
+    {
+      "category": "World",
+      "detail": "Uttari Gaza ke Beit Lahiya mein 10 saal ki Rawan al-Marnakh ki goli lagne se maut hui; swasthya adhikaariyon ke mutabik woh Somvaar dopahar ghayal hui thi aur Israeli sena ne maut ki jaankari na hone ki baat kahi.",
+      "exam_angle": "Gaza; Beit Lahiya; Israel-Hamas yuddhviram; WAFA.",
+      "genuineness": "corroborated",
+      "headline": "Gaza mein 10 saal ki ladki mari",
+      "id": "world-20261229-1922-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "Anadolu"
+      ],
+      "published_ist": "2026-12-29T17:02:00+05:30",
+      "source": "Associated Press",
+      "source_url": "https://www.etvbharat.com/en/international/several-people-killed-by-strike-in-yemen-enn26122905121"
     },
     {
       "category": "World",
@@ -386,44 +420,7 @@
       "published_ist": "2026-12-29T10:25:03+05:30",
       "source": "CNBC-TV18",
       "source_url": "https://www.cnbctv18.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia-20061932.htm"
-    },
-    {
-      "category": "World",
-      "detail": "Virginia mein ped girne se do aur New York ke paas car par ped girne se ek vyakti ki maut hui; bhaari barf aur hawa se bijli aur yatra bhi prabhaavit hui.",
-      "exam_angle": "America; East Coast; nor'easter; Virginia; New York; mausam.",
-      "genuineness": "verified",
-      "headline": "America East Coast toofaan mein teen mare",
-      "id": "world-20261229-1022-01",
-      "image": "../images/world/world-20261229-1022-01.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Associated Press",
-        "Al Jazeera",
-        "USA Today"
-      ],
-      "published_ist": "2026-12-29T10:08:17+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow"
-    },
-    {
-      "category": "World",
-      "detail": "Videsh mantri Wang Yi ne kaha ki Beijing Cuba ke khilaf bal-prayog ka virodh karta hai aur antarrashtriya kanoon ke ullanghan ki ninda karta hai.",
-      "exam_angle": "China; Wang Yi; Cuba; America; antarrashtriya kanoon; UN Charter.",
-      "genuineness": "verified",
-      "headline": "China ne Cuba par America ko chetaya",
-      "id": "world-20261229-1122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Hindu",
-        "Reuters",
-        "South China Morning Post",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-29T10:06:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece"
     }
   ],
-  "updated_ist": "2026-12-29T18:23:41+05:30"
+  "updated_ist": "2026-12-29T19:23:29+05:30"
 }
