@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Italy cabinet ne 2027 tak Ukraine madad jaari rakhne ka decree manzoor kiya, lekin agle saal ke chunav tak naye sainya upkaran na bhejne ka vaada kiya.",
+      "exam_angle": "Italy; Ukraine; Giorgia Meloni; Matteo Salvini; NATO.",
+      "genuineness": "corroborated",
+      "headline": "Italy Ukraine ko naye hathiyar nahi dega",
+      "id": "world-20261229-2022-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "La Repubblica"
+      ],
+      "published_ist": "2026-12-29T19:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
+    },
+    {
+      "category": "World",
       "detail": "Lithuania ne teen Rusi aur do Lithuanian nagrikon ko pratibandh todkar Russia ke sainya udyog ko upkaran bhejne ke shak mein hirasat mein liya; jaanch FNTT kar rahi hai.",
       "exam_angle": "Lithuania; Russia; antarrashtriya pratibandh; FNTT; Baltic.",
       "genuineness": "corroborated",
@@ -16,6 +33,23 @@
       "published_ist": "2026-12-29T18:24:06+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/lithuania-detains-5-over-suspected-supplies-russian-military-2026-12-29/"
+    },
+    {
+      "category": "World",
+      "detail": "Aane wale PM Dejan Soskic ne kaha 12 December ke hathiyar factory blast, jisme 20 mare, ki jaanch mein Russia ko shaamil karne par vichaar ho sakta hai.",
+      "exam_angle": "Serbia; Russia; Dejan Soskic; OSCE; European Union.",
+      "genuineness": "corroborated",
+      "headline": "Serbia: blast jaanch mein Russia shaamil ho?",
+      "id": "world-20261229-2022-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Times"
+      ],
+      "published_ist": "2026-12-29T18:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/"
     },
     {
       "category": "World",
@@ -299,6 +333,23 @@
     },
     {
       "category": "World",
+      "detail": "Gair-rishtedaaron ke liye koi videshi god manzoor nahi hua, saat dashak mein pehli baar aisa hua; sarkar 2029 tak ye karyakram band karegi.",
+      "exam_angle": "Dakshin Korea; Hague Adoption Convention; Health and Welfare Ministry.",
+      "genuineness": "corroborated",
+      "headline": "Dakshin Korea: videshi god lena shunya",
+      "id": "world-20261229-2022-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Associated Press",
+        "South Korea Health and Welfare Ministry"
+      ],
+      "published_ist": "2026-12-29T12:28:45+05:30",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/east-asia/south-korea-foreign-adoptions-zero-first-time-decades-6740776"
+    },
+    {
+      "category": "World",
       "detail": "Police ne pushti ki: Christmas par bazaar hamle mein 8 aur 20 December ko Niassa chapel hamle mein 34 log mare, 16 laapata hain.",
       "exam_angle": "Mozambique; Cabo Delgado; Niassa; Africa; ugravaad.",
       "genuineness": "corroborated",
@@ -366,61 +417,7 @@
       "published_ist": "2026-12-29T11:19:00+05:30",
       "source": "The Hindu",
       "source_url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Leverkusen mein chaar-manzila building girne se do mare, teen log bachaaye gaye aur chhah ab bhi laapata hain.",
-      "exam_angle": "Germany; Leverkusen; Cologne; aapda prabandhan.",
-      "genuineness": "verified",
-      "headline": "Germany building girne se do mare",
-      "id": "world-20261229-1522-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Bluewin",
-        "DW"
-      ],
-      "published_ist": "2026-12-29T10:58:16+05:30",
-      "source": "Bluewin",
-      "source_url": "https://www.bluewin.ch/en/news/at-least-two-dead-after-house-collapse-in-germany-six-still-missing-li.3733322"
-    },
-    {
-      "category": "World",
-      "detail": "Dono pakshon ne kaidiyon ki soochi par sahmati di hai; 700-700 ki adla-badli 30-31 December ko hogi, Russian saansad Shamsail Saraliev ne kaha.",
-      "exam_angle": "Russia; Ukraine; yuddh-bandi; kaidi adla-badli; America madhyasthata.",
-      "genuineness": "verified",
-      "headline": "Russia-Ukraine 700-700 kaidi badlenge",
-      "id": "world-20261229-1122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Standard",
-        "Kyiv Independent",
-        "Ukrainska Pravda"
-      ],
-      "published_ist": "2026-12-29T10:32:24+05:30",
-      "source": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/world/article/352571/Russia-Ukraine-to-swap-POWs-this-week-Moscow-lawmaker"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne kaha executive order se America se Somalia remittance band hoga; Somalia ne chetaya isse parivaaron ki madad rukegi.",
-      "exam_angle": "Somalia; America; remittance; Trump; IMF.",
-      "genuineness": "verified",
-      "headline": "Trump Somalia paisa bhejne par rok lagayenge",
-      "id": "world-20261229-1322-04",
-      "image": "../images/world/world-20261229-1322-04.jpg",
-      "image_credit": "CNBC-TV18",
-      "outlets": [
-        "Reuters",
-        "USA Today",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-29T10:25:03+05:30",
-      "source": "CNBC-TV18",
-      "source_url": "https://www.cnbctv18.com/world/trump-seeks-to-ban-remittances-from-us-to-somalia-20061932.htm"
     }
   ],
-  "updated_ist": "2026-12-29T19:23:29+05:30"
+  "updated_ist": "2026-12-29T20:23:11+05:30"
 }
