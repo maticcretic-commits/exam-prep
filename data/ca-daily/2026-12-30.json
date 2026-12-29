@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-30",
+ "date_hi": "30 December 2026",
+ "date_en": "30 December 2026",
+ "episodes": [
+  {
+   "episode": 300,
+   "video_hi": "4Fb9YJF9jvQ",
+   "video_hinglish": "4Fb9YJF9jvQ",
+   "capsules": [
+    {
+     "id": "ca-ep300-s1",
+     "headline_hi": "LPG cylinder par 339 rupaye ghata",
+     "headline_hinglish": "LPG cylinder par 339 rupaye ghata",
+     "detail_hi": "Tel companiyon ka ghata 74,000 crore paar, aapke rasoi kharche par seedha asar pad sakta hai.",
+     "detail_hinglish": "Tel companiyon ka ghata 74,000 crore paar, aapke rasoi kharche par seedha asar pad sakta hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep300-s2",
+     "headline_hi": "Tamil Nadu ke 38 jile sookha-ghoshit",
+     "headline_hinglish": "Tamil Nadu ke 38 jile sookha-ghoshit",
+     "detail_hi": "Northeast monsoon fail hua, sarkar ne 6,000 crore ka rahat package diya.",
+     "detail_hinglish": "Northeast monsoon fail hua, sarkar ne 6,000 crore ka rahat package diya.",
+     "category_hi": "Geography",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep300-s3",
+     "headline_hi": "Bengaluru mein semiconductor SEZ manzoor",
+     "headline_hinglish": "Bengaluru mein semiconductor SEZ manzoor",
+     "detail_hi": "Silfex ki 29.69 hectare SEZ ko kendra sarkar ne manjuri di.",
+     "detail_hinglish": "Silfex ki 29.69 hectare SEZ ko kendra sarkar ne manjuri di.",
+     "category_hi": "Industry",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep300-s4",
+     "headline_hi": "Driving licence par points system aayega",
+     "headline_hinglish": "Driving licence par points system aayega",
+     "detail_hi": "75 saal ki umar par dobara test hoga, tez speed par pehle warning milegi.",
+     "detail_hinglish": "75 saal ki umar par dobara test hoga, tez speed par pehle warning milegi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep300-s5",
+     "headline_hi": "Jharkhand SIR list: 45 lakh naam hate",
+     "headline_hinglish": "Jharkhand SIR list: 45 lakh naam hate",
+     "detail_hi": "10 lakh naye matdata jude, final voter list jaari ho gayi.",
+     "detail_hinglish": "10 lakh naye matdata jude, final voter list jaari ho gayi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep300-mcq",
+    "q_hi": "Ek LPG cylinder par under-recovery kitni hai?",
+    "q_hinglish": "Ek LPG cylinder par under-recovery kitni hai?",
+    "options_hi": [
+     "239 rupaye",
+     "439 rupaye",
+     "339 rupaye",
+     "139 rupaye"
+    ],
+    "options_hinglish": [
+     "239 rupaye",
+     "439 rupaye",
+     "339 rupaye",
+     "139 rupaye"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
