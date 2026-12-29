@@ -20,6 +20,42 @@
     },
     {
       "category": "World",
+      "detail": "Kremlin ke pravakta Dmitry Peskov ne kaha Trump ne Cuba hamle se pehle Putin ko jaankari nahi di aur vivaad baatcheet se sulajhna chahiye.",
+      "exam_angle": "Cuba; Russia; America; Kremlin; Dmitry Peskov.",
+      "genuineness": "verified",
+      "headline": "Kremlin: Trump ne Putin ko nahi bataya",
+      "id": "world-20261229-1622-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "TASS",
+        "The Times"
+      ],
+      "published_ist": "2026-12-29T14:58:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece"
+    },
+    {
+      "category": "World",
+      "detail": "Senator Chris Coons ne Marco Rubio ko 27 January ko Senate Foreign Relations Committee ke saamne Cuba hamle par gawahi dene ko kaha.",
+      "exam_angle": "America; Senate Foreign Relations Committee; Marco Rubio; Cuba; Chris Coons.",
+      "genuineness": "verified",
+      "headline": "Rubio ko Senate mein jawab dena hoga",
+      "id": "world-20261229-1622-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Senator Chris Coons",
+        "Al Jazeera",
+        "DD News"
+      ],
+      "published_ist": "2026-12-29T14:46:00+05:30",
+      "source": "Senator Chris Coons",
+      "source_url": "https://www.coons.senate.gov/news/press-releases/senator-coons-calls-on-secretary-rubio-to-answer-for-trumps-foreign-policy-failures-before-senate-foreign-relations-committee/"
+    },
+    {
+      "category": "World",
       "detail": "Thailand ne Myanmar ko 33 khanan sthalon ki report di aur seema-paar nadi pradushan ke sandeh wali khadanen rokne ka prastaav rakha.",
       "exam_angle": "Thailand; Myanmar; Mekong; nadi pradushan; durlabh khanij.",
       "genuineness": "verified",
@@ -175,6 +211,24 @@
       "published_ist": "2026-12-29T12:05:00+05:30",
       "source": "The Hindu",
       "source_url": "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece"
+    },
+    {
+      "category": "World",
+      "detail": "17 Bharatiya navikon wale MV Ocean Freedom par 28 December ke drone hamle mein Tudar Bellarmine Fernando ki maut hui; jahaz UAE bheja gaya.",
+      "exam_angle": "MV Ocean Freedom; Antigua and Barbuda; drone hamla; Bharatiya navik.",
+      "genuineness": "verified",
+      "headline": "Drone hamle mein Bharatiya navik mara",
+      "id": "world-20261229-1622-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Hindu",
+        "Business Standard",
+        "Moneycontrol"
+      ],
+      "published_ist": "2026-12-29T11:19:00+05:30",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
     },
     {
       "category": "World",
@@ -372,61 +426,7 @@
       "published_ist": "2026-12-29T07:00:44+05:30",
       "source": "Dawn",
       "source_url": "https://www.dawn.com/news/2054519"
-    },
-    {
-      "category": "World",
-      "detail": "Bogota, Santiago, Brasilia aur Sao Paulo mein log sadkon par utre; zyadaatar ne hamle ki ninda ki, Santiago mein kuch ne Cuba sarkar girne ka samarthan bhi kiya.",
-      "exam_angle": "Cuba; Colombia; Chile; Brazil; Latin America.",
-      "genuineness": "verified",
-      "headline": "Colombia-Chile-Brazil mein Cuba hamle par pradarshan",
-      "id": "world-20261229-0922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "ABS-CBN News",
-        "AFP",
-        "Al Jazeera"
-      ],
-      "published_ist": "2026-12-29T06:16:09+05:30",
-      "source": "ABS-CBN News",
-      "source_url": "https://www.abs-cbn.com/news/world/2026/12/29/protesters-take-to-streets-in-colombia-chile-and-brazil-over-us-strikes-in-cuba-0846"
-    },
-    {
-      "category": "World",
-      "detail": "Zamfara ke Tungar Sakke gaon mein bandookdhaariyon ke ghanton chale hamle mein kam se kam 18 log mare; AFP ne toll 21 bataya.",
-      "exam_angle": "Nigeria; Zamfara; Paschim Africa; suraksha.",
-      "genuineness": "verified",
-      "headline": "Nigeria gaon hamle mein 18 mare",
-      "id": "world-20261229-0722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-29T05:50:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Iran ne kaha ki America se seedhi baatcheet tabhi hogi jab pratibandh aur nausena naakaabandi khatm ho aur sab morchon par ladai ruke.",
-      "exam_angle": "Iran; America; pratibandh; Hormuz; naakaabandi; Pashchim Asia.",
-      "genuineness": "verified",
-      "headline": "Iran: pratibandh hate bina America se baat nahi",
-      "id": "world-20261229-1022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Dawn",
-        "Axios"
-      ],
-      "published_ist": "2026-12-29T05:42:13+05:30",
-      "source": "Business Recorder",
-      "source_url": "https://www.brecorder.com/news/40455761"
     }
   ],
-  "updated_ist": "2026-12-29T15:23:30+05:30"
+  "updated_ist": "2026-12-29T16:23:27+05:30"
 }
