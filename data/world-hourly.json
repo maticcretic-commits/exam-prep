@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Slovakia ne EU ke saajha bayan par hastakshar nahi kiye kyunki usme America ko antarrashtriya kanoon todne wala saaf nahi kaha gaya; baaki 26 desh saath the.",
+      "exam_angle": "Slovakia; European Union; Kaja Kallas; Cuba; antarrashtriya kanoon.",
+      "genuineness": "corroborated",
+      "headline": "Slovakia: EU ka Cuba bayan kamzor",
+      "id": "world-20261229-1722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Slovak foreign ministry"
+      ],
+      "published_ist": "2026-12-29T16:19:24+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/slovakia-says-eu-statement-cuba-not-strong-enough-2026-12-29/"
+    },
+    {
+      "category": "World",
       "detail": "Niger rajya ke Lambata-Lapai road par 112 logon ko le ja raha truck palat gaya; 41 mare aur 71 ghayal hue, FRSC ne kaha.",
       "exam_angle": "Nigeria; Niger rajya; FRSC; sadak suraksha.",
       "genuineness": "verified",
@@ -53,6 +70,41 @@
       "published_ist": "2026-12-29T14:46:00+05:30",
       "source": "Senator Chris Coons",
       "source_url": "https://www.coons.senate.gov/news/press-releases/senator-coons-calls-on-secretary-rubio-to-answer-for-trumps-foreign-policy-failures-before-senate-foreign-relations-committee/"
+    },
+    {
+      "category": "World",
+      "detail": "Iran ke sansad adhyaksh Mohammad Bagher Ghalibaf ne kaha Hezbollah ko apne sainya pramukh Mohammad Ali Sharaf ki hatya ka pakka jawab dene ka vaidh adhikar hai.",
+      "exam_angle": "Iran; Hezbollah; Lebanon; Israel; Mohammad Bagher Ghalibaf.",
+      "genuineness": "corroborated",
+      "headline": "Iran: Hezbollah ko jawab ka adhikar",
+      "id": "world-20261229-1722-02",
+      "image": "../images/world/world-20261229-1722-02.jpg",
+      "image_credit": "L'Orient Today",
+      "outlets": [
+        "Tasnim",
+        "An-Nahar"
+      ],
+      "published_ist": "2026-12-29T14:26:00+05:30",
+      "source": "L'Orient Today",
+      "source_url": "https://today.lorientlejour.com/article/1559116/ghalibaf-says-hezbollah-has-legitimate-right-to-retaliate-for-assassination-of-its-military-chief.html"
+    },
+    {
+      "category": "World",
+      "detail": "Videsh mantri Ed Miliband ne kaha Britain ko Cuba hamle ko sahi thahrane wala koi saboot nahi mila, isliye sarkar iska samarthan nahi kar sakti.",
+      "exam_angle": "Britain; Ed Miliband; Cuba; America; antarrashtriya kanoon.",
+      "genuineness": "verified",
+      "headline": "Britain Cuba hamle ke saath nahi",
+      "id": "world-20261229-1722-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Times",
+        "Business Standard"
+      ],
+      "published_ist": "2026-12-29T14:13:48+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/uk/britain-says-it-cannot-support-us-strike-cuba-citing-lack-evidence-2026-12-29/"
     },
     {
       "category": "World",
@@ -374,59 +426,7 @@
       "published_ist": "2026-12-29T08:27:41+05:30",
       "source": "The Times of Israel",
       "source_url": "https://www.timesofisrael.com/cubas-leader-accuses-us-of-genocide-as-un-security-council-to-convene-over-strikes"
-    },
-    {
-      "category": "World",
-      "detail": "CENTCOM ke mutaabiq Hormuz mein mine bichhaane ke shak par IRGC ka bina-crew jahaz precision hathiyaaron se nasht kiya gaya; mine bichhe ya nahi, ye nahi bataya gaya.",
-      "exam_angle": "Strait of Hormuz; Iran; IRGC; CENTCOM; samudri suraksha.",
-      "genuineness": "corroborated",
-      "headline": "America ne Irani sea drone giraya",
-      "id": "world-20261229-0922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "U.S. Central Command",
-        "Firstpost"
-      ],
-      "published_ist": "2026-12-29T08:09:32+05:30",
-      "source": "Firstpost",
-      "source_url": "https://www.firstpost.com/business/us-strikes-iranian-sea-drone-suspected-lay-mines-strait-hormuz-14069594.html"
-    },
-    {
-      "category": "World",
-      "detail": "Gadarif mein ladai se hazaron bhage; IOM ke anusaar do din mein aur 3,550 log visthapit hue aur Guterres ne turant yuddh-viram maanga.",
-      "exam_angle": "Sudan; Ethiopia; Gadarif; RSF; Horn of Africa; UN.",
-      "genuineness": "verified",
-      "headline": "Sudan-Ethiopia seema par hazaron beghar",
-      "id": "world-20261229-0822-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "AFP",
-        "Anadolu"
-      ],
-      "published_ist": "2026-12-29T07:41:39+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
-    },
-    {
-      "category": "World",
-      "detail": "Hasina ko pravesh na milne ke baad Gopalganj ke paas jhadpon mein kam se kam saat log mare aur 60 se zyada ghayal hue.",
-      "exam_angle": "Bangladesh; Sheikh Hasina; Petrapole; Benapole; Gopalganj.",
-      "genuineness": "corroborated",
-      "headline": "Hasina wapsi koshish, Bangladesh mein saat mare",
-      "id": "world-20261229-0822-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "AFP"
-      ],
-      "published_ist": "2026-12-29T07:00:44+05:30",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2054519"
     }
   ],
-  "updated_ist": "2026-12-29T16:23:27+05:30"
+  "updated_ist": "2026-12-29T17:25:09+05:30"
 }
