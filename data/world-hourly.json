@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Governor Alexander Khinshtein ne kaha Lgov mein grocery dukaan aur police station ke malbe se laashein mili, 27 log ghayal hue.",
+      "exam_angle": "Russia; Ukraine; Kursk; Lgov; drone hamla.",
+      "genuineness": "corroborated",
+      "headline": "Kursk mein Ukrainian hamle mein 10 mare",
+      "id": "world-20261230-1722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Le Temps"
+      ],
+      "published_ist": "2026-12-30T16:12:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/ten-people-killed-ukrainian-attack-russias-kursk-region-governor-says-2026-12-30/"
+    },
+    {
+      "category": "World",
       "detail": "Lake Chad ke paas Nigeria seema par patrol par hue hamle mein saat sainik bachaye gaye, Cameroon raksha mantralaya ne kaha.",
       "exam_angle": "Cameroon; Lake Chad; Boko Haram; ISWAP.",
       "genuineness": "verified",
@@ -71,6 +88,41 @@
       "published_ist": "2026-12-30T15:00:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/china/china-names-hong-lei-vice-foreign-minister-2026-12-30/"
+    },
+    {
+      "category": "World",
+      "detail": "Ukrenergo ne kaha Russian hamlo ke baad Kyiv aur nau anya kshetro mein aapatkaaleen bijli katauti hai, marammat jaari hai.",
+      "exam_angle": "Ukraine; Kyiv; Ukrenergo; Russia; bijli katauti.",
+      "genuineness": "verified",
+      "headline": "Kyiv samet 10 kshetro mein bijli band",
+      "id": "world-20261230-1722-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "Interfax-Ukraine",
+        "Ukrinform"
+      ],
+      "published_ist": "2026-12-30T14:40:03+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+    },
+    {
+      "category": "World",
+      "detail": "Sanmen jahaaz ke netritva mein China Coast Guard ne Taiwan ke purab samudra mein niyamit kanoon-pravartan gasht ki, pravakta Jiang Lue ne kaha.",
+      "exam_angle": "China Coast Guard; Taiwan; Sanmen; samudra suraksha.",
+      "genuineness": "corroborated",
+      "headline": "Taiwan ke purab mein China ki gasht",
+      "id": "world-20261230-1722-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Lianhe Zaobao",
+        "China Coast Guard"
+      ],
+      "published_ist": "2026-12-30T14:37:00+05:30",
+      "source": "Lianhe Zaobao",
+      "source_url": "https://www.zaobao.com.sg/en/news/china/china-coast-guard-flotilla-conducts-law-enforcement-patrol-east-taiwan"
     },
     {
       "category": "World",
@@ -161,6 +213,24 @@
       "published_ist": "2026-12-30T12:40:29+05:30",
       "source": "Bluewin",
       "source_url": "https://www.bluewin.ch/en/news/all-missing-persons-recovered-dead-from-collapsed-building-li.3734459"
+    },
+    {
+      "category": "World",
+      "detail": "Kristrun Frostadottir 5 se 11 January 2027 tak China ki aadhikarik yatra karengi; ve 2027 mein China aane wali pehli European neta hongi, videsh mantralaya ne kaha.",
+      "exam_angle": "Iceland; China; Kristrun Frostadottir; Li Qiang; Europe.",
+      "genuineness": "verified",
+      "headline": "Iceland PM January mein China jayengi",
+      "id": "world-20261230-1722-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Xinhua",
+        "Lianhe Zaobao",
+        "China MFA"
+      ],
+      "published_ist": "2026-12-30T12:34:00+05:30",
+      "source": "Xinhua",
+      "source_url": "https://english.news.cn/20261230/66acf5c9441f4ccab4000fbb16ee1a39/c.html"
     },
     {
       "category": "World",
@@ -354,78 +424,7 @@
       "published_ist": "2026-12-30T07:51:36+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
-    },
-    {
-      "category": "World",
-      "detail": "Samuh ne sarkar ke saath September hathiyar-niyantran samjhaute par kayam rehne ki baat kahi, lekin nihshastrikaran spasht nahi kiya.",
-      "exam_angle": "Iraq; Kataib Hezbollah; Iran; hathiyar niyantran.",
-      "genuineness": "corroborated",
-      "headline": "Iraq: Kataib Hezbollah samjhaute par kayam",
-      "id": "world-20261230-1022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Shafaq News"
-      ],
-      "published_ist": "2026-12-30T07:51:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/"
-    },
-    {
-      "category": "World",
-      "detail": "Gaza swasthya mantralaya ke mutaabiq yuddh mein maut 75,002 ho gayi hai, NHK ne bataya.",
-      "exam_angle": "Gaza; Israel; Hamas; yuddhviram; UN.",
-      "genuineness": "verified",
-      "headline": "Gaza maut 75,002 tak pahunchi",
-      "id": "world-20261230-1322-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "NHK",
-        "AFP",
-        "South China Morning Post"
-      ],
-      "published_ist": "2026-12-30T07:14:00+05:30",
-      "source": "NHK",
-      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261230de99400/"
-    },
-    {
-      "category": "World",
-      "detail": "Kim ne kaha America parmanu sthiti ka samman kare aur dushmani neeti chhode to sambandh achhe ho sakte hain, KCNA ne bataya.",
-      "exam_angle": "North Korea; Kim Jong Un; Trump; KCNA; parmanu hathiyar.",
-      "genuineness": "verified",
-      "headline": "Kim: Trump ke liye achhi bhavnaayein",
-      "id": "world-20261230-0722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Yonhap",
-        "The Hindu"
-      ],
-      "published_ist": "2026-12-30T04:56:59+05:30",
-      "source": "Yonhap",
-      "source_url": "https://en.yna.co.kr/view/AEN20261230001151315"
-    },
-    {
-      "category": "World",
-      "detail": "Naye saal yuddhviram se pehle ballistic missile hamle mein samajik seva bhavan hit hua aur teen log ghayal hue, Kyiv adhikariyon ne kaha.",
-      "exam_angle": "Ukraine; Kyiv; Russia; ballistic missile; yuddhviram.",
-      "genuineness": "verified",
-      "headline": "Kyiv par Russia ke missile hamle",
-      "id": "world-20261230-0622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Kyiv Independent",
-        "AFP",
-        "UNN"
-      ],
-      "published_ist": "2026-12-30T04:48:00+05:30",
-      "source": "Kyiv Independent",
-      "source_url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
     }
   ],
-  "updated_ist": "2026-12-30T16:23:03+05:30"
+  "updated_ist": "2026-12-30T17:23:33+05:30"
 }
