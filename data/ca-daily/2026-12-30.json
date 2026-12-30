@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 301,
+   "video_hi": "yL29j8mzIN0",
+   "video_hinglish": "yL29j8mzIN0",
+   "capsules": [
+    {
+     "id": "ca-ep301-s1",
+     "headline_hi": "Railways Bill Lok Sabha se pass",
+     "headline_hinglish": "Railways Bill Lok Sabha se pass",
+     "detail_hi": "High-speed rail ke liye kanooni dhancha banega, privatisation nahi hoga: Vaishnaw.",
+     "detail_hinglish": "High-speed rail ke liye kanooni dhancha banega, privatisation nahi hoga: Vaishnaw.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep301-s2",
+     "headline_hi": "Payment fraud 5,022 crore paar",
+     "headline_hinglish": "Payment fraud 5,022 crore paar",
+     "detail_hi": "RBI data: January-November mein fraud 28 percent badha, OTP kabhi share na karein.",
+     "detail_hinglish": "RBI data: January-November mein fraud 28 percent badha, OTP kabhi share na karein.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep301-s3",
+     "headline_hi": "Pinaka rocket ka safal test",
+     "headline_hinglish": "Pinaka rocket ka safal test",
+     "detail_hi": "Chandipur se advanced long-range guided rocket ne Army ki shartein poori keen.",
+     "detail_hinglish": "Chandipur se advanced long-range guided rocket ne Army ki shartein poori keen.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep301-s4",
+     "headline_hi": "Pranav V World Rapid champion",
+     "headline_hinglish": "Pranav V World Rapid champion",
+     "detail_hi": "Istanbul mein 10/13 points, Anand ke baad pehle Indian open champion bane.",
+     "detail_hinglish": "Istanbul mein 10/13 points, Anand ke baad pehle Indian open champion bane.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep301-s5",
+     "headline_hi": "Crypto kanoon ke liye Bharat taiyaar nahi",
+     "headline_hinglish": "Crypto kanoon ke liye Bharat taiyaar nahi",
+     "detail_hi": "Finance Standing Committee ne kaha: abhi comprehensive crypto regulation mushkil hai.",
+     "detail_hinglish": "Finance Standing Committee ne kaha: abhi comprehensive crypto regulation mushkil hai.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep301-mcq",
+    "q_hi": "Pinaka rocket ka test kahan hua?",
+    "q_hinglish": "Pinaka rocket ka test kahan hua?",
+    "options_hi": [
+     "Pokhran",
+     "Sriharikota",
+     "Balasore sheher",
+     "Chandipur"
+    ],
+    "options_hinglish": [
+     "Pokhran",
+     "Sriharikota",
+     "Balasore sheher",
+     "Chandipur"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
