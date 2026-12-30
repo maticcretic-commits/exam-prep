@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Das swatantra UN experts ne America ke Cuba hamlo ko UN Charter ka ullanghan kaha aur turant bal-prayog rokne ki maang ki.",
+      "exam_angle": "UN; Cuba; America; UN Charter; OHCHR.",
+      "genuineness": "corroborated",
+      "headline": "UN experts: Cuba hamla aakraman hai",
+      "id": "world-20261230-1822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "OHCHR"
+      ],
+      "published_ist": "2026-12-30T16:48:49+05:30",
+      "source": "OHCHR",
+      "source_url": "https://www.ohchr.org/en/press-releases/2026/12/un-experts-deplore-united-states-military-strikes-against-cuba-demand"
+    },
+    {
+      "category": "World",
       "detail": "Governor Alexander Khinshtein ne kaha Lgov mein grocery dukaan aur police station ke malbe se laashein mili, 27 log ghayal hue.",
       "exam_angle": "Russia; Ukraine; Kursk; Lgov; drone hamla.",
       "genuineness": "corroborated",
@@ -73,6 +90,24 @@
     },
     {
       "category": "World",
+      "detail": "Raat bhar deface rahi National Assembly aur chunav website subah maintenance par gayi; data chori ki pushti nahi hui.",
+      "exam_angle": "France; National Assembly; cyber hamla; chunav.",
+      "genuineness": "verified",
+      "headline": "France sansad website hack, band hui",
+      "id": "world-20261230-1822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "SBS",
+        "RFI",
+        "FrenchBreaches"
+      ],
+      "published_ist": "2026-12-30T15:11:18+05:30",
+      "source": "SBS",
+      "source_url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917056"
+    },
+    {
+      "category": "World",
       "detail": "Purane videsh mantralaya pravakta Hong Lei ko aadhikarik bayan ke mutabik up-videsh mantri niyukt kiya gaya.",
       "exam_angle": "China; Hong Lei; videsh mantralaya.",
       "genuineness": "verified",
@@ -88,6 +123,41 @@
       "published_ist": "2026-12-30T15:00:00+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/china/china-names-hong-lei-vice-foreign-minister-2026-12-30/"
+    },
+    {
+      "category": "World",
+      "detail": "Nabil Fahmy ne 8 February 2027 se Ramadan bhar Palestine, Sudan, Yemen samet sangharsh kshetron mein yuddhviram ka prastaav rakha.",
+      "exam_angle": "Arab League; Nabil Fahmy; Ramadan; yuddhviram; Sudan; Yemen.",
+      "genuineness": "verified",
+      "headline": "Arab League ka Ramadan yuddhviram prastaav",
+      "id": "world-20261230-1822-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Hurriyet Daily News",
+        "Gulf News",
+        "Ahram Online"
+      ],
+      "published_ist": "2026-12-30T14:47:58+05:30",
+      "source": "Hurriyet Daily News",
+      "source_url": "https://www.hurriyetdailynews.com/arab-league-proposes-ramadan-ceasefire-across-region-231212"
+    },
+    {
+      "category": "World",
+      "detail": "UN ke mutabik 16 visthaapan sthalon par baadh se 3,100 se zyada log prabhavit hue, 169 kamre aur 67 tent kshatigrast hue.",
+      "exam_angle": "Gaza; UN OCHA; baadh; visthaapan.",
+      "genuineness": "corroborated",
+      "headline": "Gaza mein baarish se tent doobe",
+      "id": "world-20261230-1822-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "WAFA"
+      ],
+      "published_ist": "2026-12-30T14:46:55+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day"
     },
     {
       "category": "World",
@@ -305,6 +375,23 @@
     },
     {
       "category": "World",
+      "detail": "KIA, KNU aur Arakan Army kshetriya vaarta mein shaamil nahi hue, February ke rashtriya shaanti sammelan par sawaal khade hue.",
+      "exam_angle": "Myanmar; KIA; KNU; Arakan Army; Min Aung Hlaing.",
+      "genuineness": "corroborated",
+      "headline": "Myanmar shaanti vaarta se bade samooh bahar",
+      "id": "world-20261230-1822-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Irrawaddy"
+      ],
+      "published_ist": "2026-12-30T11:09:01+05:30",
+      "source": "The Irrawaddy",
+      "source_url": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html"
+    },
+    {
+      "category": "World",
       "detail": "Russia ke urja tantra par hamlo se sheher andhere mein dooba, bachaav dal mazdooron ko upar laane mein juta hai.",
       "exam_angle": "Ukraine; Russia; urja suraksha.",
       "genuineness": "corroborated",
@@ -336,95 +423,7 @@
       "published_ist": "2026-12-30T10:04:03+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
-    },
-    {
-      "category": "World",
-      "detail": "Agyaat projectile se tanker hit hua, crew surakshit raha aur paryavaran nuksan nahi mila, UKMTO ne kaha; Saudi chetaavni kuch minute mein hati.",
-      "exam_angle": "Red Sea; Saudi Arabia; Houthi; urja suraksha.",
-      "genuineness": "verified",
-      "headline": "Jazan refinery par tanker par hamla",
-      "id": "world-20261230-1222-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "UKMTO",
-        "Gulf News"
-      ],
-      "published_ist": "2026-12-30T10:00:15+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/"
-    },
-    {
-      "category": "World",
-      "detail": "Taxiing ke dauraan takkar se dono jahazon mein aag lagi, lekin saara amla surakshit raha, Taiwan vayu sena ne kaha.",
-      "exam_angle": "Taiwan; F-16; America; Arizona.",
-      "genuineness": "verified",
-      "headline": "Taiwan ke do F-16 Tucson mein takraye",
-      "id": "world-20261230-1522-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "South China Morning Post",
-        "Taiwan News",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-30T09:08:00+05:30",
-      "source": "Taiwan News",
-      "source_url": "https://taiwannews.com.tw/en/news/6494478"
-    },
-    {
-      "category": "World",
-      "detail": "Big Island par lagbhag 1,200 acre aag aadhi se zyada kaabu mein hai, lagbhag 950 gharon ke log ghar laut sakte hain.",
-      "exam_angle": "America; Hawaii; jangli aag.",
-      "genuineness": "corroborated",
-      "headline": "Hawaii aag: nikaasi aadesh hate",
-      "id": "world-20261230-1122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "USA Today"
-      ],
-      "published_ist": "2026-12-30T09:02:00+05:30",
-      "source": "Associated Press",
-      "source_url": "https://apprise.news/article/evacuation-orders-lifted-for-brush-fire-on-hawaiis-big-island-6e5193fcce3d"
-    },
-    {
-      "category": "World",
-      "detail": "Houthiyon ne Saudi urja sthalon par hamle ka daava kiya, saat Laal Sagar bandargahon ko khali karne ki chetaavni di aur Jazan khatra alert hata liya gaya, Saudi pushti nahi hui.",
-      "exam_angle": "Yemen; Houthi; Saudi Arabia; Laal Sagar; Jazan.",
-      "genuineness": "verified",
-      "headline": "Houthi: Saudi bandargah khali karo",
-      "id": "world-20261230-0822-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Gulf News"
-      ],
-      "published_ist": "2026-12-30T08:00:36+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
-    },
-    {
-      "category": "World",
-      "detail": "China ne South China Sea ke vivadit Scarborough Shoal ke aaspaas nausena aur vayu gasht ki, Southern Theater Command ne kaha.",
-      "exam_angle": "South China Sea; Scarborough Shoal; China; Philippines.",
-      "genuineness": "corroborated",
-      "headline": "Scarborough par China ki gasht",
-      "id": "world-20261230-1022-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Lianhe Zaobao"
-      ],
-      "published_ist": "2026-12-30T07:51:36+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
     }
   ],
-  "updated_ist": "2026-12-30T17:23:33+05:30"
+  "updated_ist": "2026-12-30T18:23:16+05:30"
 }
