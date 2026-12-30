@@ -56,6 +56,23 @@
     },
     {
       "category": "World",
+      "detail": "Leverkusen bhavan girne mein chaar mare, chaar laapata hain; police ko 56 saal ke niwasi par jaanboojh dhamake ka shak hai.",
+      "exam_angle": "Germany; Leverkusen; dhamaka jaanch; Europe.",
+      "genuineness": "corroborated",
+      "headline": "Leverkusen dhamaka: chaar mare, chaar laapata",
+      "id": "world-20261230-0922-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Arab News"
+      ],
+      "published_ist": "2026-12-30T03:20:10+05:30",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/world/german-police-suspect-deliberate-blast-after-deadly-building-collapse-3018230"
+    },
+    {
+      "category": "World",
       "detail": "UKMTO ke mutabik Hormuz se guzar rahe tanker ko agyaat projectile laga, sabhi karmchaari surakshit rahe aur paryavaran nuksaan nahi hua.",
       "exam_angle": "Strait of Hormuz; UKMTO; tanker; samudri suraksha.",
       "genuineness": "corroborated",
@@ -104,6 +121,42 @@
       "published_ist": "2026-12-29T23:59:01+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/europe/least-five-people-killed-russian-strikes-ukraines-zaporizhzhia-governor-says-2026-12-29/"
+    },
+    {
+      "category": "World",
+      "detail": "Raja Felipe ne PP neta Feijoo ko pradhan mantri vote ke liye namit kiya; Vox samarthan ke saath vote January ke dusre hafte sambhav hai.",
+      "exam_angle": "Spain; King Felipe; Feijoo; Vox; sansad vote.",
+      "genuineness": "verified",
+      "headline": "Spain: Feijoo ko sarkar banane bulaya",
+      "id": "world-20261230-0922-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Times of Israel",
+        "Bangkok Post"
+      ],
+      "published_ist": "2026-12-29T22:49:42+05:30",
+      "source": "Times of Israel",
+      "source_url": "https://www.timesofisrael.com/spains-king-nominates-conservative-feijoo-for-pm-hastening-end-to-sanchez-era/amp/"
+    },
+    {
+      "category": "World",
+      "detail": "Videsh mantri Sybiha ne kaha Zelensky ne kai deshon se Patriot samet atirikt interceptor missile samjhaute kiye hain.",
+      "exam_angle": "Ukraine; Patriot; interceptor missile; Andrii Sybiha; NATO.",
+      "genuineness": "verified",
+      "headline": "Ukraine ko aur Patriot missile milengi",
+      "id": "world-20261230-0922-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Interfax-Ukraine",
+        "Ukrinform"
+      ],
+      "published_ist": "2026-12-29T22:34:21+05:30",
+      "source": "Interfax-Ukraine",
+      "source_url": "https://en.interfax.com.ua/news/general/1259481.html"
     },
     {
       "category": "World",
@@ -370,58 +423,7 @@
       "published_ist": "2026-12-29T17:16:43+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/"
-    },
-    {
-      "category": "World",
-      "detail": "Uttari Gaza ke Beit Lahiya mein 10 saal ki Rawan al-Marnakh ki goli lagne se maut hui; swasthya adhikaariyon ke mutabik woh Somvaar dopahar ghayal hui thi aur Israeli sena ne maut ki jaankari na hone ki baat kahi.",
-      "exam_angle": "Gaza; Beit Lahiya; Israel-Hamas yuddhviram; WAFA.",
-      "genuineness": "corroborated",
-      "headline": "Gaza mein 10 saal ki ladki mari",
-      "id": "world-20261229-1922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "Anadolu"
-      ],
-      "published_ist": "2026-12-29T17:02:00+05:30",
-      "source": "Associated Press",
-      "source_url": "https://www.etvbharat.com/en/international/several-people-killed-by-strike-in-yemen-enn26122905121"
-    },
-    {
-      "category": "World",
-      "detail": "Houthi-run swasthya mantralaya ne kaha Saudi hawai hamle se Mocha mein maut ka aankda 28 ho gaya aur 12 ghayal hue; aankde ki swatantra pushti nahi hui.",
-      "exam_angle": "Yemen; Houthi; Saudi Arabia; Mocha; Bab el-Mandeb.",
-      "genuineness": "corroborated",
-      "headline": "Yemen Mocha hamle mein 28 mare: Houthi",
-      "id": "world-20261229-1822-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press"
-      ],
-      "published_ist": "2026-12-29T16:51:28+05:30",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2054560/houthis-claim-death-toll-from-airstrike-in-yemens-mocha-rises-to-28"
-    },
-    {
-      "category": "World",
-      "detail": "Bhaari baarish se darjanon visthapan shivir doobe aur 2,30,000 parivaaron par baadh ka khatra hai, Gaza Winter Emergency Committee ne kaha.",
-      "exam_angle": "Gaza; visthapan shivir; baadh; manaviya sankat.",
-      "genuineness": "corroborated",
-      "headline": "Gaza shivir mein baadh, lakhon khatre mein",
-      "id": "world-20261229-2222-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "WAFA"
-      ],
-      "published_ist": "2026-12-29T16:29:24+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger"
     }
   ],
-  "updated_ist": "2026-12-30T08:23:07+05:30"
+  "updated_ist": "2026-12-30T09:23:21+05:30"
 }
