@@ -142,6 +142,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 302,
+   "video_hi": "79RPnvcMD6I",
+   "video_hinglish": "79RPnvcMD6I",
+   "capsules": [
+    {
+     "id": "ca-ep302-s1",
+     "headline_hi": "Atal Pension 10 crore paar",
+     "headline_hinglish": "Atal Pension 10 crore paar",
+     "detail_hi": "FY27 mein naye enrolments mein mahilaon ka hissa 55.35 percent raha.",
+     "detail_hinglish": "FY27 mein naye enrolments mein mahilaon ka hissa 55.35 percent raha.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep302-s2",
+     "headline_hi": "Anti-Doping Bill Parliament se pass",
+     "headline_hinglish": "Anti-Doping Bill Parliament se pass",
+     "detail_hi": "Banned drug supply par 5 saal tak jail, nabalig mamle mein 10 saal.",
+     "detail_hinglish": "Banned drug supply par 5 saal tak jail, nabalig mamle mein 10 saal.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep302-s3",
+     "headline_hi": "Jharkhand voter list 2.30 crore",
+     "headline_hinglish": "Jharkhand voter list 2.30 crore",
+     "detail_hi": "SIR ke baad 45.28 lakh naam hate, 10.67 lakh naye voter jude.",
+     "detail_hinglish": "SIR ke baad 45.28 lakh naam hate, 10.67 lakh naye voter jude.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep302-s4",
+     "headline_hi": "Rare earth magnet: 5 firms ko LoI",
+     "headline_hinglish": "Rare earth magnet: 5 firms ko LoI",
+     "detail_hi": "5,400 tonne salana capacity, 7,280 crore scheme mein plant 2 saal mein.",
+     "detail_hinglish": "5,400 tonne salana capacity, 7,280 crore scheme mein plant 2 saal mein.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep302-s5",
+     "headline_hi": "Electronics export 4.24 lakh crore",
+     "headline_hinglish": "Electronics export 4.24 lakh crore",
+     "detail_hi": "FY26 mein export 29.7 percent badha, manufacturing 13.11 lakh crore.",
+     "detail_hinglish": "FY26 mein export 29.7 percent badha, manufacturing 13.11 lakh crore.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep302-mcq",
+    "q_hi": "Atal Pension Yojana ke enrolments kitne crore paar hue?",
+    "q_hinglish": "Atal Pension Yojana ke enrolments kitne crore paar hue?",
+    "options_hi": [
+     "8 crore",
+     "12 crore",
+     "10 crore",
+     "9 crore"
+    ],
+    "options_hinglish": [
+     "8 crore",
+     "12 crore",
+     "10 crore",
+     "9 crore"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
