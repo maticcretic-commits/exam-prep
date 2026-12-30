@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-31",
+ "date_hi": "31 December 2026",
+ "date_en": "31 December 2026",
+ "episodes": [
+  {
+   "episode": 304,
+   "video_hi": "-6tTAp1sB8M",
+   "video_hinglish": "-6tTAp1sB8M",
+   "capsules": [
+    {
+     "id": "ca-ep304-s1",
+     "headline_hi": "Delimitation Commission bana, 2 saal term",
+     "headline_hinglish": "Delimitation Commission bana, 2 saal term",
+     "detail_hi": "Justice Satish Chandra Sharma adhyaksh, CEC Gyanesh Kumar ex-officio sadasya hain.",
+     "detail_hinglish": "Justice Satish Chandra Sharma adhyaksh, CEC Gyanesh Kumar ex-officio sadasya hain.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep304-s2",
+     "headline_hi": "Ujjwala subsidy: 9 se 4 refill",
+     "headline_hinglish": "Ujjwala subsidy: 9 se 4 refill",
+     "detail_hi": "Aapke kharche par seedha asar: 300 rupaye subsidy sirf 4 refill par, saal mein 1,500 rupaye extra.",
+     "detail_hinglish": "Aapke kharche par seedha asar: 300 rupaye subsidy sirf 4 refill par, saal mein 1,500 rupaye extra.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep304-s3",
+     "headline_hi": "ISRO 2027 mein 14 launches karega",
+     "headline_hinglish": "ISRO 2027 mein 14 launches karega",
+     "detail_hi": "NSIL ke 2 aur private 5 milaakar kul 21 launches ka plan hai.",
+     "detail_hinglish": "NSIL ke 2 aur private 5 milaakar kul 21 launches ka plan hai.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep304-s4",
+     "headline_hi": "Pavan Kapoor naye Foreign Secretary",
+     "headline_hinglish": "Pavan Kapoor naye Foreign Secretary",
+     "detail_hi": "Unhone Vikram Misri ki jagah Bharat ke Foreign Secretary ka padbhar sambhala.",
+     "detail_hinglish": "Unhone Vikram Misri ki jagah Bharat ke Foreign Secretary ka padbhar sambhala.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep304-s5",
+     "headline_hi": "SMBC YES Bank ka control lega",
+     "headline_hinglish": "SMBC YES Bank ka control lega",
+     "detail_hi": "69,928 crore ki deal Bharat ki sabse badi banking investment hai.",
+     "detail_hinglish": "69,928 crore ki deal Bharat ki sabse badi banking investment hai.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep304-mcq",
+    "q_hi": "Delimitation Commission ke adhyaksh kaun bane hain?",
+    "q_hinglish": "Delimitation Commission ke adhyaksh kaun bane hain?",
+    "options_hi": [
+     "Gyanesh Kumar",
+     "Vikram Misri",
+     "Satish Chandra Sharma",
+     "Pavan Kapoor"
+    ],
+    "options_hinglish": [
+     "Gyanesh Kumar",
+     "Vikram Misri",
+     "Satish Chandra Sharma",
+     "Pavan Kapoor"
+    ],
+    "answer_index": 2
+   }
+  }
+ ]
+}
