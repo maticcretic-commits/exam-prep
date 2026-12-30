@@ -2,6 +2,42 @@
   "items": [
     {
       "category": "World",
+      "detail": "Sheikh Hasina ki nakam wapsi ke baad hinsa mein kam se kam 17 mare; sena, police aur khufiya agencies ka sanyukt abhiyan turant prabhav se shuru hua.",
+      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; Benapole.",
+      "genuineness": "verified",
+      "headline": "Bangladesh mein deshvyapi suraksha abhiyan shuru",
+      "id": "world-20261230-1422-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Hindu",
+        "PTI"
+      ],
+      "published_ist": "2026-12-30T14:03:07+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/"
+    },
+    {
+      "category": "World",
+      "detail": "Raksha mantralaya ne kaha S-400 desh se bahar ja chuke hain aur America ko patra bheja gaya hai; ye F-35 karyakram mein wapsi ki badi rukawat hata sakta hai.",
+      "exam_angle": "Turkey; S-400; F-35; NATO; Russia.",
+      "genuineness": "verified",
+      "headline": "Turkey se Russian S-400 system hate",
+      "id": "world-20261230-1422-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-30T13:54:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/"
+    },
+    {
+      "category": "World",
       "detail": "Florida summit mein Milei-Bukele ke saath Trump ne Cuba hamle ka bachaav kiya aur kshetra se communism khatm karne ki baat kahi.",
       "exam_angle": "Cuba; America; Shield of the Americas; Havana; UNSC.",
       "genuineness": "verified",
@@ -316,6 +352,24 @@
     },
     {
       "category": "World",
+      "detail": "Sutron ke mutabik AI-sahayata wale cyber hamlo mein kuchh karobaron ke lakhon yuan chori hue; bade bank ab corporate payment ki manual jaanch phir shuru kar rahe hain.",
+      "exam_angle": "China; cyber suraksha; banking; AI.",
+      "genuineness": "verified",
+      "headline": "China ke bankon ne payment jaanch sakht ki",
+      "id": "world-20261230-1422-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Bloomberg",
+        "Caixin"
+      ],
+      "published_ist": "2026-12-30T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/"
+    },
+    {
+      "category": "World",
       "detail": "A. Altannar ko 10ve Jebtsundamba Khutuktu ke roop mein Ulaanbaatar mein sthapit kiya gaya; Dalai Lama ka samarthan hai, China ne aapatti jatai.",
       "exam_angle": "Mongolia; Tibetan Buddhism; Dalai Lama; China.",
       "genuineness": "corroborated",
@@ -364,61 +418,7 @@
       "published_ist": "2026-12-29T23:59:01+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/europe/least-five-people-killed-russian-strikes-ukraines-zaporizhzhia-governor-says-2026-12-29/"
-    },
-    {
-      "category": "World",
-      "detail": "Niger rajya mein 112 logon se bhara truck palatne se 41 mare aur 71 ghayal hue, sadak suraksha corps ne kaha.",
-      "exam_angle": "Nigeria; Niger rajya; sadak suraksha.",
-      "genuineness": "verified",
-      "headline": "Nigeria truck haadse mein 41 mare",
-      "id": "world-20261230-1322-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-29T22:57:46+05:30",
-      "source": "1News",
-      "source_url": "https://www.1news.co.nz/2026/12/30/at-least-41-killed-as-overloaded-truck-crashes-in-northern-nigeria/"
-    },
-    {
-      "category": "World",
-      "detail": "Raja Felipe ne PP neta Feijoo ko pradhan mantri vote ke liye namit kiya; Vox samarthan ke saath vote January ke dusre hafte sambhav hai.",
-      "exam_angle": "Spain; King Felipe; Feijoo; Vox; sansad vote.",
-      "genuineness": "verified",
-      "headline": "Spain: Feijoo ko sarkar banane bulaya",
-      "id": "world-20261230-0922-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Times of Israel",
-        "Bangkok Post"
-      ],
-      "published_ist": "2026-12-29T22:49:42+05:30",
-      "source": "Times of Israel",
-      "source_url": "https://www.timesofisrael.com/spains-king-nominates-conservative-feijoo-for-pm-hastening-end-to-sanchez-era/amp/"
-    },
-    {
-      "category": "World",
-      "detail": "Videsh mantri Sybiha ne kaha Zelensky ne kai deshon se Patriot samet atirikt interceptor missile samjhaute kiye hain.",
-      "exam_angle": "Ukraine; Patriot; interceptor missile; Andrii Sybiha; NATO.",
-      "genuineness": "verified",
-      "headline": "Ukraine ko aur Patriot missile milengi",
-      "id": "world-20261230-0922-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Interfax-Ukraine",
-        "Ukrinform"
-      ],
-      "published_ist": "2026-12-29T22:34:21+05:30",
-      "source": "Interfax-Ukraine",
-      "source_url": "https://en.interfax.com.ua/news/general/1259481.html"
     }
   ],
-  "updated_ist": "2026-12-30T13:23:24+05:30"
+  "updated_ist": "2026-12-30T14:23:34+05:30"
 }
