@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 303,
+   "video_hi": "NMpsW-3izmM",
+   "video_hinglish": "NMpsW-3izmM",
+   "capsules": [
+    {
+     "id": "ca-ep303-s1",
+     "headline_hi": "Winter Session khatm, 141% productivity",
+     "headline_hinglish": "Winter Session khatm, 141% productivity",
+     "detail_hi": "Lok Sabha ne 7 Bill pass kiye, Rajya Sabha productivity 119 percent rahi.",
+     "detail_hinglish": "Lok Sabha ne 7 Bill pass kiye, Rajya Sabha productivity 119 percent rahi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep303-s2",
+     "headline_hi": "Bank bad loan sirf 1.5% reh gaya",
+     "headline_hinglish": "Bank bad loan sirf 1.5% reh gaya",
+     "detail_hi": "RBI report: September 2026 mein gross NPA kai dashak ke sabse kam star par.",
+     "detail_hinglish": "RBI report: September 2026 mein gross NPA kai dashak ke sabse kam star par.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep303-s3",
+     "headline_hi": "5 rajyon ne 78,566 crore maange",
+     "headline_hinglish": "5 rajyon ne 78,566 crore maange",
+     "detail_hi": "Sookhe ke liye Maharashtra, Karnataka, Telangana, Rajasthan, Andhra Pradesh ne NDRF se madad maangi.",
+     "detail_hinglish": "Sookhe ke liye Maharashtra, Karnataka, Telangana, Rajasthan, Andhra Pradesh ne NDRF se madad maangi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep303-s4",
+     "headline_hi": "RBI ke digital banking niyam sakht",
+     "headline_hinglish": "RBI ke digital banking niyam sakht",
+     "detail_hi": "2026 mein 384 cyber incidents, 419.23 crore ka nuksan darj hua.",
+     "detail_hinglish": "2026 mein 384 cyber incidents, 419.23 crore ka nuksan darj hua.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep303-s5",
+     "headline_hi": "AI par Delhi HC: Judge-in-the-Loop",
+     "headline_hinglish": "AI par Delhi HC: Judge-in-the-Loop",
+     "detail_hi": "Judge ko AI output khud verify karna hoga, zimmedari bhi unhi ki hogi.",
+     "detail_hinglish": "Judge ko AI output khud verify karna hoga, zimmedari bhi unhi ki hogi.",
+     "category_hi": "Judiciary",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep303-mcq",
+    "q_hi": "RBI report ke hisaab se bankon ka gross bad loan kitna percent reh gaya?",
+    "q_hinglish": "RBI report ke hisaab se bankon ka gross bad loan kitna percent reh gaya?",
+    "options_hi": [
+     "3.5 percent",
+     "1.5 percent",
+     "2.5 percent",
+     "5 percent"
+    ],
+    "options_hinglish": [
+     "3.5 percent",
+     "1.5 percent",
+     "2.5 percent",
+     "5 percent"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
