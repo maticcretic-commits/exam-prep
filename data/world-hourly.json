@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "China ke Taiwan Affairs Office ne kaha America ke AI chip niryat kanoon se Taiwan ki semiconductor supply chain bhi prabhavit hogi.",
+      "exam_angle": "China; Taiwan; America; AI chip; semiconductor.",
+      "genuineness": "corroborated",
+      "headline": "China: Taiwan ne hiton se dhokha kiya",
+      "id": "world-20261230-1022-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "China Taiwan Affairs Office"
+      ],
+      "published_ist": "2026-12-30T10:04:03+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
+    },
+    {
+      "category": "World",
       "detail": "Houthiyon ne Saudi urja sthalon par hamle ka daava kiya, saat Laal Sagar bandargahon ko khali karne ki chetaavni di aur Jazan khatra alert hata liya gaya, Saudi pushti nahi hui.",
       "exam_angle": "Yemen; Houthi; Saudi Arabia; Laal Sagar; Jazan.",
       "genuineness": "verified",
@@ -17,6 +34,40 @@
       "published_ist": "2026-12-30T08:00:36+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+      "category": "World",
+      "detail": "China ne South China Sea ke vivadit Scarborough Shoal ke aaspaas nausena aur vayu gasht ki, Southern Theater Command ne kaha.",
+      "exam_angle": "South China Sea; Scarborough Shoal; China; Philippines.",
+      "genuineness": "corroborated",
+      "headline": "Scarborough par China ki gasht",
+      "id": "world-20261230-1022-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Lianhe Zaobao"
+      ],
+      "published_ist": "2026-12-30T07:51:36+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
+    },
+    {
+      "category": "World",
+      "detail": "Samuh ne sarkar ke saath September hathiyar-niyantran samjhaute par kayam rehne ki baat kahi, lekin nihshastrikaran spasht nahi kiya.",
+      "exam_angle": "Iraq; Kataib Hezbollah; Iran; hathiyar niyantran.",
+      "genuineness": "corroborated",
+      "headline": "Iraq: Kataib Hezbollah samjhaute par kayam",
+      "id": "world-20261230-1022-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Shafaq News"
+      ],
+      "published_ist": "2026-12-30T07:51:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/"
     },
     {
       "category": "World",
@@ -104,6 +155,24 @@
       "published_ist": "2026-12-30T01:14:31+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/technology/slovak-government-office-hit-by-cyberattack-basic-services-unaffected-2026-12-29/"
+    },
+    {
+      "category": "World",
+      "detail": "Anil Menon aur Joshua Kutryk ne 6 ghante 27 minute ki spacewalk mein spare pump joda aur cooling Loop B samanya chalne laga, NASA ne kaha.",
+      "exam_angle": "ISS; NASA; spacewalk; Anil Menon.",
+      "genuineness": "verified",
+      "headline": "ISS cooling pump phir chalu",
+      "id": "world-20261230-1022-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "NASA",
+        "Spaceflight Now",
+        "AP"
+      ],
+      "published_ist": "2026-12-30T00:19:00+05:30",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
     },
     {
       "category": "World",
@@ -354,76 +423,7 @@
       "published_ist": "2026-12-29T18:35:54+05:30",
       "source": "Firstpost",
       "source_url": "https://www.firstpost.com/world/mongolia-bogd-gegeen-jebtsundamba-khutuktu-a-altannar-tibetan-buddhism-china-dalai-lama-14069770.html"
-    },
-    {
-      "category": "World",
-      "detail": "PM Donald Tusk ne kaha jaanch mein drone Russia ka nikla, aur Moscow Finland-Poland se alag vyavhaar karke NATO baant raha hai.",
-      "exam_angle": "Poland; Donald Tusk; NATO; Russia; Finland.",
-      "genuineness": "verified",
-      "headline": "Poland: gira drone Russia ka tha",
-      "id": "world-20261229-2122-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Ukrainska Pravda",
-        "Vijesti"
-      ],
-      "published_ist": "2026-12-29T18:30:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/"
-    },
-    {
-      "category": "World",
-      "detail": "Lithuania ne teen Rusi aur do Lithuanian nagrikon ko pratibandh todkar Russia ke sainya udyog ko upkaran bhejne ke shak mein hirasat mein liya; jaanch FNTT kar rahi hai.",
-      "exam_angle": "Lithuania; Russia; antarrashtriya pratibandh; FNTT; Baltic.",
-      "genuineness": "corroborated",
-      "headline": "Lithuania: Russia supply par paanch giraftaar",
-      "id": "world-20261229-1922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Hromadske"
-      ],
-      "published_ist": "2026-12-29T18:24:06+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/lithuania-detains-5-over-suspected-supplies-russian-military-2026-12-29/"
-    },
-    {
-      "category": "World",
-      "detail": "Aane wale PM Dejan Soskic ne kaha 12 December ke hathiyar factory blast, jisme 20 mare, ki jaanch mein Russia ko shaamil karne par vichaar ho sakta hai.",
-      "exam_angle": "Serbia; Russia; Dejan Soskic; OSCE; European Union.",
-      "genuineness": "corroborated",
-      "headline": "Serbia: blast jaanch mein Russia shaamil ho?",
-      "id": "world-20261229-2022-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The Times"
-      ],
-      "published_ist": "2026-12-29T18:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/serbias-incoming-pm-open-russian-help-blast-probe-he-tells-times-london-2026-12-29/"
-    },
-    {
-      "category": "World",
-      "detail": "Ivory Coast ne Haiti police ki madad ke liye UN-backed Gang Suppression Force mein lagbhag 750 sainik bhejna shuru kiya; ye Africa ke bahar uska pehla mission hai.",
-      "exam_angle": "Ivory Coast; Haiti; UN Gang Suppression Force; UN Security Council.",
-      "genuineness": "corroborated",
-      "headline": "Ivory Coast ke 750 sainik Haiti bheje",
-      "id": "world-20261229-1822-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "African Bulletin 24"
-      ],
-      "published_ist": "2026-12-29T17:16:43+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/"
     }
   ],
-  "updated_ist": "2026-12-30T09:23:21+05:30"
+  "updated_ist": "2026-12-30T10:23:15+05:30"
 }
