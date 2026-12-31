@@ -142,6 +142,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 306,
+   "video_hi": "40Ufx7qvXKY",
+   "video_hinglish": "40Ufx7qvXKY",
+   "capsules": [
+    {
+     "id": "ca-ep306-s1",
+     "headline_hi": "Bharat duniya ka sabse bada chawal utpadak",
+     "headline_hinglish": "Bharat duniya ka sabse bada chawal utpadak",
+     "detail_hi": "Kul anaaj utpadan 378.54 million tonne, China peeche chhoota.",
+     "detail_hinglish": "Kul anaaj utpadan 378.54 million tonne, China peeche chhoota.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    },
+    {
+     "id": "ca-ep306-s2",
+     "headline_hi": "RBI report: bank mazboot, risk bhi",
+     "headline_hinglish": "RBI report: bank mazboot, risk bhi",
+     "detail_hi": "Bad loans 1.6 percent; cyber aur AI risk par chetaavni mili.",
+     "detail_hinglish": "Bad loans 1.6 percent; cyber aur AI risk par chetaavni mili.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep306-s3",
+     "headline_hi": "Pavan Kapoor 36ve Foreign Secretary bane",
+     "headline_hinglish": "Pavan Kapoor 36ve Foreign Secretary bane",
+     "detail_hi": "1990 batch IFS adhikari, Vikram Misri ke uttaradhikari bane.",
+     "detail_hinglish": "1990 batch IFS adhikari, Vikram Misri ke uttaradhikari bane.",
+     "category_hi": "Appointments",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep306-s4",
+     "headline_hi": "Law Commission ki Report 290 saunpi",
+     "headline_hinglish": "Law Commission ki Report 290 saunpi",
+     "detail_hi": "Saza niti ke liye National Sentencing Council ka prastaav hai.",
+     "detail_hinglish": "Saza niti ke liye National Sentencing Council ka prastaav hai.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep306-s5",
+     "headline_hi": "Doodh ke liye naya BIS standard",
+     "headline_hinglish": "Doodh ke liye naya BIS standard",
+     "detail_hi": "IS 20328:2026 se farm-to-fork traceability aasan hogi.",
+     "detail_hinglish": "IS 20328:2026 se farm-to-fork traceability aasan hogi.",
+     "category_hi": "Science",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep306-mcq",
+    "q_hi": "Pavan Kapoor Bharat ke kaun se number ke Foreign Secretary bane?",
+    "q_hinglish": "Pavan Kapoor Bharat ke kaun se number ke Foreign Secretary bane?",
+    "options_hi": [
+     "34ve",
+     "36ve",
+     "35ve",
+     "37ve"
+    ],
+    "options_hinglish": [
+     "34ve",
+     "36ve",
+     "35ve",
+     "37ve"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
