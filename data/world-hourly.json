@@ -2,6 +2,23 @@
   "items": [
     {
       "category": "World",
+      "detail": "Trump ki ghoshna se dono desh 1 January 2027 se AGOA duty-free program ke laabhaarthi nahi rahenge.",
+      "exam_angle": "AGOA; Rwanda; South Africa; America; duty-free vyapaar.",
+      "genuineness": "corroborated",
+      "headline": "Rwanda, South Africa ka duty-free status khatm",
+      "id": "world-20261231-1022-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "White House"
+      ],
+      "published_ist": "2026-12-31T09:23:50+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/"
+    },
+    {
+      "category": "World",
       "detail": "Rapeseed meal aur matar par 100% shulk samet kuch krishi-seafood aayaat par tariff sthagan 1 January 2027 se 31 December 2028 tak jaari rahega.",
       "exam_angle": "China; Canada; tariff; rapeseed meal; videsh vyapaar.",
       "genuineness": "corroborated",
@@ -16,6 +33,23 @@
       "published_ist": "2026-12-31T08:46:59+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/china-extends-tariff-suspensions-canadian-farm-seafood-goods-through-2028-2026-12-31/"
+    },
+    {
+      "category": "World",
+      "detail": "1 January 2027 se 15% shulk lagega, jo 1 January 2028 se badhkar 30% ho jayega.",
+      "exam_angle": "America; copper tariff; Section 232; videsh vyapaar.",
+      "genuineness": "corroborated",
+      "headline": "America: refined copper par 15% tariff",
+      "id": "world-20261231-1022-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "investingLive",
+        "White House"
+      ],
+      "published_ist": "2026-12-31T08:23:48+05:30",
+      "source": "investingLive",
+      "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/"
     },
     {
       "category": "World",
@@ -268,6 +302,41 @@
     },
     {
       "category": "World",
+      "detail": "Phnom Penh court ke mutaabiq 25 saal ke Uttar Korea ke naagrik par online fraud aur money laundering ke aarop hain.",
+      "exam_angle": "Cambodia; North Korea; cryptocurrency; money laundering.",
+      "genuineness": "verified",
+      "headline": "Cambodia: $1.2 billion crypto fraud par giraftaari",
+      "id": "world-20261231-1022-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Phnom Penh Post",
+        "Khmer Times"
+      ],
+      "published_ist": "2026-12-31T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/"
+    },
+    {
+      "category": "World",
+      "detail": "Trump ne kanoon par hastakshar kiye; Chinese truck-bus par pratibandh 2032 tak badhega.",
+      "exam_angle": "America; China; car ban; rashtriya suraksha.",
+      "genuineness": "corroborated",
+      "headline": "America mein Chinese cars 2042 tak band",
+      "id": "world-20261231-1022-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "MotorQuant"
+      ],
+      "published_ist": "2026-12-31T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+    },
+    {
+      "category": "World",
       "detail": "Anwar Ibrahim ki sarkaar mein rehne par antim faisla vishesh mahaasabha karegi; 31 December ki samay-seema taal di gayi.",
       "exam_angle": "Malaysia; UMNO; Anwar Ibrahim; Ahmad Zahid Hamidi.",
       "genuineness": "verified",
@@ -354,77 +423,7 @@
       "published_ist": "2026-12-30T20:23:42+05:30",
       "source": "Ynet News",
       "source_url": "https://www.ynetnews.com/article/ryhbqcmmqe"
-    },
-    {
-      "category": "World",
-      "detail": "Luca de Meo ne bade graahakon ko 'gaay ki tarah duhna' kehne par maafi maangi aur kaha ki woh hadd paar kar gaye.",
-      "exam_angle": "Kering; Gucci; Luca de Meo; luxury brand.",
-      "genuineness": "verified",
-      "headline": "Gucci graahak tippani par Kering CEO maafi",
-      "id": "world-20261230-2122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Vogue",
-        "The Times",
-        "The National"
-      ],
-      "published_ist": "2026-12-30T20:11:00+05:30",
-      "source": "Vogue",
-      "source_url": "https://www.vogue.com/article/kering-ceo-luca-de-meo-apologizes-following-leaked-videos"
-    },
-    {
-      "category": "World",
-      "detail": "71 UN karmchaari Houthi hirasat mein hain; karyakaal khatm hone se pehle Guterres ne bina shart rihaai maangi.",
-      "exam_angle": "UN; Antonio Guterres; Yemen; Houthi; maanavta sahayata.",
-      "genuineness": "corroborated",
-      "headline": "Guterres: Houthi UN karmchaari turant chhodein",
-      "id": "world-20261230-2222-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Arab News",
-        "Anadolu Agency"
-      ],
-      "published_ist": "2026-12-30T19:43:22+05:30",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com/middle-east/outgoing-un-chief-urges-houthis-to-free-detained-staff-as-his-term-ends-3018294"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne kaha Putin ne 1,000 kaidi chhode hain aur Guruwar ko har paksh 702 kaidi badlega.",
-      "exam_angle": "Russia; Ukraine; kaidi adla-badli; Trump; Putin.",
-      "genuineness": "verified",
-      "headline": "Trump-Putin baatcheet, kaidi adla-badli tay",
-      "id": "world-20261230-2022-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The Times",
-        "Economic Times"
-      ],
-      "published_ist": "2026-12-30T19:41:58+05:30",
-      "source": "Economic Times",
-      "source_url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-putin-to-release-1000-prisoners-swap-1404-more-with-ukraine-ahead-of-new-year/articleshow/137173582.cms"
-    },
-    {
-      "category": "World",
-      "detail": "Al Dalea mein gaadi par hamle mein 12 mare, Houthi swasthya mantralaya ne kaha; Saudi ki turant tippani nahi aayi.",
-      "exam_angle": "Yemen; Saudi Arabia; Houthi; Al Dalea.",
-      "genuineness": "corroborated",
-      "headline": "Yemen mein Saudi hamle mein 12 mare",
-      "id": "world-20261230-1922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Xinhua"
-      ],
-      "published_ist": "2026-12-30T19:05:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/"
     }
   ],
-  "updated_ist": "2026-12-31T09:23:57+05:30"
+  "updated_ist": "2026-12-31T10:24:43+05:30"
 }
