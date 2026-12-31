@@ -72,6 +72,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 305,
+   "video_hi": "nuBJdxa4hms",
+   "video_hinglish": "nuBJdxa4hms",
+   "capsules": [
+    {
+     "id": "ca-ep305-s1",
+     "headline_hi": "Railways Bill Parliament se pass",
+     "headline_hinglish": "Railways Bill Parliament se pass",
+     "detail_hi": "Bullet train corridor aur NIA ko sabotage jaanch ka adhikaar milega.",
+     "detail_hinglish": "Bullet train corridor aur NIA ko sabotage jaanch ka adhikaar milega.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep305-s2",
+     "headline_hi": "Sookha rahat 10,339 crore manzoor",
+     "headline_hinglish": "Sookha rahat 10,339 crore manzoor",
+     "detail_hi": "Maharashtra ko 7,112 aur Karnataka ko 3,227 crore NDRF se milenge.",
+     "detail_hinglish": "Maharashtra ko 7,112 aur Karnataka ko 3,227 crore NDRF se milenge.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep305-s3",
+     "headline_hi": "Maoist ghatnayein sirf 16 thanon mein",
+     "headline_hinglish": "Maoist ghatnayein sirf 16 thanon mein",
+     "detail_hi": "2025 mein 119 thanon se ghatkar 2026 mein sirf 16 reh gayi.",
+     "detail_hinglish": "2025 mein 119 thanon se ghatkar 2026 mein sirf 16 reh gayi.",
+     "category_hi": "Security",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep305-s4",
+     "headline_hi": "Cheetah ke 36 bacche, kul 63",
+     "headline_hinglish": "Cheetah ke 36 bacche, kul 63",
+     "detail_hi": "Kuno samet MP reserves mein Bharat ki cheetah sankhya 63 hui.",
+     "detail_hinglish": "Kuno samet MP reserves mein Bharat ki cheetah sankhya 63 hui.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep305-s5",
+     "headline_hi": "Praggnanandhaa ne Carlsen ko haraya",
+     "headline_hinglish": "Praggnanandhaa ne Carlsen ko haraya",
+     "detail_hi": "FIDE World Blitz ke saatve round mein 51 chaalon mein jeet mili.",
+     "detail_hinglish": "FIDE World Blitz ke saatve round mein 51 chaalon mein jeet mili.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep305-mcq",
+    "q_hi": "Bharat mein cheetah ki kul sankhya ab kitni hai?",
+    "q_hinglish": "Bharat mein cheetah ki kul sankhya ab kitni hai?",
+    "options_hi": [
+     "48",
+     "57",
+     "71",
+     "63"
+    ],
+    "options_hinglish": [
+     "48",
+     "57",
+     "71",
+     "63"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
