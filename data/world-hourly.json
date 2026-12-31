@@ -2,6 +2,77 @@
  "items": [
   {
    "category": "World",
+   "detail": "Kiribati ke baad Auckland 2027 mein jaane wala pehla bada shahar bana, phir Sydney ne Harbour Bridge aur Opera House par aatishbaazi ke saath naya saal manaya.",
+   "exam_angle": "Kiribati UTC+14; International Date Line; naya saal sabse pehle kahan.",
+   "genuineness": "verified",
+   "headline": "Sydney, Auckland mein 2027 ka swagat",
+   "id": "world-20261231-1922-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "The Hindu",
+    "Associated Press",
+    "News18"
+   ],
+   "published_ist": "2026-12-31T18:40:00+05:30",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+  },
+  {
+   "category": "World",
+   "detail": "General Assembly ne 2026 ke $3.45 billion se kam budget manzoor kiya; 36 special political missions ke liye $414.6 million rakhe gaye hain.",
+   "exam_angle": "UNGA Fifth Committee; UN80 initiative; UN regular budget.",
+   "genuineness": "verified",
+   "headline": "UN ka 2027 budget $3.39 billion manzoor",
+   "id": "world-20261231-1922-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "UN News",
+    "Xinhua",
+    "Business Standard"
+   ],
+   "published_ist": "2026-12-31T17:07:15+05:30",
+   "source": "UN News",
+   "source_url": "https://news.un.org/en/story/2026/12/1169093"
+  },
+  {
+   "category": "World",
+   "detail": "Xi Jinping ne kaha China ki GDP 2026 mein lagbhag 148 trillion yuan rahegi, jo 4.5-5% ke saalana lakshya ke andar hai.",
+   "exam_angle": "China GDP growth; Xi Jinping; 15th Five-Year Plan.",
+   "genuineness": "verified",
+   "headline": "China 2026 growth lagbhag 4.6% rahegi",
+   "id": "world-20261231-1922-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Channel News Asia",
+    "Nikkei Asia",
+    "The Straits Times"
+   ],
+   "published_ist": "2026-12-31T16:08:00+05:30",
+   "source": "Channel News Asia",
+   "source_url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661"
+  },
+  {
+   "category": "World",
+   "detail": "12 December ko Baric ke Prva Iskra explosives plant dhamake mein lagbhag 1,800 log ghayal hue the; ek aur peedit ki hospital mein maut ke baad mautein 21 ho gayi.",
+   "exam_angle": null,
+   "genuineness": "corroborated",
+   "headline": "Serbia factory dhamaka: mautein 21 hui",
+   "id": "world-20261231-1922-04",
+   "image": "../images/world/world-20261231-1922-04.jpg",
+   "image_credit": "Free Malaysia Today",
+   "outlets": [
+    "Associated Press",
+    "Free Malaysia Today"
+   ],
+   "published_ist": "2026-12-31T05:45:50+05:30",
+   "source": "Free Malaysia Today",
+   "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/serbia-factory-blast-death-toll-climbs-to-21"
+  },
+  {
+   "category": "World",
    "detail": "September se winglet hisse mein 13 crack mile; naya nirdesh 12 January 2027 se laagu hoga aur fleet ground nahi hua hai.",
    "exam_angle": "FAA; Boeing 757-200; airworthiness directive; hawai suraksha.",
    "genuineness": "verified",
@@ -351,76 +422,7 @@
    "published_ist": "2026-12-31T09:23:50+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/"
-  },
-  {
-   "category": "World",
-   "detail": "Rapeseed meal aur matar par 100% shulk samet kuch krishi-seafood aayaat par tariff sthagan 1 January 2027 se 31 December 2028 tak jaari rahega.",
-   "exam_angle": "China; Canada; tariff; rapeseed meal; videsh vyapaar.",
-   "genuineness": "corroborated",
-   "headline": "China ne Canada tariff chhoot 2028 tak badhai",
-   "id": "world-20261231-0922-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Lianhe Zaobao"
-   ],
-   "published_ist": "2026-12-31T08:46:59+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/china-extends-tariff-suspensions-canadian-farm-seafood-goods-through-2028-2026-12-31/"
-  },
-  {
-   "category": "World",
-   "detail": "1 January 2027 se 15% shulk lagega, jo 1 January 2028 se badhkar 30% ho jayega.",
-   "exam_angle": "America; copper tariff; Section 232; videsh vyapaar.",
-   "genuineness": "corroborated",
-   "headline": "America: refined copper par 15% tariff",
-   "id": "world-20261231-1022-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "investingLive",
-    "White House"
-   ],
-   "published_ist": "2026-12-31T08:23:48+05:30",
-   "source": "investingLive",
-   "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/"
-  },
-  {
-   "category": "World",
-   "detail": "Fed adhikaariyon ke 2027 mein aur byaaj dar badhotri ke sanket se Asia-Pacific share 0.4% gire aur dollar majboot raha.",
-   "exam_angle": "US Federal Reserve; byaaj dar; MSCI; dollar; share bazaar.",
-   "genuineness": "corroborated",
-   "headline": "Fed minutes se duniya ke share gire",
-   "id": "world-20261231-1322-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Bloomberg"
-   ],
-   "published_ist": "2026-12-31T08:21:00+05:30",
-   "source": "DD India",
-   "source_url": "https://ddindia.co.in/2026/12/world-shares-stay-down-after-hawkish-fed-minutes-oil-drops/"
-  },
-  {
-   "category": "World",
-   "detail": "Brazil Supreme Court ke Justice Moraes ne saza 22 saal karne ki arzi thukra di; Bolsonaro 2025 mein takhtapalat saazish mein doshi the.",
-   "exam_angle": "Brazil; Jair Bolsonaro; Alexandre de Moraes; Supreme Court.",
-   "genuineness": "verified",
-   "headline": "Bolsonaro ki 27 saal saza barkaraar",
-   "id": "world-20261231-1522-03",
-   "image": "../images/world/world-20261231-1522-03.jpg",
-   "image_credit": "Al Jazeera",
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "AFP"
-   ],
-   "published_ist": "2026-12-31T07:57:02+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
   }
  ],
- "updated_ist": "2026-12-31T18:23:34+05:30"
+ "updated_ist": "2026-12-31T19:24:38+05:30"
 }
