@@ -1,0 +1,77 @@
+{
+ "date": "2027-01-01",
+ "date_hi": "1 January 2027",
+ "date_en": "1 January 2027",
+ "episodes": [
+  {
+   "episode": 308,
+   "video_hi": "I9Zj8tv58po",
+   "video_hinglish": "I9Zj8tv58po",
+   "capsules": [
+    {
+     "id": "ca-ep308-s1",
+     "headline_hi": "Digital fraud par 25,000 tak muawza",
+     "headline_hinglish": "Digital fraud par 25,000 tak muawza",
+     "detail_hi": "Aapke kharche par seedha asar: 5 din mein bank aur 1930 par report karein.",
+     "detail_hinglish": "Aapke kharche par seedha asar: 5 din mein bank aur 1930 par report karein.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep308-s2",
+     "headline_hi": "ISRO 2027 mein 14 launch karega",
+     "headline_hinglish": "ISRO 2027 mein 14 launch karega",
+     "detail_hi": "NSIL ke 2 aur private 5 milakar kul 21 launch plan hain.",
+     "detail_hinglish": "NSIL ke 2 aur private 5 milakar kul 21 launch plan hain.",
+     "category_hi": "Science",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep308-s3",
+     "headline_hi": "Fiscal deficit target ka 63.2 percent",
+     "headline_hinglish": "Fiscal deficit target ka 63.2 percent",
+     "detail_hi": "April-November mein 10.71 lakh crore; saal ka target 16.96 lakh crore.",
+     "detail_hinglish": "April-November mein 10.71 lakh crore; saal ka target 16.96 lakh crore.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep308-s4",
+     "headline_hi": "Hydrogen train Delhi tak taiyaar",
+     "headline_hinglish": "Hydrogen train Delhi tak taiyaar",
+     "detail_hi": "Sonipat-Delhi testing complete; CRS clearance ke baad Delhi-Jind chalegi.",
+     "detail_hinglish": "Sonipat-Delhi testing complete; CRS clearance ke baad Delhi-Jind chalegi.",
+     "category_hi": "Railways",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep308-s5",
+     "headline_hi": "Catherine Pollard UN ki pehli mahila pramukh",
+     "headline_hinglish": "Catherine Pollard UN ki pehli mahila pramukh",
+     "detail_hi": "1 January se 28 February tak Caretaker Secretary-General rahengi.",
+     "detail_hinglish": "1 January se 28 February tak Caretaker Secretary-General rahengi.",
+     "category_hi": "World",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep308-mcq",
+    "q_hi": "ISRO 2027 mein kitne launch karne ki yojana bana raha hai?",
+    "q_hinglish": "ISRO 2027 mein kitne launch karne ki yojana bana raha hai?",
+    "options_hi": [
+     "21",
+     "5",
+     "2",
+     "14"
+    ],
+    "options_hinglish": [
+     "21",
+     "5",
+     "2",
+     "14"
+    ],
+    "answer_index": 3
+   }
+  }
+ ]
+}
