@@ -212,6 +212,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 307,
+   "video_hi": "W8hOe2ajcck",
+   "video_hinglish": "W8hOe2ajcck",
+   "capsules": [
+    {
+     "id": "ca-ep307-s1",
+     "headline_hi": "Maoist ghatnayein sirf 16 police stations tak",
+     "headline_hinglish": "Maoist ghatnayein sirf 16 police stations tak",
+     "detail_hi": "Sirf 7 jilon se ghatnayein; 2025 mein 119 station the.",
+     "detail_hinglish": "Sirf 7 jilon se ghatnayein; 2025 mein 119 station the.",
+     "category_hi": "Security",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep307-s2",
+     "headline_hi": "BJP ko 2,414 crore ka chanda mila",
+     "headline_hinglish": "BJP ko 2,414 crore ka chanda mila",
+     "detail_hi": "Congress ko 130.69 crore; BJP ko 18 guna zyada mila.",
+     "detail_hinglish": "Congress ko 130.69 crore; BJP ko 18 guna zyada mila.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep307-s3",
+     "headline_hi": "Tamil Nadu kisaanon ko karz moratorium",
+     "headline_hinglish": "Tamil Nadu kisaanon ko karz moratorium",
+     "detail_hi": "Poora rajya sookha-ghosit; kheti karz par 12 mahine rahat.",
+     "detail_hinglish": "Poora rajya sookha-ghosit; kheti karz par 12 mahine rahat.",
+     "category_hi": "Agriculture",
+     "category_en": "Agriculture"
+    },
+    {
+     "id": "ca-ep307-s4",
+     "headline_hi": "4 UTs ke liye alag Election Commission",
+     "headline_hinglish": "4 UTs ke liye alag Election Commission",
+     "detail_hi": "Regulation 2026 se Rashtrapati Commissioner niyukt karenge.",
+     "detail_hinglish": "Regulation 2026 se Rashtrapati Commissioner niyukt karenge.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep307-s5",
+     "headline_hi": "US trade deal mein penalty nahi",
+     "headline_hinglish": "US trade deal mein penalty nahi",
+     "detail_hi": "500 billion dollar kharid na ho to bhi penalty nahi.",
+     "detail_hinglish": "500 billion dollar kharid na ho to bhi penalty nahi.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep307-mcq",
+    "q_hi": "2026 mein Maoist ghatnayein kitne police stations se report hui?",
+    "q_hinglish": "2026 mein Maoist ghatnayein kitne police stations se report hui?",
+    "options_hi": [
+     "119",
+     "32",
+     "16",
+     "76"
+    ],
+    "options_hinglish": [
+     "119",
+     "32",
+     "16",
+     "76"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
