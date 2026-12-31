@@ -20,6 +20,42 @@
     },
     {
       "category": "World",
+      "detail": "December mein manufacturing PMI November ke 49.4 se badhkar 49.5 raha, lekin teesre mahine bhi 50 se neeche raha.",
+      "exam_angle": "China; PMI; National Bureau of Statistics; 50 se neeche sankuchan.",
+      "genuineness": "verified",
+      "headline": "China factory PMI 49.5, sankuchan jaari",
+      "id": "world-20261231-0822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Lianhe Zaobao",
+        "investingLive"
+      ],
+      "published_ist": "2026-12-31T07:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+    },
+    {
+      "category": "World",
+      "detail": "Up-videsh mantri Carlos Fernandez de Cossio ne kaha sampark hai, lekin koi aupchaarik vaarta ya sanrachit samvaad nahi chal raha.",
+      "exam_angle": "Cuba; America; Havana; Carlos Fernandez de Cossio.",
+      "genuineness": "verified",
+      "headline": "Cuba: America se koi baatcheet nahi",
+      "id": "world-20261231-0822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Xinhua",
+        "ANI",
+        "Al Jazeera"
+      ],
+      "published_ist": "2026-12-31T06:02:08+05:30",
+      "source": "Xinhua",
+      "source_url": "https://english.news.cn/20261231/8b31020a9e834d4ea2c3ac86ddedf8bb/c.html"
+    },
+    {
+      "category": "World",
       "detail": "Odebrecht money-laundering case mein court ne 11 million dollar jurmaana bhi lagaya; Martinelli Colombia mein sharan liye hue hain.",
       "exam_angle": "Panama; Ricardo Martinelli; Odebrecht.",
       "genuineness": "verified",
@@ -92,6 +128,24 @@
     },
     {
       "category": "World",
+      "detail": "China Military Power Report ke mutaabiq PLA ne Taiwan ke aas-paas gasht aur naakabandi jaise abhyaas tez kiye hain.",
+      "exam_angle": "Pentagon; China Military Power Report; PLA; Taiwan.",
+      "genuineness": "verified",
+      "headline": "Pentagon: China ki Taiwan kshamata badhi",
+      "id": "world-20261231-0822-03",
+      "image": "../images/world/world-20261231-0822-03.jpg",
+      "image_credit": "Nikkei Asia",
+      "outlets": [
+        "Associated Press",
+        "Taipei Times",
+        "ThePrint"
+      ],
+      "published_ist": "2026-12-31T02:41:00+05:30",
+      "source": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/china-advances-military-capabilities-pentagon-says-as-taiwan-concerns-grow"
+    },
+    {
+      "category": "World",
       "detail": "48 ghante ka yuddhviram 21:01 GMT se laagu hai aur Shukravar 21:01 GMT tak chalega; ye teen chhutti yuddhviramon mein doosra hai.",
       "exam_angle": "Russia; Ukraine; yuddhviram; America; Black Sea.",
       "genuineness": "verified",
@@ -124,6 +178,24 @@
       "published_ist": "2026-12-31T02:27:43+05:30",
       "source": "Bloomberg Government",
       "source_url": "https://news.bgov.com/bloomberg-government-news/trump-vetoes-bill-that-modified-bipartisan-permitting-package"
+    },
+    {
+      "category": "World",
+      "detail": "1 January se Greece EU ka pehla desh hoga jahan 15 saal se kam umr ke bachche social media account nahi rakh sakenge.",
+      "exam_angle": "Greece; European Union; social media pratibandh; Kids Wallet.",
+      "genuineness": "verified",
+      "headline": "Greece: 15 se kam par social media band",
+      "id": "world-20261231-0822-04",
+      "image": "../images/world/world-20261231-0822-04.jpg",
+      "image_credit": "Arab News",
+      "outlets": [
+        "Associated Press",
+        "Al Jazeera",
+        "Xinhua"
+      ],
+      "published_ist": "2026-12-31T01:35:00+05:30",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.pk/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day-3011536"
     },
     {
       "category": "World",
@@ -354,77 +426,7 @@
       "published_ist": "2026-12-30T17:30:52+05:30",
       "source": "Dawn",
       "source_url": "https://www.dawn.com/news/2054780/iran-condemns-south-koreas-decision-to-expand-naval-operations-near-strait-of-hormuz"
-    },
-    {
-      "category": "World",
-      "detail": "Dubai-Tel Aviv udaan hijack aur hatya koshish ke aaropon mein Omani sah-pilot ko trial ke liye bheja gaya.",
-      "exam_angle": "UAE; flydubai; hijacking; aatankwad; Israel.",
-      "genuineness": "verified",
-      "headline": "UAE: flydubai sah-pilot par mukadma chalega",
-      "id": "world-20261230-1922-05",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Jazeera",
-        "Times of Israel"
-      ],
-      "published_ist": "2026-12-30T17:21:06+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
-    },
-    {
-      "category": "World",
-      "detail": "Tasnim ne kaha 20 December ko Tehran ke paas dhamake mein mare Ali Asghar Abhari ki hatya Israel ne ki; Israel ne zimmedari nahi li.",
-      "exam_angle": "Iran; Israel; Tasnim; Tehran; vaigyanik hatya aarop.",
-      "genuineness": "verified",
-      "headline": "Iran: Israel ne vaigyanik ki hatya ki",
-      "id": "world-20261230-2022-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Ynet News",
-        "Haaretz"
-      ],
-      "published_ist": "2026-12-30T17:15:55+05:30",
-      "source": "Ynet News",
-      "source_url": "https://www.ynetnews.com/article/hk9r6dffmg"
-    },
-    {
-      "category": "World",
-      "detail": "Saat dashak mein pehli baar 2026 mein koi baccha gair-rishtedaar videshi parivaar ko god nahi diya gaya.",
-      "exam_angle": "Dakshin Korea; god lena; Hague Convention; baal adhikaar.",
-      "genuineness": "corroborated",
-      "headline": "Dakshin Korea: videshi god lena shunya",
-      "id": "world-20261230-2122-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AP",
-        "BBC"
-      ],
-      "published_ist": "2026-12-30T16:51:00+05:30",
-      "source": "AP",
-      "source_url": "https://ktbb.com/post/?p=1571181"
-    },
-    {
-      "category": "World",
-      "detail": "Das swatantra UN experts ne America ke Cuba hamlo ko UN Charter ka ullanghan kaha aur turant bal-prayog rokne ki maang ki.",
-      "exam_angle": "UN; Cuba; America; UN Charter; OHCHR.",
-      "genuineness": "corroborated",
-      "headline": "UN experts: Cuba hamla aakraman hai",
-      "id": "world-20261230-1822-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "OHCHR"
-      ],
-      "published_ist": "2026-12-30T16:48:49+05:30",
-      "source": "OHCHR",
-      "source_url": "https://www.ohchr.org/en/press-releases/2026/12/un-experts-deplore-united-states-military-strikes-against-cuba-demand"
     }
   ],
-  "updated_ist": "2026-12-31T07:24:57+05:30"
+  "updated_ist": "2026-12-31T08:23:45+05:30"
 }
