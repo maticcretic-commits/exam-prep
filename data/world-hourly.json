@@ -2,6 +2,41 @@
  "items": [
   {
    "category": "World",
+   "detail": "Trump ne kaha Iran par naye hamle turant nahi honge, lekin Tehran 'misbehaving' kar raha hai.",
+   "exam_angle": "America; Iran; Strait of Hormuz.",
+   "genuineness": "verified",
+   "headline": "Iran par hamla turant nahi: Trump",
+   "id": "world-20270101-0822-01",
+   "image": "../images/world/world-20270101-0822-01.jpg",
+   "image_credit": "Reuters/Eric Lee via The Jerusalem Post",
+   "outlets": [
+    "CNN",
+    "The Jerusalem Post",
+    "Axios"
+   ],
+   "published_ist": "2027-01-01T07:36:00+05:30",
+   "source": "The Jerusalem Post",
+   "source_url": "https://www.jpost.com/international/article-920024"
+  },
+  {
+   "category": "World",
+   "detail": "Taiwan rashtrapati Lai Ching-te ne Trump ke Taiwan ko China ka hissa batane wale bayan ko tathyaheen kaha.",
+   "exam_angle": "Taiwan; China; TSMC; semiconductor.",
+   "genuineness": "corroborated",
+   "headline": "Lai: Taiwan Taiwan, China China hai",
+   "id": "world-20270101-0822-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Taiwan Defence"
+   ],
+   "published_ist": "2027-01-01T07:35:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+  },
+  {
+   "category": "World",
    "detail": "Trump ne Canada ke passenger vehicle aur core auto parts par tariff 25% se badhaakar 35% kar diya.",
    "exam_angle": "America; Canada; tariff; USMCA.",
    "genuineness": "verified",
@@ -21,57 +56,22 @@
   },
   {
    "category": "World",
-   "detail": "December mein South Korea ke exports saal-dar-saal 103.3% badhkar record $141.3 billion hue, chip bikri sabse badi wajah rahi.",
-   "exam_angle": "South Korea; exports; semiconductor; AI chips.",
+   "detail": "DR Congo sarkar aur FRN vidrohi gathbandhan ne purvi ilaake mein maanaviya madad ke liye ek mahine ka pause maana.",
+   "exam_angle": "DR Congo; M23; North Kivu; South Kivu; Ebola.",
    "genuineness": "verified",
-   "headline": "South Korea exports record $141.3 billion",
-   "id": "world-20270101-0722-02",
+   "headline": "DR Congo mein ek mahina yuddh-viram",
+   "id": "world-20270101-0822-03",
    "image": null,
    "image_credit": null,
    "outlets": [
     "Reuters",
-    "Yonhap",
-    "Korea Times"
+    "Xinhua",
+    "Associated Press",
+    "Al Jazeera"
    ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
-  },
-  {
-   "category": "World",
-   "detail": "America mein refined copper imports par 1 January 2027 se 15% tariff laagu hua, jo 2028 mein 30% ho jayega.",
-   "exam_angle": "America; copper tariff; Section 232; trade.",
-   "genuineness": "verified",
-   "headline": "Refined copper par 15% tariff",
-   "id": "world-20270101-0722-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "Channel News Asia",
-    "The Hindu BusinessLine"
-   ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
+   "published_ist": "2027-01-01T05:15:46+05:30",
    "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
-  },
-  {
-   "category": "World",
-   "detail": "Lithuania ne 1 January se chhe mahine ke liye European Union Council ki adhyakshta Ireland se sambhaal li.",
-   "exam_angle": "Lithuania; European Union; Council presidency.",
-   "genuineness": "verified",
-   "headline": "Lithuania ne EU presidency sambhaali",
-   "id": "world-20270101-0722-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "European Parliament",
-    "Ebru Digital",
-    "Lithuanian Presidency"
-   ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
-   "source": "European Parliament",
-   "source_url": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261130IPR49182/20261130IPR49182_en.pdf"
+   "source_url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
   },
   {
    "category": "World",
@@ -163,21 +163,92 @@
   },
   {
    "category": "World",
-   "detail": "Raja Felipe ne People's Party neta Alberto Núñez Feijóo ko PM ummeedvaar naamzad kiya; Vox samarthan se January ke madhya mein vote jeetna lagbhag tay hai.",
-   "exam_angle": "Spain; Raja Felipe VI; Alberto Núñez Feijóo; People's Party; Vox.",
+   "detail": "December mein South Korea ke exports saal-dar-saal 103.3% badhkar record $141.3 billion hue, chip bikri sabse badi wajah rahi.",
+   "exam_angle": "South Korea; exports; semiconductor; AI chips.",
    "genuineness": "verified",
-   "headline": "Spain: Feijóo PM ummeedvaar naamzad",
-   "id": "world-20261231-2222-02",
+   "headline": "South Korea exports record $141.3 billion",
+   "id": "world-20270101-0722-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Yonhap",
+    "Korea Times"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+  },
+  {
+   "category": "World",
+   "detail": "America mein refined copper imports par 1 January 2027 se 15% tariff laagu hua, jo 2028 mein 30% ho jayega.",
+   "exam_angle": "America; copper tariff; Section 232; trade.",
+   "genuineness": "verified",
+   "headline": "Refined copper par 15% tariff",
+   "id": "world-20270101-0722-03",
    "image": null,
    "image_credit": null,
    "outlets": [
     "Al Jazeera",
-    "Reuters",
-    "Associated Press"
+    "Channel News Asia",
+    "The Hindu BusinessLine"
    ],
-   "published_ist": "2026-12-31T15:12:29+05:30",
+   "published_ist": "2027-01-01T00:00:00+05:30",
    "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote"
+   "source_url": "https://www.aljazeera.com/amp/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+  },
+  {
+   "category": "World",
+   "detail": "Lithuania ne 1 January se chhe mahine ke liye European Union Council ki adhyakshta Ireland se sambhaal li.",
+   "exam_angle": "Lithuania; European Union; Council presidency.",
+   "genuineness": "verified",
+   "headline": "Lithuania ne EU presidency sambhaali",
+   "id": "world-20270101-0722-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "European Parliament",
+    "Ebru Digital",
+    "Lithuanian Presidency"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "European Parliament",
+   "source_url": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261130IPR49182/20261130IPR49182_en.pdf"
+  },
+  {
+   "category": "World",
+   "detail": "Guangzhou adalat ne 31 December ko Hengda ko diwaliya ghoshit kiya; karzdaaron ke daave lagbhag 1.2 trillion yuan hain.",
+   "exam_angle": "China; Evergrande; Hengda; property crisis.",
+   "genuineness": "corroborated",
+   "headline": "Evergrande ki Hengda ikai diwaliya ghoshit",
+   "id": "world-20270101-0822-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Lianhe Zaobao"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "Lianhe Zaobao",
+   "source_url": "https://www.zaobao.com.sg/en/news/china/guangzhou-court-declares-hengda-real-estate-group-bankrupt"
+  },
+  {
+   "category": "World",
+   "detail": "Xi Jinping ne Nav Varsh sandesh mein Taiwan ke logon se shaantipurn cross-Strait sambandh aur reunification se judne ko kaha.",
+   "exam_angle": "China; Taiwan; Xi Jinping; cross-Strait.",
+   "genuineness": "verified",
+   "headline": "Xi: Taiwan reunification mein juden",
+   "id": "world-20270101-0822-05",
+   "image": "../images/world/world-20270101-0822-05.jpg",
+   "image_credit": "AP via The Hindu",
+   "outlets": [
+    "The Hindu",
+    "Al Jazeera",
+    "Xinhua"
+   ],
+   "published_ist": "2026-12-31T22:39:00+05:30",
+   "source": "The Hindu",
+   "source_url": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece"
   },
   {
    "category": "World",
@@ -216,42 +287,6 @@
   },
   {
    "category": "World",
-   "detail": "Iran ki sena ne kaha saat tanker naval mines se takraakar jale; Reuters ne iski swatantra pushti nahi ki.",
-   "exam_angle": "Strait of Hormuz; Iran; tel tanker; naval mines.",
-   "genuineness": "verified",
-   "headline": "Hormuz mein saat tanker aag: Iran daava",
-   "id": "world-20261231-2022-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Xinhua",
-    "Al Jazeera"
-   ],
-   "published_ist": "2026-12-31T18:17:08+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/"
-  },
-  {
-   "category": "World",
-   "detail": "Australia ki sabse badi supermarket chain ne 8-30 December mein A$1 billion bikri prabhaavit hone ki jaankari di.",
-   "exam_angle": "Australia; Woolworths; cyber hamla; data suraksha.",
-   "genuineness": "verified",
-   "headline": "Woolworths cyber hamla: $647 million nuksaan",
-   "id": "world-20261231-2022-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Channel NewsAsia",
-    "The Hindu"
-   ],
-   "published_ist": "2026-12-31T14:46:00+05:30",
-   "source": "The Hindu",
-   "source_url": "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece"
-  },
-  {
-   "category": "World",
    "detail": "Kiribati ke baad Auckland 2027 mein jaane wala pehla bada shahar bana, phir Sydney ne Harbour Bridge aur Opera House par aatishbaazi ke saath naya saal manaya.",
    "exam_angle": "Kiribati UTC+14; International Date Line; naya saal sabse pehle kahan.",
    "genuineness": "verified",
@@ -267,6 +302,24 @@
    "published_ist": "2026-12-31T18:40:00+05:30",
    "source": "The Hindu",
    "source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+  },
+  {
+   "category": "World",
+   "detail": "Iran ki sena ne kaha saat tanker naval mines se takraakar jale; Reuters ne iski swatantra pushti nahi ki.",
+   "exam_angle": "Strait of Hormuz; Iran; tel tanker; naval mines.",
+   "genuineness": "verified",
+   "headline": "Hormuz mein saat tanker aag: Iran daava",
+   "id": "world-20261231-2022-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Xinhua",
+    "Al Jazeera"
+   ],
+   "published_ist": "2026-12-31T18:17:08+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/"
   },
   {
    "category": "World",
@@ -288,6 +341,24 @@
   },
   {
    "category": "World",
+   "detail": "Ankara ne America se pratibandh jald hatane ko kaha; S-400 ka sthanantaran 24 December se shuru hua, manzil suraksha karan se nahi batayi gayi.",
+   "exam_angle": "Turkey; S-400; F-35; NATO; America pratibandh.",
+   "genuineness": "verified",
+   "headline": "Turkey: S-400 gaya, F-35 wapsi ummeed",
+   "id": "world-20261231-1722-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "The Jerusalem Post"
+   ],
+   "published_ist": "2026-12-31T16:59:04+05:30",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s"
+  },
+  {
+   "category": "World",
    "detail": "Xi Jinping ne kaha China ki GDP 2026 mein lagbhag 148 trillion yuan rahegi, jo 4.5-5% ke saalana lakshya ke andar hai.",
    "exam_angle": "China GDP growth; Xi Jinping; 15th Five-Year Plan.",
    "genuineness": "verified",
@@ -303,6 +374,23 @@
    "published_ist": "2026-12-31T16:08:00+05:30",
    "source": "Channel News Asia",
    "source_url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661"
+  },
+  {
+   "category": "World",
+   "detail": "Hasina ki wapsi ghoshna ke baad 17 November se 28 December tak 42 mautein hui; sena, police aur BGB ka deshvyapi sanyukt abhiyaan jaari hai.",
+   "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; BGB; Petrapole-Benapole.",
+   "genuineness": "corroborated",
+   "headline": "Bangladesh hinsa: 42 mautein, sanyukt abhiyaan",
+   "id": "world-20261231-1722-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Dhaka Tribune",
+    "Ajker Patrika"
+   ],
+   "published_ist": "2026-12-31T15:37:56+05:30",
+   "source": "Dhaka Tribune",
+   "source_url": "https://www.dhakatribune.com/bangladesh/429161/42-killed-25-000-arrested-amid-violence-over"
   },
   {
    "category": "World",
@@ -339,78 +427,7 @@
    "published_ist": "2026-12-31T15:27:35+05:30",
    "source": "Deccan Chronicle",
    "source_url": "https://www.deccanchronicle.com/technology/snap-reaches-500-million-deal-with-us-states-over-child-harms-2018876"
-  },
-  {
-   "category": "World",
-   "detail": "UNHCR ke mutaabiq chhah bade samudri raaston par ye nyoonatam aankda hai; Bhoomadhya Sagar raaston par 2,233 log mare ya laapata hue.",
-   "exam_angle": "UNHCR; pravas; Bhoomadhya Sagar; Rohingya; sharanarthi.",
-   "genuineness": "verified",
-   "headline": "Samudra paar 4,400 pravasi mare ya laapata",
-   "id": "world-20261231-1822-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "UN News",
-    "Reuters"
-   ],
-   "published_ist": "2026-12-31T15:20:37+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says"
-  },
-  {
-   "category": "World",
-   "detail": "New Mexico Truth Commission ki 322-page report ne Zorro Ranch par dashkon ke shoshan aur kanoon-pravartan ki sansthaagat chook ujagar ki.",
-   "exam_angle": null,
-   "genuineness": "verified",
-   "headline": "Epstein ranch: jaanch mein badi chook",
-   "id": "world-20261231-1822-04",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "CNN",
-    "The Times"
-   ],
-   "published_ist": "2026-12-31T07:56:07+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico"
-  },
-  {
-   "category": "World",
-   "detail": "Ankara ne America se pratibandh jald hatane ko kaha; S-400 ka sthanantaran 24 December se shuru hua, manzil suraksha karan se nahi batayi gayi.",
-   "exam_angle": "Turkey; S-400; F-35; NATO; America pratibandh.",
-   "genuineness": "verified",
-   "headline": "Turkey: S-400 gaya, F-35 wapsi ummeed",
-   "id": "world-20261231-1722-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "The Jerusalem Post"
-   ],
-   "published_ist": "2026-12-31T16:59:04+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s"
-  },
-  {
-   "category": "World",
-   "detail": "Hasina ki wapsi ghoshna ke baad 17 November se 28 December tak 42 mautein hui; sena, police aur BGB ka deshvyapi sanyukt abhiyaan jaari hai.",
-   "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; BGB; Petrapole-Benapole.",
-   "genuineness": "corroborated",
-   "headline": "Bangladesh hinsa: 42 mautein, sanyukt abhiyaan",
-   "id": "world-20261231-1722-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Dhaka Tribune",
-    "Ajker Patrika"
-   ],
-   "published_ist": "2026-12-31T15:37:56+05:30",
-   "source": "Dhaka Tribune",
-   "source_url": "https://www.dhakatribune.com/bangladesh/429161/42-killed-25-000-arrested-amid-violence-over"
   }
  ],
- "updated_ist": "2027-01-01T07:22:57+05:30"
+ "updated_ist": "2027-01-01T08:24:50+05:30"
 }
