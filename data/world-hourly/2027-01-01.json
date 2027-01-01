@@ -159,5 +159,94 @@
   "published_ist": "2027-01-01T00:00:00+05:30",
   "source": "European Parliament",
   "source_url": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261130IPR49182/20261130IPR49182_en.pdf"
+ },
+ {
+  "category": "World",
+  "detail": "Trump ne kaha Iran par naye hamle turant nahi honge, lekin Tehran 'misbehaving' kar raha hai.",
+  "exam_angle": "America; Iran; Strait of Hormuz.",
+  "genuineness": "verified",
+  "headline": "Iran par hamla turant nahi: Trump",
+  "id": "world-20270101-0822-01",
+  "image": "../images/world/world-20270101-0822-01.jpg",
+  "image_credit": "Reuters/Eric Lee via The Jerusalem Post",
+  "outlets": [
+   "CNN",
+   "The Jerusalem Post",
+   "Axios"
+  ],
+  "published_ist": "2027-01-01T07:36:00+05:30",
+  "source": "The Jerusalem Post",
+  "source_url": "https://www.jpost.com/international/article-920024"
+ },
+ {
+  "category": "World",
+  "detail": "Taiwan rashtrapati Lai Ching-te ne Trump ke Taiwan ko China ka hissa batane wale bayan ko tathyaheen kaha.",
+  "exam_angle": "Taiwan; China; TSMC; semiconductor.",
+  "genuineness": "corroborated",
+  "headline": "Lai: Taiwan Taiwan, China China hai",
+  "id": "world-20270101-0822-02",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Taiwan Defence"
+  ],
+  "published_ist": "2027-01-01T07:35:00+05:30",
+  "source": "Reuters",
+  "source_url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+ },
+ {
+  "category": "World",
+  "detail": "DR Congo sarkar aur FRN vidrohi gathbandhan ne purvi ilaake mein maanaviya madad ke liye ek mahine ka pause maana.",
+  "exam_angle": "DR Congo; M23; North Kivu; South Kivu; Ebola.",
+  "genuineness": "verified",
+  "headline": "DR Congo mein ek mahina yuddh-viram",
+  "id": "world-20270101-0822-03",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Xinhua",
+   "Associated Press",
+   "Al Jazeera"
+  ],
+  "published_ist": "2027-01-01T05:15:46+05:30",
+  "source": "Al Jazeera",
+  "source_url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
+ },
+ {
+  "category": "World",
+  "detail": "Guangzhou adalat ne 31 December ko Hengda ko diwaliya ghoshit kiya; karzdaaron ke daave lagbhag 1.2 trillion yuan hain.",
+  "exam_angle": "China; Evergrande; Hengda; property crisis.",
+  "genuineness": "corroborated",
+  "headline": "Evergrande ki Hengda ikai diwaliya ghoshit",
+  "id": "world-20270101-0822-04",
+  "image": null,
+  "image_credit": null,
+  "outlets": [
+   "Reuters",
+   "Lianhe Zaobao"
+  ],
+  "published_ist": "2027-01-01T00:00:00+05:30",
+  "source": "Lianhe Zaobao",
+  "source_url": "https://www.zaobao.com.sg/en/news/china/guangzhou-court-declares-hengda-real-estate-group-bankrupt"
+ },
+ {
+  "category": "World",
+  "detail": "Xi Jinping ne Nav Varsh sandesh mein Taiwan ke logon se shaantipurn cross-Strait sambandh aur reunification se judne ko kaha.",
+  "exam_angle": "China; Taiwan; Xi Jinping; cross-Strait.",
+  "genuineness": "verified",
+  "headline": "Xi: Taiwan reunification mein juden",
+  "id": "world-20270101-0822-05",
+  "image": "../images/world/world-20270101-0822-05.jpg",
+  "image_credit": "AP via The Hindu",
+  "outlets": [
+   "The Hindu",
+   "Al Jazeera",
+   "Xinhua"
+  ],
+  "published_ist": "2026-12-31T22:39:00+05:30",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece"
  }
 ]
