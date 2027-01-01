@@ -2,6 +2,24 @@
  "items": [
   {
    "category": "World",
+   "detail": "Do privacy ghatnaon ke baad Anthropic vendor aur data-collection audit karega aur gair-zaroori data hatayega.",
+   "exam_angle": "Anthropic; data privacy; vendor audit.",
+   "genuineness": "verified",
+   "headline": "Anthropic privacy audit karega",
+   "id": "world-20270101-0922-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "ANI",
+    "Anthropic"
+   ],
+   "published_ist": "2027-01-01T09:01:37+05:30",
+   "source": "Punjab Kesari",
+   "source_url": "https://english.punjabkesari.com/business/anthropic-to-overhaul-privacy-practices-audit-vendors-after-two-incidents-involving-claude-users/"
+  },
+  {
+   "category": "World",
    "detail": "Trump ne kaha Iran par naye hamle turant nahi honge, lekin Tehran 'misbehaving' kar raha hai.",
    "exam_angle": "America; Iran; Strait of Hormuz.",
    "genuineness": "verified",
@@ -37,6 +55,23 @@
   },
   {
    "category": "World",
+   "detail": "Iran par naye American hamlo ki ashanka se Brent 7.1% badhkar $90.33 aur WTI $80.87 par band hua.",
+   "exam_angle": "Brent crude; WTI; Strait of Hormuz; Iran.",
+   "genuineness": "corroborated",
+   "headline": "Brent $90.33, 7.1% badha",
+   "id": "world-20270101-0922-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "The Wall Street Journal"
+   ],
+   "published_ist": "2027-01-01T06:49:00+05:30",
+   "source": "The Business Times",
+   "source_url": "https://www.businesstimes.com.sg/companies-markets/oil-surges-7-trump-weighs-resuming-iran-strikes"
+  },
+  {
+   "category": "World",
    "detail": "Trump ne Canada ke passenger vehicle aur core auto parts par tariff 25% se badhaakar 35% kar diya.",
    "exam_angle": "America; Canada; tariff; USMCA.",
    "genuineness": "verified",
@@ -53,6 +88,23 @@
    "published_ist": "2027-01-01T06:46:46+05:30",
    "source": "Moneycontrol",
    "source_url": "https://www.moneycontrol.com/world/trump-plans-35-tariff-on-canadian-vehicles-and-parts-article-14114780.html"
+  },
+  {
+   "category": "World",
+   "detail": "Macron ne kaha itihaas unke 10 saal ka faisla karega; France mein rashtrapati chunaav 11 aur 25 April ko hoga.",
+   "exam_angle": "France; Emmanuel Macron; presidential election.",
+   "genuineness": "corroborated",
+   "headline": "Macron ka aakhri New Year sambodhan",
+   "id": "world-20270101-0922-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "AFP",
+    "Associated Press"
+   ],
+   "published_ist": "2027-01-01T06:29:00+05:30",
+   "source": "Mathrubhumi English",
+   "source_url": "https://english.mathrubhumi.com/amp/news/world/emmanuel-macron-farewell-new-years-eve-address-france-pti6vrjjz2h"
   },
   {
    "category": "World",
@@ -160,6 +212,41 @@
    "published_ist": "2027-01-01T02:16:16+05:30",
    "source": "Al Jazeera",
    "source_url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+  },
+  {
+   "category": "World",
+   "detail": "Somalia ne America se remittance rok par dobara sochne ko kaha; yah 2025 mein GDP ka lagbhag 24% tha.",
+   "exam_angle": "Somalia; remittance; America; GDP.",
+   "genuineness": "verified",
+   "headline": "Somalia: paisa bhejne par rok hatayein",
+   "id": "world-20270101-0922-04",
+   "image": "../images/world/world-20270101-0922-04.jpg",
+   "image_credit": "TRT Afrika",
+   "outlets": [
+    "AFP",
+    "Reuters",
+    "HornPost"
+   ],
+   "published_ist": "2027-01-01T01:13:49+05:30",
+   "source": "TRT Afrika",
+   "source_url": "https://www.trtafrika.com/english/article/41cfad4bcfe4"
+  },
+  {
+   "category": "World",
+   "detail": "1 January se CFETS basket mein euro ka bhaar 18.375% aur dollar ka 15.946% ho gaya hai.",
+   "exam_angle": "CFETS; yuan; euro; US dollar.",
+   "genuineness": "corroborated",
+   "headline": "Yuan basket mein euro dollar se aage",
+   "id": "world-20270101-0922-05",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "CFETS"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "The Straits Times",
+   "source_url": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment"
   },
   {
    "category": "World",
@@ -338,96 +425,7 @@
    "published_ist": "2026-12-31T17:07:15+05:30",
    "source": "UN News",
    "source_url": "https://news.un.org/en/story/2026/12/1169093"
-  },
-  {
-   "category": "World",
-   "detail": "Ankara ne America se pratibandh jald hatane ko kaha; S-400 ka sthanantaran 24 December se shuru hua, manzil suraksha karan se nahi batayi gayi.",
-   "exam_angle": "Turkey; S-400; F-35; NATO; America pratibandh.",
-   "genuineness": "verified",
-   "headline": "Turkey: S-400 gaya, F-35 wapsi ummeed",
-   "id": "world-20261231-1722-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "The Jerusalem Post"
-   ],
-   "published_ist": "2026-12-31T16:59:04+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s"
-  },
-  {
-   "category": "World",
-   "detail": "Xi Jinping ne kaha China ki GDP 2026 mein lagbhag 148 trillion yuan rahegi, jo 4.5-5% ke saalana lakshya ke andar hai.",
-   "exam_angle": "China GDP growth; Xi Jinping; 15th Five-Year Plan.",
-   "genuineness": "verified",
-   "headline": "China 2026 growth lagbhag 4.6% rahegi",
-   "id": "world-20261231-1922-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Channel News Asia",
-    "Nikkei Asia",
-    "The Straits Times"
-   ],
-   "published_ist": "2026-12-31T16:08:00+05:30",
-   "source": "Channel News Asia",
-   "source_url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661"
-  },
-  {
-   "category": "World",
-   "detail": "Hasina ki wapsi ghoshna ke baad 17 November se 28 December tak 42 mautein hui; sena, police aur BGB ka deshvyapi sanyukt abhiyaan jaari hai.",
-   "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; BGB; Petrapole-Benapole.",
-   "genuineness": "corroborated",
-   "headline": "Bangladesh hinsa: 42 mautein, sanyukt abhiyaan",
-   "id": "world-20261231-1722-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Dhaka Tribune",
-    "Ajker Patrika"
-   ],
-   "published_ist": "2026-12-31T15:37:56+05:30",
-   "source": "Dhaka Tribune",
-   "source_url": "https://www.dhakatribune.com/bangladesh/429161/42-killed-25-000-arrested-amid-violence-over"
-  },
-  {
-   "category": "World",
-   "detail": "September se winglet hisse mein 13 crack mile; naya nirdesh 12 January 2027 se laagu hoga aur fleet ground nahi hua hai.",
-   "exam_angle": "FAA; Boeing 757-200; airworthiness directive; hawai suraksha.",
-   "genuineness": "verified",
-   "headline": "FAA: 40 Boeing 757 wing jaanch aadesh",
-   "id": "world-20261231-1822-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Aerospace Global News",
-    "New York Post",
-    "AeroXplorer"
-   ],
-   "published_ist": "2026-12-31T15:31:00+05:30",
-   "source": "Aerospace Global News",
-   "source_url": "https://aerospaceglobalnews.com/news/faa-boeing-757-wing-cracks-inspections/"
-  },
-  {
-   "category": "World",
-   "detail": "America rajyon se samjhaute mein lagbhag $350 million aath saal mein milega, sab juden to $500 million; kishoron par roz 90 minute ki default seema lagegi.",
-   "exam_angle": "Snapchat; Snap; social media; baal suraksha; America rajya.",
-   "genuineness": "verified",
-   "headline": "Snapchat: $500 million samjhauta, teen seema",
-   "id": "world-20261231-1822-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Deccan Chronicle",
-    "Moneycontrol",
-    "The Times"
-   ],
-   "published_ist": "2026-12-31T15:27:35+05:30",
-   "source": "Deccan Chronicle",
-   "source_url": "https://www.deccanchronicle.com/technology/snap-reaches-500-million-deal-with-us-states-over-child-harms-2018876"
   }
  ],
- "updated_ist": "2027-01-01T08:24:50+05:30"
+ "updated_ist": "2027-01-01T09:25:00+05:30"
 }
