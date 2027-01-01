@@ -22,6 +22,7 @@
     <p data-i18n="dailySub">Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.</p>
   </a>
   <div class="gyaan"><strong data-i18n="gyaanTitle">🌅 Today's Knowledge — 1 January 2027</strong><br><span data-i18n="gyaanSub">Open Daily Current Affairs for today's top stories and the daily MCQ test.</span> <span id="streak-line"></span></div>
+  <section class="examcard" id="profile-card" style="display:block;margin:14px 0" aria-label="My Profile"></section>
   <nav class="pills" aria-label="Exam categories">
     <button class="pill active" data-cat="all" type="button" data-i18n="allExams">All Exams</button>
     <button class="pill" data-cat="ssc" type="button">SSC</button>
@@ -157,8 +158,8 @@
 (function(){
 
  var STR={
-  en:{tagline:'One platform. Every exam. Pick your exam and start studying — free.',dailyTitle:'🗞️ Daily Current Affairs — Watch · Read · Test',dailySub:'Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.',gyaanTitle:"🌅 Today's Knowledge — 1 January 2027",gyaanSub:"Open Daily Current Affairs for today's top stories and the daily MCQ test.",allExams:'All Exams',footer:'ExamPrep · free practice for students · updated 2027-01-01',loginTitle:'📚 Login and start studying',loginSub:'21 exams · 32,000+ MCQs · daily current affairs — fully free.',loginId:'Login ID (your mobile number)',accessCode:'Access code',codePh:'Example: EP-XXXXXX',loginBtn:'Login and start studying',demo:'🎁 Try free demo quiz — no login',privacy:'🔒 Your mobile number is only for login. It will not be shared. No spam calls or SMS.',errPhone:'Enter your correct 10-digit mobile number — this is your Login ID.',errCode:'Enter your access code.',checking:'Checking...',errWrong:'Mobile number or code is wrong. Use the number your code was given on.',errServer:'Server not reachable. Please try again in a little while.',errBadCode:'Wrong code. Please check and try again.',locked:'🔒 This exam is not in your code',streak:function(n,m){return '🔥 Your study streak: '+n+(n===1?' day':' days')+m+' · Future Officer, complete today\'s target!'}},
-  hi:{tagline:'एक प्लेटफॉर्म। हर परीक्षा। अपनी परीक्षा चुनो और पढ़ाई शुरू करो — बिल्कुल मुफ़्त।',dailyTitle:'🗞️ दैनिक करंट अफेयर्स — देखें · पढ़ें · टेस्ट दें',dailySub:'रोज़ की टॉप 5 खबरें: 60 सेकंड का Short, स्टोरी कार्ड और रोज़ का MCQ टेस्ट।',gyaanTitle:'🌅 आज का ज्ञान — 1 जनवरी 2027',gyaanSub:'आज की मुख्य खबरों और रोज़ के MCQ टेस्ट के लिए Daily Current Affairs खोलो।',allExams:'सभी परीक्षाएँ',footer:'ExamPrep · छात्रों के लिए मुफ़्त अभ्यास · अपडेट 2027-01-01',loginTitle:'📚 लॉगिन करके पढ़ाई शुरू करो',loginSub:'21 परीक्षाएँ · 32,000+ MCQ · रोज़ करंट अफेयर्स — बिल्कुल मुफ़्त।',loginId:'लॉगिन ID (तुम्हारा मोबाइल नंबर)',accessCode:'एक्सेस कोड',codePh:'उदाहरण: EP-XXXXXX',loginBtn:'लॉगिन करके पढ़ाई शुरू करो',demo:'🎁 मुफ़्त डेमो क्विज़ आज़माओ — बिना लॉगिन',privacy:'🔒 तुम्हारा मोबाइल नंबर सिर्फ़ लॉगिन के लिए है। किसी के साथ साझा नहीं होगा। कोई स्पैम कॉल या SMS नहीं आएगा।',errPhone:'अपना सही 10 अंकों का मोबाइल नंबर डालो — यही तुम्हारी लॉगिन ID है।',errCode:'अपना एक्सेस कोड डालो।',checking:'जाँच हो रही है...',errWrong:'मोबाइल नंबर या कोड गलत है। वही नंबर डालो जिस पर कोड मिला था।',errServer:'सर्वर नहीं मिल रहा। थोड़ी देर बाद फिर कोशिश करो।',errBadCode:'कोड गलत है। जाँच करके फिर कोशिश करो।',locked:'🔒 यह परीक्षा तुम्हारे कोड में नहीं है',streak:function(n,m){return '🔥 तुम्हारी पढ़ाई की लड़ी: '+n+' दिन'+m+' · Future Officer, आज का लक्ष्य पूरा करो!'}}
+  en:{tagline:'One platform. Every exam. Pick your exam and start studying — free.',dailyTitle:'🗞️ Daily Current Affairs — Watch · Read · Test',dailySub:'Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.',gyaanTitle:"🌅 Today's Knowledge — 1 January 2027",gyaanSub:"Open Daily Current Affairs for today's top stories and the daily MCQ test.",allExams:'All Exams',footer:'ExamPrep · free practice for students · updated 2027-01-01',loginTitle:'📚 Login and start studying',loginSub:'21 exams · 32,000+ MCQs · daily current affairs — fully free.',loginId:'Login ID (your mobile number)',accessCode:'Access code',codePh:'Example: EP-XXXXXX',loginBtn:'Login and start studying',demo:'🎁 Try free demo quiz — no login',privacy:'🔒 Your mobile number is only for login. It will not be shared. No spam calls or SMS.',errPhone:'Enter your correct 10-digit mobile number — this is your Login ID.',errCode:'Enter your access code.',checking:'Checking...',errWrong:'Mobile number or code is wrong. Use the number your code was given on.',errServer:'Server not reachable. Please try again in a little while.',errBadCode:'Wrong code. Please check and try again.',locked:'🔒 This exam is not in your code',profileTitle:'👤 My Profile',profileEmpty:'No test given yet. Open your exam and give a test — your score will be saved here.',myExams:'My exams',lastExam:'Last exam',totalAttempts:'Total tests',bestScore:'Best score',recent:'Recent tests',allExamsWord:'All exams',streak:function(n,m){return '🔥 Your study streak: '+n+(n===1?' day':' days')+m+' · Future Officer, complete today\'s target!'}},
+  hi:{tagline:'एक प्लेटफॉर्म। हर परीक्षा। अपनी परीक्षा चुनो और पढ़ाई शुरू करो — बिल्कुल मुफ़्त।',dailyTitle:'🗞️ दैनिक करंट अफेयर्स — देखें · पढ़ें · टेस्ट दें',dailySub:'रोज़ की टॉप 5 खबरें: 60 सेकंड का Short, स्टोरी कार्ड और रोज़ का MCQ टेस्ट।',gyaanTitle:'🌅 आज का ज्ञान — 1 जनवरी 2027',gyaanSub:'आज की मुख्य खबरों और रोज़ के MCQ टेस्ट के लिए Daily Current Affairs खोलो।',allExams:'सभी परीक्षाएँ',footer:'ExamPrep · छात्रों के लिए मुफ़्त अभ्यास · अपडेट 2027-01-01',loginTitle:'📚 लॉगिन करके पढ़ाई शुरू करो',loginSub:'21 परीक्षाएँ · 32,000+ MCQ · रोज़ करंट अफेयर्स — बिल्कुल मुफ़्त।',loginId:'लॉगिन ID (तुम्हारा मोबाइल नंबर)',accessCode:'एक्सेस कोड',codePh:'उदाहरण: EP-XXXXXX',loginBtn:'लॉगिन करके पढ़ाई शुरू करो',demo:'🎁 मुफ़्त डेमो क्विज़ आज़माओ — बिना लॉगिन',privacy:'🔒 तुम्हारा मोबाइल नंबर सिर्फ़ लॉगिन के लिए है। किसी के साथ साझा नहीं होगा। कोई स्पैम कॉल या SMS नहीं आएगा।',errPhone:'अपना सही 10 अंकों का मोबाइल नंबर डालो — यही तुम्हारी लॉगिन ID है।',errCode:'अपना एक्सेस कोड डालो।',checking:'जाँच हो रही है...',errWrong:'मोबाइल नंबर या कोड गलत है। वही नंबर डालो जिस पर कोड मिला था।',errServer:'सर्वर नहीं मिल रहा। थोड़ी देर बाद फिर कोशिश करो।',errBadCode:'कोड गलत है। जाँच करके फिर कोशिश करो।',locked:'🔒 यह परीक्षा तुम्हारे कोड में नहीं है',profileTitle:'👤 मेरा प्रोफ़ाइल',profileEmpty:'अभी कोई टेस्ट नहीं दिया। अपनी परीक्षा खोलकर टेस्ट दो — तुम्हारा स्कोर यहाँ सेव होगा।',myExams:'मेरी परीक्षाएँ',lastExam:'आख़िरी परीक्षा',totalAttempts:'कुल टेस्ट',bestScore:'सबसे अच्छा स्कोर',recent:'हाल के टेस्ट',allExamsWord:'सभी परीक्षाएँ',streak:function(n,m){return '🔥 तुम्हारी पढ़ाई की लड़ी: '+n+' दिन'+m+' · Future Officer, आज का लक्ष्य पूरा करो!'}}
  };
  var LANG='en'; try{LANG=localStorage.getItem('examprep-lang')==='hi'?'hi':'en';}catch(e){}
  function T(k){return STR[LANG][k];}
@@ -171,14 +172,32 @@
   document.querySelectorAll('.lang-toggle button').forEach(function(b){b.classList.toggle('active',b.dataset.lang===LANG);});
   if(typeof applyLocks==='function')applyLocks();
   if(typeof renderStreak==='function')renderStreak();
+  if(typeof renderProfile==='function')renderProfile();
  }
  document.querySelectorAll('.lang-toggle button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);});});
  var KEY='examprep-unlocked-v1';
  function unlocked(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
+
+ /*PROFILE-START*/
+ function loadProfile(){try{var p=JSON.parse(localStorage.getItem('examprep-profile-v1')||'null');if(p&&typeof p==='object')return p;}catch(e){}return {phone:'',exams:[],attempts:[],best:{},lastExam:'',totalAttempts:0};}
+ function saveProfile(p){try{localStorage.setItem('examprep-profile-v1',JSON.stringify(p));}catch(e){}}
+ function maskPhone(ph){return ph&&ph.length===10?ph.slice(0,2)+'XXXXXX'+ph.slice(-2):(ph||'');}
+ function profileOnLogin(exams,phone){var p=loadProfile();if(phone)p.phone=maskPhone(phone);p.exams=(exams&&exams.length)?exams:['all'];saveProfile(p);}
+ function examName(slug){return slug==='all'?T('allExamsWord'):String(slug||'').replace(/-/g,' ').toUpperCase();}
+ function escHtml(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+ function renderProfile(){var el=document.getElementById('profile-card');if(!el)return;var p=loadProfile();var h='<h2>'+escHtml(T('profileTitle'))+(p.phone?' · '+escHtml(p.phone):'')+'</h2>';
+  if(!p.attempts||!p.attempts.length){h+='<p>'+escHtml(T('profileEmpty'))+'</p>';}
+  var exams=(p.exams&&p.exams.length)?p.exams.map(examName).join(', '):'—';
+  h+='<p><b>'+escHtml(T('myExams'))+':</b> '+escHtml(exams)+'<br><b>'+escHtml(T('lastExam'))+':</b> '+escHtml(p.lastExam?examName(p.lastExam):'—')+'<br><b>'+escHtml(T('totalAttempts'))+':</b> '+(p.totalAttempts||0)+'</p>';
+  var bestKeys=Object.keys(p.best||{});
+  if(bestKeys.length){h+='<p><b>'+escHtml(T('bestScore'))+':</b> '+bestKeys.map(function(k){return escHtml(examName(k))+' '+p.best[k]+'%';}).join(' · ')+'</p>';}
+  if(p.attempts&&p.attempts.length){h+='<p><b>'+escHtml(T('recent'))+'</b></p><ul style="margin:6px 0;padding-left:20px">'+p.attempts.slice(-5).reverse().map(function(a){return '<li>'+escHtml(a.date)+' — '+escHtml(examName(a.exam))+': '+a.score+'/'+a.total+' ('+a.percent+'%)</li>';}).join('')+'</ul>';}
+  el.innerHTML=h;}
+ /*PROFILE-END*/
  var gate=document.getElementById('login-gate');
  if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
  var AUTH_ENDPOINT=''; // Cloudflare Worker URL yahan bhara jayega deploy ke baad
- function unlock(exams,phone){try{localStorage.setItem(KEY,'1');if(phone)localStorage.setItem('examprep-phone-v1',phone);localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} gate.hidden=true;document.body.style.overflow='';applyLocks();}
+ function unlock(exams,phone){profileOnLogin(exams,phone);try{localStorage.setItem(KEY,'1');if(phone)localStorage.setItem('examprep-phone-v1',phone);localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} gate.hidden=true;document.body.style.overflow='';applyLocks();renderProfile();}
  function fail(msg){document.getElementById('login-err').textContent=msg;}
  function normPhone(v){var d=(v||'').replace(/\D/g,'');if(d.length>10)d=d.slice(-10);return d;}
  function tryLogin(){
@@ -226,6 +245,7 @@
   if(el)el.textContent=T('streak')(days.length,masked);
  }catch(e){}}
  renderStreak();
+ renderProfile();
  applyLang(LANG);
  // category pills filter
  var cats={all:null,ssc:['ssc'],banking:['banking','banking-certs'],upsc:['upsc','bpsc'],railways:['railways'],teaching:['teaching'],defence:['defence'],neetjee:['neet','jee']};
