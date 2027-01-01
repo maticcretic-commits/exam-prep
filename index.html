@@ -138,9 +138,9 @@
  <div class="box">
   <h2>📚 ExamPrep Login</h2>
   <p>21 exams · 32,000+ MCQs · roz current affairs — bilkul free.</p>
-  <label for="login-id">Login ID</label>
-  <input id="login-id" autocomplete="username" placeholder="student">
-  <label for="login-pass">Password</label>
+  <label for="login-id">Apna unique student code</label>
+  <input id="login-id" autocomplete="off" placeholder="Jaise: EP-XXXXXX">
+  <label for="login-pass">Password (agar diya gaya ho)</label>
   <input id="login-pass" type="password" autocomplete="current-password" placeholder="Password">
   <p id="login-err"></p>
   <button id="login-btn" type="button">Login karke padhai shuru karo</button>
@@ -153,14 +153,23 @@
  function unlocked(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
  var gate=document.getElementById('login-gate');
  if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
+ var AUTH_ENDPOINT=''; // Cloudflare Worker URL yahan bhara jayega deploy ke baad
+ function unlock(){try{localStorage.setItem(KEY,'1')}catch(e){} gate.hidden=true;document.body.style.overflow='';}
+ function fail(msg){document.getElementById('login-err').textContent=msg;}
  function tryLogin(){
-  var id=document.getElementById('login-id').value.trim().toLowerCase();
+  var code=document.getElementById('login-id').value.trim();
   var pw=document.getElementById('login-pass').value;
-  if(id==='student'&&pw==='PatnaPulse2027'){
-   try{localStorage.setItem(KEY,'1')}catch(e){}
-   gate.hidden=true;document.body.style.overflow='';
+  if(!code){fail('Apna student code daalo.');return;}
+  if(AUTH_ENDPOINT){
+   fail('Check ho raha hai...');
+   fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:code,password:pw})})
+    .then(function(r){return r.json()})
+    .then(function(d){if(d&&d.ok){unlock()}else{fail('Code galat hai ya band ho gaya hai. Screenshot bhej kar naya code lo.')}})
+    .catch(function(){ if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock()}else{fail('Server nahi mil raha. Thodi der baad try karo.')} });
   }else{
-   document.getElementById('login-err').textContent='Login ID ya password galat hai. Dobara try karo.';
+   // Worker live hone tak soft fallback — site lock-out nahi hogi
+   if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock()}
+   else{fail('Code galat hai. Password paane ke liye 10 doston ko share karke screenshot bhejo.')}
   }
  }
  document.getElementById('login-btn').addEventListener('click',tryLogin);
