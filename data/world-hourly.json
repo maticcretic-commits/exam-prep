@@ -2,6 +2,41 @@
  "items": [
   {
    "category": "World",
+   "detail": "EU pravakta Christian Wigand ne kaha ki Taiwan ke poorv mein China ki gatividhiyan kshetriya sthirta aur antarrashtriya shipping suraksha ke liye khatra hain.",
+   "exam_angle": "European Union; Taiwan Strait; One China Policy; Christian Wigand.",
+   "genuineness": "corroborated",
+   "headline": "EU: Taiwan Strait sthiti na badle",
+   "id": "world-20270101-1722-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Lianhe Zaobao"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "Lianhe Zaobao",
+   "source_url": "https://www.zaobao.com.sg/en/news/china/eu-warns-chinas-activities-east-taiwan-put-shipping-safety-risk"
+  },
+  {
+   "category": "World",
+   "detail": "Trump ne attorney general ko Communist Control Act 1954 ke tahat Cuban sarkar se jude logon aur sangathanon par kaarvaai ki sambhavna jaanchne ko kaha.",
+   "exam_angle": "America; Cuba; Communist Control Act 1954; Cold War.",
+   "genuineness": "verified",
+   "headline": "Trump ne Cuba par 1954 kanoon laagu kiya",
+   "id": "world-20270101-1722-02",
+   "image": "../images/world/world-20270101-1722-02.jpg",
+   "image_credit": "Al Jazeera",
+   "outlets": [
+    "Al Jazeera",
+    "The Korea Times",
+    "The Times of India"
+   ],
+   "published_ist": "2027-01-01T07:48:25+05:30",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+  },
+  {
+   "category": "World",
    "detail": "St Peter's Basilica mein New Year Mass mein Pope Leo ne kaha ki shakti ki pooja aur technology ki raftaar se shanti aur azaadi nahi milegi.",
    "exam_angle": "Vatican; Pope Leo XIV; World Day of Peace.",
    "genuineness": "corroborated",
@@ -388,42 +423,7 @@
    "published_ist": "2027-01-01T05:15:46+05:30",
    "source": "Al Jazeera",
    "source_url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"
-  },
-  {
-   "category": "World",
-   "detail": "KCNA ke mutaabiq Kim ne hathiyaar factory daure mein kaha ki 16 December ko anti-aircraft system ne kai ballistic missile roke.",
-   "exam_angle": "North Korea; Kim Jong Un; KCNA; ballistic missile.",
-   "genuineness": "corroborated",
-   "headline": "Kim Jong Un: missile interception daava",
-   "id": "world-20270101-0622-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "KCNA"
-   ],
-   "published_ist": "2027-01-01T05:07:35+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/business/aerospace-defense/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports-2026-12-31/"
-  },
-  {
-   "category": "World",
-   "detail": "Trump ne NBC News se kaha ki prashaasan Cuba mein fanse hazaaron American nagrikon ko bahar nikaalne par kaam kar raha hai.",
-   "exam_angle": "Cuba; America; Donald Trump; Havana.",
-   "genuineness": "verified",
-   "headline": "Cuba mein fanse American: Trump bayan",
-   "id": "world-20270101-0622-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Times Now",
-    "Reuters",
-    "NBC News"
-   ],
-   "published_ist": "2027-01-01T04:19:00+05:30",
-   "source": "Times Now",
-   "source_url": "https://www.timesnownews.com/world/us/us-news/thousands-of-americans-are-stranded-in-cuba-trump-says-us-is-working-to-bring-them-home-article-156746046"
   }
  ],
- "updated_ist": "2027-01-01T16:23:26+05:30"
+ "updated_ist": "2027-01-01T17:23:43+05:30"
 }
