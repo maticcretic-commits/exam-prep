@@ -21,7 +21,7 @@
   <div class="wrap">
     <h1>ExamPrep</h1>
     <p data-i18n="tagline">One platform. Every exam. Pick your exam and start studying — free.</p>
-    <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="hi">हिंदी</button></div>
+    <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="hi">हिंदी</button></div> <button type="button" id="logout-btn" style="min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #fff;background:transparent;color:inherit;font-weight:700;cursor:pointer;margin-top:10px">🚪 Logout</button>
   </div>
 </header>
 <main class="wrap">
@@ -35,6 +35,19 @@
     <h2 data-i18n="suggestTitle">💡 Suggestion Box — make this app better</h2>
     <p data-i18n="suggestSub">Tell us your idea. What should we add or fix? Your suggestion helps every student.</p>
   </a>
+  <section class="examcard" id="comment-card" style="display:block;margin:14px 0;border-top-color:#2563eb" aria-label="Comments">
+    <h2>💬 Comments — sab candidates ke liye</h2>
+    <p>Apna doubt, tip ya correction likho. Naam + phone ke last 4 digit dikhenge.</p>
+    <label style="display:block;font-weight:600;margin:10px 0 4px">Naam</label>
+    <input id="c-name" type="text" maxlength="40" placeholder="Tumhara naam" style="width:100%;box-sizing:border-box;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px">
+    <label style="display:block;font-weight:600;margin:10px 0 4px">Exam</label>
+    <select id="c-exam" style="width:100%;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px"><option>General</option><option>SSC</option><option>BPSC</option><option>UPSC</option><option>Banking</option><option>Railways</option><option>NEET</option><option>JEE</option><option>Teaching</option><option>Defence</option><option>Current Affairs</option></select>
+    <label style="display:block;font-weight:600;margin:10px 0 4px">Comment / kya theek karna hai</label>
+    <textarea id="c-text" rows="3" maxlength="500" placeholder="Yahan likho..." style="width:100%;box-sizing:border-box;padding:12px;border:1px solid #cbd5e1;border-radius:10px"></textarea>
+    <button type="button" id="c-post" style="width:100%;min-height:52px;margin-top:12px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer">Comment karo</button>
+    <p style="font-size:.85rem">💡 Badi suggestion / correction ke liye upar wala <b>Suggestion Box</b> bhi hai — wahan bheja gaya seedha team tak jata hai.</p>
+    <div id="c-list"></div>
+  </section>
   <nav class="pills" aria-label="Exam categories">
     <button class="pill active" data-cat="all" type="button" data-i18n="allExams">All Exams</button>
     <button class="pill" data-cat="ssc" type="button">SSC</button>
@@ -200,11 +213,15 @@
  function renderProfile(){var el=document.getElementById('profile-card');if(!el)return;var p=loadProfile();var h='<h2>'+escHtml(T('profileTitle'))+(p.phone?' · '+escHtml(p.phone):'')+'</h2>';
   if(!p.attempts||!p.attempts.length){h+='<p>'+escHtml(T('profileEmpty'))+'</p>';}
   var exams=(p.exams&&p.exams.length)?p.exams.map(examName).join(', '):'—';
+  h+='<p style="background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px"><b>📌 Rule:</b> Ek code par <b>maximum 2 exam</b> hi milte hain, usse zyada nahi. Exam badalna ho to Suggestion Box mein likho.</p>';
+  h+='<p><b>🏫 Institute / Coaching:</b> '+(p.institute?escHtml(p.institute):'—')+'</p><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="institute-input" type="text" maxlength="80" placeholder="Institute ka naam likho" value="'+escHtml(p.institute||'')+'" style="flex:1;min-width:180px;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px"><button type="button" id="institute-save" style="min-height:48px;padding:10px 18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:700;cursor:pointer">Save</button><button type="button" id="logout-btn2" style="min-height:48px;padding:10px 18px;border:1px solid #b91c1c;border-radius:10px;background:#fff;color:#b91c1c;font-weight:700;cursor:pointer">🚪 Logout</button></div>';
   h+='<p><b>'+escHtml(T('myExams'))+':</b> '+escHtml(exams)+'<br><b>'+escHtml(T('lastExam'))+':</b> '+escHtml(p.lastExam?examName(p.lastExam):'—')+'<br><b>'+escHtml(T('totalAttempts'))+':</b> '+(p.totalAttempts||0)+'</p>';
   var bestKeys=Object.keys(p.best||{});
   if(bestKeys.length){h+='<p><b>'+escHtml(T('bestScore'))+':</b> '+bestKeys.map(function(k){return escHtml(examName(k))+' '+p.best[k]+'%';}).join(' · ')+'</p>';}
   if(p.attempts&&p.attempts.length){h+='<p><b>'+escHtml(T('recent'))+'</b></p><ul style="margin:6px 0;padding-left:20px">'+p.attempts.slice(-5).reverse().map(function(a){return '<li>'+escHtml(a.date)+' — '+escHtml(examName(a.exam))+': '+a.score+'/'+a.total+' ('+a.percent+'%)</li>';}).join('')+'</ul>';}
-  el.innerHTML=h;}
+  el.innerHTML=h;
+  var isv=document.getElementById('institute-save');if(isv)isv.addEventListener('click',function(){var pp=loadProfile();pp.institute=(document.getElementById('institute-input').value||'').trim().slice(0,80);saveProfile(pp);renderProfile();});
+  var lo2=document.getElementById('logout-btn2');if(lo2)lo2.addEventListener('click',doLogout);}
  /*PROFILE-END*/
  var gate=document.getElementById('login-gate');
  if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
@@ -260,6 +277,12 @@
  renderStreak();
  renderProfile();
  applyLang(LANG);
+ function doLogout(){try{localStorage.removeItem(KEY);localStorage.removeItem('examprep-exams-v1');localStorage.removeItem('examprep-phone-v1');}catch(e){} location.reload();}
+ var lo=document.getElementById('logout-btn');if(lo)lo.addEventListener('click',doLogout);
+ function loadComments(){try{return JSON.parse(localStorage.getItem('examprep-comments-v1')||'[]')}catch(e){return[]}}
+ function renderComments(){var el=document.getElementById('c-list');if(!el)return;var cs=loadComments();el.innerHTML=cs.length?cs.slice(-20).reverse().map(function(c){return '<div style="border-top:1px solid #e2e8f0;padding:10px 0"><b>'+escHtml(c.name)+'</b> <span style="color:#64748b">****'+escHtml(c.last4)+' · '+escHtml(c.exam)+' · '+escHtml(c.date)+'</span><br>'+escHtml(c.text)+'</div>';}).join(''):'<p>Abhi koi comment nahi. Pehla comment tum karo!</p>';}
+ var cp=document.getElementById('c-post');if(cp)cp.addEventListener('click',function(){var name=(document.getElementById('c-name').value||'').trim().slice(0,40)||'Student';var text=(document.getElementById('c-text').value||'').trim().slice(0,500);if(!text){alert('Pehle comment likho');return;}var ph='';try{ph=localStorage.getItem('examprep-phone-v1')||''}catch(e){}var cs=loadComments();cs.push({name:name,last4:ph.length===10?ph.slice(-4):'----',exam:document.getElementById('c-exam').value,text:text,date:new Date().toISOString().slice(0,10)});try{localStorage.setItem('examprep-comments-v1',JSON.stringify(cs.slice(-100)))}catch(e){}document.getElementById('c-text').value='';renderComments();});
+ renderComments();
  // category pills filter
  var cats={all:null,ssc:['ssc'],banking:['banking','banking-certs'],upsc:['upsc','bpsc'],railways:['railways'],teaching:['teaching'],defence:['defence'],neetjee:['neet','jee']};
  document.querySelectorAll('.pill').forEach(function(p){
