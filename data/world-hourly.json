@@ -2,6 +2,79 @@
  "items": [
   {
    "category": "World",
+   "detail": "Trump ne Canada ke passenger vehicle aur core auto parts par tariff 25% se badhaakar 35% kar diya.",
+   "exam_angle": "America; Canada; tariff; USMCA.",
+   "genuineness": "verified",
+   "headline": "Canada auto tariff 35% hua",
+   "id": "world-20270101-0722-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Moneycontrol",
+    "White House"
+   ],
+   "published_ist": "2027-01-01T06:46:46+05:30",
+   "source": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/world/trump-plans-35-tariff-on-canadian-vehicles-and-parts-article-14114780.html"
+  },
+  {
+   "category": "World",
+   "detail": "December mein South Korea ke exports saal-dar-saal 103.3% badhkar record $141.3 billion hue, chip bikri sabse badi wajah rahi.",
+   "exam_angle": "South Korea; exports; semiconductor; AI chips.",
+   "genuineness": "verified",
+   "headline": "South Korea exports record $141.3 billion",
+   "id": "world-20270101-0722-02",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Yonhap",
+    "Korea Times"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+  },
+  {
+   "category": "World",
+   "detail": "America mein refined copper imports par 1 January 2027 se 15% tariff laagu hua, jo 2028 mein 30% ho jayega.",
+   "exam_angle": "America; copper tariff; Section 232; trade.",
+   "genuineness": "verified",
+   "headline": "Refined copper par 15% tariff",
+   "id": "world-20270101-0722-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Al Jazeera",
+    "Channel News Asia",
+    "The Hindu BusinessLine"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/amp/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+  },
+  {
+   "category": "World",
+   "detail": "Lithuania ne 1 January se chhe mahine ke liye European Union Council ki adhyakshta Ireland se sambhaal li.",
+   "exam_angle": "Lithuania; European Union; Council presidency.",
+   "genuineness": "verified",
+   "headline": "Lithuania ne EU presidency sambhaali",
+   "id": "world-20270101-0722-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "European Parliament",
+    "Ebru Digital",
+    "Lithuanian Presidency"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "European Parliament",
+   "source_url": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261130IPR49182/20261130IPR49182_en.pdf"
+  },
+  {
+   "category": "World",
    "detail": "KCNA ke mutaabiq Kim ne hathiyaar factory daure mein kaha ki 16 December ko anti-aircraft system ne kai ballistic missile roke.",
    "exam_angle": "North Korea; Kim Jong Un; KCNA; ballistic missile.",
    "genuineness": "corroborated",
@@ -90,23 +163,6 @@
   },
   {
    "category": "World",
-   "detail": "57 ghante jail cell mein rehne ke baad Manuel Cuesta Morúa ko bina samay-seema ke house arrest mein rakha gaya; unpar apradh ke liye uksaane ka aarop hai.",
-   "exam_angle": "Cuba; Havana; Manuel Cuesta Morúa; America hamla.",
-   "genuineness": "corroborated",
-   "headline": "Cuba virodhi neta house arrest mein",
-   "id": "world-20261231-2222-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "AFP"
-   ],
-   "published_ist": "2026-12-31T00:00:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/americas/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says-2026-12-31/"
-  },
-  {
-   "category": "World",
    "detail": "Raja Felipe ne People's Party neta Alberto Núñez Feijóo ko PM ummeedvaar naamzad kiya; Vox samarthan se January ke madhya mein vote jeetna lagbhag tay hai.",
    "exam_angle": "Spain; Raja Felipe VI; Alberto Núñez Feijóo; People's Party; Vox.",
    "genuineness": "verified",
@@ -139,25 +195,6 @@
    "published_ist": "2026-12-31T20:30:31+05:30",
    "source": "Reuters",
    "source_url": "https://www.reuters.com/world/americas/armed-military-vehicles-soldiers-posted-cubas-capital-reuters-witness-2026-12-31/"
-  },
-  {
-   "category": "World",
-   "detail": "Commander-in-Chief Mykhailo Drapatyi ne kaha Ukraine ne 2026 mein 1,200 varg km se zyada kshetra wapas liya, pichhle teen saalon se zyada.",
-   "exam_angle": "Ukraine; Russia; Mykhailo Drapatyi; yuddh.",
-   "genuineness": "verified",
-   "headline": "Ukraine ne 1,200 varg km wapas liya",
-   "id": "world-20261231-2122-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Kyiv Post",
-    "Kyiv Independent",
-    "Interfax-Ukraine"
-   ],
-   "published_ist": "2026-12-31T00:00:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/ukraine-touts-2026-battlefield-gains-russian-advance-stalls-2026-12-31/"
   },
   {
    "category": "World",
@@ -269,23 +306,6 @@
   },
   {
    "category": "World",
-   "detail": "12 December ko Baric ke Prva Iskra explosives plant dhamake mein lagbhag 1,800 log ghayal hue the; ek aur peedit ki hospital mein maut ke baad mautein 21 ho gayi.",
-   "exam_angle": null,
-   "genuineness": "corroborated",
-   "headline": "Serbia factory dhamaka: mautein 21 hui",
-   "id": "world-20261231-1922-04",
-   "image": "../images/world/world-20261231-1922-04.jpg",
-   "image_credit": "Free Malaysia Today",
-   "outlets": [
-    "Associated Press",
-    "Free Malaysia Today"
-   ],
-   "published_ist": "2026-12-31T05:45:50+05:30",
-   "source": "Free Malaysia Today",
-   "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/serbia-factory-blast-death-toll-climbs-to-21"
-  },
-  {
-   "category": "World",
    "detail": "September se winglet hisse mein 13 crack mile; naya nirdesh 12 January 2027 se laagu hoga aur fleet ground nahi hua hai.",
    "exam_angle": "FAA; Boeing 757-200; airworthiness directive; hawai suraksha.",
    "genuineness": "verified",
@@ -390,42 +410,7 @@
    "published_ist": "2026-12-31T15:37:56+05:30",
    "source": "Dhaka Tribune",
    "source_url": "https://www.dhakatribune.com/bangladesh/429161/42-killed-25-000-arrested-amid-violence-over"
-  },
-  {
-   "category": "World",
-   "detail": "138 saal purani Pasadena parade mausam ke karan pehli baar sthagit hui; aayojak 2 January ko karane ki koshish kar rahe hain, pushti baaki hai.",
-   "exam_angle": "California; Rose Parade; Pasadena; atmospheric river; El Nino.",
-   "genuineness": "verified",
-   "headline": "California toofaan: Rose Parade pehli baar sthagit",
-   "id": "world-20261231-1722-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "USA TODAY",
-    "Fox Weather",
-    "The Straits Times"
-   ],
-   "published_ist": "2026-12-31T06:12:42+05:30",
-   "source": "USA TODAY",
-   "source_url": "https://www.usatoday.com/story/news/weather/2026/12/30/california-atmospheric-river-flooding-rose-parade-weather-storms/93421383007/"
-  },
-  {
-   "category": "World",
-   "detail": "Russia ke raksha mantralaya ka aarop hai; Belgorod mein 24 ghante mein paanch mautein bhi batayi gayin aur Ukraine ki pratikriya abhi nahi aayi.",
-   "exam_angle": "Russia; Ukraine; New Year yuddhviram; Belgorod; kaidi adla-badli.",
-   "genuineness": "corroborated",
-   "headline": "Russia: Ukraine ne yuddhviram 420 baar toda",
-   "id": "world-20261231-1622-01",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "The Standard"
-   ],
-   "published_ist": "2026-12-31T00:00:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
   }
  ],
- "updated_ist": "2027-01-01T06:24:38+05:30"
+ "updated_ist": "2027-01-01T07:22:57+05:30"
 }
