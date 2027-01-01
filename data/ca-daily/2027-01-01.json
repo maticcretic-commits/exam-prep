@@ -212,6 +212,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 311,
+   "video_hi": "eCe0oMWKxNQ",
+   "video_hinglish": "eCe0oMWKxNQ",
+   "capsules": [
+    {
+     "id": "ca-ep311-s1",
+     "headline_hi": "UPI cap deadline December 2027 tak badhi",
+     "headline_hinglish": "UPI cap deadline December 2027 tak badhi",
+     "detail_hi": "NPCI: 30 percent market-share cap ab 31 December 2027 se lagu hoga.",
+     "detail_hinglish": "NPCI: 30 percent market-share cap ab 31 December 2027 se lagu hoga.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep311-s2",
+     "headline_hi": "Delimitation Commission ne associate members maange",
+     "headline_hinglish": "Delimitation Commission ne associate members maange",
+     "detail_hi": "Har rajya se 5 MP aur 5 MLA; associate members ko vote ka adhikaar nahi.",
+     "detail_hinglish": "Har rajya se 5 MP aur 5 MLA; associate members ko vote ka adhikaar nahi.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep311-s3",
+     "headline_hi": "Bharat-Pakistan ne nuclear list saajha ki",
+     "headline_hinglish": "Bharat-Pakistan ne nuclear list saajha ki",
+     "detail_hi": "Ye 36vi lagatar list exchange hai; pehli baar 1992 mein hui thi.",
+     "detail_hinglish": "Ye 36vi lagatar list exchange hai; pehli baar 1992 mein hui thi.",
+     "category_hi": "Diplomacy",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep311-s4",
+     "headline_hi": "Gurez avalanche mein 47 logon ki maut",
+     "headline_hinglish": "Gurez avalanche mein 47 logon ki maut",
+     "detail_hi": "Gund Gul Sheikh gaon mein 8 log ab bhi laapata; bachaav jaari hai.",
+     "detail_hinglish": "Gund Gul Sheikh gaon mein 8 log ab bhi laapata; bachaav jaari hai.",
+     "category_hi": "Disaster",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep311-s5",
+     "headline_hi": "Boxing aur Golf federations suspend hue",
+     "headline_hinglish": "Boxing aur Golf federations suspend hue",
+     "detail_hi": "Sports Ministry ne governance khaamiyon par IOA ko ad hoc panel banane kaha.",
+     "detail_hinglish": "Sports Ministry ne governance khaamiyon par IOA ko ad hoc panel banane kaha.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep311-mcq",
+    "q_hi": "NPCI ka UPI market-share cap kitna percent hai?",
+    "q_hinglish": "NPCI ka UPI market-share cap kitna percent hai?",
+    "options_hi": [
+     "20 percent",
+     "25 percent",
+     "40 percent",
+     "30 percent"
+    ],
+    "options_hinglish": [
+     "20 percent",
+     "25 percent",
+     "40 percent",
+     "30 percent"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
