@@ -142,6 +142,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 310,
+   "video_hi": "EqogjrlopcY",
+   "video_hinglish": "EqogjrlopcY",
+   "capsules": [
+    {
+     "id": "ca-ep310-s1",
+     "headline_hi": "2026 Bharat ka sabse garam saal",
+     "headline_hinglish": "2026 Bharat ka sabse garam saal",
+     "detail_hi": "IMD: taapmaan normal se 0.67 degree zyada; 1901 ke baad record.",
+     "detail_hinglish": "IMD: taapmaan normal se 0.67 degree zyada; 1901 ke baad record.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    },
+    {
+     "id": "ca-ep310-s2",
+     "headline_hi": "Madhya Pradesh mein UCC aaj se lagu",
+     "headline_hinglish": "Madhya Pradesh mein UCC aaj se lagu",
+     "detail_hi": "Shaadi, talaq, virasat ke ek jaise niyam; 20 janjati jile chhoot mein.",
+     "detail_hinglish": "Shaadi, talaq, virasat ke ek jaise niyam; 20 janjati jile chhoot mein.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep310-s3",
+     "headline_hi": "Railways Amendment Act ko manzoori mili",
+     "headline_hinglish": "Railways Amendment Act ko manzoori mili",
+     "detail_hi": "Rashtrapati ki manzoori ke baad kanoon notified aur lagu ho gaya.",
+     "detail_hinglish": "Rashtrapati ki manzoori ke baad kanoon notified aur lagu ho gaya.",
+     "category_hi": "Railways",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep310-s4",
+     "headline_hi": "RBI ne WMA limit badhai 67,839 crore",
+     "headline_hinglish": "RBI ne WMA limit badhai 67,839 crore",
+     "detail_hi": "Rajyon ki short-term udhaari seema 61,008 crore se 11.2 percent badhi.",
+     "detail_hinglish": "Rajyon ki short-term udhaari seema 61,008 crore se 11.2 percent badhi.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep310-s5",
+     "headline_hi": "Cricket teams LA28 Olympics ke liye qualify",
+     "headline_hinglish": "Cricket teams LA28 Olympics ke liye qualify",
+     "detail_hi": "Purush aur mahila team seedha qualify; cricket 128 saal baad lautega.",
+     "detail_hinglish": "Purush aur mahila team seedha qualify; cricket 128 saal baad lautega.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep310-mcq",
+    "q_hi": "2026 mein Bharat ka taapmaan normal se kitna zyada raha?",
+    "q_hinglish": "2026 mein Bharat ka taapmaan normal se kitna zyada raha?",
+    "options_hi": [
+     "0.47 degree",
+     "0.87 degree",
+     "0.67 degree",
+     "1.07 degree"
+    ],
+    "options_hinglish": [
+     "0.47 degree",
+     "0.87 degree",
+     "0.67 degree",
+     "1.07 degree"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
