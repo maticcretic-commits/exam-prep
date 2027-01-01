@@ -1,0 +1,77 @@
+{
+ "date": "2027-01-02",
+ "date_hi": "2 January 2027",
+ "date_en": "2 January 2027",
+ "episodes": [
+  {
+   "episode": 312,
+   "video_hi": "UTC4gg0f3b4",
+   "video_hinglish": "UTC4gg0f3b4",
+   "capsules": [
+    {
+     "id": "ca-ep312-s1",
+     "headline_hi": "December GST collection 2.16 lakh crore",
+     "headline_hinglish": "December GST collection 2.16 lakh crore",
+     "detail_hi": "Aapke ghar ke kharche se juda tax 24 percent badha; domestic demand aur imports tez rahe.",
+     "detail_hinglish": "Aapke ghar ke kharche se juda tax 24 percent badha; domestic demand aur imports tez rahe.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    },
+    {
+     "id": "ca-ep312-s2",
+     "headline_hi": "Rozgar Mela mein 71,000 appointment letters",
+     "headline_hinglish": "Rozgar Mela mein 71,000 appointment letters",
+     "detail_hi": "PM Modi aaj 21ve Rozgar Mela mein video conferencing se letters denge.",
+     "detail_hinglish": "PM Modi aaj 21ve Rozgar Mela mein video conferencing se letters denge.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep312-s3",
+     "headline_hi": "RBI laayega coated 100 rupaye note",
+     "headline_hinglish": "RBI laayega coated 100 rupaye note",
+     "detail_hi": "Transparent coating se note gandagi aur mausam se bachega; 10-20 ke note bhi surakshit honge.",
+     "detail_hinglish": "Transparent coating se note gandagi aur mausam se bachega; 10-20 ke note bhi surakshit honge.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep312-s4",
+     "headline_hi": "Aadhaar email update December 2027 tak free",
+     "headline_hinglish": "Aadhaar email update December 2027 tak free",
+     "detail_hi": "UIDAI ne Aadhaar app par 75 rupaye ki fee waiver ek saal badhayi.",
+     "detail_hinglish": "UIDAI ne Aadhaar app par 75 rupaye ki fee waiver ek saal badhayi.",
+     "category_hi": "Digital",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep312-s5",
+     "headline_hi": "Kuno mein 5 cheetah cubs ka janm",
+     "headline_hinglish": "Kuno mein 5 cheetah cubs ka janm",
+     "detail_hi": "Veera ke cubs se Bharat mein cheetah population 68 ho gayi, 49 Bharat mein janme.",
+     "detail_hinglish": "Veera ke cubs se Bharat mein cheetah population 68 ho gayi, 49 Bharat mein janme.",
+     "category_hi": "Environment",
+     "category_en": "Environment"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep312-mcq",
+    "q_hi": "Kuno ke naye cubs ke baad Bharat mein cheetah population kitni ho gayi?",
+    "q_hinglish": "Kuno ke naye cubs ke baad Bharat mein cheetah population kitni ho gayi?",
+    "options_hi": [
+     "63",
+     "68",
+     "49",
+     "62"
+    ],
+    "options_hinglish": [
+     "63",
+     "68",
+     "49",
+     "62"
+    ],
+    "answer_index": 1
+   }
+  }
+ ]
+}
