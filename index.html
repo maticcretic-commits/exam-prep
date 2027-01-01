@@ -132,6 +132,8 @@
 #login-gate input{width:100%;box-sizing:border-box;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem}
 #login-gate button{width:100%;min-height:52px;margin-top:18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer}
 #login-err{color:#b91c1c;min-height:1.2em;font-weight:600}
+.examcard.locked{opacity:.55;filter:grayscale(.6)}
+.lock-tag{color:#b91c1c;font-weight:700}
 .gyaan{background:#eff6ff;border:1px solid #bfdbfe;border-radius:14px;padding:16px 20px;margin-bottom:14px;color:#0f172a}
 </style>
 <div id="login-gate" hidden>
@@ -154,7 +156,7 @@
  var gate=document.getElementById('login-gate');
  if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
  var AUTH_ENDPOINT=''; // Cloudflare Worker URL yahan bhara jayega deploy ke baad
- function unlock(){try{localStorage.setItem(KEY,'1')}catch(e){} gate.hidden=true;document.body.style.overflow='';}
+ function unlock(exams){try{localStorage.setItem(KEY,'1');localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} gate.hidden=true;document.body.style.overflow='';applyLocks();}
  function fail(msg){document.getElementById('login-err').textContent=msg;}
  function tryLogin(){
   var code=document.getElementById('login-id').value.trim();
@@ -162,18 +164,33 @@
   if(!code){fail('Apna student code daalo.');return;}
   if(AUTH_ENDPOINT){
    fail('Check ho raha hai...');
-   fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:code,password:pw})})
+   fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:code,password:pw,device:(function(){try{var d=localStorage.getItem('examprep-device');if(!d){d='d'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('examprep-device',d)}return d}catch(e){return 'unknown'}})()})})
     .then(function(r){return r.json()})
-    .then(function(d){if(d&&d.ok){unlock()}else{fail('Code galat hai ya band ho gaya hai. Screenshot bhej kar naya code lo.')}})
-    .catch(function(){ if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock()}else{fail('Server nahi mil raha. Thodi der baad try karo.')} });
+    .then(function(d){if(d&&d.ok){unlock(d.exams)}else{fail('Code galat hai ya band ho gaya hai. Screenshot bhej kar naya code lo.')}})
+    .catch(function(){ if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock(['all'])}else{fail('Server nahi mil raha. Thodi der baad try karo.')} });
   }else{
    // Worker live hone tak soft fallback — site lock-out nahi hogi
-   if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock()}
+   if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock(['all'])}
    else{fail('Code galat hai. Password paane ke liye 10 doston ko share karke screenshot bhejo.')}
   }
  }
  document.getElementById('login-btn').addEventListener('click',tryLogin);
  document.getElementById('login-pass').addEventListener('keydown',function(e){if(e.key==='Enter')tryLogin()});
+
+ function allowedExams(){try{return JSON.parse(localStorage.getItem('examprep-exams-v1')||'["all"]')}catch(e){return ['all']}}
+ function applyLocks(){
+  var allowed=allowedExams();
+  document.querySelectorAll('.examgrid .examcard').forEach(function(c){
+   var slug=(c.getAttribute('href')||'').replace('exam/','').replace('/','');
+   var ok=allowed.indexOf('all')>=0||allowed.indexOf(slug)>=0;
+   c.classList.toggle('locked',!ok);
+   var tag=c.querySelector('.lock-tag');
+   if(!ok&&!tag){tag=document.createElement('p');tag.className='lock-tag';tag.textContent='🔒 Ye exam tumhare code mein nahi hai';c.appendChild(tag);}
+   if(ok&&tag)tag.remove();
+   c.onclick=ok?null:function(e){e.preventDefault();alert('🔒 Ye exam tumhare code mein nahi hai. Apne exam ka code lene ke liye 10 doston ko share karke screenshot bhejo.');};
+  });
+ }
+ applyLocks();
  // streak: count distinct visit days
  try{
   var today=new Date().toISOString().slice(0,10);
