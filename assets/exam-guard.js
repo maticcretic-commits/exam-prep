@@ -42,7 +42,10 @@
       document.addEventListener('DOMContentLoaded',function(){
         var f=document.createElement('p');
         f.style.cssText='text-align:center;padding:18px;font-size:.9rem';
-        f.innerHTML='Koi question galat laga? <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_y6AOeVbHz6YceEYh-3iAEXZvVvlb2FDOK4i3M1bf40dd4A/viewform" target="_blank" rel="noopener">⚠️ Galat question report karo</a> — exam ka naam aur question likh kar bhejo, hum theek karenge.';
+        var hi=false; try{hi=localStorage.getItem('examprep-lang')==='hi';}catch(e){}
+        f.innerHTML=(hi
+          ? 'Koi question galat laga? <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_y6AOeVbHz6YceEYh-3iAEXZvVvlb2FDOK4i3M1bf40dd4A/viewform" target="_blank" rel="noopener">⚠️ Galat question report karo</a> — exam ka naam aur question likh kar bhejo, hum theek karenge.<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSfYhhiFVbI2zfcYHu226r6oz__pBiH993TzJ7lni7_5_kQQyA/viewform" target="_blank" rel="noopener">💡 सुझाव दें — app ko behtar banayein</a>'
+          : 'Found a wrong question? <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_y6AOeVbHz6YceEYh-3iAEXZvVvlb2FDOK4i3M1bf40dd4A/viewform" target="_blank" rel="noopener">⚠️ Report wrong question</a> — write the exam name and question, we will fix it.<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSfYhhiFVbI2zfcYHu226r6oz__pBiH993TzJ7lni7_5_kQQyA/viewform" target="_blank" rel="noopener">💡 Suggestion Box — make this app better</a>');
         document.body.appendChild(f);
       });
       return;
