@@ -72,6 +72,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 309,
+   "video_hi": "EzKSgLaVjBc",
+   "video_hinglish": "EzKSgLaVjBc",
+   "capsules": [
+    {
+     "id": "ca-ep309-s1",
+     "headline_hi": "Myth: WhatsApp aaj se band ho jayega",
+     "headline_hinglish": "Myth: WhatsApp aaj se band ho jayega",
+     "detail_hi": "Fact: purane accounts phased check mein rahenge, overnight logout nahi.",
+     "detail_hinglish": "Fact: purane accounts phased check mein rahenge, overnight logout nahi.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep309-s2",
+     "headline_hi": "Bharatiya Vayuyan Niyam 2026 lagu",
+     "headline_hinglish": "Bharatiya Vayuyan Niyam 2026 lagu",
+     "detail_hi": "1937 ke Aircraft Rules badle; naye framework mein 220 rules hain.",
+     "detail_hinglish": "1937 ke Aircraft Rules badle; naye framework mein 220 rules hain.",
+     "category_hi": "Aviation",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep309-s3",
+     "headline_hi": "Defence production 1.78 lakh crore record",
+     "headline_hinglish": "Defence production 1.78 lakh crore record",
+     "detail_hi": "FY 2025-26 mein 15.6 percent badha; exports 38,424 crore rahe.",
+     "detail_hinglish": "FY 2025-26 mein 15.6 percent badha; exports 38,424 crore rahe.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep309-s4",
+     "headline_hi": "Aadhaar email update bilkul muft rahega",
+     "headline_hinglish": "Aadhaar email update bilkul muft rahega",
+     "detail_hi": "App se email badalne par 75 rupaye fee 31 December 2027 tak maaf.",
+     "detail_hinglish": "App se email badalne par 75 rupaye fee 31 December 2027 tak maaf.",
+     "category_hi": "Governance",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep309-s5",
+     "headline_hi": "Rozgar Mela mein 71,000 naukri patra",
+     "headline_hinglish": "Rozgar Mela mein 71,000 naukri patra",
+     "detail_hi": "2 January ko 21ve Rozgar Mela mein kendriya vibhagon ke niyukti patra milenge.",
+     "detail_hinglish": "2 January ko 21ve Rozgar Mela mein kendriya vibhagon ke niyukti patra milenge.",
+     "category_hi": "Jobs",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep309-mcq",
+    "q_hi": "Bharatiya Vayuyan Niyam 2026 mein kul kitne rules hain?",
+    "q_hinglish": "Bharatiya Vayuyan Niyam 2026 mein kul kitne rules hain?",
+    "options_hi": [
+     "120",
+     "220",
+     "320",
+     "8"
+    ],
+    "options_hinglish": [
+     "120",
+     "220",
+     "320",
+     "8"
+    ],
+    "answer_index": 1
+   }
   }
  ]
 }
