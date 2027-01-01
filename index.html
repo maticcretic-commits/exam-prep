@@ -140,13 +140,13 @@
  <div class="box">
   <h2>📚 ExamPrep Login</h2>
   <p>21 exams · 32,000+ MCQs · roz current affairs — bilkul free.</p>
-  <label for="login-id">Apna unique student code</label>
-  <input id="login-id" autocomplete="off" placeholder="Jaise: EP-XXXXXX">
-  <label for="login-pass">Password (agar diya gaya ho)</label>
-  <input id="login-pass" type="password" autocomplete="current-password" placeholder="Password">
+  <label for="login-id">Login ID (tumhara mobile number)</label>
+  <input id="login-id" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number">
+  <label for="login-pass">Access code</label>
+  <input id="login-pass" autocomplete="off" placeholder="Jaise: EP-XXXXXX">
   <p id="login-err"></p>
   <button id="login-btn" type="button">Login karke padhai shuru karo</button>
-  <p>Password paane ke liye 10 doston ko share karke screenshot bhejo.</p>
+  <p>Access code paane ke liye 10 doston ko share karke screenshot bhejo. Code tumhare mobile number se juda hoga.</p>
  </div>
 </div>
 <script>
@@ -156,26 +156,29 @@
  var gate=document.getElementById('login-gate');
  if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
  var AUTH_ENDPOINT=''; // Cloudflare Worker URL yahan bhara jayega deploy ke baad
- function unlock(exams){try{localStorage.setItem(KEY,'1');localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} gate.hidden=true;document.body.style.overflow='';applyLocks();}
+ function unlock(exams,phone){try{localStorage.setItem(KEY,'1');if(phone)localStorage.setItem('examprep-phone-v1',phone);localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} gate.hidden=true;document.body.style.overflow='';applyLocks();}
  function fail(msg){document.getElementById('login-err').textContent=msg;}
+ function normPhone(v){var d=(v||'').replace(/\D/g,'');if(d.length>10)d=d.slice(-10);return d;}
  function tryLogin(){
-  var code=document.getElementById('login-id').value.trim();
-  var pw=document.getElementById('login-pass').value;
-  if(!code){fail('Apna student code daalo.');return;}
+  var phone=normPhone(document.getElementById('login-id').value);
+  var code=document.getElementById('login-pass').value.trim();
+  if(!/^[6-9]\d{9}$/.test(phone)){fail('Sahi 10-digit mobile number daalo — yahi tumhari Login ID hai.');return;}
+  if(!code){fail('Apna access code daalo.');return;}
   if(AUTH_ENDPOINT){
    fail('Check ho raha hai...');
-   fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:code,password:pw,device:(function(){try{var d=localStorage.getItem('examprep-device');if(!d){d='d'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('examprep-device',d)}return d}catch(e){return 'unknown'}})()})})
+   fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phone:phone,code:code,device:(function(){try{var d=localStorage.getItem('examprep-device');if(!d){d='d'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('examprep-device',d)}return d}catch(e){return 'unknown'}})()})})
     .then(function(r){return r.json()})
-    .then(function(d){if(d&&d.ok){unlock(d.exams)}else{fail('Code galat hai ya band ho gaya hai. Screenshot bhej kar naya code lo.')}})
-    .catch(function(){ if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock(['all'])}else{fail('Server nahi mil raha. Thodi der baad try karo.')} });
+    .then(function(d){if(d&&d.ok){unlock(d.exams,phone)}else{fail('Mobile number ya code galat hai. Wahi number daalo jis par code mila tha.')}})
+    .catch(function(){ if(code==='PatnaPulse2027'){unlock(['all'],phone)}else{fail('Server nahi mil raha. Thodi der baad try karo.')} });
   }else{
    // Worker live hone tak soft fallback — site lock-out nahi hogi
-   if(pw==='PatnaPulse2027'||code==='PatnaPulse2027'){unlock(['all'])}
-   else{fail('Code galat hai. Password paane ke liye 10 doston ko share karke screenshot bhejo.')}
+   if(code==='PatnaPulse2027'){unlock(['all'],phone)}
+   else{fail('Code galat hai. Access code paane ke liye 10 doston ko share karke screenshot bhejo.')}
   }
  }
  document.getElementById('login-btn').addEventListener('click',tryLogin);
  document.getElementById('login-pass').addEventListener('keydown',function(e){if(e.key==='Enter')tryLogin()});
+ document.getElementById('login-id').addEventListener('keydown',function(e){if(e.key==='Enter')tryLogin()});
 
  function allowedExams(){try{return JSON.parse(localStorage.getItem('examprep-exams-v1')||'["all"]')}catch(e){return ['all']}}
  function applyLocks(){
@@ -197,7 +200,8 @@
   var days=JSON.parse(localStorage.getItem('examprep-visit-days')||'[]');
   if(days.indexOf(today)<0){days.push(today);localStorage.setItem('examprep-visit-days',JSON.stringify(days.slice(-365)));}
   var el=document.getElementById('streak-line');
-  if(el)el.textContent='🔥 Tumhari padhai streak: '+days.length+' din · Future Officer, aaj ka target pura karo!';
+  var ph=localStorage.getItem('examprep-phone-v1')||'';var masked=ph.length===10?' · Login ID: '+ph.slice(0,2)+'XXXXXX'+ph.slice(-2):'';
+  if(el)el.textContent='🔥 Tumhari padhai streak: '+days.length+' din'+masked+' · Future Officer, aaj ka target pura karo!';
  }catch(e){}
  // category pills filter
  var cats={all:null,ssc:['ssc'],banking:['banking','banking-certs'],upsc:['upsc','bpsc'],railways:['railways'],teaching:['teaching'],defence:['defence'],neetjee:['neet','jee']};
