@@ -139,7 +139,7 @@
 .pills{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
 .pill{flex:0 0 auto;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:600;cursor:pointer}
 .pill.active{background:#2563eb;color:#fff;border-color:#2563eb}
-#login-gate{position:fixed;inset:0;z-index:99;background:linear-gradient(160deg,#0f172a,#1d4ed8);display:flex;align-items:center;justify-content:center;padding:16px}
+#login-gate[hidden]{display:none!important} #login-gate{position:fixed;inset:0;z-index:99;background:linear-gradient(160deg,#0f172a,#1d4ed8);display:flex;align-items:center;justify-content:center;padding:16px}
 #login-gate .box{background:#fff;border-radius:16px;padding:28px;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.35)}
 #login-gate h2{margin:0 0 4px;color:#0f172a}#login-gate p{color:#475569;font-size:.92rem}
 #login-gate label{display:block;font-weight:600;margin:14px 0 6px;color:#0f172a}
@@ -209,7 +209,7 @@
  var gate=document.getElementById('login-gate');
  if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
  var AUTH_ENDPOINT=''; // Cloudflare Worker URL yahan bhara jayega deploy ke baad
- function unlock(exams,phone){profileOnLogin(exams,phone);try{localStorage.setItem(KEY,'1');if(phone)localStorage.setItem('examprep-phone-v1',phone);localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} gate.hidden=true;document.body.style.overflow='';applyLocks();renderProfile();}
+ function unlock(exams,phone){try{gate.hidden=true;gate.style.display='none';document.body.style.overflow='';}catch(e){} try{localStorage.setItem(KEY,'1');if(phone)localStorage.setItem('examprep-phone-v1',phone);localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} try{profileOnLogin(exams,phone);}catch(e){} try{applyLocks();}catch(e){} try{renderProfile();}catch(e){} try{if(gate.parentNode)gate.parentNode.removeChild(gate);}catch(e){}}
  function fail(msg){document.getElementById('login-err').textContent=msg;}
  function normPhone(v){var d=(v||'').replace(/\D/g,'');if(d.length>10)d=d.slice(-10);return d;}
  function tryLogin(){
