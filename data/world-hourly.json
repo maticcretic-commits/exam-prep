@@ -2,6 +2,59 @@
   "items": [
     {
       "category": "World",
+      "detail": "Havana ke Granma complex par 16 bomb gire, 2 imaaratein tabah aur 2 aanshik kshatigrast huin; Cuba ne kaha wahan bane drone sirf raksha ke liye the.",
+      "exam_angle": "Cuba-America tanav; drone yuddh; Havana.",
+      "genuineness": "corroborated",
+      "headline": "Cuba: drone sirf raksha ke liye the",
+      "id": "world-20270101-2222-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "WION"
+      ],
+      "published_ist": "2027-01-01T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/"
+    },
+    {
+      "category": "World",
+      "detail": "2027 ke liye 253 billion riyal ki vittiya zaroorat manzoor hui, jismein 191 billion riyal ghaata aur 62 billion riyal karz bhugtaan shaamil hai.",
+      "exam_angle": "Saudi Arabia; Vision 2030; sukuk; tel arthvyavastha.",
+      "genuineness": "verified",
+      "headline": "Saudi ka $67 billion udhaar plan manzoor",
+      "id": "world-20270101-2222-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Forbes Middle East",
+        "Arab News"
+      ],
+      "published_ist": "2027-01-01T20:14:33+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/"
+    },
+    {
+      "category": "World",
+      "detail": "1 January se dono deshon ko America mein AGOA ke tahat duty-free pravesh nahi milega; South Africa is karyakram ka sabse bada labharthi tha.",
+      "exam_angle": "AGOA; America-Africa vyaapaar; South Africa; Rwanda.",
+      "genuineness": "verified",
+      "headline": "South Africa-Rwanda AGOA laabh khatm",
+      "id": "world-20270101-2222-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "The Gazette",
+        "U.S. Government Publishing Office"
+      ],
+      "published_ist": "2027-01-01T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "http://ceomorningbrief.theedgemalaysia.com/article/2027/1278/World/24/831593"
+    },
+    {
+      "category": "World",
       "detail": "New Year yuddh-viram mein dono pakshon ne Belarus mein 350-350 sainik chhode; kul 3,400 se zyada kaidi ghar laute, 7 January ko 500-500 ki aur adla-badli tay hai.",
       "exam_angle": "Russia-Ukraine yuddh; kaidi adla-badli; Belarus; Abu Dhabi baatcheet.",
       "genuineness": "verified",
@@ -370,61 +423,7 @@
       "published_ist": "2027-01-01T11:30:00+05:30",
       "source": "Kyiv Post",
       "source_url": "https://www.kyivpost.com/post/94314"
-    },
-    {
-      "category": "World",
-      "detail": "America mein 2042 tak Chinese gaadiyon ki bikri band karne wale kanoon par Beijing ne kaha woh jald 'resolute countermeasures' lega.",
-      "exam_angle": "America-China vyapaar; Connected Vehicle Security Act 2026; WTO.",
-      "genuineness": "verified",
-      "headline": "Chinese cars ban: China ka jawab aayega",
-      "id": "world-20270101-1122-01",
-      "image": "../images/world/world-20270101-1122-01.jpg",
-      "image_credit": "Channel News Asia",
-      "outlets": [
-        "Reuters",
-        "AFP",
-        "CNBC TV18"
-      ],
-      "published_ist": "2027-01-01T11:13:32+05:30",
-      "source": "Channel News Asia",
-      "source_url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651"
-    },
-    {
-      "category": "World",
-      "detail": "Ras Al Khaimah mein 1,500 kilogram ke sabse bade aerial fireworks shell ne Guinness World Record banaya, jo 600 metre se zyada chaudi roshni mein phata.",
-      "exam_angle": "UAE; Ras Al Khaimah; Guinness World Records.",
-      "genuineness": "verified",
-      "headline": "Ras Al Khaimah ka aatishbaazi world record",
-      "id": "world-20270101-1422-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Khaleej Times",
-        "Emirates News Agency (WAM)",
-        "Gulf News"
-      ],
-      "published_ist": "2027-01-01T09:03:22+05:30",
-      "source": "Khaleej Times",
-      "source_url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-guinnes-world-record-largest-firework-shell-1500kg"
-    },
-    {
-      "category": "World",
-      "detail": "Do privacy ghatnaon ke baad Anthropic vendor aur data-collection audit karega aur gair-zaroori data hatayega.",
-      "exam_angle": "Anthropic; data privacy; vendor audit.",
-      "genuineness": "verified",
-      "headline": "Anthropic privacy audit karega",
-      "id": "world-20270101-0922-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "ANI",
-        "Anthropic"
-      ],
-      "published_ist": "2027-01-01T09:01:37+05:30",
-      "source": "Punjab Kesari",
-      "source_url": "https://english.punjabkesari.com/business/anthropic-to-overhaul-privacy-practices-audit-vendors-after-two-incidents-involving-claude-users/"
     }
   ],
-  "updated_ist": "2027-01-01T21:23:07+05:30"
+  "updated_ist": "2027-01-01T22:23:54+05:30"
 }
