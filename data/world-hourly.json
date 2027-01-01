@@ -2,6 +2,59 @@
  "items": [
   {
    "category": "World",
+   "detail": "Al Jazeera ke mutaabiq 2027 ke pehle din Gaza mein Israeli hamlo mein 14 log mare, jinmein Gaza City mein ek hi parivaar ke saat log shaamil hain.",
+   "exam_angle": "Israel-Palestine; Gaza; October 2025 ceasefire.",
+   "genuineness": "verified",
+   "headline": "Gaza mein Israeli hamlo mein 14 mare",
+   "id": "world-20270101-1422-01",
+   "image": "../images/world/world-20270101-1422-01.jpg",
+   "image_credit": "Al Jazeera",
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "WAFA"
+   ],
+   "published_ist": "2027-01-01T14:06:29+05:30",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+  },
+  {
+   "category": "World",
+   "detail": "Central Sulawesi ke Parigi Moutong mein tez baarish se aayi flash flood mein kam se kam 4 log mare aur 13 laapata hain, adhikaariyon ne kaha.",
+   "exam_angle": "Indonesia; Sulawesi; flash flood; disaster management.",
+   "genuineness": "corroborated",
+   "headline": "Indonesia baadh: 4 mare, 13 laapata",
+   "id": "world-20270101-1422-02",
+   "image": "../images/world/world-20270101-1422-02.jpg",
+   "image_credit": "AsiaOne",
+   "outlets": [
+    "Reuters",
+    "Associated Press"
+   ],
+   "published_ist": "2027-01-01T13:10:00+05:30",
+   "source": "AsiaOne",
+   "source_url": "https://www.asiaone.com/asia/flash-floods-hit-indonesias-sulawesi-island-leaving-least-4-people-dead-and-13-missing"
+  },
+  {
+   "category": "World",
+   "detail": "Ukraine General Staff ke mutaabiq 30 December se shuru yuddh-viram ke dauraan Russia ke 5,726 ullanghan hue, jinmein 6 nagrik mare aur 15 ghayal hue.",
+   "exam_angle": "Russia-Ukraine war; New Year ceasefire.",
+   "genuineness": "verified",
+   "headline": "Ukraine: yuddh-viram mein 6 nagrik mare",
+   "id": "world-20270101-1422-03",
+   "image": "../images/world/world-20270101-1422-03.jpg",
+   "image_credit": "Kyiv Post",
+   "outlets": [
+    "Reuters",
+    "Kyiv Post",
+    "Interfax-Ukraine"
+   ],
+   "published_ist": "2027-01-01T11:30:00+05:30",
+   "source": "Kyiv Post",
+   "source_url": "https://www.kyivpost.com/post/94314"
+  },
+  {
+   "category": "World",
    "detail": "America mein 2042 tak Chinese gaadiyon ki bikri band karne wale kanoon par Beijing ne kaha woh jald 'resolute countermeasures' lega.",
    "exam_angle": "America-China vyapaar; Connected Vehicle Security Act 2026; WTO.",
    "genuineness": "verified",
@@ -17,6 +70,24 @@
    "published_ist": "2027-01-01T11:13:32+05:30",
    "source": "Channel News Asia",
    "source_url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651"
+  },
+  {
+   "category": "World",
+   "detail": "Ras Al Khaimah mein 1,500 kilogram ke sabse bade aerial fireworks shell ne Guinness World Record banaya, jo 600 metre se zyada chaudi roshni mein phata.",
+   "exam_angle": "UAE; Ras Al Khaimah; Guinness World Records.",
+   "genuineness": "verified",
+   "headline": "Ras Al Khaimah ka aatishbaazi world record",
+   "id": "world-20270101-1422-04",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Khaleej Times",
+    "Emirates News Agency (WAM)",
+    "Gulf News"
+   ],
+   "published_ist": "2027-01-01T09:03:22+05:30",
+   "source": "Khaleej Times",
+   "source_url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-guinnes-world-record-largest-firework-shell-1500kg"
   },
   {
    "category": "World",
@@ -353,78 +424,7 @@
    "published_ist": "2027-01-01T00:00:00+05:30",
    "source": "GOV.UK",
    "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
-  },
-  {
-   "category": "World",
-   "detail": "Governor Abigail Spanberger ne cyber hamlo par 45 din ki emergency ghoshit ki, National Guard sakriya aur $12 million tak manzoor kiya.",
-   "exam_angle": "America; Virginia; cyber security; National Guard.",
-   "genuineness": "verified",
-   "headline": "Virginia mein cyber emergency ghoshit",
-   "id": "world-20270101-1022-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "USA TODAY",
-    "Anadolu Agency"
-   ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
-   "source": "USA TODAY",
-   "source_url": "https://www.usatoday.com/story/news/nation/2026/12/31/virginia-state-of-emergency-cyberattacks/93439328007/"
-  },
-  {
-   "category": "World",
-   "detail": "1 January se CFETS basket mein euro ka bhaar 18.375% aur dollar ka 15.946% ho gaya hai.",
-   "exam_angle": "CFETS; yuan; euro; US dollar.",
-   "genuineness": "corroborated",
-   "headline": "Yuan basket mein euro dollar se aage",
-   "id": "world-20270101-0922-05",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "CFETS"
-   ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
-   "source": "The Straits Times",
-   "source_url": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment"
-  },
-  {
-   "category": "World",
-   "detail": "December mein South Korea ke exports saal-dar-saal 103.3% badhkar record $141.3 billion hue, chip bikri sabse badi wajah rahi.",
-   "exam_angle": "South Korea; exports; semiconductor; AI chips.",
-   "genuineness": "verified",
-   "headline": "South Korea exports record $141.3 billion",
-   "id": "world-20270101-0722-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "Yonhap",
-    "Korea Times"
-   ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
-  },
-  {
-   "category": "World",
-   "detail": "America mein refined copper imports par 1 January 2027 se 15% tariff laagu hua, jo 2028 mein 30% ho jayega.",
-   "exam_angle": "America; copper tariff; Section 232; trade.",
-   "genuineness": "verified",
-   "headline": "Refined copper par 15% tariff",
-   "id": "world-20270101-0722-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Al Jazeera",
-    "Channel News Asia",
-    "The Hindu BusinessLine"
-   ],
-   "published_ist": "2027-01-01T00:00:00+05:30",
-   "source": "Al Jazeera",
-   "source_url": "https://www.aljazeera.com/amp/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
   }
  ],
- "updated_ist": "2027-01-01T12:23:46+05:30"
+ "updated_ist": "2027-01-01T14:24:12+05:30"
 }
