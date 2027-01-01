@@ -2,6 +2,59 @@
  "items": [
   {
    "category": "World",
+   "detail": "Beirut aur aas-paas New Year's Eve pradarshanon mein hamlo se 24 Lebanese sainik aur suraksha karmi ghayal hue, jinmein 2 gambheer hain; sena ne 2 log giraftaar kiye.",
+   "exam_angle": "Lebanon; Hezbollah; Beirut.",
+   "genuineness": "corroborated",
+   "headline": "Lebanon pradarshan: 24 suraksha karmi ghayal",
+   "id": "world-20270101-1922-01",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Reuters",
+    "Arab News"
+   ],
+   "published_ist": "2027-01-01T00:00:00+05:30",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests-2027-01-01/"
+  },
+  {
+   "category": "World",
+   "detail": "Storm Eric se France ke 68 departments orange alert par hain, paschimi tat par 130 km/h tak ke jhonke aaye aur Brittany-Normandy mein dopahar se train seva band karne ka faisla hua.",
+   "exam_angle": "Storm Eric; France; Météo-France; orange alert.",
+   "genuineness": "verified",
+   "headline": "France mein Storm Eric, 68 ilaake alert par",
+   "id": "world-20270101-1922-02",
+   "image": "../images/world/world-20270101-1922-02.jpg",
+   "image_credit": "Le Temps",
+   "outlets": [
+    "Le Temps",
+    "Associated Press",
+    "Reuters"
+   ],
+   "published_ist": "2027-01-01T16:35:00+05:30",
+   "source": "Le Temps",
+   "source_url": "https://www.letemps.ch/en/world/france/storm-eric-sweeps-across-france-before-hitting-switzerland"
+  },
+  {
+   "category": "World",
+   "detail": "Sudan ke Gadarif mein hotel par drone hamlo mein Al Jazeera patrakaar El Tayib Hassan samet 3 log mare aur 18 ghayal hue; Sudan ne hamle ke liye RSF ko zimmedaar thahraya.",
+   "exam_angle": "Sudan; RSF; Gadarif; Ethiopia seema.",
+   "genuineness": "verified",
+   "headline": "Sudan hotel drone hamla: 3 mare",
+   "id": "world-20270101-1922-03",
+   "image": null,
+   "image_credit": null,
+   "outlets": [
+    "Al Jazeera",
+    "Dawn",
+    "The Straits Times"
+   ],
+   "published_ist": "2027-01-01T12:40:27+05:30",
+   "source": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount"
+  },
+  {
+   "category": "World",
    "detail": "Pope Leo ne uttar Mozambique mein Christian samudaayon par hamlo ke baad adhikaariyon se jeevan aur dhaarmik swatantrata ki raksha ki appeal ki; 20 December ke church hamle mein kam se kam 34 log mare the.",
    "exam_angle": "Mozambique; Pope Leo XIV; Vatican; dhaarmik swatantrata.",
    "genuineness": "corroborated",
@@ -370,59 +423,7 @@
    "published_ist": "2027-01-01T06:46:46+05:30",
    "source": "Moneycontrol",
    "source_url": "https://www.moneycontrol.com/world/trump-plans-35-tariff-on-canadian-vehicles-and-parts-article-14114780.html"
-  },
-  {
-   "category": "World",
-   "detail": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago aur Zimbabwe 2027-28 ke liye UN Security Council ke naye asthaayi sadasya bane.",
-   "exam_angle": "UN Security Council; asthaayi sadasya; 2027-28 kaaryakaal.",
-   "genuineness": "verified",
-   "headline": "UN Security Council mein paanch naye desh",
-   "id": "world-20270101-1122-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Dawn",
-    "The Express Tribune",
-    "Roya News"
-   ],
-   "published_ist": "2027-01-01T06:39:56+05:30",
-   "source": "Dawn",
-   "source_url": "https://www.dawn.com/news/2055160"
-  },
-  {
-   "category": "World",
-   "detail": "December mein exports 103.3% badhkar record $141.3 billion hue; 2026 mein kul $1.19 trillion, 1973 ke baad sabse tez badhat.",
-   "exam_angle": "South Korea; semiconductor; AI chips; Samsung; SK hynix.",
-   "genuineness": "corroborated",
-   "headline": "South Korea exports 53 saal mein best",
-   "id": "world-20270101-1622-02",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "Reuters",
-    "South Korea trade ministry"
-   ],
-   "published_ist": "2027-01-01T06:35:00+05:30",
-   "source": "Reuters",
-   "source_url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
-  },
-  {
-   "category": "World",
-   "detail": "Macron ne kaha itihaas unke 10 saal ka faisla karega; France mein rashtrapati chunaav 11 aur 25 April ko hoga.",
-   "exam_angle": "France; Emmanuel Macron; presidential election.",
-   "genuineness": "corroborated",
-   "headline": "Macron ka aakhri New Year sambodhan",
-   "id": "world-20270101-0922-03",
-   "image": null,
-   "image_credit": null,
-   "outlets": [
-    "AFP",
-    "Associated Press"
-   ],
-   "published_ist": "2027-01-01T06:29:00+05:30",
-   "source": "Mathrubhumi English",
-   "source_url": "https://english.mathrubhumi.com/amp/news/world/emmanuel-macron-farewell-new-years-eve-address-france-pti6vrjjz2h"
   }
  ],
- "updated_ist": "2027-01-01T18:23:17+05:30"
+ "updated_ist": "2027-01-01T19:23:55+05:30"
 }
