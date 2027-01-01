@@ -12,17 +12,18 @@
 <header class="hero">
   <div class="wrap">
     <h1>ExamPrep</h1>
-    <p>One platform. Every exam. Practice that counts. Pick your exam and start practicing — free.</p>
+    <p data-i18n="tagline">One platform. Every exam. Pick your exam and start studying — free.</p>
+    <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="hi">हिंदी</button></div>
   </div>
 </header>
 <main class="wrap">
   <a class="examcard" style="border-top-color:#c8102e;display:block;margin-bottom:18px" href="daily-ca/">
-    <h2>🗞️ Daily Current Affairs — Watch · Read · Test</h2>
-    <p>Top 5 stories every day in Hindi &amp; Hinglish: the 60-second Short, story cards and a daily MCQ mission.</p>
+    <h2 data-i18n="dailyTitle">🗞️ Daily Current Affairs — Watch · Read · Test</h2>
+    <p data-i18n="dailySub">Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.</p>
   </a>
-  <div class="gyaan"><strong>🌅 Aaj ka Gyaan — 1 January 2027</strong><br>Roz ke top current-affairs stories aur daily MCQ mission ke liye Daily Current Affairs kholo. <span id="streak-line"></span></div>
+  <div class="gyaan"><strong data-i18n="gyaanTitle">🌅 Today's Knowledge — 1 January 2027</strong><br><span data-i18n="gyaanSub">Open Daily Current Affairs for today's top stories and the daily MCQ test.</span> <span id="streak-line"></span></div>
   <nav class="pills" aria-label="Exam categories">
-    <button class="pill active" data-cat="all" type="button">All Exams</button>
+    <button class="pill active" data-cat="all" type="button" data-i18n="allExams">All Exams</button>
     <button class="pill" data-cat="ssc" type="button">SSC</button>
     <button class="pill" data-cat="banking" type="button">Banking</button>
     <button class="pill" data-cat="upsc" type="button">UPSC / BPSC</button>
@@ -118,7 +119,7 @@
     </a>
   </div>
 </main>
-<footer class="site">ExamPrep · free practice for aspirants · updated 2027-01-01</footer>
+<footer class="site" data-i18n="footer">ExamPrep · free practice for students · updated 2027-01-01</footer>
 
 <style>
 .examcard{border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.04);padding:20px;min-height:44px}
@@ -134,25 +135,44 @@
 #login-err{color:#b91c1c;min-height:1.2em;font-weight:600}
 .examcard.locked{opacity:.55;filter:grayscale(.6)}
 .lock-tag{color:#b91c1c;font-weight:700}
+.lang-toggle{display:inline-flex;gap:6px;margin-top:10px}.lang-toggle button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:700;cursor:pointer}.lang-toggle button.active{background:#2563eb;color:#fff;border-color:#2563eb}#login-gate .lang-toggle{margin:0 0 14px}
 .gyaan{background:#eff6ff;border:1px solid #bfdbfe;border-radius:14px;padding:16px 20px;margin-bottom:14px;color:#0f172a}
 </style>
 <div id="login-gate" hidden>
  <div class="box">
-  <h2>📚 ExamPrep Login</h2>
-  <p>21 exams · 32,000+ MCQs · roz current affairs — bilkul free.</p>
-  <label for="login-id">Login ID (tumhara mobile number)</label>
+  <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="hi">हिंदी</button></div>
+  <h2 data-i18n="loginTitle">📚 Login and start studying</h2>
+  <p data-i18n="loginSub">21 exams · 32,000+ MCQs · daily current affairs — fully free.</p>
+  <label for="login-id" data-i18n="loginId">Login ID (your mobile number)</label>
   <input id="login-id" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number">
-  <label for="login-pass">Access code</label>
-  <input id="login-pass" autocomplete="off" placeholder="Jaise: EP-XXXXXX">
+  <label for="login-pass" data-i18n="accessCode">Access code</label>
+  <input id="login-pass" autocomplete="off" placeholder="Example: EP-XXXXXX" data-i18n-ph="codePh">
   <p id="login-err"></p>
-  <button id="login-btn" type="button">Login karke padhai shuru karo</button>
-  <a href="daily-ca/" style="display:block;text-align:center;margin-top:12px;min-height:44px;line-height:44px;border:2px solid #2563eb;border-radius:10px;color:#2563eb;font-weight:700;text-decoration:none">🎁 Pehle free demo quiz try karo — bina login</a>
-  <p>Access code paane ke liye 10 doston ko share karke screenshot bhejo. Code tumhare mobile number se juda hoga.</p>
-  <p style="font-size:.82rem">🔒 Tumhara mobile number sirf login ke liye hai. Kisi ke saath share nahi hoga, koi spam call/SMS nahi aayega.</p>
+  <button id="login-btn" type="button" data-i18n="loginBtn">Login and start studying</button>
+  <a href="daily-ca/" style="display:block;text-align:center;margin-top:12px;min-height:44px;line-height:44px;border:2px solid #2563eb;border-radius:10px;color:#2563eb;font-weight:700;text-decoration:none" data-i18n="demo">🎁 Try free demo quiz — no login</a>
+  <p style="font-size:.82rem" data-i18n="privacy">🔒 Your mobile number is only for login. It will not be shared. No spam calls or SMS.</p>
  </div>
 </div>
 <script>
 (function(){
+
+ var STR={
+  en:{tagline:'One platform. Every exam. Pick your exam and start studying — free.',dailyTitle:'🗞️ Daily Current Affairs — Watch · Read · Test',dailySub:'Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.',gyaanTitle:"🌅 Today's Knowledge — 1 January 2027",gyaanSub:"Open Daily Current Affairs for today's top stories and the daily MCQ test.",allExams:'All Exams',footer:'ExamPrep · free practice for students · updated 2027-01-01',loginTitle:'📚 Login and start studying',loginSub:'21 exams · 32,000+ MCQs · daily current affairs — fully free.',loginId:'Login ID (your mobile number)',accessCode:'Access code',codePh:'Example: EP-XXXXXX',loginBtn:'Login and start studying',demo:'🎁 Try free demo quiz — no login',privacy:'🔒 Your mobile number is only for login. It will not be shared. No spam calls or SMS.',errPhone:'Enter your correct 10-digit mobile number — this is your Login ID.',errCode:'Enter your access code.',checking:'Checking...',errWrong:'Mobile number or code is wrong. Use the number your code was given on.',errServer:'Server not reachable. Please try again in a little while.',errBadCode:'Wrong code. Please check and try again.',locked:'🔒 This exam is not in your code',streak:function(n,m){return '🔥 Your study streak: '+n+(n===1?' day':' days')+m+' · Future Officer, complete today\'s target!'}},
+  hi:{tagline:'एक प्लेटफॉर्म। हर परीक्षा। अपनी परीक्षा चुनो और पढ़ाई शुरू करो — बिल्कुल मुफ़्त।',dailyTitle:'🗞️ दैनिक करंट अफेयर्स — देखें · पढ़ें · टेस्ट दें',dailySub:'रोज़ की टॉप 5 खबरें: 60 सेकंड का Short, स्टोरी कार्ड और रोज़ का MCQ टेस्ट।',gyaanTitle:'🌅 आज का ज्ञान — 1 जनवरी 2027',gyaanSub:'आज की मुख्य खबरों और रोज़ के MCQ टेस्ट के लिए Daily Current Affairs खोलो।',allExams:'सभी परीक्षाएँ',footer:'ExamPrep · छात्रों के लिए मुफ़्त अभ्यास · अपडेट 2027-01-01',loginTitle:'📚 लॉगिन करके पढ़ाई शुरू करो',loginSub:'21 परीक्षाएँ · 32,000+ MCQ · रोज़ करंट अफेयर्स — बिल्कुल मुफ़्त।',loginId:'लॉगिन ID (तुम्हारा मोबाइल नंबर)',accessCode:'एक्सेस कोड',codePh:'उदाहरण: EP-XXXXXX',loginBtn:'लॉगिन करके पढ़ाई शुरू करो',demo:'🎁 मुफ़्त डेमो क्विज़ आज़माओ — बिना लॉगिन',privacy:'🔒 तुम्हारा मोबाइल नंबर सिर्फ़ लॉगिन के लिए है। किसी के साथ साझा नहीं होगा। कोई स्पैम कॉल या SMS नहीं आएगा।',errPhone:'अपना सही 10 अंकों का मोबाइल नंबर डालो — यही तुम्हारी लॉगिन ID है।',errCode:'अपना एक्सेस कोड डालो।',checking:'जाँच हो रही है...',errWrong:'मोबाइल नंबर या कोड गलत है। वही नंबर डालो जिस पर कोड मिला था।',errServer:'सर्वर नहीं मिल रहा। थोड़ी देर बाद फिर कोशिश करो।',errBadCode:'कोड गलत है। जाँच करके फिर कोशिश करो।',locked:'🔒 यह परीक्षा तुम्हारे कोड में नहीं है',streak:function(n,m){return '🔥 तुम्हारी पढ़ाई की लड़ी: '+n+' दिन'+m+' · Future Officer, आज का लक्ष्य पूरा करो!'}}
+ };
+ var LANG='en'; try{LANG=localStorage.getItem('examprep-lang')==='hi'?'hi':'en';}catch(e){}
+ function T(k){return STR[LANG][k];}
+ function applyLang(lang){
+  LANG=(lang==='hi')?'hi':'en';
+  try{localStorage.setItem('examprep-lang',LANG);}catch(e){}
+  document.documentElement.lang=(LANG==='hi')?'hi':'en';
+  document.querySelectorAll('[data-i18n]').forEach(function(el){var v=T(el.getAttribute('data-i18n'));if(typeof v==='string')el.textContent=v;});
+  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){el.placeholder=T(el.getAttribute('data-i18n-ph'));});
+  document.querySelectorAll('.lang-toggle button').forEach(function(b){b.classList.toggle('active',b.dataset.lang===LANG);});
+  if(typeof applyLocks==='function')applyLocks();
+  if(typeof renderStreak==='function')renderStreak();
+ }
+ document.querySelectorAll('.lang-toggle button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);});});
  var KEY='examprep-unlocked-v1';
  function unlocked(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
  var gate=document.getElementById('login-gate');
@@ -164,18 +184,18 @@
  function tryLogin(){
   var phone=normPhone(document.getElementById('login-id').value);
   var code=document.getElementById('login-pass').value.trim();
-  if(!/^[6-9]\d{9}$/.test(phone)){fail('Sahi 10-digit mobile number daalo — yahi tumhari Login ID hai.');return;}
-  if(!code){fail('Apna access code daalo.');return;}
+  if(!/^[6-9]\d{9}$/.test(phone)){fail(T('errPhone'));return;}
+  if(!code){fail(T('errCode'));return;}
   if(AUTH_ENDPOINT){
-   fail('Check ho raha hai...');
+   fail(T('checking'));
    fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phone:phone,code:code,device:(function(){try{var d=localStorage.getItem('examprep-device');if(!d){d='d'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('examprep-device',d)}return d}catch(e){return 'unknown'}})()})})
     .then(function(r){return r.json()})
-    .then(function(d){if(d&&d.ok){unlock(d.exams,phone)}else{fail('Mobile number ya code galat hai. Wahi number daalo jis par code mila tha.')}})
-    .catch(function(){ if(code==='PatnaPulse2027'){unlock(['all'],phone)}else{fail('Server nahi mil raha. Thodi der baad try karo.')} });
+    .then(function(d){if(d&&d.ok){unlock(d.exams,phone)}else{fail(T('errWrong'))}})
+    .catch(function(){ if(code==='PatnaPulse2027'){unlock(['all'],phone)}else{fail(T('errServer'))} });
   }else{
    // Worker live hone tak soft fallback — site lock-out nahi hogi
    if(code==='PatnaPulse2027'){unlock(['all'],phone)}
-   else{fail('Code galat hai. Access code paane ke liye 10 doston ko share karke screenshot bhejo.')}
+   else{fail(T('errBadCode'))}
   }
  }
  document.getElementById('login-btn').addEventListener('click',tryLogin);
@@ -190,21 +210,23 @@
    var ok=allowed.indexOf('all')>=0||allowed.indexOf(slug)>=0;
    c.classList.toggle('locked',!ok);
    var tag=c.querySelector('.lock-tag');
-   if(!ok&&!tag){tag=document.createElement('p');tag.className='lock-tag';tag.textContent='🔒 Ye exam tumhare code mein nahi hai';c.appendChild(tag);}
+   if(!ok&&!tag){tag=document.createElement('p');tag.className='lock-tag';c.appendChild(tag);} if(!ok&&tag)tag.textContent=T('locked');
    if(ok&&tag)tag.remove();
-   c.onclick=ok?null:function(e){e.preventDefault();alert('🔒 Ye exam tumhare code mein nahi hai. Apne exam ka code lene ke liye 10 doston ko share karke screenshot bhejo.');};
+   c.onclick=ok?null:function(e){e.preventDefault();alert(T('locked'));};
   });
  }
  applyLocks();
  // streak: count distinct visit days
- try{
+ function renderStreak(){try{
   var today=new Date().toISOString().slice(0,10);
   var days=JSON.parse(localStorage.getItem('examprep-visit-days')||'[]');
   if(days.indexOf(today)<0){days.push(today);localStorage.setItem('examprep-visit-days',JSON.stringify(days.slice(-365)));}
   var el=document.getElementById('streak-line');
   var ph=localStorage.getItem('examprep-phone-v1')||'';var masked=ph.length===10?' · Login ID: '+ph.slice(0,2)+'XXXXXX'+ph.slice(-2):'';
-  if(el)el.textContent='🔥 Tumhari padhai streak: '+days.length+' din'+masked+' · Future Officer, aaj ka target pura karo!';
- }catch(e){}
+  if(el)el.textContent=T('streak')(days.length,masked);
+ }catch(e){}}
+ renderStreak();
+ applyLang(LANG);
  // category pills filter
  var cats={all:null,ssc:['ssc'],banking:['banking','banking-certs'],upsc:['upsc','bpsc'],railways:['railways'],teaching:['teaching'],defence:['defence'],neetjee:['neet','jee']};
  document.querySelectorAll('.pill').forEach(function(p){
