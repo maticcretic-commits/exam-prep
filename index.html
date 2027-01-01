@@ -20,6 +20,17 @@
     <h2>🗞️ Daily Current Affairs — Watch · Read · Test</h2>
     <p>Top 5 stories every day in Hindi &amp; Hinglish: the 60-second Short, story cards and a daily MCQ mission.</p>
   </a>
+  <div class="gyaan"><strong>🌅 Aaj ka Gyaan — 1 January 2027</strong><br>Roz ke top current-affairs stories aur daily MCQ mission ke liye Daily Current Affairs kholo. <span id="streak-line"></span></div>
+  <nav class="pills" aria-label="Exam categories">
+    <button class="pill active" data-cat="all" type="button">All Exams</button>
+    <button class="pill" data-cat="ssc" type="button">SSC</button>
+    <button class="pill" data-cat="banking" type="button">Banking</button>
+    <button class="pill" data-cat="upsc" type="button">UPSC / BPSC</button>
+    <button class="pill" data-cat="railways" type="button">Railways</button>
+    <button class="pill" data-cat="teaching" type="button">Teaching</button>
+    <button class="pill" data-cat="defence" type="button">Defence</button>
+    <button class="pill" data-cat="neetjee" type="button">NEET / JEE</button>
+  </nav>
   <div class="examgrid">
     <a class="examcard" style="border-top-color:#1a73e8" href="exam/ssc/">
       <h2>SSC</h2>
@@ -107,6 +118,75 @@
     </a>
   </div>
 </main>
-<footer class="site">ExamPrep · free practice for aspirants · updated 2026-10-23</footer>
+<footer class="site">ExamPrep · free practice for aspirants · updated 2027-01-01</footer>
+
+<style>
+.examcard{border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.04);padding:20px;min-height:44px}
+.pills{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.pill{flex:0 0 auto;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:600;cursor:pointer}
+.pill.active{background:#2563eb;color:#fff;border-color:#2563eb}
+#login-gate{position:fixed;inset:0;z-index:99;background:linear-gradient(160deg,#0f172a,#1d4ed8);display:flex;align-items:center;justify-content:center;padding:16px}
+#login-gate .box{background:#fff;border-radius:16px;padding:28px;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#login-gate h2{margin:0 0 4px;color:#0f172a}#login-gate p{color:#475569;font-size:.92rem}
+#login-gate label{display:block;font-weight:600;margin:14px 0 6px;color:#0f172a}
+#login-gate input{width:100%;box-sizing:border-box;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem}
+#login-gate button{width:100%;min-height:52px;margin-top:18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer}
+#login-err{color:#b91c1c;min-height:1.2em;font-weight:600}
+.gyaan{background:#eff6ff;border:1px solid #bfdbfe;border-radius:14px;padding:16px 20px;margin-bottom:14px;color:#0f172a}
+</style>
+<div id="login-gate" hidden>
+ <div class="box">
+  <h2>📚 ExamPrep Login</h2>
+  <p>21 exams · 32,000+ MCQs · roz current affairs — bilkul free.</p>
+  <label for="login-id">Login ID</label>
+  <input id="login-id" autocomplete="username" placeholder="student">
+  <label for="login-pass">Password</label>
+  <input id="login-pass" type="password" autocomplete="current-password" placeholder="Password">
+  <p id="login-err"></p>
+  <button id="login-btn" type="button">Login karke padhai shuru karo</button>
+  <p>Password paane ke liye 10 doston ko share karke screenshot bhejo.</p>
+ </div>
+</div>
+<script>
+(function(){
+ var KEY='examprep-unlocked-v1';
+ function unlocked(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
+ var gate=document.getElementById('login-gate');
+ if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
+ function tryLogin(){
+  var id=document.getElementById('login-id').value.trim().toLowerCase();
+  var pw=document.getElementById('login-pass').value;
+  if(id==='student'&&pw==='PatnaPulse2027'){
+   try{localStorage.setItem(KEY,'1')}catch(e){}
+   gate.hidden=true;document.body.style.overflow='';
+  }else{
+   document.getElementById('login-err').textContent='Login ID ya password galat hai. Dobara try karo.';
+  }
+ }
+ document.getElementById('login-btn').addEventListener('click',tryLogin);
+ document.getElementById('login-pass').addEventListener('keydown',function(e){if(e.key==='Enter')tryLogin()});
+ // streak: count distinct visit days
+ try{
+  var today=new Date().toISOString().slice(0,10);
+  var days=JSON.parse(localStorage.getItem('examprep-visit-days')||'[]');
+  if(days.indexOf(today)<0){days.push(today);localStorage.setItem('examprep-visit-days',JSON.stringify(days.slice(-365)));}
+  var el=document.getElementById('streak-line');
+  if(el)el.textContent='🔥 Tumhari padhai streak: '+days.length+' din · Future Officer, aaj ka target pura karo!';
+ }catch(e){}
+ // category pills filter
+ var cats={all:null,ssc:['ssc'],banking:['banking','banking-certs'],upsc:['upsc','bpsc'],railways:['railways'],teaching:['teaching'],defence:['defence'],neetjee:['neet','jee']};
+ document.querySelectorAll('.pill').forEach(function(p){
+  p.addEventListener('click',function(){
+   document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('active')});
+   p.classList.add('active');
+   var list=cats[p.dataset.cat];
+   document.querySelectorAll('.examgrid .examcard').forEach(function(c){
+    var slug=(c.getAttribute('href')||'').replace('exam/','').replace('/','');
+    c.style.display=(!list||list.indexOf(slug)>=0)?'':'none';
+   });
+  });
+ });
+})();
+</script>
 </body>
 </html>
