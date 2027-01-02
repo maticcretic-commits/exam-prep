@@ -142,6 +142,76 @@
     ],
     "answer_index": 2
    }
+  },
+  {
+   "episode": 314,
+   "video_hi": "LX7FGRley40",
+   "video_hinglish": "LX7FGRley40",
+   "capsules": [
+    {
+     "id": "ca-ep314-s1",
+     "headline_hi": "West Asia hamlo par Modi ki chinta",
+     "headline_hinglish": "West Asia hamlo par Modi ki chinta",
+     "detail_hi": "US-Israel ke Iran hamlo se energy security aur trade par khatra bataya.",
+     "detail_hinglish": "US-Israel ke Iran hamlo se energy security aur trade par khatra bataya.",
+     "category_hi": "World",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep314-s2",
+     "headline_hi": "Online safety ke liye harm-based framework",
+     "headline_hinglish": "Online safety ke liye harm-based framework",
+     "detail_hi": "Digital arrest aur deepfake rokne par 31 January tak sujhaav mange.",
+     "detail_hinglish": "Digital arrest aur deepfake rokne par 31 January tak sujhaav mange.",
+     "category_hi": "Technology",
+     "category_en": "Technology"
+    },
+    {
+     "id": "ca-ep314-s3",
+     "headline_hi": "RBI ke naye 10, 20 rupaye note",
+     "headline_hinglish": "RBI ke naye 10, 20 rupaye note",
+     "detail_hi": "100 rupaye note par varnish coating; purane note bhi chalte rahenge.",
+     "detail_hinglish": "100 rupaye note par varnish coating; purane note bhi chalte rahenge.",
+     "category_hi": "Banking",
+     "category_en": "Banking"
+    },
+    {
+     "id": "ca-ep314-s4",
+     "headline_hi": "Gurez mein IAF ne 1160 log bachaye",
+     "headline_hinglish": "Gurez mein IAF ne 1160 log bachaye",
+     "detail_hi": "Avalanche ilaake mein 11,100 kilo rahat samagri bhi girayi gayi.",
+     "detail_hinglish": "Avalanche ilaake mein 11,100 kilo rahat samagri bhi girayi gayi.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep314-s5",
+     "headline_hi": "Rozgar Mela mein 71,000 appointment letter",
+     "headline_hinglish": "Rozgar Mela mein 71,000 appointment letter",
+     "detail_hi": "21ve mele mein 20,000 se zyada mahilayein; 3,900 crore incentive bhi.",
+     "detail_hinglish": "21ve mele mein 20,000 se zyada mahilayein; 3,900 crore incentive bhi.",
+     "category_hi": "Jobs",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep314-mcq",
+    "q_hi": "RBI kis note par varnish coating layega?",
+    "q_hinglish": "RBI kis note par varnish coating layega?",
+    "options_hi": [
+     "10 rupaye",
+     "20 rupaye",
+     "500 rupaye",
+     "100 rupaye"
+    ],
+    "options_hinglish": [
+     "10 rupaye",
+     "20 rupaye",
+     "500 rupaye",
+     "100 rupaye"
+    ],
+    "answer_index": 3
+   }
   }
  ]
 }
