@@ -2,6 +2,95 @@
   "items": [
     {
       "category": "World",
+      "detail": "Red Crescent pramukh Pirhossein Kolivand ne kaha 31 mein se 27 se zyada pranton mein aawasiya kshetr bhi nishaana bane.",
+      "exam_angle": "Iran; Red Crescent; Pirhossein Kolivand; prant.",
+      "genuineness": "verified",
+      "headline": "Iran ke 27 pranton par hamle: Red Crescent",
+      "id": "world-20270102-1022-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "Times of Israel",
+        "Moneycontrol"
+      ],
+      "published_ist": "2027-01-02T10:10:00+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298397"
+    },
+    {
+      "category": "World",
+      "detail": "Jordan sena ne kaha Iran se daagi gayi saaton ballistic missile hawa mein nasht kar di gayi.",
+      "exam_angle": "Jordan; Iran; ballistic missile; Petra.",
+      "genuineness": "verified",
+      "headline": "Jordan ne Iran ki 7 missile giraayi",
+      "id": "world-20270102-1022-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Times of Israel",
+        "Gulf News",
+        "Arab News"
+      ],
+      "published_ist": "2027-01-02T09:55:00+05:30",
+      "source": "Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/jordan-says-it-shot-down-seven-ballistic-missiles-fired-by-iran/"
+    },
+    {
+      "category": "World",
+      "detail": "Iran ke UN mission ne hamle rokne aur zimmedaaron ki jawaabdehi ke liye turant karwaai ki maang ki.",
+      "exam_angle": "UN Security Council; Iran; aapaat baithak.",
+      "genuineness": "verified",
+      "headline": "Iran ne UNSC ki aapaat baithak maangi",
+      "id": "world-20270102-1022-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Gulf News",
+        "Times of Israel",
+        "Moneycontrol"
+      ],
+      "published_ist": "2027-01-02T10:10:00+05:30",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+    },
+    {
+      "category": "World",
+      "detail": "Iran sarkari TV ke mutaabiq marne walon mein do mahilayen, ek kishor aur ek saal ki bacchi shaamil hai.",
+      "exam_angle": "Bandar Abbas; Hormozgan; Strait of Hormuz.",
+      "genuineness": "verified",
+      "headline": "Bandar Abbas hamle mein 4 mare",
+      "id": "world-20270102-1022-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Gulf News",
+        "Times of Israel",
+        "The Wall Street Journal"
+      ],
+      "published_ist": "2027-01-02T10:05:00+05:30",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+    },
+    {
+      "category": "World",
+      "detail": "Reuters ke mutaabiq IG weekend trading mein WTI crude lagbhag 8 percent badha; bazaar Somvaar khulenge.",
+      "exam_angle": "WTI crude; Brent; Strait of Hormuz; tel keemat.",
+      "genuineness": "corroborated",
+      "headline": "Iran hamle se tel lagbhag 8% uchhla",
+      "id": "world-20270102-1022-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Morningstar"
+      ],
+      "published_ist": "2027-01-02T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+    },
+    {
+      "category": "World",
       "detail": "Iran ke sarkari media ke mutaabiq poorv parmanu vartakaar Jalili patni aur bete ke saath America-Israel hamle mein mare gaye.",
       "exam_angle": "Iran; Saeed Jalili; Supreme National Security Council; parmanu vartaa.",
       "genuineness": "verified",
@@ -308,23 +397,6 @@
     },
     {
       "category": "World",
-      "detail": "Houthi-run Al Masirah ke mutaabiq Amran mein mazdoor parivaaron ke aawaas par Saudi hawai hamle mein 17 ghayal hue; Saudi paksh ki pushti nahi hui.",
-      "exam_angle": "Yemen; Houthi; Saudi Arabia; Sanaa.",
-      "genuineness": "corroborated",
-      "headline": "Yemen cement factory hamle mein 11 mare: Houthi",
-      "id": "world-20270102-0622-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Al Masirah TV"
-      ],
-      "published_ist": "2027-01-01T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
-    },
-    {
-      "category": "World",
       "detail": "Up videsh mantri Carlos Fernandez de Cossio ne kaha ki baatcheet tabhi hogi jab America Cuba aur antarrashtriya kanoon ka sammaan kare.",
       "exam_angle": "Cuba-America sambandh; Havana.",
       "genuineness": "corroborated",
@@ -339,23 +411,6 @@
       "published_ist": "2027-01-01T16:07:01+05:30",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
-    },
-    {
-      "category": "World",
-      "detail": "Havana ke Granma complex par 16 bomb gire, 2 imaaratein tabah aur 2 aanshik kshatigrast huin; Cuba ne kaha wahan bane drone sirf raksha ke liye the.",
-      "exam_angle": "Cuba-America tanav; drone yuddh; Havana.",
-      "genuineness": "corroborated",
-      "headline": "Cuba: drone sirf raksha ke liye the",
-      "id": "world-20270101-2222-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "WION"
-      ],
-      "published_ist": "2027-01-01T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/"
     },
     {
       "category": "World",
@@ -374,61 +429,7 @@
       "published_ist": "2027-01-01T20:14:33+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/"
-    },
-    {
-      "category": "World",
-      "detail": "1 January se dono deshon ko America mein AGOA ke tahat duty-free pravesh nahi milega; South Africa is karyakram ka sabse bada labharthi tha.",
-      "exam_angle": "AGOA; America-Africa vyaapaar; South Africa; Rwanda.",
-      "genuineness": "verified",
-      "headline": "South Africa-Rwanda AGOA laabh khatm",
-      "id": "world-20270101-2222-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "The Gazette",
-        "U.S. Government Publishing Office"
-      ],
-      "published_ist": "2027-01-01T00:00:00+05:30",
-      "source": "Reuters",
-      "source_url": "http://ceomorningbrief.theedgemalaysia.com/article/2027/1278/World/24/831593"
-    },
-    {
-      "category": "World",
-      "detail": "New Year yuddh-viram mein dono pakshon ne Belarus mein 350-350 sainik chhode; kul 3,400 se zyada kaidi ghar laute, 7 January ko 500-500 ki aur adla-badli tay hai.",
-      "exam_angle": "Russia-Ukraine yuddh; kaidi adla-badli; Belarus; Abu Dhabi baatcheet.",
-      "genuineness": "verified",
-      "headline": "Russia-Ukraine: 700-700 kaidi adla-badli",
-      "id": "world-20270101-2122-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "Xinhua",
-        "Online Khabar"
-      ],
-      "published_ist": "2027-01-01T11:37:09+05:30",
-      "source": "Associated Press",
-      "source_url": "http://jamaica-gleaner.com/article/world-news/20270101/hundreds-more-prisoners-swapped-new-year-ceasefire"
-    },
-    {
-      "category": "World",
-      "detail": "Zalaszentbalazs mein 56 saal ke padosi ne gair-kanooni bandook se ladki ko goli maari; aaropi hirasat mein hai aur nasli maksad ki jaanch hogi, PM Peter Magyar ne kaha.",
-      "exam_angle": null,
-      "genuineness": "verified",
-      "headline": "Hungary: 9 saal ki Roma ladki ki hatya",
-      "id": "world-20270101-2122-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "CNN",
-        "The New Indian Express",
-        "Vijesti"
-      ],
-      "published_ist": "2027-01-01T06:09:00+05:30",
-      "source": "The New Indian Express",
-      "source_url": "https://www.newindianexpress.com/world/2027/Jan/01/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl"
     }
   ],
-  "updated_ist": "2027-01-02T09:23:57+05:30"
+  "updated_ist": "2027-01-02T10:23:29+05:30"
 }
