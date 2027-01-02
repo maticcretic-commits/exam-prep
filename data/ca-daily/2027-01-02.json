@@ -72,6 +72,76 @@
     ],
     "answer_index": 1
    }
+  },
+  {
+   "episode": 313,
+   "video_hi": "ruioXWtMTPE",
+   "video_hinglish": "ruioXWtMTPE",
+   "capsules": [
+    {
+     "id": "ca-ep313-s1",
+     "headline_hi": "Modhera Sun Temple ke 1000 saal pure",
+     "headline_hinglish": "Modhera Sun Temple ke 1000 saal pure",
+     "detail_hi": "Gujarat ke Mehsana mein Swabhiman Suryotsav; 100 rupaye coin aur stamp jaari.",
+     "detail_hinglish": "Gujarat ke Mehsana mein Swabhiman Suryotsav; 100 rupaye coin aur stamp jaari.",
+     "category_hi": "Culture",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep313-s2",
+     "headline_hi": "Bharat-Pakistan nuclear list exchange 36vi baar",
+     "headline_hinglish": "Bharat-Pakistan nuclear list exchange 36vi baar",
+     "detail_hi": "Dono deshon ne nuclear installations aur prisoners ki list saajha ki.",
+     "detail_hinglish": "Dono deshon ne nuclear installations aur prisoners ki list saajha ki.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep313-s3",
+     "headline_hi": "Rajnath Singh sabse lambe Defence Minister",
+     "headline_hinglish": "Rajnath Singh sabse lambe Defence Minister",
+     "detail_hi": "7 saal 213 din pure karke A K Antony ka record toda.",
+     "detail_hinglish": "7 saal 213 din pure karke A K Antony ka record toda.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep313-s4",
+     "headline_hi": "Anti-doping law ko Rashtrapati ki manzoori",
+     "headline_hinglish": "Anti-doping law ko Rashtrapati ki manzoori",
+     "detail_hi": "Banned drugs ki supply par ab 10 saal tak ki jail hogi.",
+     "detail_hinglish": "Banned drugs ki supply par ab 10 saal tak ki jail hogi.",
+     "category_hi": "Sports",
+     "category_en": "Sports"
+    },
+    {
+     "id": "ca-ep313-s5",
+     "headline_hi": "Jet fuel 19.68 rupaye sasta hua",
+     "headline_hinglish": "Jet fuel 19.68 rupaye sasta hua",
+     "detail_hi": "ATF doosre mahine ghata; petrol, diesel aur LPG daam same rahe.",
+     "detail_hinglish": "ATF doosre mahine ghata; petrol, diesel aur LPG daam same rahe.",
+     "category_hi": "Economy",
+     "category_en": "Economy"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep313-mcq",
+    "q_hi": "Modhera Sun Temple kis nadi ke kinare sthit hai?",
+    "q_hinglish": "Modhera Sun Temple kis nadi ke kinare sthit hai?",
+    "options_hi": [
+     "Sabarmati",
+     "Mahi",
+     "Pushpavati",
+     "Narmada"
+    ],
+    "options_hinglish": [
+     "Sabarmati",
+     "Mahi",
+     "Pushpavati",
+     "Narmada"
+    ],
+    "answer_index": 2
+   }
   }
  ]
 }
