@@ -7,296 +7,106 @@
 <title>ExamPrep — One platform. Every exam.</title>
 <meta name="description" content="Free exam preparation: topic-wise MCQs with explanations, one-liners and revision capsules for SSC, UPSC, banking, railways, teaching, defence and more.">
 <link rel="stylesheet" href="assets/style.css?v=1.3.0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Hind:wght@400;500;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-<style>h1,h2,h3{font-family:"Baloo 2","Hind",system-ui,sans-serif}body{font-family:"Hind","Poppins",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif}</style>
-<!-- Analytics (Umami) — DISABLED until Nitesh account/host. No student data sent anywhere.
-<script>const UMAMI_ID="";if(UMAMI_ID){var s=document.createElement("script");s.defer=true;s.src="https://cloud.umami.is/script.js";s.setAttribute("data-website-id",UMAMI_ID);document.head.appendChild(s);}</script>
--->
-
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
     <h1>ExamPrep</h1>
-    <p data-i18n="tagline">One platform. Every exam. Pick your exam and start studying — free.</p>
-    <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="hi">हिंदी</button></div> <button type="button" id="logout-btn" style="min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #fff;background:transparent;color:inherit;font-weight:700;cursor:pointer;margin-top:10px">🚪 Logout</button>
+    <p>One platform. Every exam. Practice that counts. Pick your exam and start practicing — free.</p>
   </div>
 </header>
 <main class="wrap">
   <a class="examcard" style="border-top-color:#c8102e;display:block;margin-bottom:18px" href="daily-ca/">
-    <h2 data-i18n="dailyTitle">🗞️ Daily Current Affairs — Watch · Read · Test</h2>
-    <p data-i18n="dailySub">Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.</p>
+    <h2>🗞️ Daily Current Affairs — Watch · Read · Test</h2>
+    <p>Top 5 stories every day in Hindi &amp; Hinglish: the 60-second Short, story cards and a daily MCQ mission.</p>
   </a>
-  <div class="gyaan"><strong data-i18n="gyaanTitle">🌅 Today's Knowledge — 1 January 2027</strong><br><span data-i18n="gyaanSub">Open Daily Current Affairs for today's top stories and the daily MCQ test.</span> <span id="streak-line"></span></div>
-  <section class="examcard" id="profile-card" style="display:block;margin:14px 0" aria-label="My Profile"></section>
-  <a class="examcard" style="border-top-color:#f59e0b;display:block;margin:14px 0;text-decoration:none" href="https://docs.google.com/forms/d/e/1FAIpQLSfYhhiFVbI2zfcYHu226r6oz__pBiH993TzJ7lni7_5_kQQyA/viewform" target="_blank" rel="noopener">
-    <h2 data-i18n="suggestTitle">💡 Suggestion Box — make this app better</h2>
-    <p data-i18n="suggestSub">Tell us your idea. What should we add or fix? Your suggestion helps every student.</p>
-  </a>
-  <section class="examcard" id="comment-card" style="display:block;margin:14px 0;border-top-color:#2563eb" aria-label="Comments">
-    <h2>💬 Comments — sab candidates ke liye</h2>
-    <p>Apna doubt, tip ya correction likho. Naam + phone ke last 4 digit dikhenge.</p>
-    <label style="display:block;font-weight:600;margin:10px 0 4px">Naam</label>
-    <input id="c-name" type="text" maxlength="40" placeholder="Tumhara naam" style="width:100%;box-sizing:border-box;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px">
-    <label style="display:block;font-weight:600;margin:10px 0 4px">Exam</label>
-    <select id="c-exam" style="width:100%;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px"><option>General</option><option>SSC</option><option>BPSC</option><option>UPSC</option><option>Banking</option><option>Railways</option><option>NEET</option><option>JEE</option><option>Teaching</option><option>Defence</option><option>Current Affairs</option></select>
-    <label style="display:block;font-weight:600;margin:10px 0 4px">Comment / kya theek karna hai</label>
-    <textarea id="c-text" rows="3" maxlength="500" placeholder="Yahan likho..." style="width:100%;box-sizing:border-box;padding:12px;border:1px solid #cbd5e1;border-radius:10px"></textarea>
-    <button type="button" id="c-post" style="width:100%;min-height:52px;margin-top:12px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer">Comment karo</button>
-    <p style="font-size:.85rem">💡 Badi suggestion / correction ke liye upar wala <b>Suggestion Box</b> bhi hai — wahan bheja gaya seedha team tak jata hai.</p>
-    <div id="c-list"></div>
-  </section>
-  <nav class="pills" aria-label="Exam categories">
-    <button class="pill active" data-cat="all" type="button" data-i18n="allExams">All Exams</button>
-    <button class="pill" data-cat="ssc" type="button">SSC</button>
-    <button class="pill" data-cat="banking" type="button">Banking</button>
-    <button class="pill" data-cat="upsc" type="button">UPSC / BPSC</button>
-    <button class="pill" data-cat="railways" type="button">Railways</button>
-    <button class="pill" data-cat="teaching" type="button">Teaching</button>
-    <button class="pill" data-cat="defence" type="button">Defence</button>
-    <button class="pill" data-cat="neetjee" type="button">NEET / JEE</button>
-  </nav>
   <div class="examgrid">
     <a class="examcard" style="border-top-color:#1a73e8" href="exam/ssc/">
       <h2>SSC</h2>
-      <p>1569 MCQs · 985 one-liners · 731 capsules</p>
+      <p>1574 MCQs · 988 one-liners · 733 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#00a5e3" href="exam/pte/">
       <h2>PTE</h2>
-      <p>1247 MCQs · 412 one-liners · 236 capsules</p>
+      <p>1252 MCQs · 415 one-liners · 238 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#c8102e" href="exam/toefl/">
       <h2>TOEFL</h2>
-      <p>1350 MCQs · 422 one-liners · 251 capsules</p>
+      <p>1355 MCQs · 425 one-liners · 253 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#6a1b9a" href="exam/gre/">
       <h2>GRE</h2>
-      <p>1214 MCQs · 408 one-liners · 240 capsules</p>
+      <p>1219 MCQs · 411 one-liners · 241 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#005eb8" href="exam/gmat/">
       <h2>GMAT</h2>
-      <p>1238 MCQs · 399 one-liners · 234 capsules</p>
+      <p>1243 MCQs · 402 one-liners · 236 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#e87722" href="exam/sat/">
       <h2>SAT</h2>
-      <p>1157 MCQs · 398 one-liners · 235 capsules</p>
+      <p>1162 MCQs · 401 one-liners · 237 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#8bc34a" href="exam/ielts/">
       <h2>IELTS</h2>
-      <p>1291 MCQs · 425 one-liners · 252 capsules · 100 resources</p>
+      <p>1296 MCQs · 428 one-liners · 254 capsules · 100 resources</p>
     </a>
     <a class="examcard" style="border-top-color:#0d7a5f" href="exam/railways/">
       <h2>Railways</h2>
-      <p>1634 MCQs · 519 one-liners · 314 capsules</p>
+      <p>1639 MCQs · 522 one-liners · 316 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#8e24aa" href="exam/law/">
       <h2>Law</h2>
-      <p>1505 MCQs · 814 one-liners · 514 capsules</p>
+      <p>1510 MCQs · 817 one-liners · 516 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#2e7d32" href="exam/neet/">
       <h2>NEET</h2>
-      <p>1758 MCQs · 901 one-liners · 312 capsules</p>
+      <p>1763 MCQs · 904 one-liners · 314 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#d84315" href="exam/bpsc/">
       <h2>BPSC</h2>
-      <p>2730 MCQs · 1449 one-liners · 1327 capsules</p>
+      <p>2735 MCQs · 1452 one-liners · 1329 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#f59e0b" href="exam/banking-certs/">
       <h2>Banking Certs</h2>
-      <p>2851 MCQs · 1597 one-liners · 598 capsules · 48 videos</p>
+      <p>2856 MCQs · 1600 one-liners · 600 capsules · 48 videos</p>
     </a>
     <a class="examcard" style="border-top-color:#7c3aed" href="exam/upsc/">
       <h2>UPSC</h2>
-      <p>1782 MCQs · 593 one-liners · 403 capsules</p>
+      <p>1787 MCQs · 596 one-liners · 405 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#455a64" href="exam/jee/">
       <h2>JEE</h2>
-      <p>1845 MCQs · 832 one-liners · 302 capsules</p>
+      <p>1850 MCQs · 835 one-liners · 304 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#0d47a1" href="exam/banking/">
       <h2>Banking</h2>
-      <p>1627 MCQs · 576 one-liners · 398 capsules</p>
+      <p>1632 MCQs · 579 one-liners · 400 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#37474f" href="exam/defence/">
       <h2>Defence</h2>
-      <p>1743 MCQs · 547 one-liners · 353 capsules</p>
+      <p>1748 MCQs · 550 one-liners · 355 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#f9a825" href="exam/current-affairs/">
       <h2>Current Affairs</h2>
-      <p>1605 MCQs · 813 one-liners · 519 capsules</p>
+      <p>1610 MCQs · 816 one-liners · 521 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#ad1457" href="exam/software-ai-tech/">
       <h2>Tech</h2>
-      <p>1559 MCQs · 967 one-liners · 375 capsules</p>
+      <p>1564 MCQs · 970 one-liners · 377 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#00838f" href="exam/teaching/">
       <h2>Teaching</h2>
-      <p>1472 MCQs · 506 one-liners · 314 capsules</p>
+      <p>1477 MCQs · 509 one-liners · 316 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#4e342e" href="exam/ca/">
       <h2>CA</h2>
-      <p>1622 MCQs · 513 one-liners · 319 capsules</p>
+      <p>1627 MCQs · 516 one-liners · 321 capsules</p>
     </a>
     <a class="examcard" style="border-top-color:#0d7a5f" href="exam/sarkari-vacancies/">
       <h2>Sarkari</h2>
-      <p>521 MCQs · 459 one-liners · 214 capsules · 748 vacancies</p>
+      <p>526 MCQs · 462 one-liners · 216 capsules · 753 vacancies</p>
     </a>
   </div>
 </main>
-<footer class="site" data-i18n="footer">ExamPrep · free practice for students · updated 2027-01-01</footer>
-
-<style>
-.examcard{border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.04);padding:20px;min-height:44px}
-.pills{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
-.pill{flex:0 0 auto;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:600;cursor:pointer}
-.pill.active{background:#2563eb;color:#fff;border-color:#2563eb}
-#login-gate[hidden]{display:none!important} #login-gate{position:fixed;inset:0;z-index:99;background:linear-gradient(160deg,#0f172a,#1d4ed8);display:flex;align-items:center;justify-content:center;padding:16px}
-#login-gate .box{background:#fff;border-radius:16px;padding:28px;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-#login-gate h2{margin:0 0 4px;color:#0f172a}#login-gate p{color:#475569;font-size:.92rem}
-#login-gate label{display:block;font-weight:600;margin:14px 0 6px;color:#0f172a}
-#login-gate input{width:100%;box-sizing:border-box;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem}
-#login-gate button{width:100%;min-height:52px;margin-top:18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer}
-#login-err{color:#b91c1c;min-height:1.2em;font-weight:600}
-.examcard.locked{opacity:.55;filter:grayscale(.6)}
-.lock-tag{color:#b91c1c;font-weight:700}
-.lang-toggle{display:inline-flex;gap:6px;margin-top:10px}.lang-toggle button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:700;cursor:pointer}.lang-toggle button.active{background:#2563eb;color:#fff;border-color:#2563eb}#login-gate .lang-toggle{margin:0 0 14px}
-.gyaan{background:#eff6ff;border:1px solid #bfdbfe;border-radius:14px;padding:16px 20px;margin-bottom:14px;color:#0f172a}
-</style>
-<div id="login-gate" hidden>
- <div class="box">
-  <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="hi">हिंदी</button></div>
-  <h2 data-i18n="loginTitle">📚 Login and start studying</h2>
-  <p data-i18n="loginSub">21 exams · 32,000+ MCQs · daily current affairs — fully free.</p>
-  <label for="login-id" data-i18n="loginId">Login ID (your mobile number)</label>
-  <input id="login-id" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number">
-  <label for="login-pass" data-i18n="accessCode">Access code</label>
-  <input id="login-pass" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Example: EP-XXXXXX" data-i18n-ph="codePh">
-  <p id="login-err"></p>
-  <button id="login-btn" type="button" data-i18n="loginBtn">Login and start studying</button>
-  <a href="daily-ca/" style="display:block;text-align:center;margin-top:12px;min-height:44px;line-height:44px;border:2px solid #2563eb;border-radius:10px;color:#2563eb;font-weight:700;text-decoration:none" data-i18n="demo">🎁 Try free demo quiz — no login</a>
-  <p style="font-size:.82rem" data-i18n="privacy">🔒 Your mobile number is only for login. It will not be shared. No spam calls or SMS.</p>
- </div>
-</div>
-<script>
-(function(){
-
- var STR={
-  en:{tagline:'One platform. Every exam. Pick your exam and start studying — free.',dailyTitle:'🗞️ Daily Current Affairs — Watch · Read · Test',dailySub:'Top 5 stories every day: the 60-second Short, story cards and a daily MCQ test.',gyaanTitle:"🌅 Today's Knowledge — 1 January 2027",gyaanSub:"Open Daily Current Affairs for today's top stories and the daily MCQ test.",allExams:'All Exams',footer:'ExamPrep · free practice for students · updated 2027-01-01',loginTitle:'📚 Login and start studying',loginSub:'21 exams · 32,000+ MCQs · daily current affairs — fully free.',loginId:'Login ID (your mobile number)',accessCode:'Access code',codePh:'Example: EP-XXXXXX',loginBtn:'Login and start studying',demo:'🎁 Try free demo quiz — no login',privacy:'🔒 Your mobile number is only for login. It will not be shared. No spam calls or SMS.',errPhone:'Enter your correct 10-digit mobile number — this is your Login ID.',errCode:'Enter your access code.',checking:'Checking...',errWrong:'Mobile number or code is wrong. Use the same mobile number your code was given on, and type the exact code.',errServer:'Server not reachable. Please try again in a little while.',errBadCode:'Wrong code. Type the exact code you received (small or capital letters both work). Check for extra letters.',locked:'🔒 This exam is not in your code',profileTitle:'👤 My Profile',profileEmpty:'No test given yet. Open your exam and give a test — your score will be saved here.',myExams:'My exams',lastExam:'Last exam',totalAttempts:'Total tests',bestScore:'Best score',recent:'Recent tests',allExamsWord:'All exams',suggestTitle:'💡 Suggestion Box — make this app better',suggestSub:'Tell us your idea. What should we add or fix? Your suggestion helps every student.',streak:function(n,m){return '🔥 Your study streak: '+n+(n===1?' day':' days')+m+' · Future Officer, complete today\'s target!'}},
-  hi:{tagline:'एक प्लेटफॉर्म। हर परीक्षा। अपनी परीक्षा चुनो और पढ़ाई शुरू करो — बिल्कुल मुफ़्त।',dailyTitle:'🗞️ दैनिक करंट अफेयर्स — देखें · पढ़ें · टेस्ट दें',dailySub:'रोज़ की टॉप 5 खबरें: 60 सेकंड का Short, स्टोरी कार्ड और रोज़ का MCQ टेस्ट।',gyaanTitle:'🌅 आज का ज्ञान — 1 जनवरी 2027',gyaanSub:'आज की मुख्य खबरों और रोज़ के MCQ टेस्ट के लिए Daily Current Affairs खोलो।',allExams:'सभी परीक्षाएँ',footer:'ExamPrep · छात्रों के लिए मुफ़्त अभ्यास · अपडेट 2027-01-01',loginTitle:'📚 लॉगिन करके पढ़ाई शुरू करो',loginSub:'21 परीक्षाएँ · 32,000+ MCQ · रोज़ करंट अफेयर्स — बिल्कुल मुफ़्त।',loginId:'लॉगिन ID (तुम्हारा मोबाइल नंबर)',accessCode:'एक्सेस कोड',codePh:'उदाहरण: EP-XXXXXX',loginBtn:'लॉगिन करके पढ़ाई शुरू करो',demo:'🎁 मुफ़्त डेमो क्विज़ आज़माओ — बिना लॉगिन',privacy:'🔒 तुम्हारा मोबाइल नंबर सिर्फ़ लॉगिन के लिए है। किसी के साथ साझा नहीं होगा। कोई स्पैम कॉल या SMS नहीं आएगा।',errPhone:'अपना सही 10 अंकों का मोबाइल नंबर डालो — यही तुम्हारी लॉगिन ID है।',errCode:'अपना एक्सेस कोड डालो।',checking:'जाँच हो रही है...',errWrong:'मोबाइल नंबर या कोड गलत है। वही नंबर डालो जिस पर कोड मिला था।',errServer:'सर्वर नहीं मिल रहा। थोड़ी देर बाद फिर कोशिश करो।',errBadCode:'कोड गलत है। जो कोड मिला था वही डालो (छोटे या बड़े अक्षर दोनों चलेंगे)। कोई extra अक्षर तो नहीं है, जाँच लो।',locked:'🔒 यह परीक्षा तुम्हारे कोड में नहीं है',profileTitle:'👤 मेरा प्रोफ़ाइल',profileEmpty:'अभी कोई टेस्ट नहीं दिया। अपनी परीक्षा खोलकर टेस्ट दो — तुम्हारा स्कोर यहाँ सेव होगा।',myExams:'मेरी परीक्षाएँ',lastExam:'आख़िरी परीक्षा',totalAttempts:'कुल टेस्ट',bestScore:'सबसे अच्छा स्कोर',recent:'हाल के टेस्ट',allExamsWord:'सभी परीक्षाएँ',suggestTitle:'💡 सुझाव दें — app ko behtar banayein',suggestSub:'Apna idea batao. Kya jodein ya kya theek karein? Tumhara sujhav har student ki madad karega.',streak:function(n,m){return '🔥 तुम्हारी पढ़ाई की लड़ी: '+n+' दिन'+m+' · Future Officer, आज का लक्ष्य पूरा करो!'}}
- };
- var LANG='en'; try{LANG=localStorage.getItem('examprep-lang')==='hi'?'hi':'en';}catch(e){}
- function T(k){return STR[LANG][k];}
- function applyLang(lang){
-  LANG=(lang==='hi')?'hi':'en';
-  try{localStorage.setItem('examprep-lang',LANG);}catch(e){}
-  document.documentElement.lang=(LANG==='hi')?'hi':'en';
-  document.querySelectorAll('[data-i18n]').forEach(function(el){var v=T(el.getAttribute('data-i18n'));if(typeof v==='string')el.textContent=v;});
-  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){el.placeholder=T(el.getAttribute('data-i18n-ph'));});
-  document.querySelectorAll('.lang-toggle button').forEach(function(b){b.classList.toggle('active',b.dataset.lang===LANG);});
-  if(typeof applyLocks==='function')applyLocks();
-  if(typeof renderStreak==='function')renderStreak();
-  if(typeof renderProfile==='function')renderProfile();
- }
- document.querySelectorAll('.lang-toggle button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);});});
- var KEY='examprep-unlocked-v1';
- function unlocked(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
-
- /*PROFILE-START*/
- function loadProfile(){try{var p=JSON.parse(localStorage.getItem('examprep-profile-v1')||'null');if(p&&typeof p==='object')return p;}catch(e){}return {phone:'',exams:[],attempts:[],best:{},lastExam:'',totalAttempts:0};}
- function saveProfile(p){try{localStorage.setItem('examprep-profile-v1',JSON.stringify(p));}catch(e){}}
- function maskPhone(ph){return ph&&ph.length===10?ph.slice(0,2)+'XXXXXX'+ph.slice(-2):(ph||'');}
- function profileOnLogin(exams,phone){var p=loadProfile();if(phone)p.phone=maskPhone(phone);p.exams=(exams&&exams.length)?exams:['all'];saveProfile(p);}
- function examName(slug){return slug==='all'?T('allExamsWord'):String(slug||'').replace(/-/g,' ').toUpperCase();}
- function escHtml(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
- function renderProfile(){var el=document.getElementById('profile-card');if(!el)return;var p=loadProfile();var h='<h2>'+escHtml(T('profileTitle'))+(p.phone?' · '+escHtml(p.phone):'')+'</h2>';
-  if(!p.attempts||!p.attempts.length){h+='<p>'+escHtml(T('profileEmpty'))+'</p>';}
-  var exams=(p.exams&&p.exams.length)?p.exams.map(examName).join(', '):'—';
-  h+='<p style="background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px"><b>📌 Rule:</b> Ek code par <b>maximum 2 exam</b> hi milte hain, usse zyada nahi. Exam badalna ho to Suggestion Box mein likho.</p>';
-  h+='<p><b>🏫 Institute / Coaching:</b> '+(p.institute?escHtml(p.institute):'—')+'</p><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="institute-input" type="text" maxlength="80" placeholder="Institute ka naam likho" value="'+escHtml(p.institute||'')+'" style="flex:1;min-width:180px;min-height:48px;padding:12px;border:1px solid #cbd5e1;border-radius:10px"><button type="button" id="institute-save" style="min-height:48px;padding:10px 18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:700;cursor:pointer">Save</button><button type="button" id="logout-btn2" style="min-height:48px;padding:10px 18px;border:1px solid #b91c1c;border-radius:10px;background:#fff;color:#b91c1c;font-weight:700;cursor:pointer">🚪 Logout</button></div>';
-  h+='<p><b>'+escHtml(T('myExams'))+':</b> '+escHtml(exams)+'<br><b>'+escHtml(T('lastExam'))+':</b> '+escHtml(p.lastExam?examName(p.lastExam):'—')+'<br><b>'+escHtml(T('totalAttempts'))+':</b> '+(p.totalAttempts||0)+'</p>';
-  var bestKeys=Object.keys(p.best||{});
-  if(bestKeys.length){h+='<p><b>'+escHtml(T('bestScore'))+':</b> '+bestKeys.map(function(k){return escHtml(examName(k))+' '+p.best[k]+'%';}).join(' · ')+'</p>';}
-  if(p.attempts&&p.attempts.length){h+='<p><b>'+escHtml(T('recent'))+'</b></p><ul style="margin:6px 0;padding-left:20px">'+p.attempts.slice(-5).reverse().map(function(a){return '<li>'+escHtml(a.date)+' — '+escHtml(examName(a.exam))+': '+a.score+'/'+a.total+' ('+a.percent+'%)</li>';}).join('')+'</ul>';}
-  el.innerHTML=h;
-  var isv=document.getElementById('institute-save');if(isv)isv.addEventListener('click',function(){var pp=loadProfile();pp.institute=(document.getElementById('institute-input').value||'').trim().slice(0,80);saveProfile(pp);renderProfile();});
-  var lo2=document.getElementById('logout-btn2');if(lo2)lo2.addEventListener('click',doLogout);}
- /*PROFILE-END*/
- var gate=document.getElementById('login-gate');
- if(!unlocked()){gate.hidden=false;document.body.style.overflow='hidden';}
- var AUTH_ENDPOINT=''; // Cloudflare Worker URL yahan bhara jayega deploy ke baad
- function unlock(exams,phone){try{gate.hidden=true;gate.style.display='none';document.body.style.overflow='';}catch(e){} try{localStorage.setItem(KEY,'1');if(phone)localStorage.setItem('examprep-phone-v1',phone);localStorage.setItem('examprep-exams-v1',JSON.stringify(exams&&exams.length?exams:['all']))}catch(e){} try{profileOnLogin(exams,phone);}catch(e){} try{applyLocks();}catch(e){} try{renderProfile();}catch(e){} try{if(gate.parentNode)gate.parentNode.removeChild(gate);}catch(e){}}
- function fail(msg){document.getElementById('login-err').textContent=msg;}
- function normPhone(v){var d=(v||'').replace(/\D/g,'');if(d.length>10)d=d.slice(-10);return d;}
- function tryLogin(){
-  var phone=normPhone(document.getElementById('login-id').value);
-  var code=document.getElementById('login-pass').value.replace(/\s+/g,'');
-  var codeUpper=code.toUpperCase();
-  if(!/^[6-9]\d{9}$/.test(phone)){fail(T('errPhone'));return;}
-  if(!code){fail(T('errCode'));return;}
-  if(AUTH_ENDPOINT){
-   fail(T('checking'));
-   fetch(AUTH_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phone:phone,code:codeUpper,device:(function(){try{var d=localStorage.getItem('examprep-device');if(!d){d='d'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('examprep-device',d)}return d}catch(e){return 'unknown'}})()})})
-    .then(function(r){return r.json()})
-    .then(function(d){if(d&&d.ok){unlock(d.exams,phone)}else{fail(T('errWrong'))}})
-    .catch(function(){ if(codeUpper==='PATNAPULSE2027'){unlock(['all'],phone)}else{fail(T('errServer'))} });
-  }else{
-   // Worker live hone tak soft fallback — site lock-out nahi hogi
-   if(codeUpper==='PATNAPULSE2027'){unlock(['all'],phone)}
-   else{fail(T('errBadCode'))}
-  }
- }
- document.getElementById('login-btn').addEventListener('click',tryLogin);
- document.getElementById('login-pass').addEventListener('keydown',function(e){if(e.key==='Enter')tryLogin()});
- document.getElementById('login-id').addEventListener('keydown',function(e){if(e.key==='Enter')tryLogin()});
-
- function allowedExams(){try{return JSON.parse(localStorage.getItem('examprep-exams-v1')||'["all"]')}catch(e){return ['all']}}
- function applyLocks(){
-  var allowed=allowedExams();
-  document.querySelectorAll('.examgrid .examcard').forEach(function(c){
-   var slug=(c.getAttribute('href')||'').replace('exam/','').replace('/','');
-   var ok=allowed.indexOf('all')>=0||allowed.indexOf(slug)>=0;
-   c.classList.toggle('locked',!ok);
-   var tag=c.querySelector('.lock-tag');
-   if(!ok&&!tag){tag=document.createElement('p');tag.className='lock-tag';c.appendChild(tag);} if(!ok&&tag)tag.textContent=T('locked');
-   if(ok&&tag)tag.remove();
-   c.onclick=ok?null:function(e){e.preventDefault();alert(T('locked'));};
-  });
- }
- applyLocks();
- // streak: count distinct visit days
- function renderStreak(){try{
-  var today=new Date().toISOString().slice(0,10);
-  var days=JSON.parse(localStorage.getItem('examprep-visit-days')||'[]');
-  if(days.indexOf(today)<0){days.push(today);localStorage.setItem('examprep-visit-days',JSON.stringify(days.slice(-365)));}
-  var el=document.getElementById('streak-line');
-  var ph=localStorage.getItem('examprep-phone-v1')||'';var masked=ph.length===10?' · Login ID: '+ph.slice(0,2)+'XXXXXX'+ph.slice(-2):'';
-  if(el)el.textContent=T('streak')(days.length,masked);
- }catch(e){}}
- renderStreak();
- renderProfile();
- applyLang(LANG);
- function doLogout(){try{localStorage.removeItem(KEY);localStorage.removeItem('examprep-exams-v1');localStorage.removeItem('examprep-phone-v1');}catch(e){} location.reload();}
- var lo=document.getElementById('logout-btn');if(lo)lo.addEventListener('click',doLogout);
- function loadComments(){try{return JSON.parse(localStorage.getItem('examprep-comments-v1')||'[]')}catch(e){return[]}}
- function renderComments(){var el=document.getElementById('c-list');if(!el)return;var cs=loadComments();el.innerHTML=cs.length?cs.slice(-20).reverse().map(function(c){return '<div style="border-top:1px solid #e2e8f0;padding:10px 0"><b>'+escHtml(c.name)+'</b> <span style="color:#64748b">****'+escHtml(c.last4)+' · '+escHtml(c.exam)+' · '+escHtml(c.date)+'</span><br>'+escHtml(c.text)+'</div>';}).join(''):'<p>Abhi koi comment nahi. Pehla comment tum karo!</p>';}
- var cp=document.getElementById('c-post');if(cp)cp.addEventListener('click',function(){var name=(document.getElementById('c-name').value||'').trim().slice(0,40)||'Student';var text=(document.getElementById('c-text').value||'').trim().slice(0,500);if(!text){alert('Pehle comment likho');return;}var ph='';try{ph=localStorage.getItem('examprep-phone-v1')||''}catch(e){}var cs=loadComments();cs.push({name:name,last4:ph.length===10?ph.slice(-4):'----',exam:document.getElementById('c-exam').value,text:text,date:new Date().toISOString().slice(0,10)});try{localStorage.setItem('examprep-comments-v1',JSON.stringify(cs.slice(-100)))}catch(e){}document.getElementById('c-text').value='';renderComments();});
- renderComments();
- // category pills filter
- var cats={all:null,ssc:['ssc'],banking:['banking','banking-certs'],upsc:['upsc','bpsc'],railways:['railways'],teaching:['teaching'],defence:['defence'],neetjee:['neet','jee']};
- document.querySelectorAll('.pill').forEach(function(p){
-  p.addEventListener('click',function(){
-   document.querySelectorAll('.pill').forEach(function(x){x.classList.remove('active')});
-   p.classList.add('active');
-   var list=cats[p.dataset.cat];
-   document.querySelectorAll('.examgrid .examcard').forEach(function(c){
-    var slug=(c.getAttribute('href')||'').replace('exam/','').replace('/','');
-    c.style.display=(!list||list.indexOf(slug)>=0)?'':'none';
-   });
-  });
- });
-})();
-</script>
+<footer class="site">ExamPrep · free practice for aspirants · updated 2026-10-23</footer>
 </body>
 </html>
