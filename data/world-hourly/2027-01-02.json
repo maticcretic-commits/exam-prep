@@ -248,5 +248,95 @@
     "published_ist": "2027-01-02T00:00:00+05:30",
     "source": "Reuters",
     "source_url": "https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/"
+  },
+  {
+    "category": "World",
+    "detail": "Iran ke sarkari media ke mutaabiq poorv parmanu vartakaar Jalili patni aur bete ke saath America-Israel hamle mein mare gaye.",
+    "exam_angle": "Iran; Saeed Jalili; Supreme National Security Council; parmanu vartaa.",
+    "genuineness": "verified",
+    "headline": "Iran ke Saeed Jalili hamle mein mare",
+    "id": "world-20270102-0922-01",
+    "image": "../images/world/world-20270102-0922-01.jpg",
+    "image_credit": "Arab News",
+    "outlets": [
+      "Arab News",
+      "Al Jazeera",
+      "Times of Israel"
+    ],
+    "published_ist": "2027-01-02T00:00:00+05:30",
+    "source": "Arab News",
+    "source_url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547"
+  },
+  {
+    "category": "World",
+    "detail": "Trump ne kaha Mojtaba Khamenei aur IRGC pramukh Ahmad Vahidi ki baithak par hamla hua; 24-48 ghante mein pushti hogi.",
+    "exam_angle": "Iran; Mojtaba Khamenei; IRGC; Ahmad Vahidi.",
+    "genuineness": "verified",
+    "headline": "Trump: Khamenei ke marne ki 50-50 sambhavna",
+    "id": "world-20270102-0922-02",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Times of Israel",
+      "The Times",
+      "Al Jazeera"
+    ],
+    "published_ist": "2027-01-02T00:00:00+05:30",
+    "source": "Times of Israel",
+    "source_url": "https://www.timesofisrael.com/liveblog-january-2-2027/amp/"
+  },
+  {
+    "category": "World",
+    "detail": "Iran ki Atomic Energy Organisation ne kaha Fordow par hamla hua, lekin aas-paas radiation pradushan ka khatra nahi hai.",
+    "exam_angle": "Fordow; Iran parmanu karyakram; Qom; uranium samvardhan.",
+    "genuineness": "verified",
+    "headline": "Iran ka Fordow parmanu sthal nishaana bana",
+    "id": "world-20270102-0922-03",
+    "image": null,
+    "image_credit": null,
+    "outlets": [
+      "Times of Israel",
+      "South China Morning Post",
+      "Channel News Asia"
+    ],
+    "published_ist": "2027-01-02T00:00:00+05:30",
+    "source": "Times of Israel",
+    "source_url": "https://www.timesofisrael.com/liveblog_entry/iran-says-its-fordow-nuclear-facility-attacked-in-strike/"
+  },
+  {
+    "category": "World",
+    "detail": "Aane wale Speaker Hakeem Jeffries ne kaha House Democrats agle hafte Iran yuddh khatm karne ka badhyakaari kanoon laayenge.",
+    "exam_angle": "America Congress; Hakeem Jeffries; war powers; Iran.",
+    "genuineness": "verified",
+    "headline": "Democrats Iran yuddh rokne ka kanoon laayenge",
+    "id": "world-20270102-0922-04",
+    "image": "../images/world/world-20270102-0922-04.jpg",
+    "image_credit": "The Hindu",
+    "outlets": [
+      "The Hindu",
+      "CNN",
+      "Haaretz"
+    ],
+    "published_ist": "2027-01-02T07:56:00+05:30",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece"
+  },
+  {
+    "category": "World",
+    "detail": "Pradhan Mantri Lecornu ke mutaabiq 550,000 gharon ki bijli gayi aur rail seva kai kshetron mein baadhit hui.",
+    "exam_angle": "France; Storm Eric; Enedis; SNCF.",
+    "genuineness": "verified",
+    "headline": "France Storm Eric: 5.5 lakh ghar andhere mein",
+    "id": "world-20270102-0922-05",
+    "image": "../images/world/world-20270102-0922-05.jpg",
+    "image_credit": "Al Jazeera",
+    "outlets": [
+      "Al Jazeera",
+      "Business Standard",
+      "Economic Times"
+    ],
+    "published_ist": "2027-01-02T08:26:00+05:30",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/amp/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
   }
 ]
