@@ -2,6 +2,95 @@
   "items": [
     {
       "category": "World",
+      "detail": "Rashtrapati Masoud Pezeshkian ne kaha hamle Iran ko jhukaane ke liye hain; Iran ka jawaab kuchalne wala hoga aur rashtriya ekta zaroori hai.",
+      "exam_angle": "Iran; Masoud Pezeshkian; America-Israel hamle.",
+      "genuineness": "verified",
+      "headline": "Pezeshkian: Iran ka jawaab kuchalne wala hoga",
+      "id": "world-20270102-1322-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "The Times",
+        "Turkiye Today"
+      ],
+      "published_ist": "2027-01-02T12:40:00+05:30",
+      "source": "Turkiye Today",
+      "source_url": "https://www.turkiyetoday.com/region/irans-president-warns-us-israel-of-crushing-response-to-new-attacks-3235720"
+    },
+    {
+      "category": "World",
+      "detail": "DNI Jay Clayton aur CIA nirdeshak John Ratcliffe ne kaha November se Iran kuchh mahino mein rasayanik agent le jaane wali missile bana sakta tha; Jim Himes ne tatkaal khatre ka saboot nahi maana.",
+      "exam_angle": "Iran; rasayanik hathiyaar; CIA; DNI.",
+      "genuineness": "verified",
+      "headline": "America: Iran rasayanik hathiyaar tez kar raha",
+      "id": "world-20270102-1322-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "CNN",
+        "Wall Street Journal"
+      ],
+      "published_ist": "2027-01-02T12:30:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development-2027-01-02/"
+    },
+    {
+      "category": "World",
+      "detail": "IRNA ke mutaabiq up-rajyapal Ahmad Ahmadizadeh ne kaha subah se prant ke kai ilaake nishaana bane; 20 se zyada log ghayal hue.",
+      "exam_angle": "Iran; Fars prant; IRNA.",
+      "genuineness": "verified",
+      "headline": "Iran Fars hamlo mein 13 mare",
+      "id": "world-20270102-1322-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Times of Israel",
+        "RTHK"
+      ],
+      "published_ist": "2027-01-02T12:14:00+05:30",
+      "source": "New Age",
+      "source_url": "https://www.newagebd.net/post/middle-east/329751/us-israeli-strikes-kill-13-in-iran-as-attacks-spread-across-region"
+    },
+    {
+      "category": "World",
+      "detail": "Magen David Adom ke mutaabiq 67 ko aspatal le jaaya gaya; koi chot seedhe missile ya malbe se nahi hui.",
+      "exam_angle": "Israel; Magen David Adom; Iran missile.",
+      "genuineness": "verified",
+      "headline": "Israel mein sharan bhaagte 108 ghayal",
+      "id": "world-20270102-1322-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Times of Israel",
+        "The Straits Times",
+        "Daily Sabah"
+      ],
+      "published_ist": "2027-01-02T11:48:16+05:30",
+      "source": "Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/mda-calls-for-blood-donations-says-108-lightly-hurt-so-far-while-rushing-to-shelter/"
+    },
+    {
+      "category": "World",
+      "detail": "Foreign Office ne Lebanon, Israel, Palestine, Jordan, Saudi Arabia aur Egypt ke kuchh hisson mein sirf zaroori yaatra ki salaah di; Syria-Yemen ke liye yaatra na karne ko kaha.",
+      "exam_angle": "Britain Foreign Office; Middle East yaatra salaah.",
+      "genuineness": "corroborated",
+      "headline": "Britain: Middle East yaatra se bachein",
+      "id": "world-20270102-1322-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Gulf News"
+      ],
+      "published_ist": "2027-01-02T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/britain-advises-against-travel-middle-eastern-countries-2027-01-02/"
+    },
+    {
+      "category": "World",
       "detail": "Fordow hamle ke baad IAEA ne parmanu suraksha jaankari maangi; Iran ne kaha radiation pradushan ka khatra nahi hai.",
       "exam_angle": "IAEA; Fordow; parmanu suraksha.",
       "genuineness": "verified",
@@ -340,97 +429,7 @@
       "published_ist": "2027-01-02T07:56:00+05:30",
       "source": "The Hindu",
       "source_url": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Pradhan Mantri Lecornu ke mutaabiq 550,000 gharon ki bijli gayi aur rail seva kai kshetron mein baadhit hui.",
-      "exam_angle": "France; Storm Eric; Enedis; SNCF.",
-      "genuineness": "verified",
-      "headline": "France Storm Eric: 5.5 lakh ghar andhere mein",
-      "id": "world-20270102-0922-05",
-      "image": "../images/world/world-20270102-0922-05.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "Business Standard",
-        "Economic Times"
-      ],
-      "published_ist": "2027-01-02T08:26:00+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
-    },
-    {
-      "category": "World",
-      "detail": "CENTCOM ke mutaabiq pehle ghante mein IRGC ke istemaal wale Irani dweep par GBU-43 'Mother of All Bombs' giraya gaya.",
-      "exam_angle": "Iran; IRGC; GBU-43 MOAB; CENTCOM.",
-      "genuineness": "verified",
-      "headline": "America ne Iran par MOAB giraya",
-      "id": "world-20270102-0823-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "CNN",
-        "NBC News",
-        "Air & Space Forces Magazine"
-      ],
-      "published_ist": "2027-01-02T08:01:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Saudi Raksha Mantralaya ne kaha Iran se Al Kharj ki ore daagi gayi paanch ballistic missile nasht kar di gayin; khatra tal gaya.",
-      "exam_angle": "Saudi Arabia; Al Kharj; ballistic missile; Gulf suraksha.",
-      "genuineness": "verified",
-      "headline": "Saudi ne Iran ki 5 missile roki",
-      "id": "world-20270102-0823-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "The Hindu",
-        "Times of Israel",
-        "Wall Street Journal"
-      ],
-      "published_ist": "2027-01-02T07:52:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Kuwait sena ne kaha hawai raksha Iran se aaye missile khatron ka jawaab de rahi hai aur desh bhar mein siren baje.",
-      "exam_angle": "Kuwait; Iran; Gulf; hawai raksha.",
-      "genuineness": "verified",
-      "headline": "Kuwait hawai raksha missile se bhidhi",
-      "id": "world-20270102-0823-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "AFP",
-        "Times Kuwait",
-        "Siasat"
-      ],
-      "published_ist": "2027-01-02T07:34:00+05:30",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Baghdad Green Zone sthit mukhyalaya samet chaar jagah hamle hue, kuchh log mare aur ghayal hue; zimmedaari kisi ne nahi li.",
-      "exam_angle": "Iraq; PMF; Baghdad Green Zone.",
-      "genuineness": "verified",
-      "headline": "Iraq PMF ke chaar thikaane nishaana",
-      "id": "world-20270102-0823-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Shafaq News",
-        "Times Now"
-      ],
-      "published_ist": "2027-01-02T07:00:03+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/"
     }
   ],
-  "updated_ist": "2027-01-02T12:24:14+05:30"
+  "updated_ist": "2027-01-02T13:23:24+05:30"
 }
