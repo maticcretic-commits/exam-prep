@@ -2,6 +2,59 @@
   "items": [
     {
       "category": "World",
+      "detail": "IRGC ne Tehran samay shaam 5 baje se Gulf aur Oman ki Khaadi ke tel terminalon par tanker lagane par rok lagayi; niyam todne wala terminal vaidh nishaana hoga, aur bade bandargahon ne jahazon ko nikalne ko kaha.",
+      "exam_angle": "Strait of Hormuz; Gulf of Oman; IRGC; tel aapoorti.",
+      "genuineness": "corroborated",
+      "headline": "Iran ne tel terminal nishaana bataye",
+      "id": "world-20270102-1822-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Chosun Biz"
+      ],
+      "published_ist": "2027-01-02T18:03:31+05:30",
+      "source": "Channel NewsAsia",
+      "source_url": "https://www.channelnewsasia.com/world/us-iran-war-middle-east-ports-oil-6746771"
+    },
+    {
+      "category": "World",
+      "detail": "Saudi Civil Defence ke mutaabiq roki gayi do Iranian ballistic missile ka malba dakshin Riyadh mein gira, jisse furniture workshops ko bhi nuksaan hua.",
+      "exam_angle": "Saudi Arabia; Riyadh; ballistic missile; Civil Defence.",
+      "genuineness": "verified",
+      "headline": "Riyadh malbe se 12 mare, 13 ghayal",
+      "id": "world-20270102-1822-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Gulf News",
+        "Saudi Gazette",
+        "Arab News"
+      ],
+      "published_ist": "2027-01-02T17:50:20+05:30",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-12-killed-13-injured-by-falling-missile-debris-in-riyadh-1.500803526"
+    },
+    {
+      "category": "World",
+      "detail": "Iraqi adhikaariyon ke mutaabiq 10 pranton ke 25 sthanon par hamlo mein suraksha karmi aur aam nagrik mare-ghayal hue.",
+      "exam_angle": "Iraq; Baghdad; Popular Mobilisation Forces.",
+      "genuineness": "verified",
+      "headline": "Iraq hamlo mein 42 mare, 165 ghayal",
+      "id": "world-20270102-1822-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Shafaq News",
+        "Xinhua",
+        "Al Jazeera"
+      ],
+      "published_ist": "2027-01-02T17:32:02+05:30",
+      "source": "Shafaq News",
+      "source_url": "https://www.shafaq.com/en/Security/Iraq-airstrike-toll-42-dead-165-wounded"
+    },
+    {
+      "category": "World",
       "detail": "Iran swasthya mantralaya ke mutaabiq ghayalon mein 91 mahilaayein aur 18 saal se kam umr ke 25 log shaamil hain.",
       "exam_angle": "Iran; swasthya mantralaya.",
       "genuineness": "verified",
@@ -17,6 +70,24 @@
       "published_ist": "2027-01-02T17:17:00+05:30",
       "source": "APA",
       "source_url": "https://en.apa.az/asia/iranian-health-ministry-death-toll-from-strikes-on-iran-rises-to-97-545843"
+    },
+    {
+      "category": "World",
+      "detail": "Iran ne IAEA ko bataya ki subah parisar par hawai aur missile hamle hue; parisar ke baahar radiation star badhne ki report nahi hai.",
+      "exam_angle": "IAEA; Isfahan; Fordow; Natanz; parmanu karyakram.",
+      "genuineness": "verified",
+      "headline": "Isfahan parmanu parisar par hamla: IAEA",
+      "id": "world-20270102-1822-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Times of Israel",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "published_ist": "2027-01-02T17:01:29+05:30",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/iran-says-its-isfahan-nuclear-complex-targeted-much-of-irans-stockpile-of-60-enriched-uranium-believed-buried-there/"
     },
     {
       "category": "World",
@@ -355,79 +426,7 @@
       "published_ist": "2027-01-02T11:55:44+05:30",
       "source": "Reuters",
       "source_url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/"
-    },
-    {
-      "category": "World",
-      "detail": "Sweihan mein hawai raksha interception ka malba company building par gira; halki chot aur mamuli nuksan hua.",
-      "exam_angle": "Abu Dhabi; UAE; hawai raksha.",
-      "genuineness": "verified",
-      "headline": "Abu Dhabi malbe se Nepali nagrik ghayal",
-      "id": "world-20270102-1222-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Gulf News",
-        "Reuters",
-        "Khaleej Times"
-      ],
-      "published_ist": "2027-01-02T11:54:10+05:30",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/uae/government/abu-dhabi-nepali-national-injured-by-falling-debris-after-air-defence-interception-1.500803130"
-    },
-    {
-      "category": "World",
-      "detail": "Magen David Adom ke mutaabiq 67 ko aspatal le jaaya gaya; koi chot seedhe missile ya malbe se nahi hui.",
-      "exam_angle": "Israel; Magen David Adom; Iran missile.",
-      "genuineness": "verified",
-      "headline": "Israel mein sharan bhaagte 108 ghayal",
-      "id": "world-20270102-1322-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Times of Israel",
-        "The Straits Times",
-        "Daily Sabah"
-      ],
-      "published_ist": "2027-01-02T11:48:16+05:30",
-      "source": "Times of Israel",
-      "source_url": "https://www.timesofisrael.com/liveblog_entry/mda-calls-for-blood-donations-says-108-lightly-hurt-so-far-while-rushing-to-shelter/"
-    },
-    {
-      "category": "World",
-      "detail": "IRGC ne kaha shaam 7 baje IST se Gulf aur Gulf of Oman terminalon par tanker lagana mana hoga; ullanghan wala terminal nishaana hoga.",
-      "exam_angle": "Persian Gulf; Gulf of Oman; Strait of Hormuz; IRGC.",
-      "genuineness": "verified",
-      "headline": "Iran ne Gulf tel tanker roke",
-      "id": "world-20270102-1222-03",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Al Jazeera",
-        "Gulf News",
-        "Ynet News"
-      ],
-      "published_ist": "2027-01-02T11:13:00+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298765"
-    },
-    {
-      "category": "World",
-      "detail": "PMF ke prarambhik aankdon mein 10 ghayal bhi hue; Baghdad Green Zone mein 4 aur Karbala mein 3 mare.",
-      "exam_angle": "Iraq; Popular Mobilisation Forces; Baghdad.",
-      "genuineness": "verified",
-      "headline": "Iraq PMF hamlo mein 10 mare",
-      "id": "world-20270102-1222-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Rudaw",
-        "Channel8",
-        "Times of Israel"
-      ],
-      "published_ist": "2027-01-02T10:56:49+05:30",
-      "source": "Rudaw",
-      "source_url": "https://www.rudaw.net/english/categories/iraq/1080877/iraq-s-pmf-says-10-fighters-killed-10-wounded-in-overnight-strikes"
     }
   ],
-  "updated_ist": "2027-01-02T17:23:44+05:30"
+  "updated_ist": "2027-01-02T18:23:24+05:30"
 }
