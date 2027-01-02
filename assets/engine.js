@@ -1,4 +1,4 @@
-/* ExamPrep shared quiz engine v1.4.0
+/* ExamPrep shared quiz engine v1.3.0
  * ONE copy serves every exam. Fix a bug here once, not N times.
  * Consumes data/<slug>.json in the unified schema. No other input.
  * v1.1.0 adds: Vacancies tab (listings[] with deadline badges, sort, filters,
@@ -12,9 +12,6 @@
  *   strip + near-duplicate collapse; capsule search + date-only retitle;
  *   subject labels merged case-insensitively; Updated date shown; long lists
  *   render in chunks (Show more); SSC raw-score calculator.
- * v1.4.0 (1 Jan 2027, Nitesh order): MCQ options shuffled per session at
- *   load (Fisher-Yates), answer index remapped — data bank answer position
- *   was biased (A 38.5% of 32,799). Answer key/explanations unchanged.
  */
 (function () {
   'use strict';
@@ -733,21 +730,7 @@
     window.scrollTo(0, 0);
   }
 
-  function shuffleOptions(data) {
-    (data.questions || []).forEach(function (q) {
-      if (!q.o || q.o.length < 2 || typeof q.a !== 'number') return;
-      var idx = q.o.map(function (_, i) { return i; });
-      for (var i = idx.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var t = idx[i]; idx[i] = idx[j]; idx[j] = t;
-      }
-      q.o = idx.map(function (i) { return q.o[i]; });
-      q.a = idx.indexOf(q.a);
-    });
-  }
-
   function boot(data) {
-    shuffleOptions(data);
     S.data = data;
     renderAlerts(data);
     document.title = data.title + ' — ExamPrep';
