@@ -212,6 +212,76 @@
     ],
     "answer_index": 3
    }
+  },
+  {
+   "episode": 315,
+   "video_hi": "zuT3ygUvwW8",
+   "video_hinglish": "zuT3ygUvwW8",
+   "capsules": [
+    {
+     "id": "ca-ep315-s1",
+     "headline_hi": "Vikram Misri bane Additional NSA",
+     "headline_hinglish": "Vikram Misri bane Additional NSA",
+     "detail_hi": "1989 batch IFS adhikari ko do saal ka karyakaal mila.",
+     "detail_hinglish": "1989 batch IFS adhikari ko do saal ka karyakaal mila.",
+     "category_hi": "Polity",
+     "category_en": "Polity"
+    },
+    {
+     "id": "ca-ep315-s2",
+     "headline_hi": "School shoes ka pehla national standard",
+     "headline_hinglish": "School shoes ka pehla national standard",
+     "detail_hi": "BIS ka IS 20256:2026; certification abhi voluntary hai.",
+     "detail_hinglish": "BIS ka IS 20256:2026; certification abhi voluntary hai.",
+     "category_hi": "Education",
+     "category_en": "Education"
+    },
+    {
+     "id": "ca-ep315-s3",
+     "headline_hi": "DRDO ne 2,464 technology transfer kiye",
+     "headline_hinglish": "DRDO ne 2,464 technology transfer kiye",
+     "detail_hi": "2026 mein 2,000 se zyada industries ko technology mili.",
+     "detail_hinglish": "2026 mein 2,000 se zyada industries ko technology mili.",
+     "category_hi": "Defence",
+     "category_en": "Defence"
+    },
+    {
+     "id": "ca-ep315-s4",
+     "headline_hi": "Badarpur par bina ruke toll katega",
+     "headline_hinglish": "Badarpur par bina ruke toll katega",
+     "detail_hi": "NH-44 par desh ka dasvaan barrier-free MLFF plaza.",
+     "detail_hinglish": "NH-44 par desh ka dasvaan barrier-free MLFF plaza.",
+     "category_hi": "Infrastructure",
+     "category_en": "National"
+    },
+    {
+     "id": "ca-ep315-s5",
+     "headline_hi": "Kolkata mein 19vaan Pravasi Bharatiya Divas",
+     "headline_hinglish": "Kolkata mein 19vaan Pravasi Bharatiya Divas",
+     "detail_hi": "Saat se nau January; theme hai Return to Roots.",
+     "detail_hinglish": "Saat se nau January; theme hai Return to Roots.",
+     "category_hi": "Diaspora",
+     "category_en": "National"
+    }
+   ],
+   "mcq": {
+    "id": "ca-ep315-mcq",
+    "q_hi": "Badarpur barrier-free toll plaza kis highway par hai?",
+    "q_hinglish": "Badarpur barrier-free toll plaza kis highway par hai?",
+    "options_hi": [
+     "NH-44",
+     "NH-48",
+     "NH-19",
+     "NH-27"
+    ],
+    "options_hinglish": [
+     "NH-44",
+     "NH-48",
+     "NH-19",
+     "NH-27"
+    ],
+    "answer_index": 0
+   }
   }
  ]
 }
