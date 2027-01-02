@@ -2,6 +2,96 @@
   "items": [
     {
       "category": "World",
+      "detail": "Subah 4:23 baje phone par alert aaya, Dubai mein dhamakon ki awaaz suni gayi aur hawai raksha khatre se nipti; 11 minute baad suraksha ki ghoshna hui.",
+      "exam_angle": "UAE; Dubai; Gulf suraksha; Iran yuddh.",
+      "genuineness": "verified",
+      "headline": "UAE mein missile khatra alert jaari",
+      "id": "world-20270102-0722-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Khaleej Times",
+        "AFP",
+        "The Hindu"
+      ],
+      "published_ist": "2027-01-02T05:53:00+05:30",
+      "source": "Khaleej Times",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-missile-alert-january-2-2027-after-137-days-us-israel-iran-renewed-hostilities"
+    },
+    {
+      "category": "World",
+      "detail": "Fort Lauderdale mein 141 logon wala jahaz runway se fisla, slide se sab bahar nikle aur 5 yaatri aspatal bheje gaye; airport kuchh ghante band raha.",
+      "exam_angle": null,
+      "genuineness": "verified",
+      "headline": "JetBlue jahaz bina nose-gear utra",
+      "id": "world-20270102-0722-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "CNN",
+        "Associated Press",
+        "People"
+      ],
+      "published_ist": "2027-01-02T03:20:00+05:30",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale?cid=external-feeds_iluminar_meta"
+    },
+    {
+      "category": "World",
+      "detail": "La Guajira mein sena ne nashaa-taskar giroh par bam giraye; Rashtrapati ne prarambhik anumaan mein lagbhag 29 maut batayi.",
+      "exam_angle": "Colombia; ELN; nashaa taskari; La Guajira.",
+      "genuineness": "verified",
+      "headline": "Colombia hawai hamle mein lagbhag 29 mare",
+      "id": "world-20270102-0722-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "CNN",
+        "Reuters",
+        "Bangkok Post"
+      ],
+      "published_ist": "2027-01-02T03:04:39+05:30",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?cid=external-feeds_iluminar_meta"
+    },
+    {
+      "category": "World",
+      "detail": "Suraksha sthiti dekhkar Tehran dootavaas ke karmchari asthaayi roop se hataye gaye; dootavaas ab remote tareeke se chalega.",
+      "exam_angle": "Iran; Britain; dootavaas suraksha.",
+      "genuineness": "verified",
+      "headline": "Britain ne Iran se karmchari hataye",
+      "id": "world-20270102-0722-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "The Times of Israel",
+        "Reuters",
+        "Arab News"
+      ],
+      "published_ist": "2027-01-01T23:51:04+05:30",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/liveblog_entry/uk-temporarily-pulls-diplomats-out-of-iran-amid-speculation-of-imminent-us-strike/"
+    },
+    {
+      "category": "World",
+      "detail": "America ki khufiya report ke mutabik Cuba aur Nicaragua drone ke liye China par bahut nirbhar hain; China ne sahyog ko khula aur kanooni bataya.",
+      "exam_angle": "Cuba; Nicaragua; China; drone yuddh.",
+      "genuineness": "verified",
+      "headline": "Cuba drone: China par nirbharta ka daava",
+      "id": "world-20270102-0722-05",
+      "image": "../images/world/world-20270102-0722-05.jpg",
+      "image_credit": "Al Jazeera",
+      "outlets": [
+        "Al Jazeera",
+        "Reuters",
+        "ANI"
+      ],
+      "published_ist": "2027-01-01T23:12:13+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+    },
+    {
+      "category": "World",
       "detail": "Trump ne kaha America ne missile, hawai aur drone hamla kiya; Tehran samet kai shahron mein dhamake hue aur Iran ne Israel ki ore missile daage.",
       "exam_angle": "Iran; Israel; Strait of Hormuz; parmanu karyakram.",
       "genuineness": "verified",
@@ -334,95 +424,7 @@
       "published_ist": "2027-01-01T00:00:00+05:30",
       "source": "The Straits Times",
       "source_url": "https://www.straitstimes.com/world/europe/france-id-card-website-offline-after-data-breach-says-ministry"
-    },
-    {
-      "category": "World",
-      "detail": "EU pravakta Christian Wigand ne kaha ki Taiwan ke poorv mein China ki gatividhiyan kshetriya sthirta aur antarrashtriya shipping suraksha ke liye khatra hain.",
-      "exam_angle": "European Union; Taiwan Strait; One China Policy; Christian Wigand.",
-      "genuineness": "corroborated",
-      "headline": "EU: Taiwan Strait sthiti na badle",
-      "id": "world-20270101-1722-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Lianhe Zaobao"
-      ],
-      "published_ist": "2027-01-01T00:00:00+05:30",
-      "source": "Lianhe Zaobao",
-      "source_url": "https://www.zaobao.com.sg/en/news/china/eu-warns-chinas-activities-east-taiwan-put-shipping-safety-risk"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne attorney general ko Communist Control Act 1954 ke tahat Cuban sarkar se jude logon aur sangathanon par kaarvaai ki sambhavna jaanchne ko kaha.",
-      "exam_angle": "America; Cuba; Communist Control Act 1954; Cold War.",
-      "genuineness": "verified",
-      "headline": "Trump ne Cuba par 1954 kanoon laagu kiya",
-      "id": "world-20270101-1722-02",
-      "image": "../images/world/world-20270101-1722-02.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "The Korea Times",
-        "The Times of India"
-      ],
-      "published_ist": "2027-01-01T07:48:25+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
-    },
-    {
-      "category": "World",
-      "detail": "St Peter's Basilica mein New Year Mass mein Pope Leo ne kaha ki shakti ki pooja aur technology ki raftaar se shanti aur azaadi nahi milegi.",
-      "exam_angle": "Vatican; Pope Leo XIV; World Day of Peace.",
-      "genuineness": "corroborated",
-      "headline": "Pope Leo: shakti-pooja se shanti nahi",
-      "id": "world-20270101-1622-01",
-      "image": "../images/world/world-20270101-1622-01.jpg",
-      "image_credit": "Free Malaysia Today",
-      "outlets": [
-        "Reuters",
-        "Holy See Press Office"
-      ],
-      "published_ist": "2027-01-01T14:30:00+05:30",
-      "source": "Free Malaysia Today",
-      "source_url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/pope-warns-against-worship-of-power-in-new-year-homily"
-    },
-    {
-      "category": "World",
-      "detail": "EU mein pehla aisa desh bana; Facebook, Instagram aur TikTok jaise platformon ko umr jaanchni hogi, bacchon ya mata-pita par jurmana nahi hai.",
-      "exam_angle": "European Union; Digital Services Act; child online safety.",
-      "genuineness": "verified",
-      "headline": "Greece: 15 se kam umr par social ban",
-      "id": "world-20270101-1522-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Malay Mail",
-        "Associated Press",
-        "Xinhua"
-      ],
-      "published_ist": "2027-01-01T14:25:00+05:30",
-      "source": "Malay Mail",
-      "source_url": "https://www.malaymail.com/news/world/2027/01/01/greece-takes-on-tech-giants-with-eus-first-under-15-social-media-ban-hefty-fines-loom/249197"
-    },
-    {
-      "category": "World",
-      "detail": "Al Jazeera ke mutaabiq 2027 ke pehle din Gaza mein Israeli hamlo mein 14 log mare, jinmein Gaza City mein ek hi parivaar ke saat log shaamil hain.",
-      "exam_angle": "Israel-Palestine; Gaza; October 2025 ceasefire.",
-      "genuineness": "verified",
-      "headline": "Gaza mein Israeli hamlo mein 14 mare",
-      "id": "world-20270101-1422-01",
-      "image": "../images/world/world-20270101-1422-01.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "WAFA"
-      ],
-      "published_ist": "2027-01-01T14:06:29+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
     }
   ],
-  "updated_ist": "2027-01-02T06:24:01+05:30"
+  "updated_ist": "2027-01-02T07:23:44+05:30"
 }
