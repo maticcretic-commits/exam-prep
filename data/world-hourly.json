@@ -2,6 +2,96 @@
   "items": [
     {
       "category": "World",
+      "detail": "UAE hawai kshetra aanshik band hone ke baad Dubai International par kuchh flights deri ya radd hui; Emirates ne check-in roka.",
+      "exam_angle": "Dubai International Airport; UAE; Emirates; hawai kshetra.",
+      "genuineness": "verified",
+      "headline": "Dubai airport par kai flights radd, deri",
+      "id": "world-20270102-1122-01",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Reuters",
+        "Gulf Business",
+        "Siasat"
+      ],
+      "published_ist": "2027-01-02T00:00:00+05:30",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
+    },
+    {
+      "category": "World",
+      "detail": "Israeli sena ke mutaabiq pashchimi aur madhya Iran mein launch site, hathiyaar bhandaar aur hawai raksha pranaali par hamle hue.",
+      "exam_angle": "Israel; Iran; IDF; hawai raksha.",
+      "genuineness": "verified",
+      "headline": "Israel: Iran mein saikdon sainya thikaane nishaana",
+      "id": "world-20270102-1122-02",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "AFP",
+        "Times of Israel",
+        "Sunday Guardian"
+      ],
+      "published_ist": "2027-01-02T08:42:00+05:30",
+      "source": "The Daily Star",
+      "source_url": "https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"
+    },
+    {
+      "category": "World",
+      "detail": "Palestinian adhikariyon ke mutaabiq Shukravaar ka toll Gadi Eisenkot ke 10 December ko pradhan mantri banne ke baad sabse zyada raha.",
+      "exam_angle": "Gaza; Israel; Gadi Eisenkot; Hamas.",
+      "genuineness": "verified",
+      "headline": "Gaza hamlo mein kam se kam 20 mare",
+      "id": "world-20270102-1122-03",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Dawn",
+        "CNN",
+        "Al Jazeera"
+      ],
+      "published_ist": "2027-01-02T08:29:27+05:30",
+      "source": "Dawn",
+      "source_url": "https://www.dawn.com/news/2055335/israeli-strikes-in-gaza-kill-20-highest-daily-toll-under-new-regime"
+    },
+    {
+      "category": "World",
+      "detail": "Trump ne Canada ki car aur purzon par tariff 25 se 35 percent badhaya; PM Mark Carney ne ise USMCA ka ullanghan bataya.",
+      "exam_angle": "Canada; America; USMCA; tariff; Mark Carney.",
+      "genuineness": "verified",
+      "headline": "America ne Canada car tariff 35% kiya",
+      "id": "world-20270102-1122-04",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "South China Morning Post",
+        "Korea Times"
+      ],
+      "published_ist": "2027-01-01T19:46:47+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war"
+    },
+    {
+      "category": "World",
+      "detail": "Ukraine sena ke mutaabiq Russian hamlo mein 15 ghayal hue; Moscow ne Kyiv par 4,007 yuddhviram ullanghan ka aarop lagaya.",
+      "exam_angle": "Ukraine; Russia; yuddhviram; Kharkiv.",
+      "genuineness": "verified",
+      "headline": "Ukraine: yuddhviram mein 6 nagrik mare",
+      "id": "world-20270102-1122-05",
+      "image": null,
+      "image_credit": null,
+      "outlets": [
+        "Al Jazeera",
+        "The Times",
+        "ETV Bharat"
+      ],
+      "published_ist": "2027-01-01T16:13:59+05:30",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+    },
+    {
+      "category": "World",
       "detail": "Red Crescent pramukh Pirhossein Kolivand ne kaha 31 mein se 27 se zyada pranton mein aawasiya kshetr bhi nishaana bane.",
       "exam_angle": "Iran; Red Crescent; Pirhossein Kolivand; prant.",
       "genuineness": "verified",
@@ -340,96 +430,7 @@
       "published_ist": "2027-01-01T23:51:04+05:30",
       "source": "The Times of Israel",
       "source_url": "https://www.timesofisrael.com/liveblog_entry/uk-temporarily-pulls-diplomats-out-of-iran-amid-speculation-of-imminent-us-strike/"
-    },
-    {
-      "category": "World",
-      "detail": "America ki khufiya report ke mutabik Cuba aur Nicaragua drone ke liye China par bahut nirbhar hain; China ne sahyog ko khula aur kanooni bataya.",
-      "exam_angle": "Cuba; Nicaragua; China; drone yuddh.",
-      "genuineness": "verified",
-      "headline": "Cuba drone: China par nirbharta ka daava",
-      "id": "world-20270102-0722-05",
-      "image": "../images/world/world-20270102-0722-05.jpg",
-      "image_credit": "Al Jazeera",
-      "outlets": [
-        "Al Jazeera",
-        "Reuters",
-        "ANI"
-      ],
-      "published_ist": "2027-01-01T23:12:13+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
-    },
-    {
-      "category": "World",
-      "detail": "Trump ne kaha America ne missile, hawai aur drone hamla kiya; Tehran samet kai shahron mein dhamake hue aur Iran ne Israel ki ore missile daage.",
-      "exam_angle": "Iran; Israel; Strait of Hormuz; parmanu karyakram.",
-      "genuineness": "verified",
-      "headline": "America-Israel ne Iran par phir hamle kiye",
-      "id": "world-20270102-0622-01",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Associated Press",
-        "Geo TV"
-      ],
-      "published_ist": "2027-01-02T00:00:00+05:30",
-      "source": "The Hindu BusinessLine",
-      "source_url": "https://www.thehindubusinessline.com/news/world/trump-announces-major-us-israel-strikes-on-iran-explosions-rock-tehran/article71882484.ece"
-    },
-    {
-      "category": "World",
-      "detail": "Awami League karyakartaon aur sanyukt suraksha balon ki jhadap ke baad poore jile mein anishchitkaal ke liye Dhara 144 laagu kar di gayi.",
-      "exam_angle": "Bangladesh; Sheikh Hasina; Awami League; Gopalganj.",
-      "genuineness": "verified",
-      "headline": "Bangladesh Gopalganj jhadap: 6 mare, 20 ghayal",
-      "id": "world-20270102-0622-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "bdnews24",
-        "Dhaka Tribune"
-      ],
-      "published_ist": "2027-01-02T00:45:00+05:30",
-      "source": "Dhaka Tribune",
-      "source_url": "https://www.dhakatribune.com/bangladesh/nation/429323/six-shot-dead-gopalganj-clashes-section-144"
-    },
-    {
-      "category": "World",
-      "detail": "Up videsh mantri Carlos Fernandez de Cossio ne kaha ki baatcheet tabhi hogi jab America Cuba aur antarrashtriya kanoon ka sammaan kare.",
-      "exam_angle": "Cuba-America sambandh; Havana.",
-      "genuineness": "corroborated",
-      "headline": "Cuba: America se gambhir baatcheet sambhav",
-      "id": "world-20270102-0622-04",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Associated Press",
-        "Al Jazeera"
-      ],
-      "published_ist": "2027-01-01T16:07:01+05:30",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
-    },
-    {
-      "category": "World",
-      "detail": "2027 ke liye 253 billion riyal ki vittiya zaroorat manzoor hui, jismein 191 billion riyal ghaata aur 62 billion riyal karz bhugtaan shaamil hai.",
-      "exam_angle": "Saudi Arabia; Vision 2030; sukuk; tel arthvyavastha.",
-      "genuineness": "verified",
-      "headline": "Saudi ka $67 billion udhaar plan manzoor",
-      "id": "world-20270101-2222-02",
-      "image": null,
-      "image_credit": null,
-      "outlets": [
-        "Reuters",
-        "Forbes Middle East",
-        "Arab News"
-      ],
-      "published_ist": "2027-01-01T20:14:33+05:30",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/"
     }
   ],
-  "updated_ist": "2027-01-02T10:23:29+05:30"
+  "updated_ist": "2027-01-02T11:23:06+05:30"
 }
